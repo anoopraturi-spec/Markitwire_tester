@@ -1,0 +1,1526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <dialog>
+    <countdown>10</countdown>
+    <cancelcountdown>30</cancelcountdown>
+    <longCancelCountdown>28800</longCancelCountdown>
+    <rigStatusUpdateCountdown>30</rigStatusUpdateCountdown>
+	<rigStatusUpdateHost>ln17mstst010:5011</rigStatusUpdateHost>
+  </dialog>
+  <inifiles>
+    <inifile>
+      <location>C:\MSTestConfig\MWQTPConf.ini</location>
+    </inifile>
+    <localinifile>
+      <location>C:\MSTestConfig\MWQTPLocalConf.ini</location>
+    </localinifile>
+  </inifiles>
+  <platforms>
+    <platform>
+      <description>local</description>
+      <database>dev72patch</database>
+      <databaseVersion>-4</databaseVersion>
+      <tmsServer>localhost</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>http://localhost:8000</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer />
+      <tunnelCert />
+      <tunnelCertIni />
+      <perforceBranch />
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 1</description>
+      <database>TST01MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip01.markit.partners</tmsServer>
+      <tmsServerPort>9010</tmsServerPort>
+      <thinApiServer>https://qatapivip01.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip01</webServer>
+      <opsServer>https://qa2-dms</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip01.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip01.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\MarkitWire-CA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\MarkitWire-CA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev200bpatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>True</gateway>
+      <gatewayEquity>True</gatewayEquity>
+      <passwordReset>https://testvip01.mserv.local/rig1/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig1</rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+	  <externalcommunityfolder>rig1test1</externalcommunityfolder>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 2</description>
+      <database>TST02MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip02.markit.partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip02.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip02</webServer>
+	  <opsServer>https://qa2-dms</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip02.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip02.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\MarkitWire-CA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\MarkitWire-CA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev142bpatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip02.mserv.local/rig2/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig2</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 3</description>
+      <database>TST03MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip03.markit.partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip03.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip03</webServer>
+      <opsServer>https://opswire-qa</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip03.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip03.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\MarkitWire-CA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\MarkitWire-CA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev162apatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip03.mserv.local/rig3/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig3</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 4</description>
+      <database>TST04MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip04.markit partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip04.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip04</webServer>
+      <opsServer>https://opswire-qa</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip04.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip04.ldn.sw.com/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\testvip04.ldn.sw.com.cer</tunnelCert>
+      <tunnelCertIni>Certificates\testvip04.ldn.sw.com.cer.ini</tunnelCertIni>
+      <perforceBranch>dev170bpatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip04.mserv.local/rig4/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig4</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 5</description>
+      <database>TST05MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip05.markit.partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip05.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip05</webServer>
+      <opsServer>https://opswire-qa</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip05.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip05.ldn.sw.com/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\testvip05.ldn.sw.com.cer</tunnelCert>
+      <tunnelCertIni>Certificates\testvip05.ldn.sw.com.cer.ini</tunnelCertIni>
+      <perforceBranch>dev170bpatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip05.ldn.sw.com/rig5/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig5</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 6</description>
+      <database>TSTG0MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip06.markit.partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip06.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip06</webServer>
+      <opsServer>https://opswire-qa</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip06.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip06.ldn.sw.com/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\testvip06.ldn.sw.com.cer</tunnelCert>
+      <tunnelCertIni>Certificates\testvip06.ldn.sw.com.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip06.ldn.sw.com/rig6/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig6</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 7</description>
+      <database>TST07MSV</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip07</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://testvip07</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://testvip07.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\testvip07.mserv.local.cer</tunnelCert>
+      <tunnelCertIni>Certificates\testvip07.mserv.local.cer.ini</tunnelCertIni>
+      <perforceBranch>dev</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip07.ldn.sw.com/rig7/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig7</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 8</description>
+      <database>NFT11</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip08</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://testvip08</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://tcwebvip08.mserv.local</tcwebServer>
+      <tmsTunnelServer>https://testvip08.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\testvip08.mserv.local.cer</tunnelCert>
+      <tunnelCertIni>Certificates\testvip08.mserv.local.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip08.ldn.sw.com/rig8/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig8</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 9</description>
+      <database>TST09MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip09.markit partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip09.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip09</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip09.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip09.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\Rig9-MarkitWireCA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\Rig9-MarkitWireCA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev103bpatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip09.ldn.sw.com/rig9/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID>Rig9</rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>TnH</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 10</description>
+      <database>TST10MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip10.markit.partners</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://qatapivip10.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip10</webServer>
+      <opsServer>https://opswire-qa</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip10.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip10.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\Rig10-MarkitWireCA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\Rig10-MarkitWireCA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev161apatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip10.ldn.sw.com/rig10/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>T&amp;H Rig 11</description>
+      <database>TST11MSV_LON7_01</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>qatmsvip11.markit.partners</tmsServer>
+      <tmsServerPort>9010</tmsServerPort>
+      <thinApiServer>https://qatapivip11.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://testvip11</webServer>
+      <opsServer>https://opswire-qa</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://qatcwebvip11.markit.partners</tcwebServer>
+      <tmsTunnelServer>https://testvip11.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\Rig11-MarkitWireCA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\Rig11-MarkitWireCA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev112apatch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://testvip11.ldn.sw.com/rig11/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>SBS Dev</description>
+      <database>SND57MSV</database>
+      <databaseVersion>-4</databaseVersion>
+      <tmsServer>devapp06</tmsServer>
+      <tmsServerPort>13000</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer></webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer />
+      <tunnelCert />
+      <tunnelCertIni />
+      <perforceBranch>dev</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Training</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>training.swapswire.com</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.training.api.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://mw.training.eu.markit.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://mw.training.markit.com</tcwebServer>
+      <tmsTunnelServer>https://mw.training.tunnel.markit.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\TRNCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\TRNCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.training.passwordreset.markit.com/trn/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>UAT1</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>uat.swapswire.com</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.uat.api.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://uat.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtpb.demo.mserv.local</mtmServer>
+      <tcwebServer>https://mw.uat.markit.com</tcwebServer>
+      <tmsTunnelServer>https://uat.ia.swapswire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\UAT.cer</tunnelCert>
+      <tunnelCertIni>Certificates\UAT.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.uat.passwordreset.markit.com/uat/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>UAT2</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>mw.uat2.markit.com</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.uat2.api.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://mw.uat2.eu.markit.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tmsTunnelServer>https://mw.uat2.tunnel.markit.com</tmsTunnelServer>
+      <tcwebServer>https://mw.uat2.markit.com/</tcwebServer>	  
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\UAT.cer</tunnelCert>
+      <tunnelCertIni>Certificates\UAT.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Production</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://mw.markit.com/</tcwebServer>
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://opsw.passwordreset.markit.com/#/login</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Pre14</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>10.29.11.95</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.testprod1.api.markit.partners</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://tcwebvip14.markit.partners/</tcwebServer>
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://opsw.passwordreset.markit.com/#/login</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+	    <platform>
+      <description>Productionleased1</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api-ext1.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://mw.ext1.markit.com/</tcwebServer>
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://opsw.passwordreset.markit.com/#/login</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+	    <platform>
+      <description>Productionleased2</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api-ext2.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://mw.ext2.markit.com/</tcwebServer>
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://opsw.passwordreset.markit.com/#/login</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+	    <platform>
+      <description>Productionleased3</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api-ext3.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://mw.ext3.markit.com/</tcwebServer>
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://opsw.passwordreset.markit.com/#/login</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+	<platform>
+      <description>Production Thin API Leased Line</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api-ext1.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+	<platform>
+      <description>Production Thin API Leased Line 2</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api-ext2.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+	<platform>
+      <description>Production Thin API Leased Line 3</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.api-ext3.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Production2</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.107</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>DR</description>
+      <database />
+      <databaseVersion />
+      <tmsServer></tmsServer>
+      <tmsServerPort></tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://dr.confirmations.markitwire.com/</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://dr.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Dryrun</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>drvip01</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.lon7-dryrun.api.markit.com</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://mw.dr.eu.markit.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>https://mw.lon7-dryrun.markit.com</tcwebServer>
+      <tmsTunnelServer>https://mw.dr.tunnel.markit.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.dr.passwordreset.markit.com/dr2/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+	  <externalcommunityfolder>DR2</externalcommunityfolder>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Pre-Prod</description>
+      <database></database>
+      <databaseVersion />
+      <tmsServer>213.86.175.106</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.preprod.api</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://preprod</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://preprod.tunnel.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\preprod.tunnel.cer</tunnelCert>
+      <tunnelCertIni>Certificates\preprod.tunnel.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>PreProduction2</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.108</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://preprod</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://preprod</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\preprod.mserv.local.crt</tunnelCert>
+      <tunnelCertIni>Certificates\preprod.mserv.local.crt.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>TestProd1</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>10.21.3.19</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.testprod1.api</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>http://ms00061</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>http://ms01073</tcwebServer>
+      <tmsTunnelServer>https://preprod.tunnel.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\preprod.tunnel.cer</tunnelCert>
+      <tunnelCertIni>Certificates\preprod.tunnel.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>TestProd3</description>
+      <database></database>
+      <databaseVersion />
+      <tmsServer>10.21.3.155</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.testprod3.api.mserv.local/</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer></webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer></tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\preprod.tunnel.cer</tunnelCert>
+      <tunnelCertIni>Certificates\preprod.tunnel.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Pre Prod DR</description>
+      <database></database>
+      <databaseVersion />
+      <tmsServer>drvip01.mserv.local</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.dr.api.markit.com/</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer>https://drvip01.mserv.local</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://drvip01.tunnel.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\preprod.tunnel.cer</tunnelCert>
+      <tunnelCertIni>Certificates\preprod.tunnel.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Custom</description>
+      <database />
+      <databaseVersion />
+      <tmsServer />
+      <tmsServerPort />
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer />
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer />
+      <tunnelCert />
+      <tunnelCertIni />
+      <perforceBranch />
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>TestProd2</description>
+      <database></database>
+      <databaseVersion />
+      <tmsServer>10.21.3.178</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>https://mw.testprod2.api.mserv.local/</thinApiServer>
+      <thinApiServerPort>443</thinApiServerPort>
+      <webServer />
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer />
+      <tunnelCert />
+      <tunnelCertIni />
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>MTM A</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>uat.swapswire.com</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://uat.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtm1.demo.mserv.local</mtmServer>
+      <tcwebServer />
+      <tmsTunnelServer>https://uat.ia.swapswire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\UAT.cer</tunnelCert>
+      <tunnelCertIni>Certificates\UAT.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>MTM B</description>
+      <database>TST09MSV</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip09.mserv.local</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://testvip09.mserv.local</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtmb.demo.mserv.local</mtmServer>
+      <tcwebServer />
+      <tmsTunnelServer>https://testvip09.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\Rig9-MarkitWireCA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\Rig9-MarkitWireCA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>MTM C</description>
+      <database>TST09MSV</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip09.mserv.local</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://testvip09.mserv.local</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtmc.demo.mserv.local</mtmServer>
+      <tcwebServer />
+      <tmsTunnelServer>https://testvip09.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\Rig9-MarkitWireCA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\Rig9-MarkitWireCA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>New MTM C</description>
+      <database>TST09MSV</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip09.mserv.local</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://testvip09.mserv.local</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtmc.demo.mserv.local</mtmServer>
+      <tcwebServer />
+      <tmsTunnelServer>https://testvip09.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\Rig9-MarkitWireCA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\Rig9-MarkitWireCA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>MTM UAT</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>uat.swapswire.com</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://uat.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtp.uat.markit.com</mtmServer>
+      <tcwebServer />
+      <tmsTunnelServer>https://uat.ia.swapswire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\UAT.cer</tunnelCert>
+      <tunnelCertIni>Certificates\UAT.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>MTM PRD</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>213.86.175.105</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://confirmations.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer>https://mtp.markit.com</mtmServer>
+      <tcwebServer />
+      <tmsTunnelServer>https://production.tunnel.markitwire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\ProdCert.cer</tunnelCert>
+      <tunnelCertIni>Certificates\ProdCert.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset>https://mw.passwordreset.markit.com/prd/PasswordRequest/faces/request.jspx</passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>PSE2</description>
+      <database>TST01MSV</database>
+      <databaseVersion>-5</databaseVersion>
+      <tmsServer>testvip01.mserv.local</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://testvip01.mserv.local</webServer>
+      <opsServer></opsServer>
+      <dtccServer>https://portal.dtcc.com</dtccServer>
+      <dsmServer>https://portal.dtcc.com/dsg61pse2/dsportal/action/DSSignon</dsmServer>
+      <ncmServer>https://portal.dtcc.com/ds61pse2/ncm/action/DSSignon</ncmServer>
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://testvip01.mserv.local/tunnel</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\MarkitWire-CA-TestVIPs.cer</tunnelCert>
+      <tunnelCertIni>Certificates\MarkitWire-CA-TestVIPs.cer.ini</tunnelCertIni>
+      <perforceBranch>dev101patch</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>PSE</description>
+      <database />
+      <databaseVersion />
+      <tmsServer>uat.swapswire.com</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer>https://uat.swapswire.com</webServer>
+      <opsServer></opsServer>
+      <dtccServer>https://portal.dtcc.com</dtccServer>
+      <dsmServer>https://portal.dtcc.com/dsg61pse/dsportal/action/DSSignon</dsmServer>
+      <ncmServer>https://portal.dtcc.com/ds61pse/ncm/action/DSSignon</ncmServer>
+      <mtmServer />
+      <tcwebServer />
+      <tmsTunnelServer>https://uat.ia.swapswire.com</tmsTunnelServer>
+      <tunnelCert>M:\MarkitWire_QTP\Certificates\UAT.cer</tunnelCert>
+      <tunnelCertIni>Certificates\UAT.cer.ini</tunnelCertIni>
+      <perforceBranch />
+      <isCustomerFacing>True</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>Dev Overnight Build</description>
+      <database>dev_t</database>
+      <databaseVersion></databaseVersion>
+      <tmsServer>ms00032.mserv.local</tmsServer>
+      <tmsServerPort>9009</tmsServerPort>
+      <thinApiServer>http://ms00032.mserv.local</thinApiServer>
+      <thinApiServerPort>10030</thinApiServerPort>
+      <webServer></webServer>
+      <opsServer>http://devt-dms.mserv.local</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer>http://ms00032.mserv.local:9050</tcwebServer>
+      <tmsTunnelServer></tmsTunnelServer>
+      <tunnelCert></tunnelCert>
+      <tunnelCertIni>Certificates\dev.cer.ini</tunnelCertIni>
+      <perforceBranch>dev</perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+    <platform>
+      <description>OpsWire</description>
+      <database></database>
+      <databaseVersion></databaseVersion>
+      <tmsServer></tmsServer>
+      <tmsServerPort></tmsServerPort>
+      <thinApiServer></thinApiServer>
+      <thinApiServerPort></thinApiServerPort>
+      <webServer></webServer>
+      <opsServer>http://opswire-test1.mserv.local/#/login</opsServer>
+      <dtccServer />
+      <dsmServer />
+      <ncmServer />
+      <mtmServer />
+      <tcwebServer></tcwebServer>
+      <tmsTunnelServer></tmsTunnelServer>
+      <tunnelCert></tunnelCert>
+      <tunnelCertIni></tunnelCertIni>
+      <perforceBranch></perforceBranch>
+      <isCustomerFacing>False</isCustomerFacing>
+      <gateway>False</gateway>
+      <gatewayEquity>False</gatewayEquity>
+      <passwordReset></passwordReset>
+      <rigMgrID></rigMgrID>
+      <repoServer></repoServer>
+      <refeed></refeed>
+    </platform>
+  </platforms>
+  <serverVersions>
+	<serverVersion>
+      <version>14.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.0.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.1.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.1.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.1.3</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.2.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>14.2.2</version>
+    </serverVersion>	
+	<serverVersion>
+      <version>15.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.0.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.1.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.1.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.2.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>15.2.2</version>
+    </serverVersion>
+		<serverVersion>
+      <version>16.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>16.0.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>16.0.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>16.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>16.2</version>
+    </serverVersion>
+  	<serverVersion>
+      <version>16.1.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>17.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>16.2.1</version>
+    </serverVersion>
+		<serverVersion>
+      <version>16.2.2</version>
+    </serverVersion>
+		<serverVersion>
+      <version>17.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>17.0.2</version>
+    </serverVersion>
+		<serverVersion>
+      <version>17.4</version>
+    </serverVersion>
+	<serverVersion>
+      <version>17.1.1</version>
+    </serverVersion>
+		<serverVersion>
+      <version>17.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>17.2.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.0.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.1.1</version>
+    </serverVersion>	
+	<serverVersion>
+      <version>19.0.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.2.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>18.2.2</version>
+    </serverVersion>	
+	<serverVersion>
+      <version>19.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>19.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>19.0.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>19.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>19.1.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>19.2.1</version>
+    </serverVersion>	
+	<serverVersion>
+      <version>20.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>20.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>20.1.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>20.0.1</version>
+    </serverVersion>	
+	<serverVersion>
+      <version>20.0.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>20.2</version>
+    </serverVersion>
+	<serverVersion>
+      <version>20.2.1</version>
+    </serverVersion>	
+	<serverVersion>
+      <version>21.0</version>
+    </serverVersion>
+	<serverVersion>
+      <version>21.1</version>
+    </serverVersion>
+	<serverVersion>
+      <version>21.0.1</version>
+    </serverVersion>	
+  </serverVersions>
+  <testAreas>
+    <testArea>
+      <name>LocalC</name>
+      <basepath>C:\perforce\testing\MarkitWire_QTP\</basepath>
+    </testArea>
+    <testArea>
+      <name>LocalN</name>
+      <basepath>N:\perforce\testing\MarkitWire_QTP\</basepath>
+    </testArea>
+    <testArea>
+      <name>Development</name>
+      <basepath>M:\MarkitWire_QTP\</basepath>
+    </testArea>
+    <testArea>
+      <name>Release</name>
+      <basepath>M:\MarkitWire_QTP\</basepath>
+    </testArea>
+  </testAreas>
+  <testSuites>
+    <testSuite>
+      <name>smoke_Prod_1-4.xls#Test1-4</name>
+    </testSuite>
+    <testSuite>
+      <name>smoke_Prod_5-8.xls#Test5-8</name>
+    </testSuite>
+    <testSuite>
+      <name>smoke_Prod_9-12.xls#Test9-12</name>
+    </testSuite>
+    <testSuite>
+      <name>smoke_Prod_13-17.xls#Test13-17</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTests\Allocations\UT_Alloc_TestSuites.xls#Alloc_GetIDs_API</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTests\DFReporting\DFReporting_TestSuites.xls#UnitTest_DF</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTests\PyCOM\PyCOM_TestSuites.xls#UnitTest_PyCOM</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTests\TC\TC_UnitTest_TestSuites.xls#TCNovations</name>
+    </testSuite>
+    <testSuite>
+      <name>Alloc_TestSuites.xls#Alloc_Smoke</name>
+    </testSuite>
+    <testSuite>
+      <name>Alloc_TestSuites.xls#Alloc_Stage1</name>
+    </testSuite>
+    <testSuite>
+      <name>Alloc_TestSuites.xls#Alloc_Stage2</name>
+    </testSuite>
+    <testSuite>
+      <name>BAPI_TestSuites.xls#BAPI_Sanity</name>
+    </testSuite>
+    <testSuite>
+      <name>BAPI_TestSuites.xls#BAPI_P1</name>
+    </testSuite>
+    <testSuite>
+      <name>BGUI_TestSuites.xls#BGUISanity</name>
+    </testSuite>
+    <testSuite>
+      <name>Bug44906_TestSuites.xls#Bug44906</name>
+    </testSuite>
+    <testSuite>
+      <name>D2E_TestSuites.xls#D2E_Smoke</name>
+    </testSuite>
+    <testSuite>
+      <name>D2E_TestSuites.xls#D2E_P1</name>
+    </testSuite>
+    <testSuite>
+      <name>D2DTestSuites.xls#D2DSanity</name>
+    </testSuite>
+    <testSuite>
+      <name>DAPI2DAPITestSuites.xls#DAPI2DAPISanity</name>
+    </testSuite>
+    <testSuite>
+      <name>EUTunnel_TestSuites.xls#EUTunnel_Smoke</name>
+    </testSuite>
+    <testSuite>
+      <name>PB_TestSuites.xls#PB_Smoke</name>
+    </testSuite>
+    <testSuite>
+      <name>Production_TestSuites.xls#Production</name>
+    </testSuite>
+    <testSuite>
+      <name>Sanity_TestSuites.xls#Sanity</name>
+    </testSuite>
+    <testSuite>
+      <name>SWML_TestSuites.xls#SWML_Smoke</name>
+    </testSuite>
+    <testSuite>
+      <name>SWML_TestSuites.xls#SWML_Broker_CIX</name>
+    </testSuite>
+    <testSuite>
+      <name>SWML_TestSuites.xls#SWML_CIX</name>
+    </testSuite>
+    <testSuite>
+      <name>SWML_TestSuites.xls#SWML_IRS</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTest_TestSuites.xls#UnitTest_Batch1</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTest_TestSuites.xls#UT_DealDataCreation</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTest_TestSuites.xls#UnitTest_DealSubmit</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTest_TestSuites.xls#UnitTest_WEB</name>
+    </testSuite>
+    <testSuite>
+      <name>UnitTest_TestSuites.xls#UnitTest_Permissions</name>
+    </testSuite>
+  </testSuites>
+  <defaults>
+    <clientTimeout>300</clientTimeout>
+  </defaults>
+  <apiClientPathSelection>
+    <apiClientPath>
+      <value>C:\COMPY</value>
+    </apiClientPath>
+    <apiClientPath>
+      <value>N:\COMPY</value>
+    </apiClientPath>
+  </apiClientPathSelection>
+  <browsers>
+    <browser>
+      <name>Chrome</name>
+    </browser>
+    <browser>
+      <name>Firefox</name>
+    </browser>
+    <browser>
+      <name>Internet Explorer</name>
+    </browser>
+  </browsers>
+</config>
