@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<data>
+	<header>
+		<name>V6 RED Loans Europe</name>
+		<version>6</version>
+		<date>2016-03-02</date>
+
+	</header>
+                                                                                                                                            
+	<row>
+		<CreditAgreement>
+			<red>5Y607K</red>
+			<name>GBP 150,000,000 Junior Credit Agreement dated 1 December 2004 (as amended and restated on 29 January 2005 and further amended by amendment letters dated 21 June 2005, 7 February 2006 and 31 March 2006)</name>
+			<credit>Macquarie Broadcasting</credit>
+			<creditID>ELCDS-Macquarie</creditID>
+			<borrower>Macquarie UK Broadcast Limited</borrower>
+			<amount>GBP 150,000,000</amount>
+			<lien>
+				<redlien>5Y607KL27</redlien>
+				<tier>LIEN2</tier>
+				<validto>2007-04-10</validto>
+				<event>Cancellation</event>
+				<final>Y</final>
+				<tranche>
+					<MLID>ML1000365</MLID>
+					<name>Term Loan Facility</name>
+					<ccy>GBP</ccy>
+					<termination>2007-04-10</termination>
+				</tranche>
+			</lien>
+		</CreditAgreement>
+	</row>
+	<row>
+		<CreditAgreement>
+			<red>5Y251G</red>
+			<name>Senior Facilities Agreement dated 16 August 2006</name>
+			<credit>Manchester United </credit>
+			<creditID>ELCDS-ManU</creditID>
+			<borrower>Red Football Limited</borrower>
+			<amount>GBP575,000,000</amount>
+			<lien>
+				<redlien>5Y251GL17</redlien>
+				<tier>LIEN1</tier>
+				<tranche>
+					<MLID>ML1000946</MLID>
+					<name>Facility A</name>
+					<ccy>GBP</ccy>
+				</tranche>
+				<tranche>
+					<MLID>ML1000947</MLID>
+					<name>Facility B</name>
+					<ccy>GBP</ccy>
+				</tranche>
+				<tranche>
+					<MLID>ML1000948</MLID>
+					<name>Facility C</name>
+					<ccy>GBP</ccy>
+				</tranche>
+				<tranche>
+					<MLID>ML1000949</MLID>
+					<name>Revolver</name>
+					<ccy>GBP</ccy>
+				</tranche>
+			</lien>
+			<lien>
+				<redlien>5Y251GL25</redlien>
+				<tier>LIEN2</tier>
+				<tranche>
+					<MLID>ML1000366</MLID>
+					<name>Facility D Commitment</name>
+					<ccy>GBP</ccy>
+				</tranche>
+			</lien>
+		</CreditAgreement>
+	</row>
+	<row>
+		<CreditAgreement>
+			<red>6Y053R</red>
+			<name>EUR 500,000,000 Mezzanine Facility Agreement dated 6 June 2006 (as amended and restated on 18 July 2006, 28 July 2006 and 16 August 2006)</name>
+			<credit>Numericable</credit>
+			<creditID>ELCDS-NumCable</creditID>
+			<borrower>ENO France SAS</borrower>
+			<amount>EUR 500,000,000</amount>
+			<lien>
+				<redlien>6Y053RL38</redlien>
+				<tier>LIEN3</tier>
+				<validto>2007-03-12</validto>
+				<event>Cancellation</event>
+				<final>Y</final>
+				<tranche>
+					<MLID>ML1000368</MLID>
+					<name>(Recap) Facility</name>
+					<ccy>EUR</ccy>
+					<termination>2007-03-12</termination>
+				</tranche>
+				<tranche>
+					<MLID>ML1000369</MLID>
+					<name>(Acq) Facility</name>
+					<ccy>EUR</ccy>
+					<termination>2007-03-12</termination>
+				</tranche>
+			</lien>
+		</CreditAgreement>
+	</row>
+</data>

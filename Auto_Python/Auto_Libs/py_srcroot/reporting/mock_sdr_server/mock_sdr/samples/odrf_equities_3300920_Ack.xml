@@ -1,0 +1,176 @@
+<?xml version="1.0"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="SDR_Header_1-0 /xmls/SDR/recordkeeping/SDR_Record_Header_1-0.xsd SDR_Body_1-0 /xmls/SDR/recordkeeping/SDR_Record_Body_1-0.xsd http://schemas.xmlsoap.org/soap/envelope/ /xmls/SDR/recordkeeping/soap-envelope.xsd">
+  <env:Header>
+    <SDR_Header xmlns="SDR_Header_1-0">
+      <Delivery>
+        <RouteInfo>
+          <From>DTCC</From>
+          <To>DTCCGTR</To>
+        </RouteInfo>
+        <RouteHist>
+          <Route>
+            <RouteAddress>www.markitserv.com</RouteAddress>
+            <ReleaseTime>2012-08-10T13:41:31Z</ReleaseTime>
+          </Route>
+          <Route>
+            <RouteAddress>www.dtcc.com</RouteAddress>
+            <ReceiveTime>2012-08-13T16:10:15Z</ReceiveTime>
+            <ReleaseTime>2012-08-13T16:10:15Z</ReleaseTime>
+          </Route>
+        </RouteHist>
+      </Delivery>
+    </SDR_Header>
+  </env:Header>
+  <env:Body>
+    <SDR_Body xmlns="SDR_Body_1-0" xmlns:rec="http://www.fpml.org/FpML-5/recordkeeping">
+      <Action>New</Action>
+      <Status>Acknowledgement</Status>
+      <MsgType>Confirm</MsgType>
+      <ContractType>O-</ContractType>
+      <ContractSubType>OptionIndex</ContractSubType>
+      <AssetClass>EQ</AssetClass>
+      <nonpublicExecutionReport xmlns="http://www.fpml.org/FpML-5/recordkeeping" fpmlVersion="5-3" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping /xmls/SDR/recordkeeping/fpml-main-5-3.xsd http://www.w3.org/2000/09/xmldsig# /xmls/SDR/recordkeeping/xmldsig-core-schema.xsd">
+        <header>
+          <messageId messageIdScheme="www.markitserv.com/msg_id">C6EA7D4B5E4927CDE0433BFA020A1F62</messageId>
+          <sentBy>DTCC</sentBy>
+          <sendTo>0000452A</sendTo>
+          <creationTimestamp>2012-08-10T13:41:31Z</creationTimestamp>
+        </header>
+        <onBehalfOf>
+          <partyReference href="Party1"/>
+        </onBehalfOf>
+        <onBehalfOf>
+          <partyReference href="Party2"/>
+        </onBehalfOf>
+        <originatingEvent>Trade</originatingEvent>
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="Submitter"/>
+              <tradeId tradeIdScheme="USINamespace">0000452A</tradeId>
+              <tradeId tradeIdScheme="USI">3300920</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeInformation>
+              <partyReference href="Party1"/>
+            </partyTradeInformation>
+            <partyTradeInformation>
+              <partyReference href="Party2"/>
+            </partyTradeInformation>
+            <partyTradeInformation>
+              <partyReference href="Submitter"/>
+              <timestamps>
+                <confirmed>2012-08-10T13:40:30Z</confirmed>
+              </timestamps>
+            </partyTradeInformation>
+            <tradeDate>2010-05-10</tradeDate>
+          </tradeHeader>
+          <equityOptionTransactionSupplement>
+            <productType/>
+            <productId>OptionIndex</productId>
+            <assetClass/>
+            <buyerPartyReference href="Party1"/>
+            <sellerPartyReference href="Party2"/>
+            <optionType>Call</optionType>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC">.NDX</instrumentId>
+                  <description>NASDAQ 100 INDEX</description>
+                  <currency>USD</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">NAS</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityExercise>
+              <equityEuropeanExercise>
+                <expirationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2010-06-30</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>NAS</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </expirationDate>
+                <equityExpirationTimeType>Close</equityExpirationTimeType>
+              </equityEuropeanExercise>
+              <automaticExercise>true</automaticExercise>
+              <equityValuation id="valuationDate">
+                <valuationDates>
+                  <adjustableDates>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </valuationDates>
+                <futuresPriceValuation>true</futuresPriceValuation>
+              </equityValuation>
+              <settlementDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </settlementDate>
+              <settlementCurrency>USD</settlementCurrency>
+              <settlementType>Cash</settlementType>
+            </equityExercise>
+            <strike>
+              <strikePrice>76</strikePrice>
+            </strike>
+            <numberOfOptions>800000</numberOfOptions>
+            <equityPremium>
+              <payerPartyReference href="Party1"/>
+              <receiverPartyReference href="Party2"/>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>400000</amount>
+              </paymentAmount>
+              <paymentDate>
+                <unadjustedDate>2010-05-12</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </paymentDate>
+              <pricePerOption>
+                <currency>USD</currency>
+                <amount>0.5</amount>
+              </pricePerOption>
+            </equityPremium>
+            <multiplier>1</multiplier>
+          </equityOptionTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2008EquityAmericas</masterConfirmationType>
+              <masterConfirmationDate>2008-01-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="Submitter">
+          <partyId>0000452A</partyId>
+        </party>
+        <party id="Party1">
+          <partyId>0000Z396</partyId>
+        </party>
+        <party id="Party2">
+          <partyId>0000Z396</partyId>
+        </party>
+        <party id="Party3">
+          <partyId/>
+        </party>
+        <party id="Party4">
+          <partyId/>
+        </party>
+      </nonpublicExecutionReport>
+      <TradeDetails>
+        <Collateralized>false</Collateralized>
+        <VerificationType>Electronic</VerificationType>
+      </TradeDetails>
+    </SDR_Body>
+  </env:Body>
+</env:Envelope>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:element name="ParticipantInfoQuery">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:choice minOccurs="0">
+          <xsd:element name="Users" type="SW_User" minOccurs="0">
+            <xsd:annotation>
+              <xsd:documentation>This contains the usernames that the query needs to be run for.</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+          <xsd:element name="LegalEntity" type="xsd:normalizedString" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Holds the Legal Entity name.</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+          <xsd:element name="InterestGroup" type="xsd:normalizedString" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Holds the InterestGroup.</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+          <xsd:element name="Booklist" type="xsd:normalizedString" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Name of Booklist.</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+          <xsd:element name="BIC" type="xsd:normalizedString" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Holds the BIC code.</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+          <xsd:element name="Product" minOccurs="0"/>
+        </xsd:choice>
+        <xsd:element name="Query" type="xsd:normalizedString" minOccurs="1" maxOccurs="1">
+          <xsd:annotation>
+            <xsd:documentation>Query Type</xsd:documentation>
+          </xsd:annotation>
+        </xsd:element>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
+  <xsd:complexType name="SW_User">
+    <xsd:annotation>
+      <xsd:documentation xml:lang="en">Holds the Username.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="User" type="xsd:normalizedString" minOccurs="1" maxOccurs="5">
+        <xsd:annotation>
+          <xsd:documentation xml:lang="en">UserName</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+</xsd:schema>

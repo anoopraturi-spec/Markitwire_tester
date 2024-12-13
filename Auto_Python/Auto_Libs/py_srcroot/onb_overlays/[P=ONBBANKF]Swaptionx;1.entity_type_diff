@@ -1,0 +1,73 @@
+entity type difference: [P=ONBBANKF]Swaptionx;1
+id: BA311A788D394A558086f0A5398D9588
+type: Participant Template
+base: Swaption
+description:
+applies if:
+sequence: 1000
+
+rule: ONBBANKF Can Release
+{
+    expression: \\
+        {Private Booking State} <> "Released"
+        or {Additional Field 22} = 1
+    //
+    message: Must set Additional Field 22 to 1 in order to release a trade.
+}
+
+numeric: Additional Field 21
+{
+    decimal places: 0
+    prompt: End User Indicator
+    dependent on: Participant Sub Type A; Participant Sub Type B
+    initial calculated: true
+    calculation function: \\
+        if {Participant Sub Type A} == "End User" or {Participant Sub Type B} == "End User" then
+            1
+        else
+            0
+    //
+    system: false
+    csv: true
+}
+
+numeric: Additional Field 22
+{
+    prompt: Releasable
+    decimal places: 0
+    rules: ONBBANKF Can Release
+    system: false
+    csv: true
+}
+
+string: Additional Field 1
+{
+    prompt: Is ABN
+}
+
+string: Additional Field 2
+{
+    prompt: Fixed Start
+}
+
+string: Additional Field 3
+{
+    prompt: Floating Start 
+}
+
+view: LFDT
+{
+    page: Internal Data
+    {
+        edit: Additional Field 22
+        {
+            show if: true
+            prompt width: 17
+            width: 3
+            x: 1
+            y: 11
+        }
+        
+        
+    }
+}

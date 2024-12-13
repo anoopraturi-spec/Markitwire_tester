@@ -1,0 +1,15 @@
+{% extends "protocol.html" %}
+
+{% block subtitle %} - generated results for {{ protocol }} {% endblock %}
+
+{% block top %}
+    {% if excludes %}
+        excludes:
+        <span class="blue">{{ excludes|sort|join(', ') }}</span>
+    {% endif %}
+{% endblock %}
+
+{% block toolbox %}
+    <div class="toolbox"><a href="{{ url_for('view', protocol=protocol) }}">back to view</a></div> 
+{% endblock %}
+

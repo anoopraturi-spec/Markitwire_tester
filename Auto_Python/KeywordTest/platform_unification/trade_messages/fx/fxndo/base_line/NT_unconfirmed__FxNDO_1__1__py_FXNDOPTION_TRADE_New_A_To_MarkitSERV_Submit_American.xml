@@ -1,0 +1,141 @@
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:mtc="OTC_Matching_FX_1-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="OTC_Matching_FX_1-2/xmls/OTC/OTC_Matching_FX_1-2.xsd             http://schemas.xmlsoap.org/soap/envelope/xmls/OTC/soap-envelope.xsd             http://www.fpml.org/FpML-5/confirmation/xmls/OTC/fpml-main-5-7.xsd">
+   <env:Body>
+      <OTC_Matching xmlns="OTC_Matching_FX_1-2">
+         <confirmationStatus xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-7">
+            <header>
+               <messageId messageIdScheme="MarkitSERV"/>
+               <inReplyTo messageIdScheme="MessageID">*</inReplyTo>
+               <sentBy messageAddressScheme="MarkitSERV">MarkitSERV</sentBy>
+               <sendTo messageAddressScheme="OriginatorID">*</sendTo>
+               <copyTo messageAddressScheme="ClearingPartyID">None</copyTo>
+               <creationTimestamp>*</creationTimestamp>
+            </header>
+            <correlationId correlationIdScheme="MarkitSERV"/>
+            <sequenceNumber>1</sequenceNumber>
+            <status>Unconfirmed</status>
+            <assertedEvent>
+               <trade>
+                  <tradeHeader>
+                     <partyTradeIdentifier>
+                        <partyReference href="MSERV_PARTYA_06"/>
+                        <tradeId tradeIdScheme="TradeRefNbr">*</tradeId>
+                     </partyTradeIdentifier>
+                     <tradeDate>2011-02-02</tradeDate>
+                  </tradeHeader>
+                  <fxOption>
+                     <productType productTypeScheme="http://www.fpml.org/coding-scheme/product-type-simple">FxNonDeliverableOption</productType>
+                     <buyerPartyReference href="MSERV_PARTYA_06"/>
+                     <sellerPartyReference href="MSERV_PARTYB_06"/>
+                     <americanExercise>
+                        <commencementDate>
+                           <adjustableDate>
+                              <unadjustedDate>2011-01-01</unadjustedDate>
+                              <dateAdjustments>
+                                 <businessDayConvention>NotApplicable</businessDayConvention>
+                              </dateAdjustments>
+                           </adjustableDate>
+                        </commencementDate>
+                        <expiryDate>2013-01-01</expiryDate>
+                        <expiryTime>
+                           <hourMinuteTime>11:00:00</hourMinuteTime>
+                           <businessCenter>USNY</businessCenter>
+                        </expiryTime>
+                        <latestValueDate>2013-01-03</latestValueDate>
+                     </americanExercise>
+                     <exerciseProcedure>
+                        <manualExercise/>
+                        <followUpConfirmation>true</followUpConfirmation>
+                     </exerciseProcedure>
+                     <putCurrencyAmount>
+                        <currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+                        <amount>100000</amount>
+                     </putCurrencyAmount>
+                     <callCurrencyAmount>
+                        <currency currencyScheme="http://www.fpml.org/ext/iso4217">EUR</currency>
+                        <amount>100000</amount>
+                     </callCurrencyAmount>
+                     <strike>
+                        <rate>*</rate>
+                        <strikeQuoteBasis>CallCurrencyPerPutCurrency</strikeQuoteBasis>
+                     </strike>
+                     <premium>
+                        <payerPartyReference href="MSERV_PARTYA_06"/>
+                        <receiverPartyReference href="MSERV_PARTYB_06"/>
+                        <paymentDate>
+                           <adjustableDate>
+                              <unadjustedDate>2011-02-05</unadjustedDate>
+                              <dateAdjustments>
+                                 <businessDayConvention>FOLLOWING</businessDayConvention>
+                                 <businessCenters>
+                                    <businessCenter>GBLO</businessCenter>
+                                    <businessCenter>USNY</businessCenter>
+                                 </businessCenters>
+                              </dateAdjustments>
+                           </adjustableDate>
+                        </paymentDate>
+                        <paymentAmount>
+                           <currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+                           <amount>1000</amount>
+                        </paymentAmount>
+                     </premium>
+                     <cashSettlement>
+                        <settlementCurrency currencyScheme="http://www.fpml.org/ext/iso4217">EUR</settlementCurrency>
+                        <rateSourceFixing>
+                           <settlementRateSource>
+                              <settlementRateOption>EUR1</settlementRateOption>
+                           </settlementRateSource>
+                           <fixingDate>
+                              <unadjustedDate>2011-01-01</unadjustedDate>
+                              <dateAdjustments>
+                                 <businessDayConvention>FOLLOWING</businessDayConvention>
+                                 <businessCenters>
+                                    <businessCenter>GBLO</businessCenter>
+                                    <businessCenter>USNY</businessCenter>
+                                 </businessCenters>
+                              </dateAdjustments>
+                           </fixingDate>
+                        </rateSourceFixing>
+                        <rateSourceFixing>
+                           <settlementRateSource>
+                              <settlementRateOption>ARS01</settlementRateOption>
+                           </settlementRateSource>
+                           <fixingDate>
+                              <unadjustedDate>2011-01-01</unadjustedDate>
+                              <dateAdjustments>
+                                 <businessDayConvention>FOLLOWING</businessDayConvention>
+                                 <businessCenters>
+                                    <businessCenter>GBLO</businessCenter>
+                                    <businessCenter>USNY</businessCenter>
+                                 </businessCenters>
+                              </dateAdjustments>
+                           </fixingDate>
+                        </rateSourceFixing>
+                     </cashSettlement>
+                  </fxOption>
+                  <calculationAgent>
+                     <calculationAgentPartyReference href="MSERV_PARTYB_06"/>
+                  </calculationAgent>
+                  <documentation>
+                     <masterAgreement>
+                        <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+                        <masterAgreementVersion masterAgreementVersionScheme="http://www.fpml.org/coding-scheme/master-agreement-version">2002</masterAgreementVersion>
+                        <masterAgreementDate>2010-10-12</masterAgreementDate>
+                     </masterAgreement>
+                     <contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA1998FX</contractualDefinitions>
+                  </documentation>
+               </trade>
+            </assertedEvent>
+            <party id="DTCC">
+               <partyId partyIdScheme="MarkitSERV">DTCC</partyId>
+               <partyName>TradeRepository</partyName>
+            </party>
+            <party id="MSERV_PARTYA_06">
+               <partyId partyIdScheme="MarkitSERV">MSERV_PARTYA_06</partyId>
+            </party>
+            <party id="MSERV_PARTYB_06">
+               <partyId partyIdScheme="MarkitSERV">MSERV_PARTYB_06</partyId>
+            </party>
+         </confirmationStatus>
+      </OTC_Matching>
+   </env:Body>
+</env:Envelope>

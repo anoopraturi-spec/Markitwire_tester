@@ -1,0 +1,210 @@
+<mservfx:executionNotification xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:mservfx="http://www.markitserv.com/mservfx" fpmlVersion="5-6" actualBuild="5">
+   <header>
+      <messageId messageIdScheme="MarkitSERV">1c80c78b8-6001-467a-985f-0944b5d86d5d_:mEAGASXN2JQGA4E:_1</messageId>
+      <sentBy messageAddressScheme="MarkitSERV">MARKITSERV</sentBy>
+      <sendTo messageAddressScheme="MarkitSERV">mUEGA7WQSTIGB42</sendTo>
+      <creationTimestamp>2014-12-30T09:37:52.42Z</creationTimestamp>
+   </header>
+   <isCorrection>false</isCorrection>
+   <parentCorrelationId correlationIdScheme="MarkitSERV">mEAGASXN2JQGA4E-27a4a53623d64c2c82222666a960af</parentCorrelationId>
+   <correlationId correlationIdScheme="MarkitSERV">mEAGASXN2JQGA4E-27a4a53623d64c2c82222666a960af</correlationId>
+   <sequenceNumber>1</sequenceNumber>
+   <onBehalfOf>
+      <partyReference href="ExecutingParty"/>
+   </onBehalfOf>
+   <trade>
+      <tradeHeader>
+         <partyTradeIdentifier id="USI">
+            <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">SEFXXXXXXX</issuer>
+            <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">27a4a53623d64c2c82222666a960af</tradeId>
+         </partyTradeIdentifier>
+         <partyTradeIdentifier>
+            <partyReference href="MarkitSERV"/>
+            <tradeId tradeIdScheme="StrategyId">mEAGASXN2JQGA4E</tradeId>
+            <tradeId tradeIdScheme="DealId">mEAGASXN2JQGA4E-:-27a4a53623d64c2c82222666a960af</tradeId>
+            <tradeId tradeIdScheme="LegId">mEAGASXN2JQGA4E-:-27a4a53623d64c2c82222666a960af</tradeId>
+            <linkId linkIdScheme="LegNumber">1/1</linkId>
+         </partyTradeIdentifier>
+         <partyTradeIdentifier>
+            <partyReference href="ExecutionVenue"/>
+            <tradeId tradeIdScheme="ExecutionVenueDealId">27a4a53623d64c2c82222666a960af</tradeId>
+            <tradeId tradeIdScheme="ExecutionVenueLegId">27a4a53623d64c2c82222666a960af</tradeId>
+         </partyTradeIdentifier>
+         <partyTradeInformation>
+            <partyReference href="ExecutingParty"/>
+            <executionDateTime>2013-05-03T12:00:00.000Z</executionDateTime>
+            <timestamps>
+               <confirmed>2013-05-03T12:00:00.000Z</confirmed>
+               <timestamp>
+                  <type>Affirmed</type>
+                  <value>2014-12-30T09:37:50.795Z</value>
+               </timestamp>
+            </timestamps>
+            <reportingRegime>
+               <name reportingRegimeNameScheme="http://www.fpml.org/coding-scheme/reporting-regime">DoddFrankAct</name>
+               <supervisorRegistration>
+                  <supervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">CFTC</supervisoryBody>
+               </supervisorRegistration>
+               <reportingRole>ReportingParty</reportingRole>
+            </reportingRegime>
+            <executionType executionTypeScheme="MarkitSERV">Electronic</executionType>
+            <executionVenueType executionVenueTypeScheme="MarkitSERV">SEF</executionVenueType>
+         </partyTradeInformation>
+         <tradeDate>2013-05-03</tradeDate>
+      </tradeHeader>
+      <fxOption>
+         <productType productTypeScheme="MarkitSERVInstrumentType">FXVANILLAOPTION</productType>
+         <buyerPartyReference href="Counterparty"/>
+         <sellerPartyReference href="ExecutingParty"/>
+         <effectiveDate>
+            <adjustableDate>
+               <unadjustedDate>2014-03-31</unadjustedDate>
+               <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+               </dateAdjustments>
+            </adjustableDate>
+         </effectiveDate>
+         <europeanExercise>
+            <expiryDate>2015-11-26</expiryDate>
+            <expiryTime>
+               <hourMinuteTime>11:00:00</hourMinuteTime>
+               <businessCenter>USNY</businessCenter>
+            </expiryTime>
+            <valueDate>2015-11-28</valueDate>
+         </europeanExercise>
+         <putCurrencyAmount>
+            <currency>USD</currency>
+            <amount>1000000</amount>
+         </putCurrencyAmount>
+         <callCurrencyAmount>
+            <currency>EUR</currency>
+            <amount>700000</amount>
+         </callCurrencyAmount>
+         <soldAs>Put</soldAs>
+         <strike>
+            <rate>0.7</rate>
+            <strikeQuoteBasis>CallCurrencyPerPutCurrency</strikeQuoteBasis>
+         </strike>
+         <spotRate>0.7249</spotRate>
+         <premium>
+            <payerPartyReference href="ExecutingParty"/>
+            <receiverPartyReference href="Counterparty"/>
+            <paymentDate>
+               <adjustableDate>
+                  <unadjustedDate>2014-04-02</unadjustedDate>
+                  <dateAdjustments>
+                     <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+               </adjustableDate>
+            </paymentDate>
+            <paymentAmount>
+               <currency>USD</currency>
+               <amount>100000</amount>
+            </paymentAmount>
+         </premium>
+      </fxOption>
+   </trade>
+   <mservfx:additionalInformation>
+      <mservfx:partyReference href="ExecutionVenue"/>
+      <mservfx:marketTaker href="ExecutingParty"/>
+      <mservfx:specialInstructions>Sample
+        Instruction</mservfx:specialInstructions>
+      <mservfx:comments>SampleComment</mservfx:comments>
+      <mservfx:additionalInfo name="Volatility">0.211</mservfx:additionalInfo>
+   </mservfx:additionalInformation>
+   <party id="ExecutionVenue">
+      <partyId partyIdScheme="MarkitSERVEntityId">mUEJBDUMFVAJBUX</partyId>
+      <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">TESTBROKER2XXXXXXXXX</partyId>
+      <partyName>Test Broker Limited</partyName>
+   </party>
+   <party id="ExecutingParty">
+      <partyId partyIdScheme="MarkitSERVEntityId">mUEGA7WQSTIGB42</partyId>
+      <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">FXAUTOA1XXXXXXXX</partyId>
+      <partyName>FXAUTObklegalentityA1</partyName>
+      <contactInfo>
+         <address>
+            <city>London</city>
+            <country>GB</country>
+         </address>
+      </contactInfo>
+      <businessUnit id="PartyBusinessUnit">
+         <name>FXAUTObkbranchA1</name>
+         <businessUnitId>mUBGA7WTMZAGB4F</businessUnitId>
+         <contactInfo>
+            <address>
+               <city>London</city>
+               <country>GB</country>
+            </address>
+         </contactInfo>
+      </businessUnit>
+      <person id="ExecutingPartyTrader">
+         <firstName>FXAUTObankAuser2</firstName>
+         <surname>FXAUTObankAuser2</surname>
+         <personId personIdScheme="MarkitSERVUserId">mUUZDMDOSYAZIY2</personId>
+         <businessUnitReference href="PartyBusinessUnit"/>
+         <contactInfo>
+            <email>Stephen.Swannell2@markit.com</email>
+            <address>
+               <city>london</city>
+               <country>UK</country>
+            </address>
+         </contactInfo>
+      </person>
+      <person id="AffirmingTrader">
+         <firstName>FXAUTObankAuser2</firstName>
+         <surname>FXAUTObankAuser2</surname>
+         <personId personIdScheme="MarkitSERVUserId">mUUZDMDOSYAZIY2</personId>
+         <contactInfo>
+            <email>Stephen.Swannell2@markit.com</email>
+            <address>
+               <city>london</city>
+               <country>UK</country>
+            </address>
+         </contactInfo>
+      </person>
+   </party>
+   <party id="Counterparty">
+      <partyId partyIdScheme="MarkitSERVEntityId">mUEQCH5R6WYQDQM</partyId>
+      <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">FXAUTOB1XXXXXXXX</partyId>
+      <partyName>FXAUTObklegalentityB1</partyName>
+      <contactInfo>
+         <address>
+            <city>London</city>
+            <country>GB</country>
+         </address>
+      </contactInfo>
+      <businessUnit id="CounterpartyBusinessUnit">
+         <name>FXAUTObkbranchB1</name>
+         <businessUnitId>mUBCAPUTEYACBYB</businessUnitId>
+         <contactInfo>
+            <address>
+               <city>London</city>
+               <country>GB</country>
+            </address>
+         </contactInfo>
+      </businessUnit>
+      <person id="CounterpartyTrader">
+         <firstName>FXAUTObankBuser2</firstName>
+         <surname>FXAUTObankBuser2</surname>
+         <personId personIdScheme="MarkitSERVUserId">mUULBEKPW4QLNIL</personId>
+         <businessUnitReference href="CounterpartyBusinessUnit"/>
+         <contactInfo>
+            <address>
+               <city>london</city>
+               <country>UK</country>
+            </address>
+         </contactInfo>
+      </person>
+   </party>
+   <party id="ArrangingBroker">
+      <partyId partyIdScheme="MarkitSERVEntityId">mUEJBDUMFVAJBUX</partyId>
+      <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">TESTBROKER2XXXXXXXXX</partyId>
+      <partyName>Test Broker Limited</partyName>
+   </party>
+   <party id="TradeRepository">
+      <partyId partyIdScheme="TradeRepositoryId">DTCC_GTR</partyId>
+   </party>
+   <party id="MarkitSERV">
+      <partyId>MarkitSERV</partyId>
+   </party>
+</mservfx:executionNotification>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This example shows a CONFIRM message for a new Interest Rate Swap  -->
+<nonpublicExecutionReport xmlns="http://www.fpml.org/FpML-5/recordkeeping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" fpmlVersion="5-3" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping /../xmls/SDR/recordkeeping/fpml-main-5-3.xsd">
+  <header>
+    <messageId messageIdScheme="http://www.bankx.com/msg_id">MSGID001</messageId>
+    <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">SDOACCOUNTID</sentBy>
+    <!-- Required - as a constant 'DTCC' on inbound submissions -->
+    <sendTo>DTCC</sendTo>
+    <creationTimestamp>2012-02-23T16:42:16Z</creationTimestamp>
+    <!--   optional, used to reference what specification version this message has been constructed off of-->
+    <implementationSpecification>
+      <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+    </implementationSpecification>
+  </header>
+  <!-- required -->
+  <!-- isCorrection - true = Modify , false = New -->
+  <isCorrection>false</isCorrection>
+  <correlationId correlationIdScheme="http://fpml.org/submitter_trade_id">IRS_FEB23_01</correlationId>
+  <!-- conditional, if submitted by a third party, this is required  -->
+  <onBehalfOf>
+    <partyReference href="party1"/>
+  </onBehalfOf>
+  <!-- required  -->
+  <originatingEvent>Trade</originatingEvent>
+  <trade>
+    <tradeHeader>
+      <partyTradeIdentifier>
+        <!-- required to denote the USI   -->
+        <!--issuer will be the USI prefix-->
+        <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">USI Prefix</issuer>
+        <!--  only one tradeid can be used  with an issuer-->
+        <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">3141595</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeInformation>
+        <partyReference href="party1"/>
+        <!-- required  -->
+        <executionDateTime>2012-02-23T16:20:47Z</executionDateTime>
+        <intentToAllocate>false</intentToAllocate>
+        <!-- required  -->
+        <intentToClear>false</intentToClear>
+        <collateralizationType>Uncollateralized</collateralizationType>
+        <reportingRegime>
+          <supervisorRegistration>
+            <supervisoryBody>CFTC</supervisoryBody>
+          </supervisorRegistration>
+          <reportingRole>ReportingParty</reportingRole>
+          <reportingPurpose>CONFIRM</reportingPurpose>
+        </reportingRegime>
+        <!-- Required  -->
+        <verificationMethod>Electronic</verificationMethod>
+      </partyTradeInformation>
+      <!-- Optional  -->
+      <tradeDate>2012-02-23</tradeDate>
+    </tradeHeader>
+    <swap>
+      <!-- Required  -->
+      <primaryAssetClass>InterestRate</primaryAssetClass>
+      <!-- Required -->
+      <productId productIdScheme=" http://www.dtcc.com /coding-scheme/external/GTR-Product-Id ">InterestRate:IRSwap:FixedFixed</productId>
+      <swapStream>
+        <!-- Required -->
+        <receiverPartyReference href="party1"/>
+        <calculationPeriodDates id="fixedRateCalculationPeriodDates1">
+          <effectiveDate>
+            <!-- Required -->
+            <unadjustedDate>2012-04-23</unadjustedDate>
+          </effectiveDate>
+          <terminationDate>
+            <!-- Required -->
+            <unadjustedDate>2012-07-23</unadjustedDate>
+          </terminationDate>
+          <calculationPeriodFrequency>
+            <!-- Conditional - Required when different from Payment Frequency -->
+            <periodMultiplier>1</periodMultiplier>
+            <!-- Conditional - Required when different from Payment Frequency -->
+            <period>T</period>
+            <!-- Conditional - Required when different from Payment Frequency -->
+            <rollConvention>23</rollConvention>
+          </calculationPeriodFrequency>
+        </calculationPeriodDates>
+        <paymentDates>
+          <paymentFrequency>
+            <!-- Required -->
+            <periodMultiplier>1</periodMultiplier>
+            <!-- Required -->
+            <period>T</period>
+          </paymentFrequency>
+        </paymentDates>
+        <calculationPeriodAmount>
+          <calculation>
+            <notionalSchedule id="fixedRateNotional">
+              <notionalStepSchedule>
+                <!-- Required  -->
+                <initialValue>200000.00000</initialValue>
+                <!-- Required  -->
+                <currency currencyScheme="http://www.fpml.org/ext/iso4217">EUR</currency>
+              </notionalStepSchedule>
+            </notionalSchedule>
+            <fixedRateSchedule>
+              <!-- Required -->
+              <initialValue>.018700000000</initialValue>
+            </fixedRateSchedule>
+            <!-- Required -->
+            <dayCountFraction>ACT/360</dayCountFraction>
+          </calculation>
+        </calculationPeriodAmount>
+      </swapStream>
+      <swapStream>
+        <payerPartyReference href="party1"/>
+        <receiverPartyReference href="party2"/>
+        <calculationPeriodDates id="fixedRateCalculationPeriodDates2">
+          <effectiveDate>
+            <!-- Required -->
+            <unadjustedDate>2012-04-23</unadjustedDate>
+          </effectiveDate>
+          <terminationDate>
+            <!-- Required  -->
+            <unadjustedDate>2012-07-23</unadjustedDate>
+          </terminationDate>
+          <calculationPeriodFrequency>
+            <!-- Required -->
+            <periodMultiplier>1</periodMultiplier>
+            <!-- Required  -->
+            <period>T</period>
+            <!-- Required  -->
+            <rollConvention>23</rollConvention>
+          </calculationPeriodFrequency>
+        </calculationPeriodDates>
+        <paymentDates>
+          <paymentFrequency>
+            <!-- Required  -->
+            <periodMultiplier>1</periodMultiplier>
+            <!-- Required  -->
+            <period>T</period>
+          </paymentFrequency>
+        </paymentDates>
+        <calculationPeriodAmount>
+          <calculation>
+            <notionalSchedule id="fixedRateNotional2">
+              <notionalStepSchedule>
+                <!-- Required  -->
+                <initialValue>24500000.00000</initialValue>
+                <!-- Required  -->
+                <currency currencyScheme="http://www.fpml.org/ext/iso4217">EUR</currency>
+              </notionalStepSchedule>
+            </notionalSchedule>
+            <fixedRateSchedule>
+              <!-- Required  -->
+              <initialValue>.028700000000</initialValue>
+            </fixedRateSchedule>
+            <!-- Required  -->
+            <dayCountFraction>ACT/360</dayCountFraction>
+          </calculation>
+        </calculationPeriodAmount>
+      </swapStream>
+      <additionalPayment>
+        <payerPartyReference href="party1"/>
+        <receiverPartyReference href="party2"/>
+        <paymentAmount>
+          <currency>USD</currency>
+          <amount>500000</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2012-05-05</unadjustedDate>
+        </paymentDate>
+      </additionalPayment>
+    </swap>
+  </trade>
+  <party id="party1">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">YYYY0001</partyId>
+  </party>
+  <party id="party2">
+    <partyId partyIdScheme="http://www.fpml.org/ext/iso9362">YYYY0002</partyId>
+  </party>
+</nonpublicExecutionReport>

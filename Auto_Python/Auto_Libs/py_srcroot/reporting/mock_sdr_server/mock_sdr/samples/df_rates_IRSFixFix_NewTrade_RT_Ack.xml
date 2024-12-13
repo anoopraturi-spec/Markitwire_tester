@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<publicExecutionReportAcknowledgement xmlns="http://www.fpml.org/FpML-5/transparency" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" fpmlVersion="5-3" xsi:schemaLocation="http://www.fpml.org/FpML-5/transparency /../xmls/SDR/transparency/fpml-main-5-3.xsd">
+  <header>
+    <inReplyTo messageIdScheme="http://www.bankx.com/msg_id">MSGID001</inReplyTo>
+    <sentBy messageAddressScheme="#Trader1">SEFCORP</sentBy>
+    <sendTo>DTCCGTR</sendTo>
+    <creationTimestamp>2011-02-04T15:38:00Z</creationTimestamp>
+    <implementationSpecification>
+      <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+    </implementationSpecification>
+  </header>
+  <originalMessage>
+    <publicExecutionReport fpmlVersion="5-3" xsi:schemaLocation="http://www.fpml.org/FpML-5/transparency /../xmls/SDR/transparency/fpml-main-5-3.xsd">
+      <header>
+        <messageId messageIdScheme="http://www.bankx.com/msg_id">MSGID001</messageId>
+        <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">SDOACCOUNTID</sentBy>
+        <!-- Required - as a constant 'DTCC' on inbound submissions -->
+        <sendTo>DTCC</sendTo>
+        <creationTimestamp>2011-02-04T15:38:00Z</creationTimestamp>
+        <!-- Date stamp -->
+        <implementationSpecification>
+          <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+        </implementationSpecification>
+      </header>
+      <!-- isCorrection - true = Modify , false = New -->
+      <isCorrection>false</isCorrection>
+      <!-- Correction indicator -->
+      <correlationId correlationIdScheme="http://fpml.org/submitter_trade_id">IRS_FEB24_01</correlationId>
+      <onBehalfOf>
+        <partyReference href="party1"/>
+      </onBehalfOf>
+      <originatingEvent>Trade</originatingEvent>
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <!-- required to denote the USI   -->
+            <!--issuer will be the USI prefix-->
+            <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">USI Prefix</issuer>
+            <!--  only one tradeid can be used  with an issuer-->
+            <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">3141593</tradeId>
+          </partyTradeIdentifier>
+          <tradeInformation>
+            <executionDateTime>2011-02-04T15:38:00Z</executionDateTime>
+            <!-- Execution timestamp -->
+            <intentToAllocate>false</intentToAllocate>
+            <!-- Required -->
+            <intentToClear>false</intentToClear>
+            <collateralizationType>Uncollateralized</collateralizationType>
+            <reportingRegime>
+              <supervisorRegistration>
+                <supervisoryBody>CFTC</supervisoryBody>
+              </supervisorRegistration>
+              <reportingRole>ReportingParty</reportingRole>
+              <reportingPurpose>RealTime</reportingPurpose>
+            </reportingRegime>
+            <nonStandardTerms>false</nonStandardTerms>
+            <offMarketPrice>false</offMarketPrice>
+            <executionType>Electronic</executionType>
+            <executionVenueType>Electronic</executionVenueType>
+          </tradeInformation>
+          <tradeDate>2012-02-24</tradeDate>
+        </tradeHeader>
+        <swap>
+          <primaryAssetClass>InterestRates</primaryAssetClass>
+          <!-- asset class -->
+          <productId productIdScheme=" http://www.dtcc.com /coding-scheme/external/GTR-Product-Id ">InterestRate:IRSwap:FixedFixed</productId>
+          <swapStream>
+            <calculationPeriodDates id="fixedCalcPeriodDates">
+              <effectiveDate id="start">
+                <unadjustedDate>2012-02-08</unadjustedDate>
+                <!-- start date  -->
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2016-02-08</unadjustedDate>
+                <!-- end date  -->
+              </terminationDate>
+            </calculationPeriodDates>
+            <paymentDates>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+            </paymentDates>
+            <resetDates id="resetDates">
+              <resetFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>20000000.00</initialValue>
+                    <currency>USD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.01535</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream>
+            <calculationPeriodDates>
+              <effectiveDate>
+                <unadjustedDate>2012-02-08</unadjustedDate>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2016-02-08</unadjustedDate>
+              </terminationDate>
+            </calculationPeriodDates>
+            <paymentDates>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>20000000.00</initialValue>
+                    <currency>USD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.01535</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>30E/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <!-- optional-->
+          <additionalPayment>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>0.01535</amount>
+            </paymentAmount>
+          </additionalPayment>
+        </swap>
+      </trade>
+      <party id="party1">
+        <partyId partyIdScheme="DTCC">YYYY0001</partyId>
+      </party>
+    </publicExecutionReport>
+  </originalMessage>
+</publicExecutionReportAcknowledgement>

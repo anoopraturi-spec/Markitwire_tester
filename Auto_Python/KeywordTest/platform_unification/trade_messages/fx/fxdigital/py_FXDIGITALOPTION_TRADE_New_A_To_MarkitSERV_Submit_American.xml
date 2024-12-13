@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"
+	xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:mtc="OTC_Matching_FX_1-2"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="OTC_Matching_FX_1-2							/xmls/OTC/OTC_Matching_FX_1-2.xsd
+	http://schemas.xmlsoap.org/soap/envelope/ 	/xmls/OTC/soap-envelope.xsd
+	http://www.fpml.org/FpML-5/confirmation 			/xmls/OTC/fpml-main-5-7.xsd">
+
+	<!-- CONFIDENTIAL AND PROPRIETARY
+		All rights reserved Copyright 2011 MarkitSERV
+		By receipt and review of these materials, the recipient acknowledges and agrees that these materials are and shall remain, 
+		and be treated and maintained by any recipient, as confidential and as such may not be disclosed. 
+	-->
+
+	<env:Body>
+		<!--  Start of Body  -->
+		<OTC_Matching xmlns="OTC_Matching_FX_1-2">
+			<requestConfirmation xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-7">
+				<header>
+					<messageId messageIdScheme="MessageID">FXMSG123</messageId>
+					<sentBy messageAddressScheme="OriginatorID">%(partyA)s</sentBy>
+					<sendTo messageAddressScheme="CounterpartyID">%(partyB)s</sendTo>
+					<copyTo messageAddressScheme="ClearingPartyID">None</copyTo>
+					<creationTimestamp>2011-02-02T18:08:40.335-05:00</creationTimestamp>
+				</header>
+				<isCorrection>false</isCorrection>
+				<correlationId correlationIdScheme="MarkitSERV"/>
+				<sequenceNumber>1</sequenceNumber>
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="%(partyA)s"/>
+							<tradeId tradeIdScheme="TradeRefNbr">TW9236</tradeId>
+						</partyTradeIdentifier>
+						<!-- This Section refers to the USI -->
+						<partyTradeIdentifier>
+							<issuer
+								issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier"
+								>1027777778</issuer>
+							<tradeId
+								tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier"
+								>12345678901234567890123456789013</tradeId>
+						</partyTradeIdentifier>
+						<!-- This Section refers to the UTI -->
+						<partyTradeIdentifier>
+							<issuer
+								issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier"
+								>1027777778</issuer>
+							<tradeId
+								tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier"
+								>12345678901234567890123456789013</tradeId>
+						</partyTradeIdentifier>
+						<!--Specifies CFTC Jurisdiction and Trade Repository-->
+						<partyTradeInformation>
+							<partyReference href="%(partyA)s"/>
+							<relatedParty>
+								<partyReference href="DTCC"/>
+								<role partyRoleScheme="http://www.fpml.org/coding-scheme/party-role"
+									>TradeRepository</role>
+							</relatedParty>
+							<reportingRegime>
+								<name
+									reportingRegimeNameScheme="http://www.fpml.org/coding-scheme/reporting-regime"
+									>DoddFrankAct</name>
+								<supervisorRegistration>
+									<supervisoryBody
+										supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body"
+										>CFTC</supervisoryBody>
+								</supervisorRegistration>
+								<reportingRole
+									reportingRoleScheme="http://www.fpml.org/coding-scheme/reporting-role"
+									>ReportingParty</reportingRole>
+							</reportingRegime>
+						</partyTradeInformation>
+						<!--Specifies ESMA Jurisdiction and Trade Repository-->
+						<partyTradeInformation>
+							<partyReference href="%(partyA)s"/>
+							<relatedParty>
+								<partyReference href="DTCC"/>
+								<role partyRoleScheme="http://www.fpml.org/coding-scheme/party-role"
+									>TradeRepository</role>
+							</relatedParty>
+							<reportingRegime>
+								<supervisorRegistration>
+									<supervisoryBody
+										supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body"
+										>ESMA</supervisoryBody>
+								</supervisorRegistration>
+							</reportingRegime>
+						</partyTradeInformation>
+						
+						<!--Specifies Participant PB
+							
+							<partyTradeInformation>
+							<partyReference href="%(partyA)s"/>
+							<relatedParty>
+							<partyReference href="MSERV_PARTYAPB"/>
+							<role partyRoleScheme="http://www.fpml.org/coding-scheme/party-role"
+							>PrimeBroker</role>
+							</relatedParty>
+							</partyTradeInformation>
+							
+							Specifies Counterparty PB
+							
+							<partyTradeInformation>
+							<partyReference href="%(partyB)s"/>
+							<relatedParty>
+							<partyReference href="MSERV_PARTYBPB"/>
+							<role partyRoleScheme="http://www.fpml.org/coding-scheme/party-role"
+							>PrimeBroker</role>
+							</relatedParty>
+							</partyTradeInformation>
+						-->
+						
+						<tradeDate>2011-02-02</tradeDate>
+					</tradeHeader>
+					<fxDigitalOption>
+						<productType
+							productTypeScheme="http://www.fpml.org/coding-scheme/product-type-simple"
+							>FxDigitalOption</productType>
+						<buyerPartyReference href="%(partyA)s"/>
+						<sellerPartyReference href="%(partyB)s"/>
+
+						<!-- Structure for American exercise -->
+						<americanExercise>
+							<commencementDate>
+								<adjustableDate>
+									<unadjustedDate>2011-01-01</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NotApplicable</businessDayConvention>
+									</dateAdjustments>
+								</adjustableDate>
+							</commencementDate>
+							<expiryDate>2013-01-01</expiryDate>
+							<expiryTime>
+								<hourMinuteTime>11:00:00</hourMinuteTime>
+								<businessCenter>USNY</businessCenter>
+							</expiryTime>
+							<latestValueDate>2013-01-03</latestValueDate>
+						</americanExercise>
+
+						<!-- Mandatory Trigger 1 for Digital Option. If there are two Triggers, 
+							the upper Trigger should be submitted as Trigger 1 and the lower Trigger should be submitted as Trigger 2. -->
+						<touch>
+							<touchCondition>Notouch</touchCondition>
+							<!-- Quoted Currency Pair should always be the same for Trigger 1 and Trigger 2 -->
+							<quotedCurrencyPair>
+								<currency1>USD</currency1>
+								<currency2>GBP</currency2>
+								<quoteBasis>Currency1PerCurrency2</quoteBasis>
+							</quotedCurrencyPair>
+							<triggerRate>1.5</triggerRate>
+							<informationSource>
+								<rateSource>EUR1</rateSource>
+							</informationSource>
+							<observationStartDate>2011-01-01</observationStartDate>
+							<observationStartTime>
+								<hourMinuteTime>11:00:00</hourMinuteTime>
+								<businessCenter>USNY</businessCenter>
+							</observationStartTime>
+							<observationEndDate>2011-01-01</observationEndDate>
+							<observationEndTime>
+								<hourMinuteTime>11:00:00</hourMinuteTime>
+								<businessCenter>USNY</businessCenter>
+							</observationEndTime>
+						</touch>
+						
+						<!-- Optional Trigger 2 for Digital Option. If there are two Triggers, 
+							the upper Trigger should be submitted as Trigger 1 and the lower Trigger should be submitted as Trigger 2 -->
+						<touch>
+							<touchCondition>Notouch</touchCondition>
+							<!-- Quoted Currency Pair should always be the same for Trigger 1 and Trigger 2 -->
+							<quotedCurrencyPair>
+								<currency1>USD</currency1>
+								<currency2>GBP</currency2>
+								<quoteBasis>Currency1PerCurrency2</quoteBasis>
+							</quotedCurrencyPair>
+							<triggerRate>1.5</triggerRate>
+							<informationSource>
+								<rateSource>EUR1</rateSource>
+							</informationSource>
+							<observationStartDate>2011-01-01</observationStartDate>
+							<observationStartTime>
+								<hourMinuteTime>11:00:00</hourMinuteTime>
+								<businessCenter>USNY</businessCenter>
+							</observationStartTime>
+							<observationEndDate>2011-01-01</observationEndDate>
+							<observationEndTime>
+								<hourMinuteTime>11:00:00</hourMinuteTime>
+								<businessCenter>USNY</businessCenter>
+							</observationEndTime>
+						</touch>
+
+						<!-- Use this structure for Automatic Exercie = Inapplicable -->
+						<exerciseProcedure>
+							<manualExercise/>
+							<followUpConfirmation>true</followUpConfirmation>
+						</exerciseProcedure>
+
+						<!-- Use this structure for Automatic Exercise = Applicable 
+						<exerciseProcedure>
+							<automaticExercise>
+								<thresholdRate>0.01</thresholdRate>
+							</automaticExercise>
+							<followUpConfirmation>true</followUpConfirmation>
+						</exerciseProcedure>
+						-->
+
+						<payout>
+							<currency>USD</currency>
+							<amount>100000</amount>
+							<payoutStyle>Immediate</payoutStyle>
+						</payout>
+
+						<premium>
+							<!-- Payer party should be the same as Buyer -->
+							<payerPartyReference href="%(partyA)s"/>
+							<!-- Receiver party should be the same as Seller-->
+							<receiverPartyReference href="%(partyB)s"/>
+							<paymentDate>
+								<adjustableDate>
+									<!-- Premium Payment Date -->
+									<unadjustedDate>2011-02-05</unadjustedDate>
+									<dateAdjustments>
+										<!-- Premium Payment Business Day Convention
+										This should be "NotApplicable" where not populated by user -->
+										<businessDayConvention>FOLLOWING</businessDayConvention>
+										<!-- Premium Payment Business Centre -->
+										<businessCenters>
+											<businessCenter>USNY</businessCenter>
+											<businessCenter>GBLO</businessCenter>
+										</businessCenters>
+									</dateAdjustments>
+								</adjustableDate>
+							</paymentDate>
+							<paymentAmount>
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217"
+									>USD</currency>
+								<amount>1000</amount>
+							</paymentAmount>
+						</premium>
+					</fxDigitalOption>
+					<calculationAgent>
+						<calculationAgentPartyReference href="%(partyB)s"/>
+
+						<!-- To represent "Joint" Calculation Agent specify both parties
+						<calculationAgentPartyReference href="%(partyB)s"/>						
+						<calculationAgentPartyReference href="%(partyA)s"/> 
+						-->
+
+						<!-- To represent "AsSpecifiedInMasterAgreement"
+						<calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+						-->
+					</calculationAgent>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType
+								masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type"
+								>ISDA</masterAgreementType>
+							<masterAgreementVersion
+								masterAgreementVersionScheme="http://www.fpml.org/coding-scheme/master-agreement-version"
+								>2002</masterAgreementVersion>
+							<masterAgreementDate>2010-10-12</masterAgreementDate>
+						</masterAgreement>
+						<contractualDefinitions
+							contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions"
+							>ISDA1998FX</contractualDefinitions>
+					</documentation>
+				</trade>
+				<party id="%(partyA)s">
+					<partyId partyIdScheme="MarkitSERV">%(partyApartyId)s</partyId>
+					<!-- LEI -->
+					<partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442"
+						>AB234811111111111111</partyId>
+					<partyName>DealerCorp</partyName>
+				</party>
+				<party id="%(partyB)s">
+					<partyId partyIdScheme="MarkitSERV">%(partyBpartyId)s</partyId>
+					<partyName>OmniBank</partyName>
+				</party>
+				<!--Trade Repository-->
+				<party id="DTCC">
+					<partyId partyIdScheme="MarkitSERV">DTCC</partyId>
+					<partyName>TradeRepository</partyName>
+				</party>
+				
+				<!--Participant/Counterparty PB partyId details
+					</party>
+					<party id="MSERV_PARTYAPB">
+					<partyId partyIdScheme="MarkitSERV">MSERV_PARTYAPB</partyId>
+					<partyName>MSERV_PARTYAPB</partyName>
+					</party>
+					<party id="MSERV_PARTYBPB">
+					<partyId partyIdScheme="MarkitSERV">MSERV_PARTYBPB</partyId>
+					<partyName>MSERV_PARTYBPB</partyName>
+					</party>
+				-->
+				
+			</requestConfirmation>
+		</OTC_Matching>
+		<!--  End of Body  -->
+	</env:Body>
+</env:Envelope>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"
+	xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:mtc="OTC_Matching_FX_1-2"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation=" 
+	OTC_Matching_FX_1-2							/xmls/OTC/OTC_Matching_FX_1-2.xsd
+	http://schemas.xmlsoap.org/soap/envelope/ 	/xmls/OTC/soap-envelope.xsd
+	http://www.fpml.org/FpML-5/confirmation 			/xmls/OTC/fpml-main-5-7.xsd">
+
+	<!--  CONFIDENTIAL AND PROPRIETARY
+		All rights reserved Copyright 2011 MarkitSERV
+		By receipt and review of these materials, the recipient acknowledges and agrees that these materials are and shall remain, 
+		and be treated and maintained by any recipient, as confidential and as such may not be disclosed. 
+	-->
+
+	<env:Body>
+		<!--  Start of Body  -->
+		<OTC_Matching xmlns="OTC_Matching_FX_1-2">
+			<confirmationStatus xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-7">
+				<header>
+					<messageId messageIdScheme="MarkitSERV"/>
+					<inReplyTo messageIdScheme="MessageID">FXMSG129</inReplyTo>
+					<sentBy messageAddressScheme="MarkitSERV">MarkitSERV</sentBy>
+					<sendTo messageAddressScheme="OriginatorID">MSERV_PARTYA</sendTo>
+					<copyTo messageAddressScheme="ClearingPartyID">None</copyTo>
+					<creationTimestamp>2010-10-31T18:08:40.335-05:00</creationTimestamp>
+				</header>
+				<correlationId correlationIdScheme="MarkitSERV"/>
+				<sequenceNumber>1</sequenceNumber>
+				<status>Pending</status>
+				<assertedEvent>
+					<withdrawal>
+						<partyTradeIdentifier>
+							<partyReference href="MSERV_PARTYA"/>
+							<tradeId tradeIdScheme="TradeRefNbr">MSERV234FX1231</tradeId>
+							<tradeId tradeIdScheme="TradeRefNbrSupplement">SUPP2</tradeId>
+							<tradeId tradeIdScheme="MatchID">MSERV20151027.0000959042</tradeId>
+						</partyTradeIdentifier>
+						<!-- Effective Date will correspond to the Submission Date -->
+						<effectiveDate>2010-10-31</effectiveDate>
+					</withdrawal>
+				</assertedEvent>
+				<!-- Dealer Details -->
+				<party id="MSERV_PARTYA">
+					<partyId partyIdScheme="MarkitSERV">MSERV_PARTYA</partyId>
+					<partyName>DealerCorp</partyName>
+				</party>
+			</confirmationStatus>
+		</OTC_Matching>
+		<!--  End of Body  -->
+	</env:Body>
+</env:Envelope>

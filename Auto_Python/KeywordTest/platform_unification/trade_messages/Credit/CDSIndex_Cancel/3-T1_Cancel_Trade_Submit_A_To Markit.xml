@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:rm="OTC_RM_11-0" xmlns:mtc="OTC_Matching_11-0" xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fpml="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="OTC_RM_11-0 /xmls/OTC/OTC_RM_11-0.xsd OTC_Matching_11-0 /xmls/OTC/OTC_Matching_11-0.xsd http://schemas.xmlsoap.org/soap/envelope/ /xmls/OTC/soap-envelope.xsd http://www.fpml.org/2010/FpML-4-9 /xmls/OTC/fpml-main-4-9.xsd">
+	<env:Header>
+		<OTC_RM xmlns="OTC_RM_11-0">
+			<Manifest>
+				<TradeMsg>
+					<Activity>Cancel</Activity>
+					<Status>Submit</Status>
+					<TransType>Trade</TransType>
+					<ProductType>CreditDefaultSwapIndex</ProductType>
+					<Submitter>
+						<partyTradeIdentifier>
+							<fpml:partyReference href="DTCC0000Z294"/>
+							<fpml:tradeId tradeIdScheme="TradeRefNbr">G_T1</fpml:tradeId>
+						</partyTradeIdentifier>
+					</Submitter>
+					<BlockUSI action="Erase">
+						<USIIssuer/>
+						<USITradeId/>
+					</BlockUSI>
+					<OriginatingUSI action="Erase">
+						<USIIssuer/>
+						<USITradeId/>
+					</OriginatingUSI>
+				</TradeMsg>
+				<MsgId>WEB-WEBTCECT-Matthew McClements</MsgId>
+			</Manifest>
+			<Delivery>
+				<RouteInfo>
+					<From>DTCC0000Z294</From>
+					<To>DTCC</To>
+				</RouteInfo>
+				<RouteHist>
+					<Route>
+						<RouteAddress>www.requestoraddress.com</RouteAddress>
+						<ReceiveTime>2015-12-10T08:49:09.000-05:00</ReceiveTime>
+						<ReleaseTime>2015-12-10T08:49:09.000-05:00</ReleaseTime>
+					</Route>
+				</RouteHist>
+			</Delivery>
+		</OTC_RM>
+	</env:Header>
+	<env:Body>
+		<OTC_Matching xmlns="OTC_Matching_11-0">
+			<Activity>Cancel</Activity>
+			<Status>Submit</Status>
+			<Trade>
+				<TradeReferenceInfo>
+					<Submitter>
+						<partyTradeIdentifier>
+							<fpml:partyReference href="DTCC0000Z294"/>
+							<fpml:tradeId tradeIdScheme="TradeRefNbr">G_T1</fpml:tradeId>
+						</partyTradeIdentifier>
+					</Submitter>
+					<party id="DTCC0000Z294">
+						<fpml:partyId partyIdScheme="DTCC">DTCC0000Z294</fpml:partyId>
+					</party>
+				</TradeReferenceInfo>
+			</Trade>
+		</OTC_Matching>
+	</env:Body>
+</env:Envelope>

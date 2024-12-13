@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:mtc="BBC_Validation_FM_9-8" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="OTC_Matching_FX_1-2							/xmls/OTC/OTC_Matching_FX_1-2.xsd
+	http://schemas.xmlsoap.org/soap/envelope/ 	/xmls/OTC/soap-envelope.xsd
+	http://www.fpml.org/FpML-5/confirmation 			/xmls/OTC/fpml-main-5-7.xsd">
+	<!--  CONFIDENTIAL AND PROPRIETARY
+		All rights reserved Copyright 2013 MarkitSERV
+		By receipt and review of these materials, the recipient acknowledges and agrees that these materials are and shall remain, 
+		and be treated and maintained by any recipient, as confidential and as such may not be disclosed. 
+	-->
+	<env:Body>
+		<!--  Start of Body  -->
+		<OTC_Matching xmlns="OTC_Matching_FX_1-2">
+			<requestConfirmation xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-7">
+				<header>
+					<messageId messageIdScheme="MarkitSERV">FXMSG123</messageId>
+					<sentBy messageAddressScheme="OriginatorID">%(partyA)s</sentBy>
+					<sendTo messageAddressScheme="CounterpartyID">%(partyB)s</sendTo>
+					<copyTo messageAddressScheme="ClearingPartyID">CCP</copyTo>
+					<creationTimestamp>2010-10-31T18:08:40.335-05:00</creationTimestamp>
+				</header>
+				<!-- Pre-accepted flag -->
+				<validation validationScheme="ClearingBroker">PreAccepted</validation>
+				<isCorrection>false</isCorrection>
+				<correlationId correlationIdScheme="MarkitSERV"/>
+				<sequenceNumber>1</sequenceNumber>
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="%(partyA)s"/>
+							<tradeId tradeIdScheme="TradeRefNbr">FX9236</tradeId>
+							<tradeId tradeIdScheme="DealLinkId">ExampleDeal</tradeId>
+							<tradeId tradeIdScheme="StrategyLinkId">ExampleStrategy</tradeId>
+						</partyTradeIdentifier>
+						<!--This Section refers to the Dealer's CFTC USI-->
+						<partyTradeIdentifier>
+							<issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">1027777778</issuer>
+							<tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">12345678901234567890123456789013</tradeId>
+						</partyTradeIdentifier>
+						<!-- This Section refers to the Dealer's UTI -->
+						<partyTradeIdentifier>
+							<issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">1027777778</issuer>
+							<tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">12345678901234567890123456789013</tradeId>
+						</partyTradeIdentifier>
+						<partyTradeInformation>
+							<partyReference href="%(partyA)s"/>
+						</partyTradeInformation>
+						<!--Specifies CFTC Jurisdiction and Trade Repository-->
+						<partyTradeInformation>
+							<partyReference href="%(partyA)s"/>
+						</partyTradeInformation>
+						<!--Specifies all other Jurisdiction and Trade Repositories-->
+						<partyTradeInformation>
+							<partyReference href="%(partyA)s"/>
+						</partyTradeInformation>
+						<tradeDate>2010-10-31</tradeDate>
+					</tradeHeader>
+					<!-- The fxSingleLeg element is used in all FX Spot messages -->
+					<fxSingleLeg>
+						<!-- Product Type -->
+						<productType productTypeScheme="http://www.fpml.org/coding-scheme/product-type-simple">FxSpot</productType>
+						<!-- Refers to Reference/Base Currency leg details-->
+						<exchangedCurrency1>
+							<!-- Refers to Reference/Base Currency Seller -->
+							<payerPartyReference href="%(partyA)s"/>
+							<!-- Refers to Reference/Base Currency Buyer -->
+							<receiverPartyReference href="%(partyB)s"/>
+							<paymentAmount>
+								<!--  Refers to Reference/Base Currency  -->
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217">GBP</currency>
+								<!--  Refers to Reference/Base Currency Amount  -->
+								<amount>300000000</amount>
+							</paymentAmount>
+						</exchangedCurrency1>
+						<!-- Refers to Reference/Base Currency details-->
+						<exchangedCurrency2>
+							<!-- Refers to Reference/Base Currency Buyer -->
+							<payerPartyReference href="%(partyB)s"/>
+							<!-- Refers to Reference/Base Currency Seller -->
+							<receiverPartyReference href="%(partyA)s"/>
+							<paymentAmount>
+								<!--  Refers to Reference/Base Currency  -->
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+								<!--  Refers to Reference/Base Currency Amount  -->
+								<amount>200000000</amount>
+							</paymentAmount>
+						</exchangedCurrency2>
+						<!-- Value Date refers to the Final Settlement Date -->
+						<valueDate>2011-10-31</valueDate>
+						<exchangeRate>
+							<quotedCurrencyPair>
+								<currency1 currencyScheme="http://www.fpml.org/ext/iso4217">GBP</currency1>
+								<currency2 currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency2>
+								<quoteBasis>Currency1PerCurrency2</quoteBasis>
+							</quotedCurrencyPair>
+							<!-- Forward Contract Rate -->
+							<rate>1.5</rate>
+						</exchangeRate>
+					</fxSingleLeg>
+					<calculationAgent>
+						<calculationAgentPartyReference href="%(partyB)s"/>
+						<!-- To represent "Joint" Calculation Agent specify both parties
+							<calculationAgentPartyReference href="%(partyB)s"/>						
+							<calculationAgentPartyReference href="%(partyA)s"/> 
+						-->
+						<!-- To represent "AsSpecifiedInMasterAgreement"
+							<calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+						-->
+					</calculationAgent>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+							<masterAgreementVersion masterAgreementVersionScheme="http://www.fpml.org/coding-scheme/master-agreement-version">2002</masterAgreementVersion>
+							<masterAgreementDate>2010-10-12</masterAgreementDate>
+						</masterAgreement>
+						<contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA1998FX</contractualDefinitions>
+					</documentation>
+				</trade>
+				<!--PARTYA Details-->
+				<party id="%(partyA)s">
+					<partyId partyIdScheme="MarkitSERV">%(partyApartyId)s</partyId>
+					<partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/cftc/interim-compliant-identifier">AB234811111111111111</partyId>
+					<partyName>DealerCorp</partyName>
+				</party>
+				<!-- PARTYB Details -->
+				<party id="%(partyB)s">
+					<partyId partyIdScheme="MarkitSERV">%(partyBpartyId)s</partyId>
+					<partyName>BuysideCorp</partyName>
+				</party>
+			</requestConfirmation>
+		</OTC_Matching>
+		<!--  End of Body  -->
+	</env:Body>
+</env:Envelope>

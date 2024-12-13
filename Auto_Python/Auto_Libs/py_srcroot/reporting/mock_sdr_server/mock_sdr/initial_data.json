@@ -1,0 +1,108 @@
+[
+    {
+        "pk": 3,
+        "model": "auth.user",
+        "fields":
+        {
+            "username": "admin",
+            "first_name": "",
+            "last_name": "",
+            "is_active": true,
+            "is_superuser": true,
+            "is_staff": true,
+            "last_login": "2011-11-02 10:36:36",
+            "groups": [],
+            "user_permissions": [],
+            "password": "sha1$65921$7529302404e7d8b996cef30d63df70de5d5d647d",
+            "email": "",
+            "date_joined": "2011-11-02 10:36:36"
+        }
+    },
+    {
+        "pk": 4,
+        "model": "auth.user",
+        "fields":
+        {
+            "username": "testing",
+            "first_name": "",
+            "last_name": "",
+            "is_active": true,
+            "is_superuser": true,
+            "is_staff": true,
+            "last_login": "2012-04-11 17:36:09",
+            "groups": [],
+            "user_permissions": [],
+            "password": "sha1$f8927$858e87c50de1df0d4f19af53196f343385d71f04",
+            "email": "",
+            "date_joined": "2012-04-11 17:36:09"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "sites.site",
+        "fields":
+        {
+            "domain": "mocksdr.markitserv.com",
+            "name": "Mock SDR"
+        }
+    },
+    {
+        "pk": 1,
+        "model": "processing.inqueue",
+        "fields":
+        {
+            "active": true,
+            "consumer_name": "GTR_LINK_QUEUE_IN_SUBSCRIBER",
+            "name": "GTR_LINK_QUEUE_IN",
+            "out_queue": 1
+        }
+    },
+    {
+        "pk": 2,
+        "model": "processing.inqueue",
+        "fields":
+        {
+            "active": true,
+            "consumer_name": "GTR_RT_DF_CBACK_IN_SUB",
+            "name": "GTR_RT_DF_QUEUE_IN",
+            "out_queue": 2
+        }
+    },
+    {
+        "pk": 1,
+        "model": "processing.outqueue",
+        "fields": {
+            "active": true,
+            "consumer_name": "MGW_SUB_GTR_OUT_QUEUE",
+            "name": "GTR_LINK_QUEUE_OUT",
+            "in_queue": 1
+        }
+    },
+    {
+        "pk": 2,
+        "model": "processing.outqueue",
+        "fields": {
+            "active": true,
+            "consumer_name": "MGW_SUB_GTR_RT_DF_HI_OUT_QU",
+            "name": "GTR_RT_DF_HI_QUEUE_OUT",
+            "in_queue": 2
+        }
+    },
+    {
+        "pk": 1,
+        "model": "processing.directive",
+        "fields": 
+        {
+            "update_time": "2012-04-12 11:58:56",
+            "description": "",
+            "eval_data": "",
+            "reason_code": "",
+            "trade_id": "*",
+            "active": true,
+            "eval_func": "",
+            "create_time": "2012-04-12 11:58:56",
+            "location": "",
+            "action": "A"
+        }
+    }
+]

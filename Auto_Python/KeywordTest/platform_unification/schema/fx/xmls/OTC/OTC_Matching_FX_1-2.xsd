@@ -1,0 +1,323 @@
+<?xml version ="1.0" encoding = "UTF-8"?>
+<xsd:schema targetNamespace="OTC_Matching_FX_1-2" xmlns="OTC_Matching_FX_1-2"
+	xmlns:fpml="http://www.fpml.org/FpML-5/confirmation"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.fpml.org/FpML-5/confirmation  fpml-main-5-7.xsd"
+	version="FX_1-2_2014-12-12">
+	<xsd:import namespace="http://www.fpml.org/FpML-5/confirmation"
+		schemaLocation="fpml-main-5-7.xsd"/>
+
+	<!-- Begin Level 1 =============================================-->
+	<xsd:element name="OTC_Matching">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="fpml:clearingStatus" minOccurs="0"/>
+
+				<xsd:choice minOccurs="0">
+					<xsd:element ref="fpml:requestConfirmation"/>
+					<xsd:element ref="fpml:requestConfirmationRetracted"/>
+					<xsd:element ref="fpml:confirmationAcknowledgement"/>
+					<xsd:element ref="fpml:confirmationDisputed"/>
+					<xsd:element ref="fpml:confirmationException"/>
+					<xsd:element ref="fpml:confirmationStatus"/>
+					<xsd:element ref="fpml:confirmationAgreed"/>
+					<xsd:element ref="fpml:requestConsent"/>
+					<xsd:element ref="fpml:consentGranted"/>
+					<xsd:element ref="fpml:consentRefused"/>
+					<xsd:element ref="fpml:requestClearing"/>
+					<xsd:element ref="fpml:clearingConfirmed"/>
+					<xsd:element ref="fpml:clearingRefused"/>
+					<xsd:element ref="fpml:clearingAcknowledgement"/>
+					<xsd:element ref="fpml:clearingException"/>
+					<xsd:element ref="fpml:messageRejected"/>
+				</xsd:choice>
+
+				<!-- Elements for MarkitSERVs internal use : Start -->
+				<xsd:element ref="Activity" minOccurs="0"/>
+				<xsd:element ref="Status" minOccurs="0"/>
+				<xsd:element ref="TRIChange" minOccurs="0"/>
+				<xsd:element ref="WorkflowData" minOccurs="0" maxOccurs="4"/>
+				<!-- Elements for MarkitSERVs internal use : End -->
+
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<!-- Elements for MarkitSERVs internal use : Start -->
+	<xsd:element name="OTC_RM">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="Manifest"/>
+				<xsd:element ref="Delivery"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+	<!-- Elements for MarkitSERVs internal use : End -->
+
+	<!-- End  Level 1 ===============================================-->
+
+	<!-- Begin Level 2 ==============================================-->
+	<!-- Elements for MarkitSERVs internal use : Start -->
+	<xsd:element name="Manifest">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:choice>
+					<xsd:element ref="TradeMsg"/>
+				</xsd:choice>
+				<xsd:element ref="MsgId"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="Delivery">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="RouteInfo"/>
+				<xsd:element ref="RouteHist"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="TRIChange">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="TradeReferenceInfo"/>
+				<xsd:element ref="TRIChangeType"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="WorkflowUpdate">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="TradeReferenceInfo"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="WorkflowData">
+		<xsd:complexType>
+			<xsd:sequence>
+				<xsd:element ref="WorkflowTransType" minOccurs="0" maxOccurs="1"/>
+				<xsd:element ref="PartyWorkflowFields" minOccurs="0" maxOccurs="2"/>
+				<xsd:element ref="ContraWorkflowFields" minOccurs="0" maxOccurs="2"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="TradeReferenceInfo">
+		<xsd:complexType>
+			<xsd:sequence>
+				<xsd:choice>
+					<xsd:sequence>
+						<xsd:element ref="Submitter"/>
+						<xsd:element ref="TriggeringParty" minOccurs="0" maxOccurs="1"/>
+						<xsd:element ref="OldTradeId" minOccurs="0" maxOccurs="1"/>
+						<xsd:element ref="ContraTradeId" minOccurs="0" maxOccurs="1"/>
+					</xsd:sequence>
+					<xsd:element ref="BrokerTradeId"/>
+					<xsd:choice minOccurs="1" maxOccurs="3">
+						<xsd:element ref="YourTradeId"/>
+						<xsd:element ref="OldTradeId" minOccurs="0" maxOccurs="1"/>
+						<xsd:element ref="ContraTradeId" minOccurs="0" maxOccurs="1"/>
+						<xsd:element ref="TriggeringParty" minOccurs="0" maxOccurs="1"/>
+					</xsd:choice>
+				</xsd:choice>
+				<xsd:element ref="party" minOccurs="1" maxOccurs="3"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<!-- End  Level 2 ===============================================-->
+
+	<!-- Begin Level 3 ==============================================-->
+	<xsd:element name="TradeMsg">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="Activity"/>
+				<xsd:element ref="Status"/>
+				<xsd:element ref="TransType"/>
+				<xsd:element ref="ProductType"/>
+				<xsd:choice>
+					<xsd:sequence>
+						<xsd:element ref="Submitter"/>
+						<xsd:element maxOccurs="1" minOccurs="0" ref="OldTradeId"/>
+						<xsd:element maxOccurs="1" minOccurs="0" ref="ContraTradeId"/>
+					</xsd:sequence>
+				</xsd:choice>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<!-- Delivery elements begin ============================================-->
+	<xsd:element name="RouteInfo">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="From"/>
+				<xsd:element ref="To"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="RouteHist">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element maxOccurs="2" minOccurs="1" ref="Route"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+
+	<xsd:element name="Route">
+		<xsd:complexType mixed="false">
+			<xsd:sequence>
+				<xsd:element ref="RouteAddress"/>
+				<xsd:element ref="ReceiveTime"/>
+				<xsd:element ref="ReleaseTime"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+	<!-- Delivery elements end ============================================-->
+
+	<!-- End  Level 3 ===============================================-->
+
+
+	<!-- Begin simple element name type declarations ======================= -->
+	<xsd:element name="partyTradeIdentifier" type="fpml:PartyTradeIdentifier"/>
+	<xsd:element name="ContraTradeId" type="TradeIdDataType"/>
+	<xsd:element name="party" type="fpml:Party"/>
+	<xsd:element name="Submitter" type="TradeIdDataType"/>
+	<xsd:element name="YourTradeId" type="TradeIdDataType"/>
+	<xsd:element name="BrokerTradeId" type="TradeIdDataType"/>
+	<xsd:element name="OldTradeId" type="TradeIdDataType"/>
+	<xsd:element name="TRIChangeType" type="TRIChangeEnum"/>
+	<xsd:element name="comment" type="WorkflowFieldType"/>
+	<xsd:element name="deskId" type="WorkflowFieldType"/>
+	<xsd:element name="superId" type="WorkflowFieldType"/>
+	<xsd:element name="designatedParty" type="WorkflowFieldType"/>
+	<xsd:element name="eTradeId" type="WorkflowFieldType"/>
+	<xsd:element name="brokerName" type="WorkflowFieldType"/>
+	<xsd:element name="WorkflowTransType" type="TransTypeDataType"/>
+	<xsd:element name="PartyWorkflowFields" type="WorkflowDataType"/>
+	<xsd:element name="ContraWorkflowFields" type="ContraWorkflowDataType"/>
+	<xsd:element name="TriggeringParty" type="TradeIdDataType"/>
+	<xsd:element name="Activity" type="ActivityDataType"/>
+	<xsd:element name="Status" type="StatusDataType"/>
+	<xsd:element name="TransType" type="TransTypeDataType"/>
+	<xsd:element name="ProductType" type="ProductTypeDataType"/>
+	<xsd:element name="From" type="xsd:string"/>
+	<xsd:element name="To" type="xsd:string"/>
+	<xsd:element name="ReceiveTime" type="xsd:dateTime"/>
+	<xsd:element name="ReleaseTime" type="xsd:dateTime"/>
+	<xsd:element name="RouteAddress" type="xsd:anyURI"/>
+	<xsd:element name="MsgId" type="MsgIdDataType"/>
+
+	<!-- End simple element name type declarations ===================== -->
+
+	<!-- Begin custom element datatype declarations ==================== -->
+	<xsd:simpleType name="TRIChangeEnum">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="Rename"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
+	<xsd:complexType name="WorkflowDataType">
+		<xsd:sequence>
+			<xsd:element ref="comment" minOccurs="0" maxOccurs="1"/>
+			<xsd:element ref="superId" minOccurs="0" maxOccurs="1"/>
+			<xsd:element ref="deskId" minOccurs="0" maxOccurs="1"/>
+			<xsd:element ref="eTradeId" minOccurs="0" maxOccurs="1"/>
+			<xsd:element ref="designatedParty" minOccurs="0" maxOccurs="1"/>
+			<xsd:element ref="brokerName" minOccurs="0" maxOccurs="1"/>
+		</xsd:sequence>
+		<xsd:attribute name="trade" type="FieldDataEnum"/>
+	</xsd:complexType>
+	<xsd:complexType name="ContraWorkflowDataType">
+		<xsd:complexContent>
+			<xsd:restriction base="WorkflowDataType">
+				<xsd:sequence>
+					<xsd:element ref="superId" minOccurs="0" maxOccurs="1"/>
+					<xsd:element ref="deskId" minOccurs="0" maxOccurs="1"/>
+					<xsd:element ref="eTradeId" minOccurs="0" maxOccurs="1"/>
+					<xsd:element ref="designatedParty" minOccurs="0" maxOccurs="1"/>
+					<xsd:element ref="brokerName" minOccurs="0" maxOccurs="1"/>
+				</xsd:sequence>
+				<xsd:attribute name="trade" type="FieldDataEnum"/>
+			</xsd:restriction>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="WorkflowFieldType">
+		<xsd:simpleContent>
+			<xsd:extension base="xsd:string">
+				<xsd:attribute name="action" type="FieldActionEnum"/>
+			</xsd:extension>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	<xsd:complexType name="FreeFormDataType" mixed="true">
+		<xsd:sequence>
+			<xsd:any namespace="##any" minOccurs="0" maxOccurs="unbounded" processContents="lax"/>
+		</xsd:sequence>
+		<xsd:anyAttribute namespace="##any" processContents="lax"/>
+	</xsd:complexType>
+	<xsd:simpleType name="FieldDataEnum">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="OldTransaction"/>
+			<xsd:enumeration value="NewTransaction"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="FieldActionEnum">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="Erase"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="TradeIdDataType" mixed="false">
+		<xsd:sequence>
+			<xsd:element ref="partyTradeIdentifier" maxOccurs="3"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:simpleType name="TransTypeDataType">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="TRIChange"/>
+			<xsd:enumeration value="WorkflowUpdate"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="ActivityDataType">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="Cancel"/>
+			<xsd:enumeration value="Modify"/>
+			<xsd:enumeration value="New"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="AlphaNumeric74DataType">
+		<xsd:restriction base="xsd:string">
+			<xsd:pattern value="[a-zA-Z0-9]{0,74}"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="MsgIdDataType">
+		<xsd:restriction base="xsd:string"> </xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="ProductTypeDataType">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="FxOption"/>
+			<xsd:enumeration value="FxForward"/>
+			<xsd:enumeration value="FxNonDeliverableForward"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="StatusDataType">
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="Alleged"/>
+			<xsd:enumeration value="Cancel-Alleged"/>
+			<xsd:enumeration value="Confirmed"/>
+			<xsd:enumeration value="Error"/>
+			<xsd:enumeration value="Submit"/>
+			<xsd:enumeration value="Unconfirmed"/>
+			<xsd:enumeration value="Matched"/>
+			<xsd:enumeration value="Accepted"/>
+			<xsd:enumeration value="YourTRIChanged"/>
+			<xsd:enumeration value="ContraTRIChanged"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
+	<!-- End custom element datatype declarations ===================== -->
+	<!-- Elements for MarkitSERVs internal use : End -->
+</xsd:schema>

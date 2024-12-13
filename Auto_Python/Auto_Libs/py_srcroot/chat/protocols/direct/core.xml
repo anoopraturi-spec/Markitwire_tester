@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<protocol name="direct">
+  <process name="receiver">
+    <states initial="0">
+      <state id="0"/>
+      <state id="1"/>
+      <state id="2"/>
+      <state id="3"/>
+      <state id="4" terminal="good"/>
+      <state id="5"/>
+      <state id="6"/>
+      <state id="7"/>
+      <state id="8"/>
+    </states>
+    <transitions>
+      <transition action="submit" receivers="receiver" sender="sender" source="0" target="1"/>
+      <transition action="pickup" receivers="aux sender" sender="receiver" source="1" target="2"/>
+      <transition action="pull" receivers="receiver" sender="sender" source="1" target="6"/>
+      <transition action="affirm" receivers="aux sender" sender="receiver" source="2" target="3"/>
+      <transition action="affirmDelta" receivers="aux sender" sender="receiver" source="2" target="5"/>
+      <transition action="pull" receivers="receiver" sender="sender" source="2" target="7"/>
+      <transition action="release" receivers="aux" sender="receiver" source="3" target="4"/>
+      <transition action="affirmDelta" receivers="receiver" sender="sender" source="5" target="2"/>
+      <transition action="affirm" receivers="receiver" sender="sender" source="5" target="3"/>
+      <transition action="pull" receivers="aux sender" sender="receiver" source="5" target="8"/>
+      <transition action="affirmDelta" receivers="receiver" sender="sender" source="6" target="1"/>
+      <transition action="pickup" receivers="aux sender" sender="receiver" source="6" target="7"/>
+      <transition action="affirmDelta" receivers="receiver" sender="sender" source="7" target="2"/>
+      <transition action="affirmDelta" receivers="aux sender" sender="receiver" source="8" target="5"/>
+    </transitions>
+  </process>
+  <process name="sender">
+    <states initial="0">
+      <state id="0"/>
+      <state id="1"/>
+      <state id="2"/>
+      <state id="3" terminal="good"/>
+      <state id="4"/>
+      <state id="5"/>
+      <state id="6"/>
+    </states>
+    <transitions>
+      <transition action="submit" receivers="aux receiver" sender="sender" source="0" target="1"/>
+      <transition action="pickup" receivers="sender" sender="receiver" source="1" target="1"/>
+      <transition action="affirm" receivers="sender" sender="receiver" source="1" target="2"/>
+      <transition action="affirmDelta" receivers="sender" sender="receiver" source="1" target="4"/>
+      <transition action="pull" receivers="aux receiver" sender="sender" source="1" target="5"/>
+      <transition action="release" receivers="aux" sender="sender" source="2" target="3"/>
+      <transition action="affirmDelta" receivers="aux receiver" sender="sender" source="4" target="1"/>
+      <transition action="affirm" receivers="aux receiver" sender="sender" source="4" target="2"/>
+      <transition action="pull" receivers="sender" sender="receiver" source="4" target="6"/>
+      <transition action="affirmDelta" receivers="aux receiver" sender="sender" source="5" target="1"/>
+      <transition action="pickup" receivers="sender" sender="receiver" source="5" target="5"/>
+      <transition action="affirmDelta" receivers="sender" sender="receiver" source="6" target="4"/>
+    </transitions>
+  </process>
+</protocol>

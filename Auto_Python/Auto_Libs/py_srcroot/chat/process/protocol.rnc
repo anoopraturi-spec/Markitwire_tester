@@ -1,0 +1,44 @@
+start = Protocol
+
+Protocol =
+    element protocol {
+        attribute name { text },
+        Process+
+    }
+
+Process =
+    element process { 
+        attribute name { text },
+	Content
+    }
+
+Content =
+    States,
+    Transitions
+
+States =
+    element states { 
+        attribute initial { text },
+        State*
+    }
+
+State =
+    element state {
+        attribute id { text },
+        attribute terminal { text }?
+    }
+
+Transitions =
+    element transitions { 
+        Transition*
+    }
+
+Transition =
+    element transition { 
+        attribute source { text },
+        attribute target { text },
+	attribute sender { text },
+ 	attribute action { text },
+	attribute receivers { text }
+     }
+

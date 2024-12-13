@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"
+	xmlns:fpml="http://www.fpml.org/2010/FpML-4-9" xmlns:mtc="OTC_Matching_11-0"
+	xmlns:rm="OTC_RM_11-0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="OTC_RM_11-0 /xmls/OTC/OTC_RM_11-0.xsd
+	OTC_Matching_11-0 /xmls/OTC/OTC_Matching_11-0.xsd                           http://schemas.xmlsoap.org/soap/envelope/ /xmls/OTC/soap-envelope.xsd
+	http://www.fpml.org/2010/FpML-4-9 /xmls/OTC/fpml-main-4-9.xsd">
+	<env:Header>
+		<OTC_RM xmlns="OTC_RM_11-0">
+			<Manifest>
+				<TradeMsg>
+					<Activity>New</Activity>
+					<Status>Confirmed</Status>
+					<WarehouseStatus>Certain</WarehouseStatus>
+					<TransType>Trade</TransType>
+					<ProductType>CreditDefaultSwapIndex</ProductType>
+					<YourTradeId>
+						<partyTradeIdentifier>
+							<fpml:partyReference href="DTCC00006441"/>
+							<fpml:tradeId tradeIdScheme="TradeRefNbr">TW9236</fpml:tradeId>
+							<fpml:tradeId tradeIdScheme="DTCCTradeId">20071031.1234567890</fpml:tradeId>
+						</partyTradeIdentifier>
+					</YourTradeId>
+					<ContraTradeId>
+						<partyTradeIdentifier>
+							<fpml:partyReference href="DTCC00006440"/>
+							<fpml:tradeId tradeIdScheme="TradeRefNbr">GLDM3452</fpml:tradeId>
+							<fpml:tradeId tradeIdScheme="DTCCTradeId">20071031.1234567890</fpml:tradeId>
+						</partyTradeIdentifier>
+					</ContraTradeId>
+					<USI>
+						<USIIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">1017777777</USIIssuer>
+						<USITradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">12345678912345678912345678912345</USITradeId>
+					</USI>
+				</TradeMsg>
+				<MsgId>123456-002700000000001</MsgId>
+			</Manifest>
+			<Delivery>
+				<RouteInfo>
+					<From>DTCC</From>
+					<To>DTCC00006441</To>
+				</RouteInfo>
+				<RouteHist>
+					<Route>
+						<RouteAddress>www.requestoraddress.com</RouteAddress>
+						<ReceiveTime>2007-10-31T18:08:40.335-05:00</ReceiveTime>
+						<ReleaseTime>2007-10-31T18:08:40.335-05:00</ReleaseTime>
+					</Route>
+					<Route>
+						<RouteAddress>www.dtcc.net</RouteAddress>
+						<ReceiveTime>2007-10-31T18:08:41.335-05:00</ReceiveTime>
+						<ReleaseTime>2007-10-31T18:08:41.344-05:00</ReleaseTime>
+					</Route>
+				</RouteHist>
+			</Delivery>
+		</OTC_RM>
+	</env:Header>
+	<env:Body>
+		<!--  Start of Body  -->
+		<OTC_Matching xmlns="OTC_Matching_11-0">
+			<Activity>New</Activity>
+			<Status>Confirmed</Status>
+			<WarehouseState>
+				<WarehouseStatus>Certain</WarehouseStatus>
+				<WarehouseCurrentStateNotional>
+					<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+					<amount>5000000</amount>
+					<asOfDate>2007-11-01</asOfDate>
+				</WarehouseCurrentStateNotional>
+			</WarehouseState>
+			<!-- Refers to Reporting State -->
+			<ReportingState>
+				<ReportingRegime>
+					<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">ESMA</SupervisoryBody>
+					<ReportingPurpose>PET</ReportingPurpose>
+					<JurisdictionValidationStatus>Validated</JurisdictionValidationStatus>
+				</ReportingRegime>
+				<ReportingStatus>Delivered</ReportingStatus>
+				<SubmissionTimestamp>2011-02-04T12:30:02.045-05:00</SubmissionTimestamp>
+				<ResponseTimestamp>2011-02-04T12:32:02.045-05:00</ResponseTimestamp>
+			</ReportingState>
+			<ReportingState>
+				<ReportingRegime>
+					<ReportingRegimeName>DoddFrank</ReportingRegimeName>
+					<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">CFTC</SupervisoryBody>
+					<ReportingPurpose>PET</ReportingPurpose>
+					<JurisdictionValidationStatus>Validated</JurisdictionValidationStatus>
+				</ReportingRegime>
+				<ReportingRegime>
+					<ReportingRegimeName>DoddFrank</ReportingRegimeName>
+					<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">JFSA</SupervisoryBody>
+					<ReportingPurpose>PET</ReportingPurpose>
+					<JurisdictionValidationStatus>Validated</JurisdictionValidationStatus>
+				</ReportingRegime>
+				<ReportingStatus>Delivered</ReportingStatus>
+				<SubmissionTimestamp>2011-02-04T12:30:02.045-05:00</SubmissionTimestamp>
+				<ResponseTimestamp>2011-02-04T12:31:02.045-05:00</ResponseTimestamp>
+			
+			</ReportingState><ReportingState>
+				<ReportingRegime>
+					<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">ESMA</SupervisoryBody>
+					<ReportingPurpose>Confirmation</ReportingPurpose>
+					<JurisdictionValidationStatus>Validated</JurisdictionValidationStatus>
+				</ReportingRegime>
+				<ReportingStatus>Delivered</ReportingStatus>
+				<SubmissionTimestamp>2011-02-04T12:30:02.045-05:00</SubmissionTimestamp>
+				<ResponseTimestamp>2011-02-04T12:32:02.045-05:00</ResponseTimestamp>
+			</ReportingState>
+			<ReportingState>
+				<ReportingRegime>
+					<ReportingRegimeName>DoddFrank</ReportingRegimeName>
+					<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">CFTC</SupervisoryBody>
+					<ReportingPurpose>Confirmation</ReportingPurpose>
+					<JurisdictionValidationStatus>Validated</JurisdictionValidationStatus>
+				</ReportingRegime>
+				<ReportingRegime>
+					<ReportingRegimeName>DoddFrank</ReportingRegimeName>
+					<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">JFSA</SupervisoryBody>
+					<ReportingPurpose>Confirmation</ReportingPurpose>
+					<JurisdictionValidationStatus>Validated</JurisdictionValidationStatus>
+				</ReportingRegime>
+				<ReportingStatus>Delivered</ReportingStatus>
+				<SubmissionTimestamp>2011-02-04T12:30:02.045-05:00</SubmissionTimestamp>
+				<ResponseTimestamp>2011-02-04T12:31:02.045-05:00</ResponseTimestamp>
+			</ReportingState>
+			
+			
+			<Trade>
+				<FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9"
+					xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 /xmls/OTC/fpml-main-4-9.xsd
+					http://www.w3.org/2000/09/xmldsig# /xmls/OTC/xmldsig-core-schema.xsd"
+					xsi:type="RequestTradeConfirmation">
+					<header>
+						<messageId messageIdScheme="perFpMLReqmt">123456-002700000000001</messageId>
+						<sentBy>DTCC00006441</sentBy>
+						<sendTo>DTCC00006440</sendTo>
+						<creationTimestamp>2007-10-31T18:08:40.335-05:00</creationTimestamp>
+					</header>
+					<trade>
+						<tradeHeader>
+							<partyTradeIdentifier>
+								<partyReference href="DTCC00006441"/>
+								<tradeId tradeIdScheme="TradeRefNbr">TW9236</tradeId>
+								<fpml:tradeId tradeIdScheme="DTCCTradeId">20071031.1234567890</fpml:tradeId>
+							</partyTradeIdentifier>
+							<tradeDate>2007-10-31</tradeDate>
+						</tradeHeader>
+						<creditDefaultSwap>
+							<generalTerms>
+								<effectiveDate>
+									<unadjustedDate>2007-11-01</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NotApplicable</businessDayConvention>
+									</dateAdjustments>
+								</effectiveDate>
+								<scheduledTerminationDate>
+									<adjustableDate>
+										<unadjustedDate>2012-11-20</unadjustedDate>
+										<dateAdjustments>
+											<businessDayConvention>NotApplicable</businessDayConvention>
+										</dateAdjustments>
+									</adjustableDate>
+								</scheduledTerminationDate>
+								<sellerPartyReference href="DTCC00006440"/>
+								<buyerPartyReference href="DTCC00006441"/>
+								<indexReferenceInformation>
+									<indexName indexNameScheme="http://www.fpml.org/spec/2003/entity-name-RED">Some REDs Index Name Text</indexName>
+									<indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair">RED pair code for index</indexId>
+								</indexReferenceInformation>
+								<additionalTerm additionalTermScheme="http://derivserv.dtcc.com/coding-scheme/additional-term">Y</additionalTerm>
+							</generalTerms>
+							<feeLeg>
+								<initialPayment>
+									<payerPartyReference href="DTCC00006441"/>
+									<receiverPartyReference href="DTCC00006440"/>
+									<paymentAmount>
+										<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+										<amount>20000</amount>
+									</paymentAmount>
+								</initialPayment>
+								<periodicPayment>
+									<fixedAmountCalculation>
+										<fixedRate>0.0085</fixedRate>
+									</fixedAmountCalculation>
+								</periodicPayment>
+							</feeLeg>
+							<protectionTerms>
+								<calculationAmount id="calculationAmount">
+									<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+									<amount>5000000</amount>
+								</calculationAmount>
+							</protectionTerms>
+						</creditDefaultSwap>
+						<collateral>
+							<independentAmount>
+								<payerPartyReference href="DTCC00006440"/>
+								<receiverPartyReference href="DTCC00006441"/>
+								<paymentDetail>
+									<paymentRule xsi:type="PercentageRule">
+										<paymentPercent>.02</paymentPercent>
+										<notionalAmountReference href="calculationAmount"/>
+									</paymentRule>
+								</paymentDetail>
+							</independentAmount>
+						</collateral>
+						<documentation>
+							<masterConfirmation>
+								<masterConfirmationType>2003CreditIndex</masterConfirmationType>
+								<masterConfirmationDate>2003-06-20</masterConfirmationDate>
+								<masterConfirmationAnnexDate>2003-06-20</masterConfirmationAnnexDate>
+							</masterConfirmation>
+							<!-- **** Additional Contractual Definitions element added for 2014 Defintions support**** -->
+							<contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA2003Credit</contractualDefinitions>
+						</documentation>
+					</trade>
+					<party id="DTCC00006441">
+						<partyId partyIdScheme="DTCC">DTCC00006441</partyId>
+					</party>
+					<party id="DTCC00006440">
+						<partyId partyIdScheme="DTCC">DTCC00006440</partyId>
+					</party>
+				</FpML>
+			</Trade>
+			<WorkflowData>
+				<PartyWorkflowFields>
+					<comment>New Trade for 5M notional.</comment>
+					<superId>ABC_PrechangedValue</superId>
+					<deskId>08-671</deskId>
+					<eTradeId>Trade-XYZ</eTradeId>
+					<designatedParty>ABC Clearing</designatedParty>
+					<brokerName>DTCC Broker Firm 1</brokerName>
+				</PartyWorkflowFields>
+				<ContraWorkflowFields>
+					<superId>GS5520-B</superId>
+					<deskId>GS-1221.A1</deskId>
+					<eTradeId>Trade-XYZ</eTradeId>
+					<designatedParty>DEF Fund Manager</designatedParty>
+					<brokerName>Specified Independent Broker</brokerName>
+				</ContraWorkflowFields>
+			</WorkflowData>
+			<!-- Reporting Fields Starts here -->
+			<ReportingData>
+				<ReportingHeader>
+					<!-- Refers to Primary Asset Class in the Reporting Spreadsheet -->
+					<PrimaryAssetClass action="Default">Credit</PrimaryAssetClass>
+					<!-- Refers to Secondary Asset Class in the Reporting Spreadsheet -->
+					<SecondaryAssetClass action="Default">Credit</SecondaryAssetClass>
+					<!-- Refers to Unique Product Identifier in the Reporting Spreadsheet -->
+					<UPI productIdScheme="ISDA">Credit:SingleName:Corporate:NorthAmericanCorporate</UPI>
+					<!-- Refers to Electronic Confirmation in the Reporting Spreadsheet -->
+					<ElectronicConfirmation action="Default">Electronic</ElectronicConfirmation>
+					<!-- Refers to Execution Venue in the Reporting Spreadsheet -->
+					<ExecutionVenue>SEF</ExecutionVenue>
+					<!-- Moved to Reporting Jurisdiction -->
+					<!-- <RelatedParty id="ReportingParty" >
+						<RelatedPartyId partyIdScheme="DTCC" >DTCC00006441</RelatedPartyId>
+						</RelatedParty> -->
+					<RelatedParty id="Beneficiary">
+						<RelatedPartyId partyIdScheme="http://www.fpml.org/coding-scheme/external/cftc/interim-compliant-identifier">549300ABCDEFGHI87654</RelatedPartyId>
+					</RelatedParty>
+					<RelatedParty id="Counterparty">
+						<RelatedPartyId partyIdScheme="DTCC">DTCC00006440</RelatedPartyId>
+					</RelatedParty>
+					<RelatedParty id="SubmittedBy">
+						<RelatedPartyId partyIdScheme="DTCC">DTCC0000C195</RelatedPartyId>
+					</RelatedParty>
+					<RelatedParty id="Clearer">
+						<RelatedPartyId partyIdScheme="DTCC">DTCC00006449</RelatedPartyId>
+					</RelatedParty>
+					<RelatedParty id="Buyer">
+						<RelatedPartyId partyIdScheme="DTCC">DTCC00006441</RelatedPartyId>
+					</RelatedParty>
+					<RelatedParty id="ClearingException">
+						<RelatedPartyId partyIdScheme="DTCC">DTCC0000CEO1</RelatedPartyId>
+					</RelatedParty>
+					<ReportingJurisdiction>
+						<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">CFTC</SupervisoryBody>
+						<MandatoryClearable>false</MandatoryClearable>
+						<ReportingCounterParty partyIdScheme="DTCC">DTCC00006441</ReportingCounterParty>
+						<CounterpartyNonDisclosure>true</CounterpartyNonDisclosure>
+					</ReportingJurisdiction>
+					<ReportingJurisdiction>
+						<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">ESMA</SupervisoryBody>
+						<MandatoryClearable>false</MandatoryClearable>
+						<CounterpartyNonDisclosure>true</CounterpartyNonDisclosure>
+						<PreConfirmationReporting>true</PreConfirmationReporting>
+						<UTI>
+							<UTIIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000C195</UTIIssuer>
+							<UTITradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">12345678912345678912345678912345</UTITradeId>
+						</UTI>
+					</ReportingJurisdiction>
+					<ReportingJurisdiction>
+						<SupervisoryBody supervisoryBodyScheme="http://www.fpml.org/coding-scheme/supervisory-body">JFSA</SupervisoryBody>
+						<MandatoryClearable>false</MandatoryClearable>
+						<CounterpartyNonDisclosure>true</CounterpartyNonDisclosure>
+						<PreConfirmationReporting>true</PreConfirmationReporting>
+					</ReportingJurisdiction>
+					<PriceForming>true</PriceForming>
+				</ReportingHeader>
+				<ReportingFields>
+					<!-- Refers to Additional Price  Notation - Price Type in the Reporting Spreadsheet -->
+					<AdditionalPriceNotationType>Percentage</AdditionalPriceNotationType>
+					<!-- Refers to Additional Price Notation - Price in the Reporting Spreadsheet -->
+					<AdditionalPriceNotation>0.0085</AdditionalPriceNotation>
+					<!-- Refers to Price Notation - Price Type 1 in the Reporting Spreadsheet -->
+					<PriceNotationPriceType1>Percentage</PriceNotationPriceType1>
+					<!-- Refers to Payment Frequency Period 1 in the Reporting Spreadsheet -->
+					<PaymentFrequencyPeriod1 action="Default">M</PaymentFrequencyPeriod1>
+					<!-- Refers to Nonstandard Flag in the Reporting Spreadsheet -->
+					<NonStandardFlag>false</NonStandardFlag>
+					<!-- Refers to Off Platform Verification in the Reporting Spreadsheet -->
+					<OffPlatformVerification>NonElectronic</OffPlatformVerification>
+					<!-- Refers to Clearing DCO in the Reporting Spreadsheet -->
+					<ClearingDCO>LEI</ClearingDCO>
+					<!-- Refers to Collateralized in the Reporting Spreadsheet -->
+					<Collateralized>Fully</Collateralized>
+					<!-- Refers to Collateral Portfolio Code in the Reporting Spreadsheet -->
+					<CollateralPortfolioCode>1234567891</CollateralPortfolioCode>
+					<ClearingAffiliateExemption>false</ClearingAffiliateExemption>
+					<UnderlyingAsset action="Default" instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN">JP378860000</UnderlyingAsset>
+					<!-- Refers to Compression in the Reporting Spreadsheet -->
+					<CompressedTrade>false</CompressedTrade>
+					<!-- Refers to Commercial Activity in the Reporting Spreadsheet -->
+					<IsAccountingHedge>false</IsAccountingHedge>
+					<!-- Refers to Intragroup in the Reporting Spreadsheet -->
+					<Intragroup>true</Intragroup>
+					<!-- Refers to Trading Capacity in the Reporting Spreadsheet -->
+					<TradingCapacity>Principal</TradingCapacity>
+					<!-- Refers to Branch Location in the Reporting Spreadsheet -->
+					<BranchCountryLocation>GBR</BranchCountryLocation>
+					<BusinessUnit id="Broker">
+						<Name>12456</Name>
+						<!-- Refers to Reporting Broker ID in the Reporting Spreadsheet -->
+						<Id>BR123</Id>
+						<!-- Refers to Broker Location in the Reporting Spreadsheet -->
+						<Country>USA</Country>
+					</BusinessUnit>
+					<BusinessUnit id="Desk">
+						<!-- Refers to Reporting Desk ID in the Reporting Spreadsheet -->
+						<Id>23</Id>
+						<!-- Refers to Desk Location in the Reporting Spreadsheet -->
+						<Country>USA</Country>
+					</BusinessUnit>
+					<BusinessUnit id="Sales">
+						<!-- Refers to Sales ID in the Reporting Spreadsheet -->
+						<Id>987654321</Id>
+						<!-- Refers to Sales Location in the Reporting Spreadsheet -->
+						<Country>USA</Country>
+					</BusinessUnit>
+					<BusinessUnit id="Trader">
+						<!-- Refers to Trader ID in the Reporting Spreadsheet -->
+						<Id>Trader123</Id>
+						<!-- Refers to Trade Location in the Reporting Spreadsheet -->
+						<Country>USA</Country>
+					</BusinessUnit>
+				</ReportingFields>
+				<Timestamps>
+					<!-- Refers to Execution Timestamp in the Reporting Spreadsheet -->
+					<ExecutionTimestamp>2011-02-04T15:31:02.045Z</ExecutionTimestamp>
+					<ConfirmedTimestamp action="Default"
+						>2011-02-05T18:08:41.344-05:00</ConfirmedTimestamp>
+				</Timestamps>
+			</ReportingData>
+			<!-- Reporting Fields Ends here -->
+		</OTC_Matching>
+		<!--  End of Body  -->
+	</env:Body>
+</env:Envelope>

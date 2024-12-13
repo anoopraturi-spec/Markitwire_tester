@@ -1,0 +1,178 @@
+<?xml version="1.0"?>
+<data>
+	<header>
+		<name>V6 RED Loans North America</name>
+		<version>6</version>
+		<date>2016-03-02</date>
+
+	</header>
+                                                                                                                        
+	<row>
+		<DealerPoll>
+			<Date>2006-09-08</Date>
+			<Status>A</Status>
+			<RespondingDealers>8</RespondingDealers>
+			<NumberofTranches>
+				<First>2</First>
+				<Second>1</Second>
+				<Third>1</Third>
+				<NoConsensus>0</NoConsensus>
+			</NumberofTranches>
+		</DealerPoll>
+		<Entity>
+			<name>The Goodyear Tire &amp; Rubber Company</name>
+			<shortname>Goodyear Tire &amp; Rubr Co</shortname>
+			<ticker>GT</ticker>
+			<red>3BA7A5</red>
+			<cusip>382550</cusip>
+			<companyNumber>
+				<type>Ohio Charter Number</type>
+				<value>12127</value>
+			</companyNumber>
+			<entityform>CORP</entityform>
+			<type>Corp</type>
+			<jurisdiction>Ohio (US)</jurisdiction>
+			<markitsector>Consumer Goods</markitsector>
+			<recorddate>2009-06-19</recorddate>
+		</Entity>
+		<CreditAgreement>
+			<Date>2005-04-10</Date>
+			<Obligor>The Goodyear Tire &amp; Rubber Company</Obligor>
+			<Guarantor>by most of our wholly-owned U.S. subsidiaries and by our wholly-owned Canadian subsidiary, Goodyear Canada Inc.</Guarantor>
+			<AdminAgent>JPMorgan Chase Bank, N.A.</AdminAgent>
+			<LeadAgent>J.P. Morgan Securities Inc. and Citigroup Global Markets Inc.</LeadAgent>
+		</CreditAgreement>
+		<Tranches>
+			<MLID>ML0001005</MLID>
+			<LoanXID>LX035330</LoanXID>
+			<Description>DF Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2010-04-30</Maturity>
+			<InitialAmount>500</InitialAmount>
+			<InitialSpread>L+175</InitialSpread>
+			<Preferred>N</Preferred>
+			<VotingDealers>8</VotingDealers>
+			<Tier>LIEN1</Tier>
+		</Tranches>
+		<Tranches>
+			<MLID>ML0001006</MLID>
+			<LoanXID>LX035329</LoanXID>
+			<Description>Revolving Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2010-04-30</Maturity>
+			<InitialAmount>1000</InitialAmount>
+			<InitialSpread>L+175</InitialSpread>
+			<Preferred>Y</Preferred>
+			<VotingDealers>8</VotingDealers>
+			<Tier>LIEN1</Tier>
+		</Tranches>
+		<Tranches>
+			<MLID>ML0001004</MLID>
+			<LoanXID>LX035331</LoanXID>
+			<Description>Second Lien Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2010-04-30</Maturity>
+			<InitialAmount>1200</InitialAmount>
+			<InitialSpread>L+275</InitialSpread>
+			<Preferred>Y</Preferred>
+			<VotingDealers>7</VotingDealers>
+			<Tier>LIEN2</Tier>
+		</Tranches>
+		<Tranches>
+			<MLID>ML0001007</MLID>
+			<LoanXID>LX035328</LoanXID>
+			<Description>Third Lien Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2011-03-01</Maturity>
+			<InitialAmount>300</InitialAmount>
+			<InitialSpread>L+350</InitialSpread>
+			<Preferred>Y</Preferred>
+			<VotingDealers>7</VotingDealers>
+			<Tier>LIEN3</Tier>
+		</Tranches>
+	</row>
+	<row>
+		<DealerPoll>
+			<Date>2006-02-09</Date>
+			<Status>A</Status>
+			<RespondingDealers>7</RespondingDealers>
+			<NumberofTranches>
+				<First>2</First>
+				<Second>1</Second>
+				<Third>1</Third>
+				<NoConsensus>0</NoConsensus>
+			</NumberofTranches>
+		</DealerPoll>
+		<Entity>
+			<name>The Goodyear Tire &amp; Rubber Company</name>
+			<shortname>Goodyear Tire &amp; Rubr Co</shortname>
+			<ticker>GT</ticker>
+			<red>3BA7A5</red>
+			<cusip>382550</cusip>
+			<companyNumber>
+				<type>Ohio Charter Number</type>
+				<value>12127</value>
+			</companyNumber>
+			<entityform>CORP</entityform>
+			<type>Corp</type>
+			<jurisdiction>Ohio (US)</jurisdiction>
+			<markitsector>Consumer Goods</markitsector>
+			<recorddate>2009-06-19</recorddate>
+		</Entity>
+		<CreditAgreement>
+			<Date>2005-04-10</Date>
+			<Obligor>The Goodyear Tire &amp; Rubber Company</Obligor>
+			<Guarantor>by most of our wholly-owned U.S. subsidiaries and by our wholly-owned Canadian subsidiary, Goodyear Canada Inc.</Guarantor>
+			<AdminAgent>JPMorgan Chase Bank, N.A.</AdminAgent>
+			<LeadAgent>J.P. Morgan Securities Inc. and Citigroup Global Markets Inc.</LeadAgent>
+		</CreditAgreement>
+		<Tranches>
+			<MLID>ML0001005</MLID>
+			<LoanXID>LX035330</LoanXID>
+			<Description>DF Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2010-04-30</Maturity>
+			<InitialAmount>500</InitialAmount>
+			<InitialSpread>L+175</InitialSpread>
+			<Preferred>N</Preferred>
+			<VotingDealers>7</VotingDealers>
+			<Tier>LIEN1</Tier>
+		</Tranches>
+		<Tranches>
+			<MLID>ML0001006</MLID>
+			<LoanXID>LX035329</LoanXID>
+			<Description>Revolving Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2010-04-30</Maturity>
+			<InitialAmount>1000</InitialAmount>
+			<InitialSpread>L+175</InitialSpread>
+			<Preferred>Y</Preferred>
+			<VotingDealers>7</VotingDealers>
+			<Tier>LIEN1</Tier>
+		</Tranches>
+		<Tranches>
+			<MLID>ML0001004</MLID>
+			<LoanXID>LX035331</LoanXID>
+			<Description>Second Lien Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2010-04-30</Maturity>
+			<InitialAmount>1200</InitialAmount>
+			<InitialSpread>L+275</InitialSpread>
+			<Preferred>Y</Preferred>
+			<VotingDealers>7</VotingDealers>
+			<Tier>LIEN2</Tier>
+		</Tranches>
+		<Tranches>
+			<MLID>ML0001007</MLID>
+			<LoanXID>LX035328</LoanXID>
+			<Description>Third Lien Loan</Description>
+			<Currency>USD</Currency>
+			<Maturity>2011-03-01</Maturity>
+			<InitialAmount>300</InitialAmount>
+			<InitialSpread>L+350</InitialSpread>
+			<Preferred>Y</Preferred>
+			<VotingDealers>7</VotingDealers>
+			<Tier>LIEN3</Tier>
+		</Tranches>
+	</row>
+</data>
