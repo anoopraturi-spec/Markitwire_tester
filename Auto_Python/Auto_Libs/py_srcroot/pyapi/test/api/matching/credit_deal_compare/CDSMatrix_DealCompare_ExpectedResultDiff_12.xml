@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<ComparisonResult>
+  <ComparisonRow>
+    <PercentageMatch>81.2072</PercentageMatch>
+    <Trade>
+      <tradeId>2925099</tradeId>
+      <dvh>E38DA22ABB89491B9D7E4583EFC000C91DEC5BD182164037A4AD3D76CDA71E7E</dvh>
+      <swTemplatedField id="Currency">USD</swTemplatedField>
+      <swTemplatedField id="Direction">Sell</swTemplatedField>
+      <swTemplatedField id="Fixed Payment Holiday Centres">GBLO; USNY</swTemplatedField>
+      <swTemplatedField id="Fixed Rate">5.000000</swTemplatedField>
+      <swTemplatedField id="Calculation Amount">6M</swTemplatedField>
+      <swTemplatedField id="Restructuring">false</swTemplatedField>
+      <swTemplatedField id="Initial Payment Amount">1M</swTemplatedField>
+      <swTemplatedField id="Upfront Fee Currency">USD</swTemplatedField>
+    </Trade>
+    <Trade>
+      <tradeId>2925098</tradeId>
+      <dvh>50D79A0F48184131BC2D62102BA80AD1B2885817F2FC4C7A8271E0A537F0C2F2</dvh>
+      <swTemplatedField id="Currency">JPY</swTemplatedField>
+      <swTemplatedField id="Direction">Buy</swTemplatedField>
+      <swTemplatedField id="Fixed Payment Holiday Centres">GBLO; JPTO</swTemplatedField>
+      <swTemplatedField id="Fixed Rate">1.000000</swTemplatedField>
+      <swTemplatedField id="Calculation Amount">8M</swTemplatedField>
+      <swTemplatedField id="Restructuring">true</swTemplatedField>
+      <swTemplatedField id="Initial Payment Amount">2M</swTemplatedField>
+      <swTemplatedField id="Upfront Fee Currency">JPY</swTemplatedField>
+    </Trade>
+  </ComparisonRow>
+</ComparisonResult>

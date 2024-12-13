@@ -1,0 +1,18 @@
+BROKER_HOST = 'localhost'
+BROKER_PORT = 5672
+BROKER_USER = 'guest'
+BROKER_PASSWORD = 'guest'
+BROKER_VHOST = '{{BROKER_VHOST}}'
+CELERY_RESULT_BACKEND = 'amqp'
+CELERY_TASK_SERIALIZER = 'json'
+CELERY_RESULT_SERIALIZER = 'json'
+CELERY_DISABLE_RATE_LIMITS = True
+CELERY_IMPORTS = ['processing.tasks',]
+CELERYD_CONCURRENCY = 24
+CELERYD_MAX_TASKS_PER_CHILD = 500
+
+try:
+    from settings_local import *
+except ImportError:
+    print "Please make sure your settings_local.py exists"
+    raise

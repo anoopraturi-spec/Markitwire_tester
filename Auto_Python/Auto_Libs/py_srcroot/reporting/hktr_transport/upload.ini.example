@@ -1,0 +1,15 @@
+[Hktr]
+Verbose=no
+Participant=MARKITSE162T
+KeyFile=client.private.key
+CertFile=client.cert.pem
+BaseUrl=https://truat.cmu.org.hk/tr/sim/
+
+[Database]
+Database={{ORACLE_USER}}/{{ORACLE_PASSWORD}}@{{DATABASE}}
+NextFileProcedure=swhktr_direct_ops.dequeue_hktr_direct_msg
+OutstandingReportsProcedure=swhktr_direct_ops.get_hktr_direct_sent_reports
+FileSentProcedure=swhktr_direct_ops.set_hktr_direct_sent
+FileManualProcedure=swhktr_direct_ops.set_hktr_direct_pending_upload
+FileFailureProcedure=swhktr_direct_ops.set_hktr_direct_error
+FileCompleteProcedure=swhktr_direct_ops.set_hktr_direct_complete

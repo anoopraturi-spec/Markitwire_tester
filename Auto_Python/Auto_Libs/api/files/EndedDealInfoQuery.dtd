@@ -1,0 +1,13 @@
+<!ELEMENT EndedDealInfoQuery (  StartTimestamp,
+                                EndTimestamp,
+                                AutoProcessed?,
+                                ExecutionVenue?)>
+
+
+<!ELEMENT StartTimestamp (#PCDATA)>
+
+<!ELEMENT EndTimestamp (#PCDATA)>
+
+<!ELEMENT AutoProcessed (#PCDATA)>
+
+<!ELEMENT ExecutionVenue (#PCDATA)>

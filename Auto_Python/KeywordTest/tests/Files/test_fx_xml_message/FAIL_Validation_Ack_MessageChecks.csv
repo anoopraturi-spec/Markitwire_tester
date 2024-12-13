@@ -1,0 +1,4 @@
+key,messageCheck,messageCheckCriteria,requestTradeService,notes
+1,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sendTo==MarkitSERVFxWeb,,CANNOT_CHECK,expected to fail
+2,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sendTo,,//fxwebfpml:requestTradeService/ns1:header/ns1:sendTo,expected to fail
+3,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sendTo==MarkitSERVFxWeb,,//fxwebfpml:requestTradeService/ns1:header/ns1:sendTo,expected to fail

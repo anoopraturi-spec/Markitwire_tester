@@ -1,0 +1,5 @@
+key,messageCheck,messageCheckCriteria,requestTradeService,notes
+1,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sentBy,{requestTradeService}//fxwebfpml:requestTradeService/ns1:header/ns1:sendTwo==<<NODE_SHOULD_NOT_EXIST>>,//fxwebfpml:requestTradeService/ns1:header/ns1:sendTo,expected to pass
+2,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sentBy,{messageCheck}//fxwebfpml:requestTradeService/ns1:header/ns1:sendTwo==<<NODE_SHOULD_NOT_EXIST>>,//fxwebfpml:requestTradeService/ns1:header/ns1:sendTo,expected to pass
+3,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sentBy,{requestTradeService}//fxwebfpml:requestTradeService/ns1:header/ns1:sendTwo==<<SKIP_IF_NODE_NOT_FOUND>>,//fxwebfpml:requestTradeService/ns1:header/ns1:sendTo,expected to skip
+4,//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sentBy,{messageCheck}//fxwebfpml:requestTradeService/ns1:header/ns1:sendTwo==<<SKIP_IF_NODE_NOT_FOUND>>,//fxwebfpml:requestTradeService/ns1:header/ns1:sendTo,expected to skip

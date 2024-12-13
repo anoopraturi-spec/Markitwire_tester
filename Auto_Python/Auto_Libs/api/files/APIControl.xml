@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Control>
+  <Registrations>
+    <File id="identity"                     >identity.xsl</File>
+    <File id="csv2TradeXml"                 >csv2swdml-trade.xsl</File>
+    <File id="csv2CancellationFeeXml"       >csv2cancellationFee.xsl</File>
+    <File id="csv2ExerciseXml"              >csv2exercise.xsl</File>
+    <File id="csv2PrivateDataXml"           >csv2privateData.xsl</File>
+    <File id="csv2RecipientXml"             >csv2recipient.xsl</File>
+    <File id="generic_xml_tools.xsl"        >generic_xml_tools.xsl</File>
+    <File id="Key_XSL"                      >key.xsl</File>
+    <File id="Split_XSL"                    >split.xsl</File>
+    <File id="SwDate_XSL"                   >swdate.xsl</File>
+    <File id="da_details"                   >swdml-details.xsl</File>
+    <File id="pc_details"                   >PositionChange-details.xsl</File>
+    <File id="da_extract"                   >swdml-extract.xsl</File>
+    <File id="da_extract_4-6_cd"            >swdml-extract-cd-4-6.xsl</File>
+    <File id="da_extract_4-9_cd"            >swdml-extract-cd-4-9.xsl</File>
+    <File id="da_extract_4-9_eqd"           >swdml-extract-eqd-4-9.xsl</File>
+    <File id="da_extract_4-2_ird"           >swdml-extract-ird-4-2.xsl</File>
+    <File id="da_extract_5-3_gp"            >swdml-extract-gp-5-3.xsl</File>
+    <File id="da_extract_4-9_nc_cd_detail"  >swdml-extract-nc-cd-detail-4-9.xsl</File>
+    <File id="da_extract_4-9_nc_cd_summary" >swdml-extract-nc-cd-summary-4-9.xsl</File>
+    <File id="da_validation"                >swdml-validation.xsl</File>
+    <File id="da_validation_4-6_cd"         >swdml-validation-cd-4-6.xsl</File>
+    <File id="da_validation_4-9_cd"         >swdml-validation-cd-4-9.xsl</File>
+    <File id="da_validation_4-9_eqd"        >swdml-validation-eqd-4-9.xsl</File>
+    <File id="da_validation_4-9_up-eqd"     >swdml-validation-up-eqd-4-9.xsl</File>
+    <File id="da_validation_4-2_ird"        >swdml-validation-ird-4-2.xsl</File>
+    <File id="da_validation_4-9_nc_cd"      >swdml-validation-nc-cd-4-9.xsl</File>
+    <File id="da_validation_5-3_gp"         >swdml-validation-gp-5-3.xsl</File>
+    <File id="da_trade-validation"          >SWDMLTrade-validation.xsl</File>
+    <File id="da_swmlToSwdml"               >swml-to-swdml.xsl</File>
+    <File id="da_swmlToSwdml_4-6_cd"        >swml-to-swdml-cd-4-6.xsl</File>
+    <File id="da_swmlToSwdml_4-9_cd"        >swml-to-swdml-cd-4-9.xsl</File>
+    <File id="da_swmlToSwdml_4-9_eqd"       >swml-to-swdml-eqd-4-9.xsl</File>
+    <File id="da_swmlToSwdml_4-2_ird"       >swml-to-swdml-ird-4-2.xsl</File>
+    <File id="da_swmlToSwdml_5-3_gp"        >swml-to-swdml-gp-5-3.xsl</File>
+    <File id="da_stripNamespace"            >strip-namespace.xsl</File>
+    <File id="details"                      >swbml-details.xsl</File>
+    <File id="extract"                      >swbml-extract.xsl</File>
+    <File id="extract_4-0"                  >swbml-extract_4-0.xsl</File>
+    <File id="extract_4-1"                  >swbml-extract_4-1.xsl</File>
+    <File id="extract_4-2_ird"              >swbml-extract-ird-4-2.xsl</File>
+    <File id="extract_4-6_cd"               >swbml-extract-cd-4-6.xsl</File>
+    <File id="extract_4-9_cd"               >swbml-extract-cd-4-9.xsl</File>
+    <File id="extract_4-6_com"              >swbml-extract-com-4-6.xsl</File>
+    <File id="extract_4-9_eqd"              >swbml-extract-eqd-4-9.xsl</File>
+    <File id="extract_5-3_gp"              >swbml-extract-gp-5-3.xsl</File>
+    <File id="validation"                   >swbml-validation.xsl</File>
+    <File id="validation_4-0"               >swbml-validation_4-0.xsl</File>
+    <File id="validation_4-1"               >swbml-validation_4-1.xsl</File>
+    <File id="validation_4-2_ird"           >swbml-validation-ird-4-2.xsl</File>
+    <File id="validation_4-6_cd"            >swbml-validation-cd-4-6.xsl</File>
+    <File id="validation_4-9_cd"            >swbml-validation-cd-4-9.xsl</File>
+    <File id="validation_4-6_com"           >swbml-validation-com-4-6.xsl</File>
+    <File id="validation_4-9_eqd"           >swbml-validation-eqd-4-9.xsl</File>
+    <File id="validation_5-3_gp"           >swbml-validation-gp-5-3.xsl</File>
+    <File id="regulatoryReportingStatus"          >regulatoryReportingStatus.xsl</File>
+  </Registrations>
+
+  <ProductToClass>
+    <Product id="CDS"                            >cd</Product>
+    <Product id="CDS Index"                      >cd</Product>
+    <Product id="CDS Matrix"                     >cd</Product>
+    <Product id="CDS Master"                     >cd</Product>
+    <Product id="Commodity Forward"              >com</Product>
+    <Product id="Commodity Option"               >com</Product>
+    <Product id="Commodity Swap"                 >com</Product>
+    <Product id="Commodity Spread"               >com</Product>
+    <Product id="Equity Index Option"            >eqd</Product>
+    <Product id="Equity Share Option"            >eqd</Product>
+    <Product id="Equity Index Option Universal"  >up-eqd</Product>
+    <Product id="Equity Share Option Universal"  >up-eqd</Product>
+    <Product id="Equity Index Option Strategy"   >eqd</Product>
+    <Product id="Equity Share Option Strategy"   >eqd</Product>
+    <Product id="Equity Index Swap"              >eqd</Product>
+    <Product id="Equity Share Swap"              >eqd</Product>
+    <Product id="Index Variance Swap"            >eqd</Product>
+    <Product id="Share Variance Swap"            >eqd</Product>
+    <Product id="Index Dividend Swap"            >eqd</Product>
+    <Product id="Share Dividend Swap"            >eqd</Product>
+    <Product id="Dispersion Variance Swap"       >eqd</Product>
+    <Product id="CapFloor"                       >ird</Product>
+    <Product id="Cross Currency Basis Swap"      >ird</Product>
+    <Product id="Cross Currency IRS"             >ird</Product>
+    <Product id="FRA"                            >ird</Product>
+    <Product id="OIS"                            >ird</Product>
+    <Product id="Offline Trade Rates"            >ird</Product>
+    <Product id="Offline Trade Credit"           >nc_cd_detail</Product>
+    <Product id="Offline Trade Credit Summary"   >nc_cd_summary</Product>
+    <Product id="SingleCurrencyInterestRateSwap" >ird</Product>
+    <Product id="Single Currency Basis Swap"     >ird</Product>
+    <Product id="Swaption"                       >ird</Product>
+    <Product id="ZC Inflation Swap"              >ird</Product>
+    <Product id="Generic Product"                >gp</Product>
+  </ProductToClass>
+  <ClassMappings>
+    <!-- SWDML First -->
+    <Swdml version="3-0" class="any"           extract="da_extract"                   validation="da_validation"            toSwdml="da_swmlToSwdml"         >Swdml.dtd</Swdml>
+    <Swdml version="3-1" class="any"           extract="da_extract"                   validation="da_validation"            toSwdml="da_swmlToSwdml"         >Swdml.dtd</Swdml>
+    <Swdml version="4-2" class="ird"           extract="da_extract_4-2_ird"           validation="da_validation_4-2_ird"    toSwdml="da_swmlToSwdml_4-2_ird" >swdml-ird-main-4-2.xsd</Swdml>
+    <Swdml version="4-6" class="cd"            extract="da_extract_4-6_cd"            validation="da_validation_4-6_cd"     toSwdml="da_swmlToSwdml_4-6_cd"  >swdml-cd-main-4-6.xsd</Swdml>
+    <Swdml version="4-9" class="cd"            extract="da_extract_4-9_cd"            validation="da_validation_4-9_cd"     toSwdml="da_swmlToSwdml_4-9_cd"  >swdml-cd-main-4-9.xsd</Swdml>
+    <Swdml version="4-9" class="eqd"           extract="da_extract_4-9_eqd"           validation="da_validation_4-9_eqd"    toSwdml="da_swmlToSwdml_4-9_eqd" >swdml-eqd-main-4-9.xsd</Swdml>
+    <Swdml version="4-9" class="up-eqd"        extract="da_extract_4-9_eqd"           validation="da_validation_4-9_up-eqd" toSwdml="da_swmlToSwdml_4-9_eqd" >swdml-eqd-main-4-9.xsd</Swdml>
+    <Swdml version="5-3" class="gp"            extract="da_extract_5-3_gp"            validation="da_validation_5-3_gp"     toSwdml="da_swmlToSwdml_5-3_gp"  >swdml-generic-main-5-3.xsd</Swdml>
+    <Swdml version="4-9" class="nc_cd_detail"  extract="da_extract_4-9_nc_cd_detail"  validation="da_validation_4-9_nc_cd"  toSwdml="da_swmlToSwdml_4-9_cd"  ></Swdml>
+    <Swdml version="4-9" class="nc_cd_summary" extract="da_extract_4-9_nc_cd_summary" validation="da_validation_4-9_nc_cd"  toSwdml="da_swmlToSwdml_4-9_cd"  ></Swdml>
+
+    <!-- PositionChange -->
+    <PositionChange version="4-6" class="cd"  xsd="PositionChange-cd-4-6.xsd"/>
+    <PositionChange version="4-9" class="cd"  xsd="PositionChange-cd-4-9.xsd"/>
+    <PositionChange version="4-9" class="eqd" xsd="PositionChange-eqd-4-9.xsd"/>
+
+    <!-- SWBML Below this line -->
+    <Swbml version="1-0" class="any" extract="extract"         validation="validation"         >Swbml.dtd</Swbml>
+    <Swbml version="2-0" class="any" extract="extract"         validation="validation"         >Swbml.dtd</Swbml>
+    <Swbml version="3-0" class="any" extract="extract"         validation="validation"         >Swbml_3-0.dtd</Swbml>
+    <Swbml version="4-0" class="any" extract="extract_4-0"     validation="validation_4-0"     >swbml-main-4-0.xsd</Swbml>
+    <Swbml version="4-1" class="any" extract="extract_4-1"     validation="validation_4-1"     >swbml-main-4-1.xsd</Swbml>
+    <Swbml version="4-2" class="cd"  extract="extract_4-2_cd"  validation="validation_4-2_cd"  >swbml-cd-main-4-2.xsd</Swbml>
+    <Swbml version="4-2" class="ird" extract="extract_4-2_ird" validation="validation_4-2_ird" >swbml-ird-main-4-2.xsd</Swbml>
+    <Swbml version="4-6" class="cd"  extract="extract_4-6_cd"  validation="validation_4-6_cd"  >swbml-cd-main-4-6.xsd</Swbml>
+    <Swbml version="4-6" class="com" extract="extract_4-6_com" validation="validation_4-6_com" >swbml-com-main-4-6.xsd</Swbml>
+    <Swbml version="4-9" class="cd"  extract="extract_4-9_cd"  validation="validation_4-9_cd"  >swbml-cd-main-4-9.xsd</Swbml>
+    <Swbml version="4-9" class="eqd" extract="extract_4-9_eqd" validation="validation_4-9_eqd" >swbml-eqd-main-4-9.xsd</Swbml>
+    <Swbml version="5-3" class="gp"  extract="extract_5-3_gp"  validation="validation_5-3_gp"  >swbml-generic-main-5-3.xsd</Swbml>
+  </ClassMappings>
+</Control>

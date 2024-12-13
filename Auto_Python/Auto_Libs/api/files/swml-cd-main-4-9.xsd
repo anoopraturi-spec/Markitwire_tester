@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2011 rel. 3 (x64) (http://www.altova.com) by Yeung-Chi Liu (Markit Group Ltd) -->
+<xsd:schema xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.fpml.org/2010/FpML-4-9" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xsd:include schemaLocation="swml-shared-4-9.xsd"/>
+	<xsd:include schemaLocation="swml-cd-enum-4-9.xsd"/>
+	<xsd:include schemaLocation="swml-reporting-1-0.xsd"/>
+	<xsd:element name="SWML" type="SWML">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The root element in an SWML document.</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:complexType name="SWML">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component defining root elements in an SWML document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swHeader" type="SW_Header">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The trade's id and version, source of the trade, status of the trade and the parties involved in the conversation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swGiveUp" type="SW_GiveUp" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Defines details of the give up relationships for a prime brokered transaction. This element will be present if the trade has a trade status of PrimeBrokered.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="novation" type="SW_ConfirmedNovationAgreement" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The Novation Agreement details and any related fee associated with the transfer of the trade. This element will be present if the trade has a trade status of 'Novated' or 'New-Novated'. This is an FpML 4.6 element.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAllocations" type="SW_Allocations" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Defines details of allocation splits that will be applied to the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice>
+				<xsd:element name="swBlockAction" type="SW_BlockAction">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of a block action, e.g. a block cancel.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swStructuredTradeDetails" type="SW_CdsStructuredTradeDetails">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of the transaction defined in a formal structure.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="swNegotiation" type="SW_Negotiation" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The set of conversation dialogs recording the conversation that took place on the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPrivateData" type="SW_PrivateData" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Data which is private to an individual party. The private data consists of a mixture of process state information and private data entered/displayed in the SwapsWire Trader application or set via an API, e.g. trading book identifier. Note that the element will not be present in SWML extracted via the Dealer API prior to that side picking up the deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="version" use="required">
+			<xsd:simpleType>
+				<xsd:restriction base="xsd:NMTOKEN">
+					<xsd:enumeration value="4-9"/>
+				</xsd:restriction>
+			</xsd:simpleType>
+		</xsd:attribute>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BlockAction">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">An entity for identifying summary information for trades involved in a block action.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swProductType" type="SW_CdsProductTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The SwapsWire product type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTemplateName" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The name of the SwapsWire template associated with the deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBlockCancel" type="SW_BlockCancel">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The details of a block cancel.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="party" type="Party" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The parties to the block action.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BlockCancel">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">An entity for identifying summary information for trades involved in a block cancel.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swProductType" type="SW_CdsProductTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_CdsTradeHeader">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for defining additional non-economic trade details.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swManualConfirmationRequired" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether a follow-up manual confirmation is required. This element will always contain a value of true for a SwapsWire Single Sided Deal</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNovationExecution" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade is a novation execution trade or not. This element will be true for Novation Execution trade</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingNotRequired" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade needs to be excluded from clearing through a central clearing house or clearing system.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swStandardSettlementInstructions" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether standard settlement instructions are applicable. Note that the corresponding SwapsWire Trader checkbox field label is Non-Standard Settlement Instructions, i.e. a checked screen field corresponds to an element value of false.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swStandardTemplateDefaults" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the CDS trade contains standard or non-standard defaults, i.e. whether or not the Non Standard Defaults checkbox in the SwapsWire Trader application has been ticked allowing a user to override the initial market standard defaults. Note that the corresponding SwapsWire Trader checkbox field label is Non Standard Defaults, i.e. a ticked screen field corresponds to an element value of false. This element will only be present for a CDS product type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swReferenceInformationSource" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The source of the bilateral reference entity and reference obligation data for the credit default swap, i.e. the source for the reference information contained within the FpML component of the SWML document.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAmendmentTradeDate" type="xsd:date" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The amendment trade date. This element will only be present in the SWML when the swTradeStatus element contains a value of 'Amended'.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice minOccurs="0">
+				<xsd:element name="swAmendmentEffectiveDate" type="xsd:date">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The amendment effective date. This element will only be present in the SWML when the swTradeStatus element contains a value of 'Amended'.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swCancellationEffectiveDate" type="xsd:date">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The cancellation effective date. The cancelled transaction shall be terminated and cancelled with effect from and including the cancellation effective date and all rights, duties, claims and obligations of the parties there under shall be released and discharged with effect from and including the cancellation effective date. This element will only be present in the SWML when the swTradeStatus element contains a value of 'Cancelled'.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="swAutoSendForClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade should be automatically sent for clearing if it satisfies the eligibility criteria.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAutoProcessing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Indicates that MW is performing auto actions on this trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCBClearedTimestamp" type="xsd:dateTime" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Clearing requirement. When this trade was cleared as provided by the Clearing Broker</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCBTradeType" type="SW_CBTradeTypeEnum" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Allows user to indicate the type of CB trade as either non-member-CB or CB-CCP.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swMandatoryClearing" type="SW_MandatoryClearing" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Element to provide details of Mandatory Clearing.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClientClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade is a client clearing trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingHouse" type="SW_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>element to provide details of clearing house involved in trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPartyTraderId" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>Indicates Trader Account Id</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">The party reference for which the Account Trader Id is specified.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swTraderId" type="xsd:normalizedString" minOccurs="1">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Trader Account Id</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swClearingBroker" type="SW_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>element to provide details of clearing broker involved in trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPartyClearingBroker" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>The BIC of the Clearing Broker</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">The party reference specifying if this is the EB or Client corresponding to the CB below.  This is for each allocation on the trade.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swClearingBroker" type="SW_Party">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Definition of Clearing Broker for each allocation</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swFuturesCommissionMerchant" type="xsd:boolean" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">A true/false flag to indicate whether specified clearing broker is Futures Commission Merchant or not.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swExecutingBroker" type="PartyOrTradeSideReference" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The party reference of the Executing Broker</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingClient" type="PartyOrTradeSideReference" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The party reference of the Client</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClientFund" type="SW_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The BIC of the private fund for the Client</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPartyNettingString" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>Element which defines the netting string for the Client and/or Executing Broker </xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference"/>
+						<xsd:element name="swNettingString"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swCreditAcceptanceToken" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Element which defines the unilateral credit acecptance token for a party.</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="swCreditIssuer" type="xsd:normalizedString"/>
+						<xsd:element name="swToken" type="xsd:normalizedString"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swPartyCreditAcceptanceToken" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>Element which defines the credit acecptance token for a party.</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference"/>
+						<xsd:element name="swCreditIssuer" type="xsd:normalizedString"/>
+						<xsd:element name="swToken" type="xsd:normalizedString"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swAnonymousTrade" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Attribute to anonymoise the Trade. If true then MW will hide the identity of buyer and seller from eachother.   </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swOTVConfirmation" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Attribute to indicate if SEF is using MW for OTV Confirmation</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingOutsideMWStatus" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Flag to identify the status of a trade where it is being cleared outside MW</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingOutsideMW" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A true/false flag to indicate if the trade is being cleared on or off MW</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDataMigrationId" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A field capturing the Sell side's internal trade ID as a bilateral field</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTemporaryTrade" type="xsd:boolean" fixed="true" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A flag to indicate that the trade record has been created as an intermediate step of a system process and does not represent an actual trade. When present must always be set to 'true'.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCCPValidationOverride" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the Clearing House rules will be ignored or not on the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAssociatedTrades" type="SW_AssociatedTrades" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Trade association type for trades linked to each other.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingTakeup" type="SW_ClearingTakeup" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A ClearingTakeup trade indicator</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swOriginatingEvent" type="SW_OriginatingEvent">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The reason a trade is created such as trade transaction (Trade), novation (Novation), swaption exercise (Exercise), back loading (Clearing). </xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swOriginatingTradeId" type="xsd:normalizedString" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The TIW trade identifier (TRI) of the trade(s) related to the originating event. For example If the originating event is a novation then this element holds the TRI of the original trade that was novated.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_OriginatingEvent">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Specifies the type of business event that triggered the origination of this trade.  This is used to provide additional detail about how or why a trade originatated, particularly when this is not self-evident.  For example, it can indicated that the trade was created as a result of a novation or swaption exercise</xsd:documentation>
+		</xsd:annotation>
+		<xsd:simpleContent>
+			<xsd:extension base="Scheme">
+				<xsd:attribute name="swOriginatingEventScheme" type="xsd:anyURI" fixed="http://www.markitwire.com/spec/2013/coding-scheme/originating-event"/>
+			</xsd:extension>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_CdsExtendedTradeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for definining additional structured trade details that are not captured within the FpML component of the document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swTradeHeader" type="SW_CdsTradeHeader">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Additional bilateral non-economic trade details.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="additionalPayment" type="SW_Payment" minOccurs="0" maxOccurs="3">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Additional payments (if any) between the principal parties involved in the CDS trade, for example, fees associated with an economic amendment or trade cancellation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExitReason" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">This element will optionally be present if the trade has a trade status of Exit and will contain any reason text entered through the SwapsWire Trader field labeled Exit Reason.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCreditDefaultSwapDetails" type="SW_CreditDefaultSwapDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for definining additional structured trade details that are not captured within the FpML component of the document.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_CdsStructuredTradeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for defining the structured details of a brokered trade.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swProductType" type="SW_CdsProductTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The SwapsWire product type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTemplateName">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en"/>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swParticipantSupplement" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en"/>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="FpML" type="DataDocument">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The FpML compliant sub-tree that describes the transaction. This sub-tree uses the FpML DataDocument type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExtendedTradeDetails" type="SW_CdsExtendedTradeDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Additional structured trade details that are not captured within the FpML trade representation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTradeEventReportingDetails" type="SW_TradeEventReportingDetails" minOccurs="0"/>
+			<xsd:element name="swBusinessConductDetails" type="SW_BusinessConductDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining trade details related to business conduct standards that are not 	captured within the FpML component of the message.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_CreditDefaultSwapDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for definining additional structured trade details that are not captured within the FpML component of the document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice minOccurs="0">
+			<xsd:element name="swCreditDefaultSwapIncrease" type="SW_CreditDefaultSwapIncrease">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A type allowing an increase to be recorded on a credit default swap deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCreditDefaultSwapTermination" type="SW_CreditDefaultSwapTermination">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A type allowing a full or partial termination to be recorded on a credit default swap deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="SW_CreditDefaultSwapIncrease">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type allowing an increase to be recorded on a credit default swap deal.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="effectiveDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The effective date of the increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNotional" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The notional amount prior to the increase occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIncreaseInNotional" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The notional amount that the trade is being increased by.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIncreasePayment" type="Payment">
+				<xsd:annotation>
+					<xsd:documentation>The payment associated with the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_CreditDefaultSwapTermination">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type allowing a full or partial termination to be recorded on a credit default swap deal.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="effectiveDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The effective date of the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNotional" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The notional amount prior to the termination occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseInNotional" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The notional that is being terminated.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPayment" type="Payment">
+				<xsd:annotation>
+					<xsd:documentation>The payment associated with the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_PartyDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type allowing ability to specifiy party id and party name.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyId" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="partyName" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The effective date of the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ClearingTakeupPartyDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The details of the Clearing Party in a formal structure.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyId" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A party identifier, e.g. a S.W.I.F.T. bank identifier code (BIC).</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="partyName" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The name of the party. A free format string. FpML does not define usage rules for this element.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="tradeId" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The trade id related to this counterParty.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ClearingTakeup">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The details of the transaction defined in a formal structure.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swClient" type="SW_ClearingTakeupPartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The client information related to the Clearing trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExecutionSource" type="SW_ClearingTakeupPartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The information related to the EXecution Source related to the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCorrelationId" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The correlationId of the clearing house to link trades between clearing house and MarkitWire.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingHouseTradeId" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The tradeId of the clearing house </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swOriginatingEvent" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Determines if this is a Incoming or Outoing Position Transfer </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBlockTradeId" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">If the parent trade is a child of an allocation then this is the id of the block trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExecutionDateTime" type="xsd:dateTime" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Date and Time the trade was executed</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+</xsd:schema>

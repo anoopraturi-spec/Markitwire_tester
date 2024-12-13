@@ -1,0 +1,15 @@
+<TRIRenameMessage>
+<PML version="1.0">
+  <TradeEnrich>
+    <TRIUpdate>
+      <MatchingTradeReference>3913375</MatchingTradeReference>
+      <Accept>
+        <AcceptText>Success</AcceptText>
+      </Accept>
+    </TRIUpdate>
+  </TradeEnrich>
+  <MarkitWireTradeReference>3913375</MarkitWireTradeReference>
+  <MarkitWirePartyID>ONBBKLEA1</MarkitWirePartyID>
+</PML>
+|A37A0706170C11E2ADA60017A477FC0C927EFB82170C11E26B9D0017A477FC0C
+</TRIRenameMessage>

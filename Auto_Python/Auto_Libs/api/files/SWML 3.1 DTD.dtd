@@ -1,0 +1,2461 @@
+<!-- uri://www.swapswire.com/spec/2007/swml-dtd-3-1-2007-07-31 -->
+<!-- 2004-01-20 Added swPrivateTradeId element into SWML_PrivateData entity-->
+<!-- 2004-01-20 Added swPrivateTradeId element-->
+<!-- 2004-01-20 Added SWML_Clearing entity-->
+<!-- 2004-01-20 Added swClearing element into SWML_PrivateData entity-->
+<!-- 2004-01-20 Added swClearing element-->
+<!-- 2004-01-20 Added swEligibleForClearing element-->
+<!-- 2004-01-20 Added swSendForClearing element-->
+<!-- 2004-01-20 Added swSendForClearingTimestamp element-->
+<!-- 2004-01-20 Added swClearingTradeId element-->
+<!-- 2004-11-11 Added FpML_Step entity-->
+<!-- 2004-11-11 Added step element into FpML_Schedule entity-->
+<!-- 2004-11-11 Added step element-->
+<!-- 2004-11-11 Added stepDate element-->
+<!-- 2004-11-11 Added stepValue element-->
+<!-- 2004-11-11 Added swNormalised element into SWML_TradeHeader-->
+<!-- 2004-11-11 Added swNormalised element-->
+<!-- 2004-11-11 Added swNormalisation element into SWML_PrivateData-->
+<!-- 2004-11-11 Added swNormalisation element-->
+<!-- 2004-11-11 Added SWML_Normalisation entity-->
+<!-- 2004-11-11 Added swNormalisationDate element-->
+<!-- 2004-11-11 Added swOriginalTradeDate element-->
+<!-- 2004-11-11 Added swOriginalEffectiveDate element-->
+<!-- 2004-11-11 Added swOriginalTerminationDate element-->
+<!-- 2004-11-11 Added swBatchId element into SWML_PrivateData-->
+<!-- 2004-11-11 Added swBatchId element-->
+<!-- 2004-12-01 Added SWML_Novation entity-->
+<!-- 2004-12-01 Added SWML_ConfirmedNovationAgreement entity-->
+<!-- 2004-12-01 Added SWML_PartyTradeIdentifiers entity-->
+<!-- 2004-12-01 Added eventId element-->
+<!-- 2004-12-01 Added oldTransactionReference element-->
+<!-- 2004-12-01 Added newTransactionReference element-->
+<!-- 2004-12-01 Added transferor element-->
+<!-- 2004-12-01 Added transferee element-->
+<!-- 2004-12-01 Added remainingParty element-->
+<!-- 2004-12-01 Added otherRemainingParty element-->
+<!-- 2004-12-01 Added novationDate element-->
+<!-- 2004-12-01 Added novationTradeDate element-->
+<!-- 2004-12-01 Added novatedAmount element-->
+<!-- 2004-12-01 Added fullFirstCalculationPeriod element-->
+<!-- 2004-12-01 Added firstPeriodStartDate element-->
+<!-- 2004-12-01 Added nonReliance element-->
+<!-- 2004-12-01 Added payment element-->
+<!-- 2005-02-16 Added swReplacedTradeId and swReplacedByTradeId elements into SWML_Header entity-->
+<!-- 2005-02-16 Added swReplacedTradeId element-->
+<!-- 2005-02-16 Added swReplacedByTradeId element-->
+<!-- 2005-03-22 Added swGiveUpTradeId and swBlockTradeId elements into SWML_Header-->
+<!-- 2005-03-22 Added swGiveUpTradeId element-->
+<!-- 2005-03-22 Added swBlockTradeId element-->
+<!-- 2005-03-22 Added SWML_GiveUp entity-->
+<!-- 2005-03-22 Added swGiveUp element into SWML element-->
+<!-- 2005-03-22 Added swGiveUp element-->
+<!-- 2005-03-22 Added SWML_CustomerTransaction entity-->
+<!-- 2005-03-22 Added SWML_InterDealerTransaction entity-->
+<!-- 2005-03-22 Added swCustomerTransaction element-->
+<!-- 2005-03-22 Added swInterDealerTransaction element-->
+<!-- 2005-03-22 Added swCustomer element-->
+<!-- 2005-03-22 Added swExecutingDealer element-->
+<!-- 2005-03-22 Added swPrimeBroker element-->
+<!-- 2005-04-14 Added SWML_SwapAdditionalTerms entity-->
+<!-- 2005-04-14 Added additionalTerms element into FpML_Swap-->
+<!-- 2005-04-14 Added additionalTerms element-->
+<!-- 2005-04-14 Added SWML_Bond entity-->
+<!-- 2005-04-14 Added conditionPrecedentBond element-->
+<!-- 2005-04-14 Added couponRate element-->
+<!-- 2005-04-14 Added instrumentId element-->
+<!-- 2005-04-14 Added maturity element-->
+<!-- 2005-05-20 Changed occurrence rule for partyReference in SWML_Trader-->
+<!-- 2005-07-01 Added swBreakOverrideFirstDate and swBreakCalculationMethod elements into SWML_EarlyTerminationProvision entity-->
+<!-- 2005-07-01 Added swBreakOverrideFirstDate element-->
+<!-- 2005-07-01 Added swBreakCalculationMethod element-->
+<!-- 2005-07-01 Added offsetFromSwapEffectiveDate attribute to existing swBreakFirstDate element-->
+<!-- 2005-07-01 Added SWML_Allocations entity-->
+<!-- 2005-07-01 Added SWML_Allocation entity-->
+<!-- 2005-07-01 Added swAllocations element into SWML element-->
+<!-- 2005-07-01 Added swAllocations element-->
+<!-- 2005-07-01 Added swAllocation element-->
+<!-- 2005-07-01 Added swStreamReference element-->
+<!-- 2005-07-01 Added allocatedNotional element-->
+<!-- 2005-07-01 Added SWML_IndependentAmount entity-->
+<!-- 2005-07-01 Added SWML_PaymentDetail entity-->
+<!-- 2005-07-01 Added paymentDetail element-->
+<!-- 2005-07-01 Added independentAmount element-->
+<!-- 2005-07-01 Added swParticipantSupplement element into SWML_StructuredTradeDetails entity-->
+<!-- 2005-07-01 Added swParticipantSupplement element-->
+<!-- 2005-09-07 Added directionReversed attribute to existing swAllocation element-->
+<!-- 2005-09-07 Added seq attribute to existing additionalPayment element-->
+<!-- 2005-09-07 Added directionReversed attribute to existing additionalPayment element-->
+<!-- 2005-10-17 Added swBrokerLegId into SWML_PrivateData entity-->
+<!-- 2005-10-17 Added swBrokerLegId element-->
+<!-- 2005-10-18 Added SWML_AssociatedFuture entity-->
+<!-- 2005-10-18 Added swAssociatedFuture into SWML_PrivateData entity-->
+<!-- 2005-10-18 Added swAssociatedFuture element-->
+<!-- 2005-10-18 Added swFutureName element-->
+<!-- 2005-10-18 Added swQuantity element-->
+<!-- 2005-10-18 Added swMaturity element-->
+<!-- 2005-10-18 Added swPrice element-->
+<!-- 2006-02-24 Added SWML_BlockAction entity-->
+<!-- 2006-02-24 Added SWML_BlockCancel entity-->
+<!-- 2006-02-24 Added SWML_CapFloorSummary entity-->
+<!-- 2006-02-24 Added SWML_FraSummary entity-->
+<!-- 2006-02-24 Added SWML_SwapSummary entity-->
+<!-- 2006-02-24 Added SWML_SwaptionSummary entity-->
+<!-- 2006-02-24 Added SWML_FixedAmounts entity-->
+<!-- 2006-02-24 Added swBlockCancelTradeId element into SWML_Header entity-->
+<!-- 2006-02-24 Changed SWML element to include choice of swBlockAction or swStructuredTradeDetails elements-->
+<!-- 2006-02-24 Added swOptionType element-->
+<!-- 2006-02-24 Added swStrikeRate element-->
+<!-- 2006-02-24 Added swEffectiveDate element-->
+<!-- 2006-02-24 Added swExpirationDate element-->
+<!-- 2006-02-24 Added swTerminationDate element-->
+<!-- 2006-02-24 Added swFixedAmounts element-->
+<!-- 2006-02-24 Added swBlockAction element-->
+<!-- 2006-02-24 Added swBlockCancel element-->
+<!-- 2006-02-24 Added swCapFloorSummary element-->
+<!-- 2006-02-24 Added swFraSummary element-->
+<!-- 2006-02-24 Added swSwapSummary element-->
+<!-- 2006-02-24 Added swSwaptionSummary element-->
+<!-- 2006-02-24 Added swBlockCancelTradeId element-->
+<!-- 2006-02-24 Changed occurrence rule for fullFirstCalculationPeriod in SWML_Novation-->
+<!-- 2006-02-24 Changed occurrence rule for firstPeriodStartDate in SWML_Novation-->
+<!-- 2006-02-24 Added swEligiblePrimeBrokerTrade element into SWML_GiveUp-->
+<!-- 2006-02-24 Added swExitReason element into SWML_ExtendedTradeDetails-->
+<!-- 2006-09-21 Added sequence numbers 41-50 to swAdditionalField (Tolu Mumuni) -->
+<!-- 2006-11-02 Added swPrivateTradeId to Allocation Entity (Kirsty Turnock) -->
+<!-- 2007-01-24 Added SWML_NonDeliverableSettlement entity (Pauline Mullan) -->
+<!-- 2007-01-24 Added SWML_SettlementProvision entity (Pauline Mullan) -->
+<!-- 2007-01-24 Added swSettlementProvision element (Pauline Mullan) -->
+<!-- 2007-01-24 Added swSettlementCurrency element (Pauline Mullan) -->
+<!-- 2007-01-24 Added swSettlementRateOption element (Pauline Mullan)-->
+<!-- 2007-01-24 Added swNondeliverableSettlement element (Pauline Mullan) -->
+<!-- 2007-01-24 Added swReferenceCurrency element (Pauline Mullan) -->
+<!-- 2007-01-30 Added knownAmountSchedule to CalculationPeriodAmount Entity (Pauline Mullan) -->
+<!-- 2007-01-30 Added knownAmountSchedule element (Pauline Mullan) -->
+<!-- 2007-01-30 swFixedAmount element and added to swAllocations entity for ZCIRS (Pauline Mullan) -->
+<!-- 2007-02-14 Made swBreakCalculationMethod mandatory-->
+<!-- 2007-03-16 Add href attribute to swAssociatedFuture element (PE) -->
+<!-- 2007-07-17 Added swContractualDefinitions element (JE) -->
+<!-- 2007-07-31 Make swBreakCalculationMethod optional as it will not be present within swCustomerTransaction and swInterDealerTransaction structures (GG) -->
+<!-- 2007-08-08 Added swExecutingDealerReference element to SWML_Header (Tolu Mumuni) -->
+<!-- 2007-10-23 Added choice of valuationDatesReference to FpML_PaymentDates  (JE) -->
+<!-- 2007-10-23 Added optional ID attribute to terminationDate (JE) -->
+<!-- 2007-10-23 Added valuationDatesReference  (JE) -->
+<!-- 2007-10-23 Added swPaymentDatesReference  (JE) -->
+<!-- 2007-10-23 Added swDateRelativeToPaymentDates  (JE) -->
+<!-- 2007-10-23 Added swDateRelativeToCalculationPeriodDates  (JE) -->
+<!-- 2007-10-23 Added swFxFixingDate  (JE) -->
+<!-- 2007-10-23 Added swFxFixingDate to SWML_NonDeliverableSettlement  (JE) -->
+<!-- 2007-12-19 Added SWML_FxFixingDate and modified swFxFixingDate to use this (JE) -->
+<!-- 2008-01-02 Added SWML_DateRelativeToCalculationPeriodDates and modified swDateRelativeToCalculationPeriodDates to use this (JE) -->
+<!-- 2008-01-02 Added  SWML_DateRelativeToPaymentDates and modified swDateRelativeToPaymentDates to use this (JE) -->
+<!-- 2008-01-03 Added  swSwapBook in PrivateData (SO) -->
+<!-- 2008-02-14 Removed choice of valuationDatesReference from FpML_PaymentDates  (JE) -->
+<!-- 2008-02-05 Added structure for Block Amend and Block Novate(SO) -->
+<!-- 2008-03-03 Amend structure for Block Amend and Block Novate (SO) -->
+<!-- 2008-03-06 Make swNegotiation optional (AMS) -->
+<!-- 2008-03-13 Add optional calculationAgentStructure with Trade (for BRL swaps) (JE) -->
+<!-- 2008-04-09 Allow calculationAgent in swaption -->
+<!-- 2008-04-10 Make Party within swBlockAction optional i.e. ony applicable to BlockCancel (SO) -->
+<!-- 2008-04-11 Add fields for future value for BRL swaps (JE) -->
+<!-- 2008-08-18 Add optional fields for amendment controls (SO) -->
+<!-- 2008-09-11 Add swFxFixingSchedule as a choice with swFxFixingDate for BRL swaps -->
+<!-- 2008-10-23 Add swOutsideNovation to swExtendedTradeDetails -->
+<!-- 2008-10-30 Updated swOutsideNovation structure -->
+<!-- 2009-01-13 Added fields to private data for outside novation fee and to outside novation for fullfirstcalculationperiod (PM)-->
+<!-- 2009-01-28 Added swDecleared to swTradeHeader-->
+<!-- 2009-07-08 Added swInteropable to swTradeHeader-->
+<!-- 2009-07-29 Added swInterOpTradeId ,swOtherPartyInterOpTradeId, swInterOpSupplementId to swPrivateData (AS) -->
+<!-- 2009-07-29 Added swTransactionDate, swRatesTermination, swPreviousNotional1, swPreviousNotional2, swNotionalDecrease1, swNotionalDecrease2 (AS) -->
+<!-- 2009-07-31 Added swDataMigrationId - (ET)-->
+<!-- 2009-08-25 Added swAutoSendForClearing and swClientClearing to swTradeHeader - Top Tip: You can now use your source control system to audit your source changes! -->
+<!-- 2009-09-25 Added extra clearing eligibility fields for PB and allocations -client clearing - (PM)-->
+<!-- 2009-09-28 Added clearing member tags -client clearing - (PM)-->
+<!-- 2009-10-07 Added additional clearing eligibility tags to swClearing (PM) -->
+<!-- 2009-11-04 Changed swTransactionDate to swModificationTradeDate (MM) -->
+<!-- 2010-03-02 Added Clearing House and Clearing broker to trade header and allocations-->
+<!-- 2010-04-01 Added swAllCleared to swClearing (PM)-->
+<!-- 2010-04-09 Move swAllCleared to swPrivateData (PM) -->
+<!-- 2010-04-22 Add optional swPremium element for Allocations (SO) -->
+<!-- 2010-04-29 Add swIAExpected element for swAllocation (SO)-->
+<!-- 2010-05-26 Adding Alternate LE element in Give Up structure - Evangelos Tzimopoulos-->
+<!-- 2010-06-17 Add swClearingStatus to private data (PM)-->
+<!-- 2010-07-13 Add swDealerUsername2 to private data (SO)-->
+<!-- 2010-09-15 Remove swDecleared element -->
+<!-- 2010-10-10 Correct swNettingString defintion PM -->
+<!-- 2010-10-26 Add unilateral clearing house, swClearingHouse to swPrivateData -->
+<!-- 2010-12-08 Added sequence numbers 51-60 to swAdditionalField -->
+<!-- 2011-06-21 Add swNovatedFV to Novation to support BRL Novation -->
+<!-- 2011-06-27 Added swCollateralizedCashPrice to support new swaption cash settlement method -->
+<!-- 2011-08-08 Added swClearedPhysicalSettlement to support Cleared Physical Settlement of Swaptions -->
+<!-- 2011-08-22 Making novation/payments element unbounded to support cross currency novation -->
+<!-- 2011-10-03 Added optional swCopyPremiumToNewTrade to SWML_Novation (AMS) -->
+<!-- 2011-11-30 Added swCancellationType to support new Cancellation Type 'Booked in Error' -->
+<!-- 2011-12-02 Adding swBilateralClearingHouse to support intention to clear. -->
+<!-- 2011-12-13 Adding swFCMTakeup to support FCM Take Up. -->
+<!-- 2012-01-09 Adding swNovatedAmount to support partial novation of Zero Coupon IRS Fixed Amount -->
+<!-- 2011-12-13 Renamed swFCMTakeUp  to swClearingTakeUp. -->
+<!-- 2012-03-16 Included SwML Reporting Entity Definitions -->
+<!-- 2012-05-01 Added swAllocationReportingDetails to support regulatory reporting -->
+<!-- 2012-05-10 Added swNovationExecution to support Novation Execution Trade - Regulatory Reporting -->
+<!-- 2012-05-10 Added swNovationExecutionTradeID to Novation Execution Trade ID - Regulatory Reporting -->
+<!-- 2012-06-08 Removed swNovationExecutionTradeID -->
+<!-- 2012-06-12 Added swNovationExecutionUniqueTransactionId to Novation container - Regulatory Reporting (YK)-->
+<!-- 2012-06-13 Added swNovationExecutionTradeId to support Novation Regulatory Reporting (YK)-->
+<!-- 2012-09-19 Added swExternalInteropabilityId (UUID) in VCON flow-->
+<!-- 2012-09-19 Added swInteropNettingString (UUID) in VCON flow-->
+<!-- 2012-10-17 Added swMandatoryClearing-->
+<!-- 2012-10-31 Added alternative element for Futures Cross maturity (AUD) - swDescription -->
+<!-- 2013-02-13 Added swObligationToClear element-->
+<!-- 2013-04-08 Added swCCPValidationOverride element-->
+<!-- 2013-05-31 Added swBusinessConductDetails & swMidMarketPrice -->
+<!-- 2014-01-17 Added swCBTradeType and swCBClearedTimestamp to swTradeHeader-->
+<!-- 2014-02-12 Added swExecutionDateTime to SWML_ClearingTakeup -->
+<!-- SwML Reporting Entity Definitions -->
+<!ENTITY % reportingElements SYSTEM "swml-reporting-1-0.dtd">
+%reportingElements;
+<!-- FpML Entity Definitions -->
+<!ENTITY % FpML_Product "productType?">
+<!ENTITY % FpML_AdjustableDate "unadjustedDate
+                                , dateAdjustments">
+<!ENTITY % FpML_AdjustableDates "unadjustedDate+
+                                , dateAdjustments">
+<!ENTITY % FpML_AdjustableOrRelativeDate "adjustableDate | relativeDate">
+<!ENTITY % FpML_AdjustableOrRelativeDates "relativeDates">
+<!ENTITY % FpML_AmericanExercise "commencementDate
+                                  , expirationDate
+                                  , earliestExerciseTime
+                                  , latestExerciseTime?
+                                  , expirationTime">
+<!ENTITY % FpML_Schedule "initialValue , step*">
+<!ENTITY % FpML_AmountSchedule "(%FpML_Schedule;
+                                , currency)">
+<!ENTITY % FpML_Step "stepDate , stepValue">
+<!ENTITY % FpML_AutomaticExercise "thresholdRate">
+<!ENTITY % FpML_BermudaExercise "bermudaExerciseDates
+                                 , earliestExerciseTime
+                                 , latestExerciseTime?
+                                 , expirationTime">
+<!ENTITY % FpML_BusinessCenters "businessCenter+">
+<!ENTITY % FpML_BusinessCenterTime "hourMinuteTime
+                                    , businessCenter">
+<!ENTITY % FpML_DateRange "unadjustedFirstDate
+                           , unadjustedLastDate">
+<!ENTITY % FpML_BusinessDateRange "(%FpML_DateRange;
+                                   , businessDayConvention
+                                   , (businessCentersReference
+                                   | businessCenters)?)">
+<!ENTITY % FpML_BusinessDayAdjustments "businessDayConvention
+                                        , (businessCentersReference
+                                        | businessCenters)?">
+<!ENTITY % FpML_Calculation "notionalSchedule
+                             , (fixedRateSchedule
+                             | floatingRateCalculation)
+                             , dayCountFraction
+                             , compoundingMethod?">
+<!ENTITY % FpML_CalculationAgent "calculationAgentPartyReference+
+                                  | calculationAgentParty">
+<!ENTITY % FpML_CalculationPeriodAmount "calculation 
+								  | knownAmountSchedule">
+<!ENTITY % FpML_CalculationPeriodDates "effectiveDate
+                                        , terminationDate
+                                        , calculationPeriodDatesAdjustments
+                                        , firstRegularPeriodStartDate?
+                                        , lastRegularPeriodEndDate?
+                                        , calculationPeriodFrequency">
+<!ENTITY % FpML_ExerciseSelection "europeanExercise
+                                   | bermudaExercise
+                                   | americanExercise">
+<!ENTITY % FpML_Interval "periodMultiplier
+                          , period">
+<!ENTITY % FpML_CalculationPeriodFrequency "(%FpML_Interval;
+                                            , rollConvention)">
+<!ENTITY % FpML_CapFloor "%FpML_Product;
+                          , capFloorStream
+                          , additionalPayment*
+                          , earlyTerminationProvision?">
+<!ENTITY % FpML_CashPriceMethod "cashSettlementReferenceBanks?
+                                , cashSettlementCurrency
+                                , quotationRateType">
+<!ENTITY % FpML_CashSettlement "cashSettlementValuationTime
+                               , cashSettlementValuationDate
+                               , cashSettlementPaymentDate?
+                               , (cashPriceMethod
+                               | cashPriceAlternateMethod
+                               | parYieldCurveAdjustedMethod
+                               | zeroCouponYieldAdjustedMethod
+                               | parYieldCurveUnadjustedMethod)?">
+<!ENTITY % FpML_CashSettlementPaymentDate "adjustableDates | relativeDate | businessDateRange">
+<!ENTITY % FpML_CashSettlementReferenceBanks "referenceBank+">
+<!ENTITY % FpML_EarlyTerminationProvision "mandatoryEarlyTermination
+                                           | optionalEarlyTermination">
+<!ENTITY % FpML_EuropeanExercise "expirationDate
+                                  , earliestExerciseTime
+                                  , expirationTime">
+<!ENTITY % FpML_ExerciseProcedure "(manualExercise
+                                   | automaticExercise)
+                                   , followUpConfirmation">
+<!ENTITY % FpML_Payment "payerPartyReference
+                         , receiverPartyReference
+                         , paymentAmount
+                         , paymentDate?">
+<!ENTITY % FpML_Fee "%FpML_Payment; , paymentType?">
+<!ENTITY % FpML_FloatingRate "floatingRateIndex
+                              , indexTenor?
+                              , spreadSchedule?
+                              , capRateSchedule*
+                              , floorRateSchedule*">
+<!ENTITY % FpML_FloatingRateCalculation " (%FpML_FloatingRate;
+                                         , initialRate?)">
+<!ENTITY % FpML_Fra "%FpML_Product;
+                     , buyerPartyReference
+                     , sellerPartyReference
+                     , adjustedEffectiveDate
+                     , adjustedTerminationDate
+                     , paymentDate
+                     , fixingDateOffset
+                     , dayCountFraction
+                     , calculationPeriodNumberOfDays
+                     , notional
+                     , fixedRate
+                     , floatingRateIndex
+                     , indexTenor+
+                     , fraDiscounting">
+<!ENTITY % FpML_InformationSource "rateSource
+                                   , rateSourcePage?">
+<!ENTITY % FpML_InterestRateStream "payerPartyReference
+                                    , receiverPartyReference
+                                    , calculationPeriodDates
+                                    , paymentDates
+                                    , resetDates?
+                                    , calculationPeriodAmount
+                                    , stubCalculationPeriodAmount?">
+<!ENTITY % FpML_MandatoryEarlyTermination "mandatoryEarlyTerminationDate
+                                           , calculationAgent
+                                           , cashSettlement">
+<!ENTITY % FpML_ManualExercise "fallbackExercise?">
+<!ENTITY % FpML_Money "currency
+                       , amount">
+<!ENTITY % FpML_Notional "notionalStepSchedule">
+<!ENTITY % FpML_Offset " (%FpML_Interval;
+                        , dayType?)">
+<!ENTITY % FpML_OptionalEarlyTermination "singlePartyOption?
+                                          , (%FpML_ExerciseSelection;)
+                                          , calculationAgent
+                                          , cashSettlement">
+<!ENTITY % FpML_Party "partyId
+                       , partyName?">
+<!ENTITY % FpML_PartyTradeIdentifier "partyReference
+                                      , tradeId+
+                                      , linkId*">
+<!ENTITY % FpML_PaymentDates "calculationPeriodDatesReference
+                             , paymentFrequency
+                             , firstPaymentDate?
+                             , lastRegularPaymentDate?
+                             , payRelativeTo
+                             , paymentDaysOffset?
+                             , paymentDatesAdjustments">
+<!ENTITY % FpML_ProductSelection "(capFloor | fra | swap | swaption)">
+<!ENTITY % FpML_ReferenceBank "referenceBankId
+                               , referenceBankName?">
+<!ENTITY % FpML_RelativeDateOffset "(%FpML_Offset;
+                                      , businessDayConvention
+                                      , (businessCentersReference
+                                      | businessCenters)?
+                                      , dateRelativeTo)">
+<!ENTITY % FpML_RelativeDates "(%FpML_RelativeDateOffset;)">
+<!ENTITY % FpML_ResetDates "calculationPeriodDatesReference
+                            , resetRelativeTo?
+                            , initialFixingDate?
+                            , fixingDates
+                            , resetFrequency
+                            , resetDatesAdjustments">
+<!ENTITY % FpML_ResetFrequency "(%FpML_Interval;)">
+<!ENTITY % FpML_SettlementRateSource "informationSource
+                                      | cashSettlementReferenceBanks">
+<!ENTITY % FpML_SinglePartyOption "buyerPartyReference
+                                   , sellerPartyReference">
+<!ENTITY % FpML_StrikeSchedule "(%FpML_Schedule;
+                                 , buyer?
+                                 , seller?)">
+<!ENTITY % FpML_Stub " (floatingRate+
+                      | stubRate)">
+<!ENTITY % FpML_StubCalculationPeriodAmount "calculationPeriodDatesReference
+                                             , initialStub?
+                                             , finalStub?">
+<!ENTITY % FpML_Swap "%FpML_Product;
+                      , swapStream+
+                      , earlyTerminationProvision?
+                      , additionalPayment*
+                      , additionalTerms?">
+<!ENTITY % FpML_Swaption "%FpML_Product;
+                          , buyerPartyReference
+                          , sellerPartyReference
+                          , premium*
+                          , (%FpML_ExerciseSelection;)
+                          , exerciseProcedure
+                          , (calculationAgent|calculationAgentPartyReference+)
+                          , cashSettlement?
+                          , swaptionStraddle
+                          , swap">
+<!ENTITY % FpML_Trade "tradeHeader
+                       , %FpML_ProductSelection; 
+                       , party+
+                       , calculationAgent?">
+<!ENTITY % FpML_TradeHeader "partyTradeIdentifier+
+                             , tradeDate">
+<!ENTITY % FpML_YieldCurveMethod "settlementRateSource?
+                                  , quotationRateType">
+<!-- SWML Entity Definitions -->
+<!ENTITY % SWML_Allocations "swAllocation+">
+<!ENTITY % SWML_Allocation "tradeId?
+                             , ((swStreamReference
+                             , payerPartyReference
+                             , receiverPartyReference)
+                             | (buyerPartyReference
+                             , sellerPartyReference))
+                             , allocatedNotional
+                             , swAllocatedNotionalFutureValue?
+                             , swFixedAmount?
+                             , swIAExpected?
+                             , independentAmount?
+                             , additionalPayment*
+                             , swPrivateTradeId?
+                             , swSalesCredit?
+                             , swAdditionalField*
+                             , swPartiesEligible?
+                             , swPartyClearingBroker*
+                             , swClearingBroker?
+                             , swPartyNettingString*
+                             , swNettingString?
+                             , swPartyCreditAcceptanceToken*
+                             , swCreditAcceptanceToken?
+                             , swPremium?
+                             , swAllocationReportingDetails*">
+<!ENTITY % SWML_AssociatedBonds "swNegotiatedSpreadRate?
+                                 , swBondDetails*">
+<!ENTITY % SWML_AssociatedFuture "swFutureName
+                                  , swQuantity
+                                  , (swMaturity|swDescription)
+                                  , swPrice">
+<!ENTITY % SWML_BlockAction "swProductType
+                             , swTemplateName
+                             , (swBlockCancel|swBlockAmend|swBlockNovate)
+                             , party*">
+<!ENTITY % SWML_BlockAmend "swStructuredTradeDetails
+                             , swAllocations">
+<!ENTITY % SWML_BlockCancel "swProductType
+                             , (swCapFloorSummary+|swFraSummary+|swSwapSummary+|swSwaptionSummary+)">
+<!ENTITY % SWML_BlockNovate "swStructuredTradeDetails
+                             , swNovations">
+<!ENTITY % SWML_Bond "instrumentId
+                      , couponRate?
+                      , maturity?">
+<!ENTITY % SWML_BondDetails "swBondId?
+                             , swBondName
+                             , swBondQuantity
+                             , swBondFaceAmount
+                             , swPriceType
+                             , swBondPrice">
+<!ENTITY % SWML_Broker "swParticipantId">
+<!ENTITY % SWML_CapFloorSummary "tradeId 
+                                 , buyerPartyReference
+                                 , sellerPartyReference
+                                 , swOptionType
+                                 , swEffectiveDate
+                                 , swTerminationDate
+                                 , notional
+                                 , swStrikeRate
+                                 , additionalPayment?
+                                 , swAdditionalField*">
+<!ENTITY % SWML_Clearing "(swEligibleForClearing
+                          , swSendForClearing?
+                          , swSendForClearingTimestamp?
+                          , swPrivateRulesEligible?
+                          , swClearingHouseEligible?
+                          , swOpeningHoursEligible?
+                          , swPartiesEligible?
+                          , swMarkitWireEligible?)
+                          | swClearingTradeId">
+<!ENTITY % SWML_PartyDetails "partyId
+                       , partyName?">
+<!ENTITY % SWML_Novation "oldTransactionReference?
+                          , newTransactionReference?
+                          , transferor
+                          , transferee
+                          , remainingParty
+                          , otherRemainingParty?
+                          , novationDate
+                          , novationTradeDate
+                          , novatedAmount
+                          , swNovatedAmount?
+                          , swNovatedFV?
+                          , fullFirstCalculationPeriod?                                 
+                          , firstPeriodStartDate*
+                          , nonReliance?
+                          , swCopyPremiumToNewTrade?
+                          , swBilateralClearingHouse?
+                          , swNovationExecutionUniqueTransactionId?
+                          , swNovationInitiatorReference?">
+<!ENTITY % SWML_ClearingParties "swClearingHouseId
+                                     , swClearingParty+">
+<!ENTITY % SWML_ClearingParty "partyReference
+                                     , swClearingMember
+                                     , swFuturesCommissionMerchant?">
+<!ENTITY % SWML_ConfirmedNovationAgreement "eventId
+                                            , (%SWML_Novation;)
+                                            , payment*
+                                            , swBusinessConductDetails?">
+<!ENTITY % SWML_CustomerTransaction "swCustomer
+                                     , swPrimeBroker
+                                     , swEarlyTerminationProvision?
+                                     , swClearingHouseEligible?
+                                     , swOpeningHoursEligible?
+                                     , swPartiesEligible?
+                                     , swCustomerPrivateEligible?
+                                     , swPrimeBrokerPrivateEligible?
+                                     , swMandatoryClearing*
+                                     ">
+<!ENTITY % SWML_DateRelativeToPaymentDates "swPaymentDatesReference+">
+<!ENTITY % SWML_DateRelativeToCalculationPeriodDates "calculationPeriodDatesReference+">
+<!ENTITY % SWML_Dialog "swDialogId
+                        , swTraderMessage+">
+<!ENTITY % SWML_EarlyTerminationProvision "(swBreakFirstDate|swBreakOverrideFirstDate)
+                                           , swBreakFrequency?
+                                           , swBreakCalculationMethod?">
+<!ENTITY % SWML_ExecutingDealerCustomerTransaction "swExecutingDealer">
+<!ENTITY % SWML_ExtendedTradeDetails "swTradeHeader
+                                      , swEarlyTerminationProvision?
+                                      , swAssociatedBonds?
+                                      , additionalPayment*
+                                      , swExitReason?
+                                      , swAmendmentType?
+                                      , swCancellationType?   
+                                      , swModificationTradeDate?                                                                
+                                      , swModificationEffectiveDate?                                                                
+                                      , swRatesTermination?                                                                
+                                      , swSettlementProvision?
+                                      , swFutureValue?
+                                      , swOutsideNovation?
+                                      , swCollateralizedCashPrice?">
+<!ENTITY % SWML_FixedAmounts "payerPartyReference
+                              , receiverPartyReference">
+<!ENTITY % SWML_FxFixingDate "%FpML_Offset;
+                           , (%FpML_BusinessDayAdjustments;
+                           ,(swDateRelativeToPaymentDates|swDateRelativeToCalculationPeriodDates))">
+<!ENTITY % SWML_FraSummary "tradeId 
+                            , buyerPartyReference
+                            , sellerPartyReference
+                            , swEffectiveDate
+                            , swTerminationDate
+                            , notional
+                            , fixedRate
+                            , additionalPayment?
+                            , swAdditionalField*">
+<!ENTITY % SWML_FutureValue "(calculationPeriodNumberOfDays
+                            , swNotionalFutureValue)">
+<!ENTITY % SWML_GiveUp "swEligiblePrimeBrokerTrade?
+                        , swCustomerTransaction
+                        , swInterDealerTransaction
+                        , swExecutingDealerCustomerTransaction?">
+<!ENTITY % SWML_Header "tradeId
+                        , swTradeVersionId
+                        , swTradeVersionTimestamp
+                        , swTradeStatus
+                        , swTradeSource
+                        , swOriginatorPartyReference
+                        , (swReplacedTradeId|swReplacedByTradeId)?
+                        , swGiveUpTradeId?
+                        , swBlockTradeId?
+                        , swBlockCancelTradeId?
+                        , swExecutingDealerReference?
+                        , swNegotiationParties
+                        , swClearingParties?">
+<!ENTITY % SWML_IndependentAmount "payerPartyReference
+                                   , receiverPartyReference
+                                   , paymentDetail">
+<!ENTITY % SWML_InterDealerTransaction "swExecutingDealer
+                                        , swPrimeBroker
+                                        , swEarlyTerminationProvision?
+                                        , swClearingHouseEligible?
+                                        , swOpeningHoursEligible?
+                                        , swPartiesEligible?
+                                        , swExecutingDealerPrivateEligible?
+                                        , swPrimeBrokerPrivateEligible?
+                                        , swMandatoryClearing*">
+<!ENTITY % SWML_Negotiation "swDialog+">
+<!ENTITY % SWML_NegotiationParties "swTrader+
+                                    , swBroker?">
+<!ENTITY % SWML_NonDeliverableSettlement "swReferenceCurrency
+									, (swFxFixingDate|swFxFixingSchedule)?
+									, swSettlementRateOption">
+<!ENTITY % SWML_Normalisation "swNormalisationDate
+                                , swOriginalTradeDate
+                                , swOriginalEffectiveDate
+                                , swOriginalTerminationDate">
+<!ENTITY % SWML_Novations "novation+">
+<!ENTITY % SWML_OutsideNovation "swTransferor
+                                , transferee
+                                , remainingParty
+                                , novationDate
+                                , novationTradeDate
+                                , fullFirstCalculationPeriod
+                                , swFirstFixedPeriodStartDate
+                                , swFirstFloatPeriodStartDate">
+<!ENTITY % SWML_OutsideNovationFee "swPayerParty
+                                , swReceiverParty
+                                , paymentAmount
+                                , paymentDate
+                                , paymentType">
+<!ENTITY % SWML_PartyTradeIdentifiers "partyTradeIdentifier+">
+<!ENTITY % SWML_PartyClearingBroker "partyReference?
+                                , swClearingBroker?
+                                , swFuturesCommissionMerchant?">
+<!ENTITY % SWML_PartyNettingString "partyReference?
+                                , swNettingString?">
+ <!ENTITY % SWML_PartyCreditAcceptanceToken "partyReference?
+                                , swCreditIssuer?
+                                , swToken?">
+ <!ENTITY % SWML_CreditAcceptanceToken "swCreditIssuer?
+                                , swToken?">
+<!ENTITY % SWML_PayerParty "partyId
+                       , partyName?">
+<!ENTITY % SWML_PaymentDetail "paymentAmount">
+<!ENTITY % SWML_PrivateData "partyReference
+                             , swSideId?
+                             , swPrivateDataVersionId
+                             , swPrivateProcessState
+                             , swPrivateBookingState
+                             , swPrivateStateComment?
+                             , swPrivateDealSinkConfirmation?
+                             , swPrivateTradeId?
+                             , swTradingBookId
+                             , swBrokerPartyId?
+                             , swBrokerTradeId?
+                             , swBrokerLegId?
+                             , swBrokerageAmount?
+                             , swBrokerageAmount2?
+                             , swDealerUserName?
+                             , swDealerUserName2?
+                             , swSalesCredit?
+                             , swOutsideNovationFee?
+                             , swClearing?
+                             , swAllCleared?
+                             , swClearingStatus?
+                             , swClearingHouse?
+                             , swNormalisation?
+                             , swBatchId?
+                             , swAssociatedFuture*
+                             , swAdditionalField*
+                             , swSwapBook?
+                             , swInterOpTradeId?
+                             , swOtherPartyInterOpTradeId?
+                             , swInterOpSupplementId?
+                             , swOtherSidePrivateData?
+                             , swNettingString?
+                             , swNovationExecutionTradeId?
+                             , swPrivateTradeEventReportingDetails?">
+<!ENTITY % SWML_RatesTermination "swPreviousNotional1
+                        , swPreviousNotional2?
+                        , swNotionalDecrease1
+                        , swNotionalDecrease2?">
+<!ENTITY % SWML_ReceiverParty "partyId
+                       , partyName?">
+<!ENTITY % SWML_SettlementProvision "swSettlementCurrency
+                                        , swNonDeliverableSettlement">
+<!ENTITY % SWML_StructuredTradeDetails "swProductType
+                                        , swTemplateName
+                                        , swParticipantSupplement?                                        
+                                        , FpML
+                                        , swExtendedTradeDetails
+                                        , swTradeEventReportingDetails?
+                                        , swBusinessConductDetails?">
+<!ENTITY % SWML_SwapAdditionalTerms "conditionPrecedentBond">
+<!ENTITY % SWML_SwapSummary "tradeId 
+                             , swFixedAmounts
+                             , swEffectiveDate
+                             , swTerminationDate
+                             , notional
+                             , fixedRate
+                             , additionalPayment?
+                             , swAdditionalField*">
+<!ENTITY % SWML_SwaptionSummary "tradeId 
+                                 , buyerPartyReference
+                                 , sellerPartyReference
+                                 , swOptionType
+                                 , swExpirationDate
+                                 , swEffectiveDate
+                                 , swTerminationDate
+                                 , notional
+                                 , swStrikeRate
+                                 , additionalPayment?
+                                 , swAdditionalField*">
+<!ENTITY % SWML_TradeHeader "swManualConfirmationRequired
+                             , swNovationExecution?
+                             , swMasterAgreementType
+                             , swContractualDefinitions
+                             , swClearingNotRequired
+                             , swStandardSettlementInstructions
+                             , swInteroperable?
+                             , swExternalInteropabilityId?
+                             , swInteropNettingString?
+                             , swNormalised?
+                             , swAutoSendForClearing?
+                             , swAutoProcessing?
+                             , swCBClearedTimestamp?
+                             , swCBTradeType?
+                             , swMandatoryClearing*
+                             , swObligationToClear?
+                             , swClientClearing?
+                             , swClearingHouse?
+                             , swPartyClearingBroker*
+                             , swClearingBroker?
+                             , swPartyNettingString*
+                             , swPartyCreditAcceptanceToken*
+                             , swCreditAcceptanceToken?
+                             , swAnonymousTrade?
+                             , swOTVConfirmation?
+                             , swClearingOutsideMW?
+                             , swClearingOutsideMWStatus?
+                             , swNettingString?
+                             , swDataMigrationId?
+                             , swClearedPhysicalSettlement?
+                             , swClearingTakeup?
+                             , swBackLoadingFlag?
+                             , swCCPValidationOverride?
+                             , swAssociatedTrades?">
+<!ENTITY % SWML_ClearingTakeup "swClient?
+                             , swExecutionSource?
+                             , swCorrelationId?
+                             , swClearingHouseTradeId?
+                             , swClearedClearingHouseTradeId?
+                             , swOriginatingEvent?
+                             , swBlockTradeId?
+                             , swExecutionDateTime?">
+<!ENTITY % SWML_ClearingTakeupParty "partyId
+                             , partyName
+                             , tradeId">
+<!ENTITY % SWML_Trader "swParticipantId
+                        , partyReference*
+                        , swUserGroupId?
+                        , swUserId?
+                        , swUserName?">
+<!ENTITY % SWML_TraderMessage "swHubTimestamp
+                               , swTradeVersionId
+                               , swMessageStatus
+                               , swSenderReference
+                               , swReceiverReference?
+                               , swMessageText?">
+<!ENTITY % SWML_Transferor "partyId
+                        , partyName?">
+<!ENTITY % SWML_MandatoryClearing "swJurisdiction
+					, swSupervisoryBodyCategory?
+					, swMandatoryClearingIndicator?
+					, swPartyExemption?
+					, swPartyExemption?
+					,swInterAffiliateExemption?">
+<!ENTITY % SWML_PartyExemption "swPartyReference
+					, swExemption">
+<!ENTITY % SWML_BusinessConductDetails "swMidMarketPrice?">
+<!ENTITY % SWML_MidMarketPrice "swAmount?
+					, swCurrency?
+					, swUnit?">
+<!-- SWML Element Definitions -->
+<!ELEMENT SWML (swHeader, swGiveUp?, novation?, swAllocations?, (swBlockAction | swStructuredTradeDetails), swNegotiation?, swPrivateData?)>
+<!ATTLIST SWML
+	version (3-1) #REQUIRED
+	businessCenterSchemeDefault CDATA #IMPLIED
+	businessDayConventionSchemeDefault CDATA #IMPLIED
+	currencySchemeDefault CDATA #IMPLIED
+	periodSchemeDefault CDATA #IMPLIED
+	tradeIdSchemeDefault CDATA #IMPLIED
+	swBondIdSchemeDefault CDATA #IMPLIED
+	swMasterAgreementTypeSchemeDefault CDATA #IMPLIED
+	swContractualDefinitionsSchemeDefault CDATA #IMPLIED
+	swMessageStatusSchemeDefault CDATA #IMPLIED
+	swParticipantIdSchemeDefault CDATA #IMPLIED
+	swPriceTypeSchemeDefault CDATA #IMPLIED
+	swPrivateBookingStateSchemeDefault CDATA #IMPLIED
+	swPrivateProcessStateSchemeDefault CDATA #IMPLIED
+	swProductTypeSchemeDefault CDATA #IMPLIED
+	swTradeSourceSchemeDefault CDATA #IMPLIED
+	swTradeStatusSchemeDefault CDATA #IMPLIED
+	swUserGroupIdSchemeDefault CDATA #IMPLIED
+	swUserIdSchemeDefault CDATA #IMPLIED
+>
+<!ELEMENT swAdditionalField (#PCDATA)>
+<!ATTLIST swAdditionalField
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	sequence (1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60) #REQUIRED
+	fieldName CDATA #REQUIRED
+>
+<!ELEMENT swOtherSidePrivateData (#PCDATA)>
+<!ATTLIST swOtherSidePrivateData
+	type NMTOKEN #FIXED "string"
+	fieldName CDATA #REQUIRED
+>
+<!ELEMENT swAllCleared (#PCDATA)>
+<!ATTLIST swAllCleared
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swAllocations (%SWML_Allocations;)>
+<!ATTLIST swAllocations
+	type NMTOKEN #FIXED "Allocations"
+>
+<!ELEMENT swAllocation (%SWML_Allocation;)>
+<!ATTLIST swAllocation
+	type NMTOKEN #FIXED "Allocation"
+	directionReversed (true | false) "false"
+>
+<!ELEMENT swAllocatedNotionalFutureValue (%FpML_Money;)>
+<!ATTLIST swAllocatedNotionalFutureValue
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swAmendmentType (#PCDATA)>
+<!ATTLIST swAmendmentType
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swCancellationType (#PCDATA)>
+<!ATTLIST swCancellationType
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swAssociatedBonds (%SWML_AssociatedBonds;)>
+<!ATTLIST swAssociatedBonds
+	type NMTOKEN #FIXED "AssociatedBonds"
+>
+<!ELEMENT swAssociatedFuture (%SWML_AssociatedFuture;)>
+<!ATTLIST swAssociatedFuture
+	type NMTOKEN #FIXED "AssociatedFuture"
+	href CDATA #REQUIRED
+>
+<!ELEMENT swBatchId (#PCDATA)>
+<!ATTLIST swBatchId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBlockAction (%SWML_BlockAction;)>
+<!ATTLIST swBlockAction
+	type NMTOKEN #FIXED "BlockAction"
+>
+<!ELEMENT swBlockAmend (%SWML_BlockAmend;)>
+<!ATTLIST swBlockAmend
+	type NMTOKEN #FIXED "BlockAmend"
+>
+<!ELEMENT swBlockCancel (%SWML_BlockCancel;)>
+<!ATTLIST swBlockCancel
+	type NMTOKEN #FIXED "BlockCancel"
+>
+<!ELEMENT swBlockNovate (%SWML_BlockNovate;)>
+<!ATTLIST swBlockNovate
+	type NMTOKEN #FIXED "BlockNovate"
+>
+<!ELEMENT swBlockCancelTradeId (#PCDATA)>
+<!ATTLIST swBlockCancelTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBlockTradeId (#PCDATA)>
+<!ATTLIST swBlockTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBondDetails (%SWML_BondDetails;)>
+<!ATTLIST swBondDetails
+	type NMTOKEN #FIXED "BondDetails"
+	id ID #IMPLIED
+>
+<!ELEMENT swBondFaceAmount (#PCDATA)>
+<!ATTLIST swBondFaceAmount
+	type NMTOKEN #FIXED "nonNegativeInteger"
+>
+<!ELEMENT swBondId (#PCDATA)>
+<!ATTLIST swBondId
+	type NMTOKEN #FIXED "string"
+	swBondIdScheme CDATA #IMPLIED
+>
+<!ELEMENT swBondName (#PCDATA)>
+<!ATTLIST swBondName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBondPrice (#PCDATA)>
+<!ATTLIST swBondPrice
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBondQuantity (#PCDATA)>
+<!ATTLIST swBondQuantity
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT swBreakCalculationMethod (#PCDATA)>
+<!ATTLIST swBreakCalculationMethod
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBreakFirstDate (%FpML_Interval;)>
+<!ATTLIST swBreakFirstDate
+	type NMTOKEN #FIXED "Interval"
+	offsetFromSwapEffectiveDate (true | false) "false"
+>
+<!ELEMENT swBreakOverrideFirstDate (#PCDATA)>
+<!ATTLIST swBreakOverrideFirstDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swBreakFrequency (%FpML_Interval;)>
+<!ATTLIST swBreakFrequency
+	type NMTOKEN #FIXED "Interval"
+>
+<!ELEMENT swBroker (%SWML_Broker;)>
+<!ATTLIST swBroker
+	type NMTOKEN #FIXED "Broker"
+	id ID #REQUIRED
+>
+<!ELEMENT swBrokerageAmount (%FpML_Money;)>
+<!ATTLIST swBrokerageAmount
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swBrokerageAmount2 (%FpML_Money;)>
+<!ATTLIST swBrokerageAmount2
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swBrokerLegId (#PCDATA)>
+<!ATTLIST swBrokerLegId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBrokerPartyId (#PCDATA)>
+<!ATTLIST swBrokerPartyId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swBrokerTradeId (#PCDATA)>
+<!ATTLIST swBrokerTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swCapFloorSummary (%SWML_CapFloorSummary;)>
+<!ATTLIST swCapFloorSummary
+	type NMTOKEN #FIXED "CapFloorSummary"
+>
+<!ELEMENT swClearedPhysicalSettlement (#PCDATA)>
+<!ATTLIST swClearedPhysicalSettlement
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swClearing (%SWML_Clearing;)>
+<!ATTLIST swClearing
+	type NMTOKEN #FIXED "Clearing"
+>
+<!ELEMENT swClearingBroker (%SWML_PartyDetails;)>
+<!ATTLIST swClearingBroker
+	type NMTOKEN #FIXED "ClearingBroker"
+>
+<!ELEMENT swClearingHouse (%SWML_PartyDetails;)>
+<!ATTLIST swClearingHouse
+	type NMTOKEN #FIXED "ClearingHouse"
+>
+<!ELEMENT swClearingHouseEligible (#PCDATA)>
+<!ATTLIST swClearingHouseEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swCopyPremiumToNewTrade (#PCDATA)>
+<!ATTLIST swCopyPremiumToNewTrade
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swOpeningHoursEligible (#PCDATA)>
+<!ATTLIST swOpeningHoursEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swClearingHouseId (#PCDATA)>
+<!ATTLIST swClearingHouseId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swClearingMember (#PCDATA)>
+<!ATTLIST swClearingMember
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swClearingNotRequired (#PCDATA)>
+<!ATTLIST swClearingNotRequired
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swClearingParties (%SWML_ClearingParties;)>
+<!ATTLIST swClearingParties
+	type NMTOKEN #FIXED "ClearingParties"
+>
+<!ELEMENT swClearingParty (%SWML_ClearingParty;)>
+<!ATTLIST swClearingParty
+	type NMTOKEN #FIXED "ClearingParty"
+>
+<!ELEMENT swClearingStatus (#PCDATA)>
+<!ATTLIST swClearingStatus
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swClearingTradeId (#PCDATA)>
+<!ATTLIST swClearingTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swCollateralizedCashPrice (%FpML_YieldCurveMethod;)>
+<!ATTLIST swCollateralizedCashPrice
+	type NMTOKEN #FIXED "YieldCurveMethod"
+>
+<!ELEMENT swContractualDefinitions (#PCDATA)>
+<!ATTLIST swContractualDefinitions
+	type NMTOKEN #FIXED "string"
+	swContractualDefinitionsScheme CDATA #IMPLIED
+>
+<!ELEMENT swCustomer EMPTY>
+<!ATTLIST swCustomer
+	href CDATA #REQUIRED
+>
+<!ELEMENT swCustomerPrivateEligible (#PCDATA)>
+<!ATTLIST swCustomerPrivateEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swCustomerTransaction (%SWML_CustomerTransaction;)>
+<!ATTLIST swCustomerTransaction
+	type NMTOKEN #FIXED "CustomerTransaction"
+>
+<!ELEMENT swDateRelativeToPaymentDates (%SWML_DateRelativeToPaymentDates;)>
+<!ATTLIST swDateRelativeToPaymentDates
+	type NMTOKEN #FIXED "DateRelativeToPaymentDates"
+>
+<!ELEMENT swDateRelativeToCalculationPeriodDates (%SWML_DateRelativeToCalculationPeriodDates;)>
+<!ATTLIST swDateRelativeToCalculationPeriodDates
+	type NMTOKEN #FIXED "DateRelativeToCalculationPeriodDates"
+>
+<!ELEMENT swDealerUserName (#PCDATA)>
+<!ATTLIST swDealerUserName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swDealerUserName2 (#PCDATA)>
+<!ATTLIST swDealerUserName2
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swDataMigrationId (#PCDATA)>
+<!ATTLIST swDataMigrationId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swDialog (%SWML_Dialog;)>
+<!ATTLIST swDialog
+	type NMTOKEN #FIXED "Dialog"
+>
+<!ELEMENT swDialogId (#PCDATA)>
+<!ATTLIST swDialogId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swEarlyTerminationProvision (%SWML_EarlyTerminationProvision;)>
+<!ATTLIST swEarlyTerminationProvision
+	type NMTOKEN #FIXED "EarlyTerminationProvision"
+>
+<!ELEMENT swEffectiveDate (#PCDATA)>
+<!ATTLIST swEffectiveDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swEligibleForClearing (#PCDATA)>
+<!ATTLIST swEligibleForClearing
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swEligiblePrimeBrokerTrade (#PCDATA)>
+<!ATTLIST swEligiblePrimeBrokerTrade
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swExecutingDealer EMPTY>
+<!ATTLIST swExecutingDealer
+	href CDATA #REQUIRED
+>
+<!ELEMENT swExecutingDealerPrivateEligible (#PCDATA)>
+<!ATTLIST swExecutingDealerPrivateEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swExecutingDealerReference EMPTY>
+<!ATTLIST swExecutingDealerReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swExecutingDealerCustomerTransaction (%SWML_ExecutingDealerCustomerTransaction;)>
+<!ATTLIST swExecutingDealerCustomerTransaction
+	type NMTOKEN #FIXED "ExecutingDealerCustomerTransaction"
+>
+<!ELEMENT swExitReason (#PCDATA)>
+<!ATTLIST swExitReason
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swExpirationDate (#PCDATA)>
+<!ATTLIST swExpirationDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swExtendedTradeDetails (%SWML_ExtendedTradeDetails;)>
+<!ATTLIST swExtendedTradeDetails
+	type NMTOKEN #FIXED "ExtendedTradeDetails"
+>
+<!ELEMENT swFirstFixedPeriodStartDate (#PCDATA)>
+<!ATTLIST swFirstFixedPeriodStartDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swFirstFloatPeriodStartDate (#PCDATA)>
+<!ATTLIST swFirstFloatPeriodStartDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swFixedAmount (%FpML_Money;)>
+<!ATTLIST swFixedAmount
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swFixedAmounts (%SWML_FixedAmounts;)>
+<!ATTLIST swFixedAmounts
+	type NMTOKEN #FIXED "FixedAmounts"
+>
+<!ELEMENT swFraSummary (%SWML_FraSummary;)>
+<!ATTLIST swFraSummary
+	type NMTOKEN #FIXED "FraSummary"
+>
+<!ELEMENT swFutureName (#PCDATA)>
+<!ATTLIST swFutureName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swFutureValue (%SWML_FutureValue;)>
+<!ATTLIST swFutureValue
+	type NMTOKEN #FIXED "FutureValue"
+>
+<!ELEMENT swFuturesCommissionMerchant (#PCDATA)>
+<!ATTLIST swFuturesCommissionMerchant
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swFxFixingDate (%SWML_FxFixingDate;)>
+<!ATTLIST swFxFixingDate
+	type NMTOKEN #FIXED "FxFixingDate"
+	id ID #IMPLIED
+>
+<!ELEMENT swFxFixingSchedule (%FpML_AdjustableDates;)>
+<!ATTLIST swFxFixingSchedule
+	type NMTOKEN #FIXED "FxFixingSchedule"
+	id ID #IMPLIED
+>
+<!ELEMENT swGiveUp (%SWML_GiveUp;)>
+<!ATTLIST swGiveUp
+	type NMTOKEN #FIXED "GiveUp"
+>
+<!ELEMENT swGiveUpTradeId (#PCDATA)>
+<!ATTLIST swGiveUpTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swHeader (%SWML_Header;)>
+<!ATTLIST swHeader
+	type NMTOKEN #FIXED "Header"
+>
+<!ELEMENT swHubTimestamp (#PCDATA)>
+<!ATTLIST swHubTimestamp
+	type NMTOKEN #FIXED "dateTime"
+>
+<!ELEMENT swIAExpected (#PCDATA)>
+<!ATTLIST swIAExpected
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swInterDealerTransaction (%SWML_InterDealerTransaction;)>
+<!ATTLIST swInterDealerTransaction
+	type NMTOKEN #FIXED "InterDealerTransaction"
+>
+<!ELEMENT swManualConfirmationRequired (#PCDATA)>
+<!ATTLIST swManualConfirmationRequired
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swNovationExecution (#PCDATA)>
+<!ATTLIST swNovationExecution
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swInteroperable (#PCDATA)>
+<!ATTLIST swInteroperable
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swExternalInteropabilityId (#PCDATA)>
+<!ATTLIST swExternalInteropabilityId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swInteropNettingString (#PCDATA)>
+<!ATTLIST swInteropNettingString
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swAutoSendForClearing (#PCDATA)>
+<!ATTLIST swAutoSendForClearing
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swCBClearedTimestamp (#PCDATA)>
+<!ATTLIST swCBClearedTimestamp
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swCBTradeType (#PCDATA)>
+<!ATTLIST swCBTradeType
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swAutoProcessing (#PCDATA)>
+<!ATTLIST swAutoProcessing
+	type NMTOKEN #FIXED "boolean"
+>
+
+<!ELEMENT swAnonymousTrade (#PCDATA)>
+<!ATTLIST swAnonymousTrade
+	type NMTOKEN #FIXED "boolean"
+>
+
+<!ELEMENT swOTVConfirmation (#PCDATA)>
+<!ATTLIST swOTVConfirmation
+	type NMTOKEN #FIXED "boolean"
+>
+
+<!ELEMENT swClearingOutsideMW (#PCDATA)>
+<!ATTLIST swClearingOutsideMW
+	type NMTOKEN #FIXED "boolean"
+>
+
+<!ELEMENT swClearingOutsideMWStatus (#PCDATA)>
+<!ATTLIST swClearingOutsideMWStatus
+ type NMTOKEN #FIXED "string"
+>
+
+<!ELEMENT swClientClearing (#PCDATA)>
+<!ATTLIST swClientClearing
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swBilateralClearingHouse (%SWML_PartyDetails;)>
+<!ATTLIST swBilateralClearingHouse
+	type NMTOKEN #FIXED "IntendedClearingHouse"
+>
+<!ELEMENT swInterOpSupplementId (#PCDATA)>
+<!ATTLIST swInterOpSupplementId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swInterOpTradeId (#PCDATA)>
+<!ATTLIST swInterOpTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swMarkitWireEligible (#PCDATA)>
+<!ATTLIST swMarkitWireEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swMasterAgreementType (#PCDATA)>
+<!ATTLIST swMasterAgreementType
+	type NMTOKEN #FIXED "string"
+	swMasterAgreementTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT swMaturity (#PCDATA)>
+<!ATTLIST swMaturity
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swDescription (#PCDATA)>
+<!ATTLIST swDescription
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swMessageStatus (#PCDATA)>
+<!ATTLIST swMessageStatus
+	type NMTOKEN #FIXED "string"
+	swMessageStatusScheme CDATA #IMPLIED
+>
+<!ELEMENT swMessageText (#PCDATA)>
+<!ATTLIST swMessageText
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swModificationEffectiveDate (#PCDATA)>
+<!ATTLIST swModificationEffectiveDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swNegotiatedSpreadRate (#PCDATA)>
+<!ATTLIST swNegotiatedSpreadRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT swNegotiation (%SWML_Negotiation;)>
+<!ATTLIST swNegotiation
+	type NMTOKEN #FIXED "Negotiation"
+>
+<!ELEMENT swNegotiationParties (%SWML_NegotiationParties;)>
+<!ATTLIST swNegotiationParties
+	type NMTOKEN #FIXED "NegotiationParties"
+>
+<!ELEMENT swNettingString (#PCDATA)>
+<!ATTLIST swNettingString
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swCreditAcceptanceToken (%SWML_CreditAcceptanceToken;)>
+<!ATTLIST swCreditAcceptanceToken
+	type NMTOKEN #FIXED "CreditAcceptanceToken"
+>
+<!ELEMENT swCreditIssuer (#PCDATA)>
+<!ATTLIST swCreditIssuer
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT  swToken (#PCDATA)>
+<!ATTLIST  swToken
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swNonDeliverableSettlement (%SWML_NonDeliverableSettlement;)>
+<!ATTLIST swNonDeliverableSettlement
+	type NMTOKEN #FIXED "NonDeliverableSettlement"
+>
+<!ELEMENT swNormalisation (%SWML_Normalisation;)>
+<!ATTLIST swNormalisation
+	type NMTOKEN #FIXED "Normalisation"
+>
+<!ELEMENT swNormalisationDate (#PCDATA)>
+<!ATTLIST swNormalisationDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swNormalised (#PCDATA)>
+<!ATTLIST swNormalised
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swNotionalDecrease1 (%FpML_Money;)>
+<!ATTLIST swNotionalDecrease1
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swNotionalDecrease2 (%FpML_Money;)>
+<!ATTLIST swNotionalDecrease2
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swNotionalFutureValue (%FpML_Money;)>
+<!ATTLIST swNotionalFutureValue
+	type NMTOKEN #FIXED "Money"
+	href CDATA #REQUIRED
+>
+<!ELEMENT swNovations (%SWML_Novations;)>
+<!ATTLIST swNovations
+	type NMTOKEN #FIXED "Novations"
+>
+<!ELEMENT swObligationToClear (#PCDATA)>
+<!ATTLIST swObligationToClear
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swOptionType (#PCDATA)>
+<!ATTLIST swOptionType
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swOriginalTradeDate (#PCDATA)>
+<!ATTLIST swOriginalTradeDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swOriginalEffectiveDate (#PCDATA)>
+<!ATTLIST swOriginalEffectiveDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swOriginalTerminationDate (#PCDATA)>
+<!ATTLIST swOriginalTerminationDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swOriginatorPartyReference EMPTY>
+<!ATTLIST swOriginatorPartyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swOutsideNovation (%SWML_OutsideNovation;)>
+<!ATTLIST swOutsideNovation
+	type NMTOKEN #FIXED "OutsideNovation"
+>
+<!ELEMENT swOutsideNovationFee (%SWML_OutsideNovationFee;)>
+<!ATTLIST swOutsideNovationFee
+	type NMTOKEN #FIXED "OutsideNovationFee"
+>
+<!ELEMENT swOtherPartyInterOpTradeId (#PCDATA)>
+<!ATTLIST swOtherPartyInterOpTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swParticipantId (#PCDATA)>
+<!ATTLIST swParticipantId
+	type NMTOKEN #FIXED "string"
+	swParticipantIdScheme CDATA #IMPLIED
+>
+<!ELEMENT swParticipantSupplement (#PCDATA)>
+<!ATTLIST swParticipantSupplement
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swPartiesEligible (#PCDATA)>
+<!ATTLIST swPartiesEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swPartyClearingBroker (%SWML_PartyClearingBroker;)>
+<!ATTLIST swPartyClearingBroker
+	type NMTOKEN #FIXED "PartyClearingBroker"
+>
+<!ELEMENT swPartyNettingString (%SWML_PartyNettingString;)>
+<!ATTLIST swPartyNettingString
+	type NMTOKEN #FIXED "PartyNettingString"
+>
+<!ELEMENT swPartyCreditAcceptanceToken (%SWML_PartyCreditAcceptanceToken;)>
+<!ATTLIST swPartyCreditAcceptanceToken
+	type NMTOKEN #FIXED "PartyCreditAcceptanceToken"
+>
+<!ELEMENT swPayerParty (%SWML_PayerParty;)>
+<!ATTLIST swPayerParty
+	type NMTOKEN #FIXED "PayerParty"
+>
+<!ELEMENT swPaymentDatesReference EMPTY>
+<!ATTLIST swPaymentDatesReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swPremium (%FpML_Money;)>
+<!ATTLIST swPremium
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swPreviousNotional1 (%FpML_Money;)>
+<!ATTLIST swPreviousNotional1
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swPreviousNotional2 (%FpML_Money;)>
+<!ATTLIST swPreviousNotional2
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swPrice (#PCDATA)>
+<!ATTLIST swPrice
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT swPriceType (#PCDATA)>
+<!ATTLIST swPriceType
+	type NMTOKEN #FIXED "string"
+	swPriceTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT swPrimeBroker EMPTY>
+<!ATTLIST swPrimeBroker
+	href CDATA #REQUIRED
+>
+<!ELEMENT swPrimeBrokerPrivateEligible (#PCDATA)>
+<!ATTLIST swPrimeBrokerPrivateEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swPrivateBookingState (#PCDATA)>
+<!ATTLIST swPrivateBookingState
+	type NMTOKEN #FIXED "string"
+	swPrivateBookingStateScheme CDATA #IMPLIED
+>
+<!ELEMENT swPrivateData (%SWML_PrivateData;)>
+<!ATTLIST swPrivateData
+	type NMTOKEN #FIXED "PrivateData"
+	id ID #IMPLIED
+>
+<!ELEMENT swPrivateDataVersionId (#PCDATA)>
+<!ATTLIST swPrivateDataVersionId
+	type NMTOKEN #FIXED "nonNegativeInteger"
+>
+<!ELEMENT swPrivateDealSinkConfirmation (#PCDATA)>
+<!ATTLIST swPrivateDealSinkConfirmation
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swPrivateProcessState (#PCDATA)>
+<!ATTLIST swPrivateProcessState
+	type NMTOKEN #FIXED "string"
+	swPrivateProcessStateScheme CDATA #IMPLIED
+>
+<!ELEMENT swPrivateStateComment (#PCDATA)>
+<!ATTLIST swPrivateStateComment
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swPrivateRulesEligible (#PCDATA)>
+<!ATTLIST swPrivateRulesEligible
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swPrivateTradeId (#PCDATA)>
+<!ATTLIST swPrivateTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swProductType (#PCDATA)>
+<!ATTLIST swProductType
+	type NMTOKEN #FIXED "string"
+	swProductTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT swQuantity (#PCDATA)>
+<!ATTLIST swQuantity
+	type NMTOKEN #FIXED "positiveInteger"
+>
+<!ELEMENT swRatesTermination (%SWML_RatesTermination;)>
+<!ATTLIST swRatesTermination
+	type NMTOKEN #FIXED "swRatesTermination"
+>
+<!ELEMENT swReplacedTradeId (#PCDATA)>
+<!ATTLIST swReplacedTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swReplacedByTradeId (#PCDATA)>
+<!ATTLIST swReplacedByTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swReceiverParty (%SWML_ReceiverParty;)>
+<!ATTLIST swReceiverParty
+	type NMTOKEN #FIXED "ReceiverParty"
+>
+<!ELEMENT swReceiverReference EMPTY>
+<!ATTLIST swReceiverReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swReferenceCurrency (#PCDATA)>
+<!ATTLIST swReferenceCurrency
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swSalesCredit (#PCDATA)>
+<!ATTLIST swSalesCredit
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT swSenderReference EMPTY>
+<!ATTLIST swSenderReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swSendForClearing (#PCDATA)>
+<!ATTLIST swSendForClearing
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swSendForClearingTimestamp (#PCDATA)>
+<!ATTLIST swSendForClearingTimestamp
+	type NMTOKEN #FIXED "dateTime"
+>
+<!ELEMENT swSettlementCurrency (#PCDATA)>
+<!ATTLIST swSettlementCurrency
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swSettlementProvision (%SWML_SettlementProvision;)>
+<!ATTLIST swSettlementProvision
+	type NMTOKEN #FIXED "SettlementProvision"
+>
+<!ELEMENT swSettlementRateOption (#PCDATA)>
+<!ATTLIST swSettlementRateOption
+	type NMTOKEN #FIXED "string"
+	swSettlementRateOptionScheme CDATA #IMPLIED
+>
+<!ELEMENT swSideId (#PCDATA)>
+<!ATTLIST swSideId
+	type NMTOKEN #FIXED "nonNegativeInteger"
+>
+<!ELEMENT swStandardSettlementInstructions (#PCDATA)>
+<!ATTLIST swStandardSettlementInstructions
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swStreamReference EMPTY>
+<!ATTLIST swStreamReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swStrikeRate (#PCDATA)>
+<!ATTLIST swStrikeRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT swStructuredTradeDetails (%SWML_StructuredTradeDetails;)>
+<!ATTLIST swStructuredTradeDetails
+	type NMTOKEN #FIXED "StructuredTradeDetails"
+>
+<!ELEMENT swSwapBook (#PCDATA)>
+<!ATTLIST swSwapBook
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swSwapSummary (%SWML_SwapSummary;)>
+<!ATTLIST swSwapSummary
+	type NMTOKEN #FIXED "SwapSummary"
+>
+<!ELEMENT swSwaptionSummary (%SWML_SwaptionSummary;)>
+<!ATTLIST swSwaptionSummary
+	type NMTOKEN #FIXED "SwaptionSummary"
+>
+<!ELEMENT swTemplateName (#PCDATA)>
+<!ATTLIST swTemplateName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swTerminationDate (#PCDATA)>
+<!ATTLIST swTerminationDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swTradeHeader (%SWML_TradeHeader;)>
+<!ATTLIST swTradeHeader
+	type NMTOKEN #FIXED "TradeHeader"
+>
+<!ELEMENT swTrader (%SWML_Trader;)>
+<!ATTLIST swTrader
+	type NMTOKEN #FIXED "Trader"
+	id ID #REQUIRED
+>
+<!ELEMENT swTraderMessage (%SWML_TraderMessage;)>
+<!ATTLIST swTraderMessage
+	type NMTOKEN #FIXED "TraderMessage"
+	id ID #IMPLIED
+>
+<!ELEMENT swTradeSource (#PCDATA)>
+<!ATTLIST swTradeSource
+	type NMTOKEN #FIXED "string"
+	swTradeSourceScheme CDATA #IMPLIED
+>
+<!ELEMENT swTradeStatus (#PCDATA)>
+<!ATTLIST swTradeStatus
+	type NMTOKEN #FIXED "string"
+	swTradeStatusScheme CDATA #IMPLIED
+>
+<!ELEMENT swTradeVersionId (#PCDATA)>
+<!ATTLIST swTradeVersionId
+	type NMTOKEN #FIXED "nonNegativeInteger"
+>
+<!ELEMENT swTradeVersionTimestamp (#PCDATA)>
+<!ATTLIST swTradeVersionTimestamp
+	type NMTOKEN #FIXED "dateTime"
+>
+<!ELEMENT swTradingBookId (#PCDATA)>
+<!ATTLIST swTradingBookId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swModificationTradeDate (#PCDATA)>
+<!ATTLIST swModificationTradeDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT swTransferor (%SWML_Transferor;)>
+<!ATTLIST swTransferor
+	type NMTOKEN #FIXED "Transferor"
+>
+<!ELEMENT swUserGroupId (#PCDATA)>
+<!ATTLIST swUserGroupId
+	type NMTOKEN #FIXED "string"
+	swUserGroupIdScheme CDATA #IMPLIED
+>
+<!ELEMENT swUserId (#PCDATA)>
+<!ATTLIST swUserId
+	type NMTOKEN #FIXED "string"
+	swUserIdScheme CDATA #IMPLIED
+>
+<!ELEMENT swUserName (#PCDATA)>
+<!ATTLIST swUserName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swClearingTakeup (%SWML_ClearingTakeup;)>
+<!ATTLIST swClearingTakeup
+	type NMTOKEN #FIXED "ClearingTakeup"
+>
+<!ELEMENT swBackLoadingFlag (#PCDATA)>
+<!ATTLIST swBackLoadingFlag
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT swCCPValidationOverride (#PCDATA)>
+<!ATTLIST swCCPValidationOverride
+	type NMTOKEN #FIXED "boolean"
+>
+
+<!ELEMENT swAssociatedTrades (swAssociatedTrade*)>
+<!ELEMENT swAssociatedTrade (#PCDATA)>
+<!ATTLIST swAssociatedTrade name (AlphaParent|DividedChild|NettedParent|NettedResidual|BlockParent|AllocatedChild) #REQUIRED>
+
+<!ELEMENT swClient (%SWML_ClearingTakeupParty;)>
+<!ATTLIST swClient
+	type NMTOKEN #FIXED "swClient"
+>
+<!ELEMENT swExecutionSource (%SWML_ClearingTakeupParty;)>
+<!ATTLIST swExecutionSource
+	type NMTOKEN #FIXED "swExecutionSource"
+>
+<!ELEMENT swClearingHouseTradeId (#PCDATA)>
+<!ATTLIST swClearingHouseTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swClearedClearingHouseTradeId (#PCDATA)>
+<!ATTLIST swClearedClearingHouseTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swOriginatingEvent (#PCDATA)>
+<!ATTLIST swOriginatingEvent
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swMandatoryClearing (%SWML_MandatoryClearing;)>
+<!ATTLIST swMandatoryClearing
+	type NMTOKEN #FIXED "MandatoryClearing"
+>
+<!ELEMENT swPartyExemption (%SWML_PartyExemption;)>
+<!ELEMENT swExemption (#PCDATA)>
+<!-- FpML Element Definitions -->
+<!ELEMENT FpML (trade)>
+<!ATTLIST FpML
+	version (2-0) #REQUIRED
+	businessCenterSchemeDefault CDATA #IMPLIED
+	businessDayConventionSchemeDefault CDATA #IMPLIED
+	calculationAgentPartySchemeDefault CDATA #IMPLIED
+	compoundingMethodSchemeDefault CDATA #IMPLIED
+	currencySchemeDefault CDATA #IMPLIED
+	dateRelativeToSchemeDefault CDATA #IMPLIED
+	dayCountFractionSchemeDefault CDATA #IMPLIED
+	dayTypeSchemeDefault CDATA #IMPLIED
+	floatingRateIndexSchemeDefault CDATA #IMPLIED
+	informationProviderSchemeDefault CDATA #IMPLIED
+	linkIdSchemeDefault CDATA #IMPLIED
+	partyIdSchemeDefault CDATA #IMPLIED
+	payerReceiverSchemeDefault CDATA #IMPLIED
+	paymentTypeSchemeDefault CDATA #IMPLIED
+	payRelativeToSchemeDefault CDATA #IMPLIED
+	periodSchemeDefault CDATA #IMPLIED
+	quotationRateTypeSchemeDefault CDATA #IMPLIED
+	rateSourcePageSchemeDefault CDATA #IMPLIED
+	referenceBankIdSchemeDefault CDATA #IMPLIED
+	resetRelativeToSchemeDefault CDATA #IMPLIED
+	rollConventionSchemeDefault CDATA #IMPLIED
+	tradeIdSchemeDefault CDATA #IMPLIED
+>
+<!ELEMENT additionalPayment (%FpML_Fee;)>
+<!ATTLIST additionalPayment
+	type NMTOKEN #FIXED "Fee"
+	base NMTOKEN #FIXED "Payment"
+	id ID #IMPLIED
+	seq (1 | 2) #IMPLIED
+	directionReversed (true | false) #IMPLIED
+>
+<!ELEMENT additionalTerms (%SWML_SwapAdditionalTerms;)>
+<!ATTLIST additionalTerms
+	type NMTOKEN #FIXED "SwapAdditionalTerms"
+>
+<!ELEMENT adjustableDate (%FpML_AdjustableDate;)>
+<!ATTLIST adjustableDate
+	type NMTOKEN #FIXED "AdjustableDate"
+>
+<!ELEMENT adjustableDates (%FpML_AdjustableDates;)>
+<!ATTLIST adjustableDates
+	type NMTOKEN #FIXED "AdjustableDates"
+>
+<!ELEMENT adjustedEffectiveDate (#PCDATA)>
+<!ATTLIST adjustedEffectiveDate
+	type NMTOKEN #FIXED "date"
+	id ID #REQUIRED
+>
+<!ELEMENT adjustedTerminationDate (#PCDATA)>
+<!ATTLIST adjustedTerminationDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT allocatedNotional (%FpML_Money;)>
+<!ATTLIST allocatedNotional
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT americanExercise (%FpML_AmericanExercise;)>
+<!ATTLIST americanExercise
+	type NMTOKEN #FIXED "AmericanExercise"
+	id ID #IMPLIED
+>
+<!ELEMENT amount (#PCDATA)>
+<!ATTLIST amount
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT automaticExercise (%FpML_AutomaticExercise;)>
+<!ATTLIST automaticExercise
+	type NMTOKEN #FIXED "AutomaticExercise"
+>
+<!ELEMENT bermudaExercise (%FpML_BermudaExercise;)>
+<!ATTLIST bermudaExercise
+	type NMTOKEN #FIXED "BermudaExercise"
+	id ID #IMPLIED
+>
+<!ELEMENT bermudaExerciseDates (%FpML_AdjustableOrRelativeDates;)>
+<!ATTLIST bermudaExerciseDates
+	type NMTOKEN #FIXED "AdjustableOrRelativeDates"
+>
+<!ELEMENT businessCenter (#PCDATA)>
+<!ATTLIST businessCenter
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	businessCenterScheme CDATA #IMPLIED
+>
+<!ELEMENT businessCenters (%FpML_BusinessCenters;)>
+<!ATTLIST businessCenters
+	type NMTOKEN #FIXED "BusinessCenters"
+	id ID #IMPLIED
+>
+<!ELEMENT businessCentersReference EMPTY>
+<!ATTLIST businessCentersReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT businessDateRange (%FpML_BusinessDateRange;)>
+<!ATTLIST businessDateRange
+	type NMTOKEN #FIXED "BusinessDateRange"
+	base NMTOKEN #FIXED "DateRange"
+>
+<!ELEMENT businessDayConvention (#PCDATA)>
+<!ATTLIST businessDayConvention
+	type NMTOKEN #FIXED "string"
+	businessDayConventionScheme CDATA #IMPLIED
+>
+<!ELEMENT buyer (#PCDATA)>
+<!ATTLIST buyer
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	payerReceiverScheme CDATA #IMPLIED
+>
+<!ELEMENT buyerPartyReference EMPTY>
+<!ATTLIST buyerPartyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT calculation (%FpML_Calculation;)>
+<!ATTLIST calculation
+	type NMTOKEN #FIXED "Calculation"
+>
+<!ELEMENT calculationAgent (%FpML_CalculationAgent;)>
+<!ATTLIST calculationAgent
+	type NMTOKEN #FIXED "CalculationAgent"
+>
+<!ELEMENT calculationAgentParty (#PCDATA)>
+<!ATTLIST calculationAgentParty
+	type NMTOKEN #FIXED "string"
+	calculationAgentPartyScheme CDATA #IMPLIED
+>
+<!ELEMENT calculationAgentPartyReference EMPTY>
+<!ATTLIST calculationAgentPartyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT calculationPeriodAmount (%FpML_CalculationPeriodAmount;)>
+<!ATTLIST calculationPeriodAmount
+	type NMTOKEN #FIXED "CalculationPeriodAmount"
+>
+<!ELEMENT calculationPeriodDates (%FpML_CalculationPeriodDates;)>
+<!ATTLIST calculationPeriodDates
+	type NMTOKEN #FIXED "CalculationPeriodDates"
+	id ID #REQUIRED
+>
+<!ELEMENT calculationPeriodDatesAdjustments (%FpML_BusinessDayAdjustments;)>
+<!ATTLIST calculationPeriodDatesAdjustments
+	type NMTOKEN #FIXED "BusinessDayAdjustments"
+>
+<!ELEMENT calculationPeriodDatesReference EMPTY>
+<!ATTLIST calculationPeriodDatesReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT calculationPeriodFrequency (%FpML_CalculationPeriodFrequency;)>
+<!ATTLIST calculationPeriodFrequency
+	type NMTOKEN #FIXED "CalculationPeriodFrequency"
+	base NMTOKEN #FIXED "Interval"
+>
+<!ELEMENT calculationPeriodNumberOfDays (#PCDATA)>
+<!ATTLIST calculationPeriodNumberOfDays
+	type NMTOKEN #FIXED "positiveInteger"
+>
+<!ELEMENT capFloor (%FpML_CapFloor;)>
+<!ATTLIST capFloor
+	type NMTOKEN #FIXED "CapFloor"
+	base NMTOKEN #FIXED "Product"
+	id ID #IMPLIED
+>
+<!ELEMENT capFloorStream (%FpML_InterestRateStream;)>
+<!ATTLIST capFloorStream
+	type NMTOKEN #FIXED "InterestRateStream"
+	id ID #IMPLIED
+>
+<!ELEMENT capRateSchedule (%FpML_StrikeSchedule;)>
+<!ATTLIST capRateSchedule
+	type NMTOKEN #FIXED "StrikeSchedule"
+	base NMTOKEN #FIXED "Schedule"
+	id ID #IMPLIED
+>
+<!ELEMENT cashPriceAlternateMethod (%FpML_CashPriceMethod;)>
+<!ATTLIST cashPriceAlternateMethod
+	type NMTOKEN #FIXED "CashPriceMethod"
+>
+<!ELEMENT cashPriceMethod (%FpML_CashPriceMethod;)>
+<!ATTLIST cashPriceMethod
+	type NMTOKEN #FIXED "CashPriceMethod"
+>
+<!ELEMENT cashSettlement (%FpML_CashSettlement;)>
+<!ATTLIST cashSettlement
+	type NMTOKEN #FIXED "CashSettlement"
+	id ID #IMPLIED
+>
+<!ELEMENT cashSettlementCurrency (#PCDATA)>
+<!ATTLIST cashSettlementCurrency
+	type NMTOKEN #FIXED "string"
+	currencyScheme CDATA #IMPLIED
+>
+<!ELEMENT cashSettlementPaymentDate (%FpML_CashSettlementPaymentDate;)>
+<!ATTLIST cashSettlementPaymentDate
+	type NMTOKEN #FIXED "CashSettlementPaymentDate"
+>
+<!ELEMENT cashSettlementReferenceBanks (%FpML_CashSettlementReferenceBanks;)>
+<!ATTLIST cashSettlementReferenceBanks
+	type NMTOKEN #FIXED "CashSettlementReferenceBanks"
+	id ID #IMPLIED
+>
+<!ELEMENT cashSettlementValuationDate (%FpML_RelativeDateOffset;)>
+<!ATTLIST cashSettlementValuationDate
+	type NMTOKEN #FIXED "RelativeDateOffset"
+	base NMTOKEN #FIXED "Offset"
+>
+<!ELEMENT cashSettlementValuationTime (%FpML_BusinessCenterTime;)>
+<!ATTLIST cashSettlementValuationTime
+	type NMTOKEN #FIXED "BusinessCenterTime"
+>
+<!ELEMENT commencementDate (%FpML_AdjustableOrRelativeDate;)>
+<!ATTLIST commencementDate
+	type NMTOKEN #FIXED "AdjustableOrRelativeDate"
+>
+<!ELEMENT compoundingMethod (#PCDATA)>
+<!ATTLIST compoundingMethod
+	type NMTOKEN #FIXED "string"
+	compoundingMethodScheme CDATA #IMPLIED
+>
+<!ELEMENT conditionPrecedentBond (%SWML_Bond;)>
+<!ATTLIST conditionPrecedentBond
+	type NMTOKEN #FIXED "Bond"
+>
+<!ELEMENT currency (#PCDATA)>
+<!ATTLIST currency
+	type NMTOKEN #FIXED "string"
+	currencyScheme CDATA #IMPLIED
+>
+<!ELEMENT couponRate (#PCDATA)>
+<!ATTLIST couponRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT dateRelativeTo (#PCDATA)>
+<!ATTLIST dateRelativeTo
+	type NMTOKEN #FIXED "string"
+	href CDATA #REQUIRED
+	dateRelativeToScheme CDATA #IMPLIED
+>
+<!ELEMENT dateAdjustments (%FpML_BusinessDayAdjustments;)>
+<!ATTLIST dateAdjustments
+	type NMTOKEN #FIXED "BusinessDayAdjustments"
+>
+<!ELEMENT dayCountFraction (#PCDATA)>
+<!ATTLIST dayCountFraction
+	type NMTOKEN #FIXED "string"
+	dayCountFractionScheme CDATA #IMPLIED
+>
+<!ELEMENT dayType (#PCDATA)>
+<!ATTLIST dayType
+	type NMTOKEN #FIXED "string"
+	dayTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT earliestExerciseTime (%FpML_BusinessCenterTime;)>
+<!ATTLIST earliestExerciseTime
+	type NMTOKEN #FIXED "BusinessCenterTime"
+>
+<!ELEMENT earlyTerminationProvision (%FpML_EarlyTerminationProvision;)>
+<!ATTLIST earlyTerminationProvision
+	type NMTOKEN #FIXED "EarlyTerminationProvision"
+	id ID #IMPLIED
+>
+<!ELEMENT effectiveDate (%FpML_AdjustableDate;)>
+<!ATTLIST effectiveDate
+	type NMTOKEN #FIXED "AdjustableDate"
+>
+<!ELEMENT europeanExercise (%FpML_EuropeanExercise;)>
+<!ATTLIST europeanExercise
+	type NMTOKEN #FIXED "EuropeanExercise"
+	id ID #IMPLIED
+>
+<!ELEMENT eventId (#PCDATA)>
+<!ATTLIST eventId
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	eventIdScheme CDATA #IMPLIED
+>
+<!ELEMENT exerciseProcedure (%FpML_ExerciseProcedure;)>
+<!ATTLIST exerciseProcedure
+	type NMTOKEN #FIXED "ExerciseProcedure"
+>
+<!ELEMENT expirationDate (%FpML_AdjustableOrRelativeDate;)>
+<!ATTLIST expirationDate
+	type NMTOKEN #FIXED "AdjustableOrRelativeDate"
+>
+<!ELEMENT expirationTime (%FpML_BusinessCenterTime;)>
+<!ATTLIST expirationTime
+	type NMTOKEN #FIXED "BusinessCenterTime"
+>
+<!ELEMENT fallbackExercise (#PCDATA)>
+<!ATTLIST fallbackExercise
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT finalStub (%FpML_Stub;)>
+<!ATTLIST finalStub
+	type NMTOKEN #FIXED "Stub"
+>
+<!ELEMENT firstPaymentDate (#PCDATA)>
+<!ATTLIST firstPaymentDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT firstPeriodStartDate (#PCDATA)>
+<!ATTLIST firstPeriodStartDate
+	type NMTOKEN #FIXED "date"
+	href CDATA #REQUIRED
+>
+<!ELEMENT firstRegularPeriodStartDate (#PCDATA)>
+<!ATTLIST firstRegularPeriodStartDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT fixedRate (#PCDATA)>
+<!ATTLIST fixedRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT fixedRateSchedule (%FpML_Schedule;)>
+<!ATTLIST fixedRateSchedule
+	type NMTOKEN #FIXED "Schedule"
+>
+<!ELEMENT fixingDateOffset (%FpML_RelativeDateOffset;)>
+<!ATTLIST fixingDateOffset
+	type NMTOKEN #FIXED "RelativeDateOffset"
+	base NMTOKEN #FIXED "Offset"
+>
+<!ELEMENT fixingDates (%FpML_RelativeDateOffset;)>
+<!ATTLIST fixingDates
+	type NMTOKEN #FIXED "RelativeDateOffset"
+	base NMTOKEN #FIXED "Offset"
+>
+<!ELEMENT floatingRate (%FpML_FloatingRate;)>
+<!ATTLIST floatingRate
+	type NMTOKEN #FIXED "FloatingRate"
+	id ID #IMPLIED
+>
+<!ELEMENT floatingRateCalculation (%FpML_FloatingRateCalculation;)>
+<!ATTLIST floatingRateCalculation
+	type NMTOKEN #FIXED "FloatingRateCalculation"
+	base NMTOKEN #FIXED "FloatingRate"
+>
+<!ELEMENT floatingRateIndex (#PCDATA)>
+<!ATTLIST floatingRateIndex
+	type NMTOKEN #FIXED "string"
+	floatingRateIndexScheme CDATA #IMPLIED
+>
+<!ELEMENT floorRateSchedule (%FpML_StrikeSchedule;)>
+<!ATTLIST floorRateSchedule
+	type NMTOKEN #FIXED "StrikeSchedule"
+	base NMTOKEN #FIXED "Schedule"
+	id ID #IMPLIED
+>
+<!ELEMENT followUpConfirmation (#PCDATA)>
+<!ATTLIST followUpConfirmation
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT fra (%FpML_Fra;)>
+<!ATTLIST fra
+	type NMTOKEN #FIXED "Fra"
+	base NMTOKEN #FIXED "Product"
+	id ID #IMPLIED
+>
+<!ELEMENT fraDiscounting (#PCDATA)>
+<!ATTLIST fraDiscounting
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT fullFirstCalculationPeriod (#PCDATA)>
+<!ATTLIST fullFirstCalculationPeriod
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT hourMinuteTime (#PCDATA)>
+<!ATTLIST hourMinuteTime
+	type NMTOKEN #FIXED "time"
+>
+<!ELEMENT independentAmount (%SWML_IndependentAmount;)>
+<!ATTLIST independentAmount
+	type NMTOKEN #FIXED "IndependentAmount"
+>
+<!ELEMENT indexTenor (%FpML_Interval;)>
+<!ATTLIST indexTenor
+	type NMTOKEN #FIXED "Interval"
+>
+<!ELEMENT informationSource (%FpML_InformationSource;)>
+<!ATTLIST informationSource
+	type NMTOKEN #FIXED "InformationSource"
+>
+<!ELEMENT initialFixingDate (%FpML_RelativeDateOffset;)>
+<!ATTLIST initialFixingDate
+	type NMTOKEN #FIXED "RelativeDateOffset"
+	base NMTOKEN #FIXED "Offset"
+>
+<!ELEMENT initialRate (#PCDATA)>
+<!ATTLIST initialRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT initialStub (%FpML_Stub;)>
+<!ATTLIST initialStub
+	type NMTOKEN #FIXED "Stub"
+>
+<!ELEMENT initialValue (#PCDATA)>
+<!ATTLIST initialValue
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT knownAmountSchedule (%FpML_AmountSchedule;)>
+<!ATTLIST knownAmountSchedule
+	type NMTOKEN #FIXED "AmountSchedule"
+	base NMTOKEN #FIXED "Schedule"
+>
+<!ELEMENT instrumentId (#PCDATA)>
+<!ATTLIST instrumentId
+	type NMTOKEN #FIXED "string"
+	instrumentIdScheme CDATA #REQUIRED
+>
+<!ELEMENT lastRegularPaymentDate (#PCDATA)>
+<!ATTLIST lastRegularPaymentDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT lastRegularPeriodEndDate (#PCDATA)>
+<!ATTLIST lastRegularPeriodEndDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT latestExerciseTime (%FpML_BusinessCenterTime;)>
+<!ATTLIST latestExerciseTime
+	type NMTOKEN #FIXED "BusinessCenterTime"
+>
+<!ELEMENT linkId (#PCDATA)>
+<!ATTLIST linkId
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	linkIdScheme CDATA #IMPLIED
+>
+<!ELEMENT mandatoryEarlyTermination (%FpML_MandatoryEarlyTermination;)>
+<!ATTLIST mandatoryEarlyTermination
+	type NMTOKEN #FIXED "MandatoryEarlyTermination"
+	id ID #IMPLIED
+>
+<!ELEMENT mandatoryEarlyTerminationDate (%FpML_AdjustableDate;)>
+<!ATTLIST mandatoryEarlyTerminationDate
+	type NMTOKEN #FIXED "AdjustableDate"
+>
+<!ELEMENT manualExercise (%FpML_ManualExercise;)>
+<!ATTLIST manualExercise
+	type NMTOKEN #FIXED "ManualExercise"
+>
+<!ELEMENT maturity (#PCDATA)>
+<!ATTLIST maturity
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT newTransactionReference (%SWML_PartyTradeIdentifiers;)>
+<!ATTLIST newTransactionReference
+	type NMTOKEN #FIXED "PartyTradeIdentifiers"
+>
+<!ELEMENT nonReliance EMPTY>
+<!ELEMENT notional (%FpML_Money;)>
+<!ATTLIST notional
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT notionalSchedule (%FpML_Notional;)>
+<!ATTLIST notionalSchedule
+	type NMTOKEN #FIXED "Notional"
+	id ID #IMPLIED
+>
+<!ELEMENT notionalStepSchedule (%FpML_AmountSchedule;)>
+<!ATTLIST notionalStepSchedule
+	type NMTOKEN #FIXED "AmountSchedule"
+	base NMTOKEN #FIXED "Schedule"
+>
+<!ELEMENT novatedAmount (%FpML_Money;)>
+<!ATTLIST novatedAmount
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swNovatedAmount (%FpML_Money;)>
+<!ATTLIST swNovatedAmount
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT swNovatedFV (%FpML_Money;)>
+<!ATTLIST swNovatedFV
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT novation (%SWML_ConfirmedNovationAgreement;)>
+<!ATTLIST novation
+	type NMTOKEN #FIXED "ConfirmedNovationAgreement"
+>
+<!ELEMENT novationDate (#PCDATA)>
+<!ATTLIST novationDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT novationTradeDate (#PCDATA)>
+<!ATTLIST novationTradeDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT oldTransactionReference (%SWML_PartyTradeIdentifiers;)>
+<!ATTLIST oldTransactionReference
+	type NMTOKEN #FIXED "PartyTradeIdentifiers"
+>
+<!ELEMENT optionalEarlyTermination (%FpML_OptionalEarlyTermination;)>
+<!ATTLIST optionalEarlyTermination
+	type NMTOKEN #FIXED "OptionalEarlyTermination"
+>
+<!ELEMENT otherRemainingParty EMPTY>
+<!ATTLIST otherRemainingParty
+	href CDATA #REQUIRED
+>
+<!ELEMENT party (%FpML_Party;)>
+<!ATTLIST party
+	type NMTOKEN #FIXED "Party"
+	id ID #REQUIRED
+>
+<!ELEMENT partyId (#PCDATA)>
+<!ATTLIST partyId
+	type NMTOKEN #FIXED "string"
+	partyIdScheme CDATA #IMPLIED
+>
+<!ELEMENT partyName (#PCDATA)>
+<!ATTLIST partyName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT partyReference EMPTY>
+<!ATTLIST partyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT partyTradeIdentifier (%FpML_PartyTradeIdentifier;)>
+<!ATTLIST partyTradeIdentifier
+	type NMTOKEN #FIXED "PartyTradeIdentifier"
+	id ID #IMPLIED
+>
+<!ELEMENT parYieldCurveAdjustedMethod (%FpML_YieldCurveMethod;)>
+<!ATTLIST parYieldCurveAdjustedMethod
+	type NMTOKEN #FIXED "YieldCurveMethod"
+>
+<!ELEMENT parYieldCurveUnadjustedMethod (%FpML_YieldCurveMethod;)>
+<!ATTLIST parYieldCurveUnadjustedMethod
+	type NMTOKEN #FIXED "YieldCurveMethod"
+>
+<!ELEMENT payerPartyReference EMPTY>
+<!ATTLIST payerPartyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT payment (%FpML_Fee;)>
+<!ATTLIST payment
+	type NMTOKEN #FIXED "Fee"
+>
+<!ELEMENT paymentAmount (%FpML_Money;)>
+<!ATTLIST paymentAmount
+	type NMTOKEN #FIXED "Money"
+>
+<!ELEMENT paymentDate (%FpML_AdjustableDate;)>
+<!ATTLIST paymentDate
+	type NMTOKEN #FIXED "AdjustableDate"
+	id ID #IMPLIED
+>
+<!ELEMENT paymentDates (%FpML_PaymentDates;)>
+<!ATTLIST paymentDates
+	type NMTOKEN #FIXED "PaymentDates"
+	id ID #IMPLIED
+>
+<!ELEMENT paymentDatesAdjustments (%FpML_BusinessDayAdjustments;)>
+<!ATTLIST paymentDatesAdjustments
+	type NMTOKEN #FIXED "BusinessDayAdjustments"
+>
+<!ELEMENT paymentDaysOffset (%FpML_Offset;)>
+<!ATTLIST paymentDaysOffset
+	type NMTOKEN #FIXED "Offset"
+	base NMTOKEN #FIXED "Interval"
+>
+<!ELEMENT paymentDetail (%SWML_PaymentDetail;)>
+<!ATTLIST paymentDetail
+	type NMTOKEN #FIXED "PaymentDetail"
+>
+<!ELEMENT paymentFrequency (%FpML_Interval;)>
+<!ATTLIST paymentFrequency
+	type NMTOKEN #FIXED "Interval"
+>
+<!ELEMENT paymentType (#PCDATA)>
+<!ATTLIST paymentType
+	type NMTOKEN #FIXED "string"
+	paymentTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT payRelativeTo (#PCDATA)>
+<!ATTLIST payRelativeTo
+	type NMTOKEN #FIXED "string"
+	payRelativeToScheme CDATA #IMPLIED
+>
+<!ELEMENT period (#PCDATA)>
+<!ATTLIST period
+	type NMTOKEN #FIXED "string"
+	periodScheme CDATA #IMPLIED
+>
+<!ELEMENT periodMultiplier (#PCDATA)>
+<!ATTLIST periodMultiplier
+	type NMTOKEN #FIXED "integer"
+>
+<!ELEMENT premium (%FpML_Payment;)>
+<!ATTLIST premium
+	type NMTOKEN #FIXED "Payment"
+	id ID #IMPLIED
+>
+<!ELEMENT productType (#PCDATA)>
+<!ATTLIST productType
+	type NMTOKEN #FIXED "string"
+	productTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT quotationRateType (#PCDATA)>
+<!ATTLIST quotationRateType
+	type NMTOKEN #FIXED "string"
+	quotationRateTypeScheme CDATA #IMPLIED
+>
+<!ELEMENT rateSource (#PCDATA)>
+<!ATTLIST rateSource
+	type NMTOKEN #FIXED "string"
+	informationProviderScheme CDATA #IMPLIED
+>
+<!ELEMENT rateSourcePage (#PCDATA)>
+<!ATTLIST rateSourcePage
+	type NMTOKEN #FIXED "string"
+	rateSourcePageScheme CDATA #IMPLIED
+>
+<!ELEMENT receiverPartyReference EMPTY>
+<!ATTLIST receiverPartyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT referenceBank (%FpML_ReferenceBank;)>
+<!ATTLIST referenceBank
+	type NMTOKEN #FIXED "ReferenceBank"
+	id ID #IMPLIED
+>
+<!ELEMENT referenceBankId (#PCDATA)>
+<!ATTLIST referenceBankId
+	type NMTOKEN #FIXED "string"
+	referenceBankIdScheme CDATA #IMPLIED
+>
+<!ELEMENT referenceBankName (#PCDATA)>
+<!ATTLIST referenceBankName
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT relativeDate (%FpML_RelativeDateOffset;)>
+<!ATTLIST relativeDate
+	type NMTOKEN #FIXED "RelativeDateOffset"
+	base NMTOKEN #FIXED "Offset"
+>
+<!ELEMENT relativeDates (%FpML_RelativeDates;)>
+<!ATTLIST relativeDates
+	type NMTOKEN #FIXED "RelativeDates"
+	base NMTOKEN #FIXED "RelativeDateOffset"
+>
+<!ELEMENT remainingParty EMPTY>
+<!ATTLIST remainingParty
+	href CDATA #REQUIRED
+>
+<!ELEMENT resetDates (%FpML_ResetDates;)>
+<!ATTLIST resetDates
+	type NMTOKEN #FIXED "ResetDates"
+	id ID #REQUIRED
+>
+<!ELEMENT resetDatesAdjustments (%FpML_BusinessDayAdjustments;)>
+<!ATTLIST resetDatesAdjustments
+	type NMTOKEN #FIXED "BusinessDayAdjustments"
+>
+<!ELEMENT resetFrequency (%FpML_ResetFrequency;)>
+<!ATTLIST resetFrequency
+	type NMTOKEN #FIXED "ResetFrequency"
+	base NMTOKEN #FIXED "Interval"
+>
+<!ELEMENT resetRelativeTo (#PCDATA)>
+<!ATTLIST resetRelativeTo
+	type NMTOKEN #FIXED "string"
+	resetRelativeToScheme CDATA #IMPLIED
+>
+<!ELEMENT rollConvention (#PCDATA)>
+<!ATTLIST rollConvention
+	type NMTOKEN #FIXED "string"
+	rollConventionScheme CDATA #IMPLIED
+>
+<!ELEMENT seller (#PCDATA)>
+<!ATTLIST seller
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	payerReceiverScheme CDATA #IMPLIED
+>
+<!ELEMENT sellerPartyReference EMPTY>
+<!ATTLIST sellerPartyReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT settlementRateSource (%FpML_SettlementRateSource;)>
+<!ATTLIST settlementRateSource
+	type NMTOKEN #FIXED "SettlementRateSource"
+>
+<!ELEMENT singlePartyOption (%FpML_SinglePartyOption;)>
+<!ATTLIST singlePartyOption
+	type NMTOKEN #FIXED "SinglePartyOption"
+>
+<!ELEMENT spreadSchedule (%FpML_Schedule;)>
+<!ATTLIST spreadSchedule
+	type NMTOKEN #FIXED "Schedule"
+>
+<!ELEMENT step (%FpML_Step;)>
+<!ATTLIST step
+	type NMTOKEN #FIXED "Step"
+	id ID #IMPLIED
+>
+<!ELEMENT stepDate (#PCDATA)>
+<!ATTLIST stepDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT stepValue (#PCDATA)>
+<!ATTLIST stepValue
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT stubCalculationPeriodAmount (%FpML_StubCalculationPeriodAmount;)>
+<!ATTLIST stubCalculationPeriodAmount
+	type NMTOKEN #FIXED "StubCalculationPeriodAmount"
+>
+<!ELEMENT stubRate (#PCDATA)>
+<!ATTLIST stubRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT swap (%FpML_Swap;)>
+<!ATTLIST swap
+	type NMTOKEN #FIXED "Swap"
+	base NMTOKEN #FIXED "Product"
+	id ID #IMPLIED
+>
+<!ELEMENT swapStream (%FpML_InterestRateStream;)>
+<!ATTLIST swapStream
+	type NMTOKEN #FIXED "InterestRateStream"
+	id ID #IMPLIED
+>
+<!ELEMENT swaption (%FpML_Swaption;)>
+<!ATTLIST swaption
+	type NMTOKEN #FIXED "Swaption"
+	base NMTOKEN #FIXED "Product"
+	id ID #IMPLIED
+>
+<!ELEMENT swaptionStraddle (#PCDATA)>
+<!ATTLIST swaptionStraddle
+	type NMTOKEN #FIXED "boolean"
+>
+<!ELEMENT terminationDate (%FpML_AdjustableDate;)>
+<!ATTLIST terminationDate
+	type NMTOKEN #FIXED "AdjustableDate"
+	id ID #IMPLIED
+>
+<!ELEMENT thresholdRate (#PCDATA)>
+<!ATTLIST thresholdRate
+	type NMTOKEN #FIXED "decimal"
+>
+<!ELEMENT trade (%FpML_Trade;)>
+<!ATTLIST trade
+	type NMTOKEN #FIXED "Trade"
+	id ID #IMPLIED
+>
+<!ELEMENT tradeDate (#PCDATA)>
+<!ATTLIST tradeDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT tradeHeader (%FpML_TradeHeader;)>
+<!ATTLIST tradeHeader
+	type NMTOKEN #FIXED "TradeHeader"
+>
+<!ELEMENT tradeId (#PCDATA)>
+<!ATTLIST tradeId
+	type NMTOKEN #FIXED "string"
+	id ID #IMPLIED
+	tradeIdScheme CDATA #IMPLIED
+>
+<!ELEMENT transferee EMPTY>
+<!ATTLIST transferee
+	href CDATA #REQUIRED
+>
+<!ELEMENT transferor EMPTY>
+<!ATTLIST transferor
+	href CDATA #REQUIRED
+>
+<!ELEMENT unadjustedDate (#PCDATA)>
+<!ATTLIST unadjustedDate
+	type NMTOKEN #FIXED "date"
+	id ID #IMPLIED
+>
+<!ELEMENT unadjustedFirstDate (#PCDATA)>
+<!ATTLIST unadjustedFirstDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT unadjustedLastDate (#PCDATA)>
+<!ATTLIST unadjustedLastDate
+	type NMTOKEN #FIXED "date"
+>
+<!ELEMENT zeroCouponYieldAdjustedMethod (%FpML_YieldCurveMethod;)>
+<!ATTLIST zeroCouponYieldAdjustedMethod
+	type NMTOKEN #FIXED "YieldCurveMethod"
+>
+<!ELEMENT swNovationExecutionUniqueTransactionId (swIssuer, swTradeId)>
+<!ATTLIST swNovationExecutionUniqueTransactionId
+	id CDATA #IMPLIED
+>
+<!ELEMENT swNovationExecutionTradeId (#PCDATA)>
+<!ATTLIST swNovationExecutionTradeId
+	type NMTOKEN #FIXED "string"
+>
+<!ELEMENT swNovationInitiatorReference EMPTY>
+<!ATTLIST swNovationInitiatorReference
+	href CDATA #REQUIRED
+>
+<!ELEMENT swInterAffiliateExemption (#PCDATA)>
+<!ELEMENT swBusinessConductDetails (%SWML_BusinessConductDetails;)>
+<!ATTLIST swBusinessConductDetails
+	type NMTOKEN #FIXED "BusinessConductDetails"
+>
+<!ELEMENT swMidMarketPrice (%SWML_MidMarketPrice;)>
+<!ATTLIST swMidMarketPrice
+	type NMTOKEN #FIXED "MidMarketPrice"
+>
+<!ELEMENT swCurrency (#PCDATA)>
+<!ATTLIST swCurrency
+	type NMTOKEN #FIXED "string"
+	currencyScheme CDATA #IMPLIED
+>

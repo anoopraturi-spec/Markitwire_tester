@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="SDR_Header_1-0 /xmls/SDR/reporting/SDR_Report_Header_1-0.xsd SDR_Body_1-0 /xmls/SDR/reporting/SDR_Report_Body_1-0.xsd http://schemas.xmlsoap.org/soap/envelope/ /xmls/SDR/reporting/soap-envelope.xsd http://www.fpml.org/FpML-5/reporting /xmls/SDR/reporting/fpml-main-5-2.xsd">
+  <env:Header>
+    <SDR_Header xmlns="SDR_Header_1-0">
+      <Delivery>
+        <RouteInfo>
+          <From>0000452A</From>
+          <To>DTCC</To>
+        </RouteInfo>
+        <RouteHist>
+          <Route>
+            <RouteAddress>www.markitserv.com</RouteAddress>
+            <ReleaseTime>2012-01-24T13:38:50Z</ReleaseTime>
+          </Route>
+        </RouteHist>
+      </Delivery>
+    </SDR_Header>
+  </env:Header>
+  <env:Body>
+    <SDR_Body xmlns="SDR_Body_1-0" xmlns:swml="http://www.fpml.org/2005/FpML-4-2">
+      <Action>New</Action>
+      <Status>Submit</Status>
+      <MsgType>Snapshot</MsgType>
+      <ContractType>S-</ContractType>
+      <ContractSubType>Swap</ContractSubType>
+      <AssetClass>IR</AssetClass>
+      <eventActivityReport xmlns="http://www.fpml.org/FpML-5/reporting" fpmlVersion="5-2">
+        <header>
+          <messageId messageIdScheme="www.markitserv.com/msg_id">B73472236F9191A4E040020A39FA638D</messageId>
+          <sentBy>0000452A</sentBy>
+          <sendTo>DTCC</sendTo>
+          <creationTimestamp>2012-01-24T13:38:50Z</creationTimestamp>
+        </header>
+        <onBehalfOf>
+          <partyReference href="Both"/>
+        </onBehalfOf>
+        <originatingEvent>ODRF</originatingEvent>
+        <trade xmlns:fpml="http://www.fpml.org/FpML-5/reporting">
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="markitSERV"/>
+              <tradeId tradeIdScheme="0000452A">3166765</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeInformation>
+              <partyReference href="Both"/>
+              <executionDateTime>2012-01-24T00:00:00Z</executionDateTime>
+            </partyTradeInformation>
+            <tradeDate>2012-01-24</tradeDate>
+          </tradeHeader>
+          <swap>
+            <productType>Swap</productType>
+            <assetClass>IR</assetClass>
+            <swapStream id="floatingSwapStream">
+              <payerPartyReference href="Party2"/>
+              <receiverPartyReference href="Party1"/>
+              <calculationPeriodDates id="floatingCalculationPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2012-01-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2013-01-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>26</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="floatingPaymentDates">
+                <calculationPeriodDatesReference href="floatingCalculationPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>T</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <resetDates id="floatingResetDates">
+                <calculationPeriodDatesReference href="floatingCalculationPeriodDates"/>
+                <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                <fixingDates>
+                  <periodMultiplier>-2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="floatingResetDates"/>
+                </fixingDates>
+                <resetFrequency>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+                <resetDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </resetDatesAdjustments>
+              </resetDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule id="floatingRateNotional">
+                    <notionalStepSchedule>
+                      <initialValue>6000000</initialValue>
+                      <currency>USD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <floatingRateCalculation>
+                    <floatingRateIndex floatingRateIndexScheme="http://www.swapswire.com/spec/2001/floating-rate-index-1-0">USD-LIBOR-BBA</floatingRateIndex>
+                    <indexTenor>
+                      <periodMultiplier>3</periodMultiplier>
+                      <period>M</period>
+                    </indexTenor>
+                  </floatingRateCalculation>
+                  <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/360</dayCountFraction>
+                  <compoundingMethod>Straight</compoundingMethod>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="fixedSwapStream">
+              <payerPartyReference href="Party1"/>
+              <receiverPartyReference href="Party2"/>
+              <calculationPeriodDates id="fixedCalculationPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2012-01-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2013-01-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>T</period>
+                  <rollConvention>NONE</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="fixedPaymentDates">
+                <calculationPeriodDatesReference href="fixedCalculationPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>T</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule id="fixedRateNotional">
+                    <notionalStepSchedule>
+                      <initialValue>6000000</initialValue>
+                      <currency>USD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <fixedRateSchedule>
+                    <initialValue>0.07</initialValue>
+                  </fixedRateSchedule>
+                  <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/360</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+          </swap>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA2006</contractualDefinitions>
+          </documentation>
+        </trade>
+        <party id="markitSERV">
+          <partyId>0000452A</partyId>
+        </party>
+        <party id="Both">
+          <partyId>0000385A</partyId>
+          <partyId>0000385A</partyId>
+        </party>
+        <party id="Party1">
+          <partyId>0000385A</partyId>
+        </party>
+        <party id="Party2">
+          <partyId>0000385A</partyId>
+        </party>
+      </eventActivityReport>
+      <TradeDetails/>
+      <WorkflowFields>
+        <Direction>Buyer</Direction>
+      </WorkflowFields>
+    </SDR_Body>
+  </env:Body>
+</env:Envelope>

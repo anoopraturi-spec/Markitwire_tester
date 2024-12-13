@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<Interop_Publishing>
+  <status>Request</status>
+  <ContractState>Clearing</ContractState>
+
+  <tradeReference>
+    <tradeId>3913375</tradeId>
+    <Coloration href="ONBBKLEA1">A37A0706170C11E2ADA60017A477FC0C927EFB82170C11E26B9D0017A477FC0C</Coloration>
+  </tradeReference>
+
+  <subscriberDetails>
+<subscriberReference subscriberRefScheme="BIC">ONBCHLEC1</subscriberReference>
+  </subscriberDetails>
+
+  <event>
+    <TRIChange>
+      <productType>CreditDefaultSwapIndex</productType>
+
+      <newTradeDetails>
+        <partyTradeIdentifier>
+          <partyReference href="ONBBKLEA1"/>
+          <tradeId testTRIRename="TradeRefNbr">2345</tradeId>
+        </partyTradeIdentifier>
+     </newTradeDetails>
+
+      <oldTradeDetails>
+        <partyTradeIdentifier>
+          <partyReference href="ONBBKLEA1"/>
+          <tradeId testTRIRename="TradeRefNbr">MSERV-928E5DC0170C11E26B9D0017A477FC0C</tradeId>
+        </partyTradeIdentifier>
+      </oldTradeDetails>
+
+      <submitter id="ONBBKLEA1">
+        <partyId>ONBBKLEA1</partyId>
+      </submitter>
+    </TRIChange>
+  </event>
+</Interop_Publishing>

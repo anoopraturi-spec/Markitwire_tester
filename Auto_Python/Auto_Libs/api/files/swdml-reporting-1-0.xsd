@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" elementFormDefault="qualified" attributeFormDefault="unqualified" version="1-0">
+	<xsd:include schemaLocation="swxml-reporting-shared-1-0.xsd"/>
+	<xsd:element name="swAllocationReportingDetails" type="SW_AllocationReportingDetails">
+		<xsd:annotation>
+			<xsd:documentation>global element, not used but its inclusion triggers DTD generation to create the necessary entities</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:complexType name="SW_AllocationReportingDetails">
+		<xsd:choice>
+			<xsd:sequence>
+				<xsd:element name="swJurisdiction" type="SW_Jurisdiction" minOccurs="0"/>
+				<xsd:element name="swUniqueTransactionId" type="SW_UniqueTradeIdentifier"/>
+				<xsd:element name="swObligatoryReporting" type="xsd:boolean" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation>Requirement: CRT1
+
+The value of this is NOT(the value of "Within Jurisdiction").</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swReportingCounterpartyReference" type="SW_PartyReference" minOccurs="0" maxOccurs="2">
+					<xsd:annotation>
+						<xsd:documentation>An occurrence for each party identified as a reporting party within the relevant reporting regime. 
+
+May be 0, 1 or 2 occurrences</xsd:documentation>
+						<xsd:documentation>Requirement: CRT2</xsd:documentation>
+						<xsd:documentation>Dodd-Frank: Always 1 occurence</xsd:documentation>
+						<xsd:documentation>ODRF: Always 2 occurences ("partyA" and "partyB")</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+			<xsd:sequence>
+				<xsd:element name="swObligatoryReporting" type="xsd:boolean" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation>Requirement: CRT1
+
+The value of this is NOT(the value of "Within Jurisdiction").</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swReportingCounterpartyReference" type="SW_PartyReference" minOccurs="0" maxOccurs="2">
+					<xsd:annotation>
+						<xsd:documentation>An occurrence for each party identified as a reporting party within the relevant reporting regime. 
+
+May be 0, 1 or 2 occurrences</xsd:documentation>
+						<xsd:documentation>Requirement: CRT2</xsd:documentation>
+						<xsd:documentation>Dodd-Frank: Always 1 occurence</xsd:documentation>
+						<xsd:documentation>ODRF: Always 2 occurences ("partyA" and "partyB")</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+		</xsd:choice>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NewNovatedTradeReportingDetails">
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetails"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NovatedTradeReportingDetails">
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetails"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NovationFeeTradeReportingDetails">
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetails"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NewNovatedTradeReportingDetailsJurisdiction">
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetailsJurisdiction"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NovatedTradeReportingDetailsJurisdiction">
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetailsJurisdiction"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NovationFeeTradeReportingDetailsJurisdiction">
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetailsJurisdiction"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ReportableProduct">
+		<xsd:sequence>
+			<xsd:element name="swSecondaryAssetClass" type="SW_AssetClass" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>Optional. Only present for Equities</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<!-- end BAL 2011-02-20 -->
+			<xsd:element name="swEmbeddedOptionOnSwap" type="SW_EmbeddedOptionOnSwap" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>CRT17: Embedded Option</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ExerciseReportingDetails">
+		<xsd:sequence>
+			<xsd:element name="swJurisdiction" type="SW_Jurisdiction" minOccurs="0"/>
+			<xsd:element name="swUniqueTransactionId" type="SW_UniqueTradeIdentifier"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ReportingRegimeInformation">
+		<xsd:annotation>
+			<xsd:documentation>Identifis a Reporting Regine in terms of Jurisdiction, Supervisory Body and Category and hold information on jurisdiction specific roles and data</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="SW_ReportingRegime">
+				<xsd:group ref="SW_ReportingRegimeInformationGroup"/>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ReportingJurisdictionInformation">
+		<xsd:annotation>
+			<xsd:documentation>Identifis a Reporting Regine in terms of Jurisdiction, Supervisory Body and Category and hold information on jurisdiction specific roles and data</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="SW_ReportingJurisdiction">
+				<xsd:group ref="SW_ReportingRegimeInformationGroup"/>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_TradeEventReportingDetails">
+		<xsd:annotation>
+			<xsd:documentation>Container for all bilaterally available, in scope, reporting details</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="SW_TradeReportingDetails"/>
+			<!--
+				<xsd:sequence>
+					<xsd:element ref="swRelatedTradeReportingDetails" minOccurs="0"/>				 
+				</xsd:sequence>
+				-->
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_TradeReportingDetails">
+		<xsd:sequence>
+			<xsd:annotation>
+				<xsd:documentation>Existent structure
+reporting details for the trade in SWML//FpML/trade</xsd:documentation>
+			</xsd:annotation>
+			<xsd:element name="swUniqueTransactionId" type="SW_UniqueTradeIdentifier" minOccurs="0" maxOccurs="1"/>
+			<xsd:element name="swReportingRegimeInformation" type="SW_ReportingRegimeInformation" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>Contents reduced</xsd:documentation>
+					<xsd:documentation xml:lang="en">Container for bilateral reporting regime level data
+</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_TradeReportingDetailsJurisdiction">
+		<xsd:sequence>
+			<xsd:element name="swUniqueTransactionId" type="SW_UniqueTradeIdentifier" minOccurs="0" maxOccurs="1"/>
+			<xsd:element name="swReportingRegimeInformation" type="SW_ReportingJurisdictionInformation" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>One occurrence for each supported reporting regime</xsd:documentation>
+					<xsd:documentation xml:lang="en">Container for bilateral reporting regime level data
+</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:group name="SW_ReportingRegimeInformationGroup">
+		<xsd:sequence>
+			<xsd:element name="swUniqueTransactionId" type="SW_UniqueTradeIdentifier" minOccurs="0"/>
+			<xsd:element name="swObligatoryReporting" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="swReportingCounterpartyReference" type="SW_PartyReference" minOccurs="0"/>
+			<xsd:element name="swReportTo" type="SW_ReportTo" minOccurs="0"/>
+			<xsd:element name="swMandatoryClearingIndicator" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>whether the particular trade type is required to be cleared under within this reporting regime.
+
+is not allowed in an instance of swReportingregimeInformation if, within that instance, swObligatoryReporting is set to false.</xsd:documentation>
+					<xsd:documentation>Requirement: Mandatory Clearing Indicator</xsd:documentation>
+					<xsd:documentation>Requirement CRT23.
+
+Will not be output if Mandatory Clearing not relevant within reporting regime</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:group>
+</xsd:schema>

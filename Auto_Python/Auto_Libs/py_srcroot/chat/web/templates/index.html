@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block subtitle %} - protocols {% endblock %}
+
+{% block main %}
+
+{% for protocol, img, map in protocols %}
+    <div class="oddRow">
+        <h2>{{ protocol }}</h2>
+        <img src="{{ img }}" usemap="#{{ protocol }}" />
+        {{ map|safe }}
+    </div>
+{% endfor %}
+
+{% endblock %}
+

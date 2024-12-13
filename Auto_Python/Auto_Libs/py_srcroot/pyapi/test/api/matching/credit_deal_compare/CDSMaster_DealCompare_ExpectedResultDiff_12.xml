@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<ComparisonResult>
+  <ComparisonRow>
+    <PercentageMatch>84.8627</PercentageMatch>
+    <Trade>
+      <tradeId>2934027</tradeId>
+      <dvh>50C4C6B38DFB4B8B858FE6A4FB21347440D5D4DE005043C7952EF8A20BFF90EE</dvh>
+      <swTemplatedField id="Fixed Quotation Style">TradedSpread</swTemplatedField>
+      <swTemplatedField id="Fixed Rate">5.000000</swTemplatedField>
+      <swTemplatedField id="Independent Amount">550000.0000</swTemplatedField>
+      <swTemplatedField id="Independent Amount Convention">FOLL</swTemplatedField>
+      <swTemplatedField id="Independent Amount Delivery Date">31 Aug 2011</swTemplatedField>
+      <swTemplatedField id="Initial Points">3200.0000</swTemplatedField>
+      <swTemplatedField id="Calculation Amount">11M</swTemplatedField>
+      <swTemplatedField id="Traded Rate">5000.0000</swTemplatedField>
+      <swTemplatedField id="Initial Payment Amount">5M</swTemplatedField>
+    </Trade>
+    <Trade>
+      <tradeId>2934025</tradeId>
+      <dvh>EDEBA2DB7B3F4D04B2D4DCBEF170E44A038D76759AF4468A8EE4D161E4BEAB12</dvh>
+      <swTemplatedField id="Fixed Quotation Style">PointsUpFront</swTemplatedField>
+      <swTemplatedField id="Fixed Rate">1.000000</swTemplatedField>
+      <swTemplatedField id="Independent Amount">910000.0000</swTemplatedField>
+      <swTemplatedField id="Independent Amount Convention">PREC</swTemplatedField>
+      <swTemplatedField id="Independent Amount Delivery Date">27 Sep 2011</swTemplatedField>
+      <swTemplatedField id="Initial Points">1400.0000</swTemplatedField>
+      <swTemplatedField id="Calculation Amount">13M</swTemplatedField>
+      <swTemplatedField id="Traded Rate">2400.0000</swTemplatedField>
+      <swTemplatedField id="Initial Payment Amount">6M</swTemplatedField>
+    </Trade>
+  </ComparisonRow>
+</ComparisonResult>
