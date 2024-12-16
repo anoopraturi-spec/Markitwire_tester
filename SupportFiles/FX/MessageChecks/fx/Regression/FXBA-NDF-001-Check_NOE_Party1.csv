@@ -1,0 +1,7 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,"//mservfx:executionNotification/ns1:party[@id=""ExecutingParty""]/ns1:person[@id=""ExecutingPartyTrader""]/ns1:personId[@personIdScheme=""TraderBook""]==Cash Book",,CANNOT_CHECK,
+2,"//mservfx:executionNotification/ns1:party[@id=""ExecutingParty""]/ns1:person[@id=""AffirmingTrader""]/ns1:personId[@personIdScheme=""TraderBook""]==Cash Book",,CANNOT_CHECK,
+3,"//mservfx:executionNotification/ns1:party[@id=""ExecutingParty""]/ns1:businessUnit[@id=""PartyBusinessUnit""]/ns1:name==$Community#Branches|ReceiverABranch|BranchName#",,CANNOT_CHECK,
+4,"//mservfx:executionNotification/ns1:party[@id=""ExecutingParty""]/ns1:businessUnit[@id=""PartyBusinessUnit""]/ns1:businessUnitId==$Community#Branches|ReceiverABranch|mservid#",,CANNOT_CHECK,
+5,"//mservfx:executionNotification/ns1:party[@id=""ExecutingParty""]/ns1:businessUnit[@id=""PartyBusinessUnit""]/ns1:contactInfo/ns1:address/ns1:city==London",,CANNOT_CHECK,
+6,"//mservfx:executionNotification/ns1:party[@id=""ExecutingParty""]/ns1:businessUnit[@id=""PartyBusinessUnit""]/ns1:contactInfo/ns1:address/ns1:country==GB",,CANNOT_CHECK,

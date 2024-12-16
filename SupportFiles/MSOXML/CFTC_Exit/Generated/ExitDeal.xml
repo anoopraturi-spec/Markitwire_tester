@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nonpublicExecutionReport fpmlVersion="5-5"
+                          xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+                          xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+                          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                          xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+  <header>
+    <messageId messageIdScheme="http://www.markitserv.com/msg_id">E93DEF4E13451A60E04337FA020AD206</messageId>
+    <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">0000452A</sentBy>
+    <sendTo>DTCCUS</sendTo>
+    <creationTimestamp>2013-10-21T10:53:30Z</creationTimestamp>
+    <implementationSpecification>
+      <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+    </implementationSpecification>
+  </header>
+  <isCorrection>false</isCorrection>
+  <onBehalfOf>
+    <partyReference href="partyA" />
+  </onBehalfOf>
+  <asOfDate>2013-10-21</asOfDate>
+  <asOfTime>10:53:29Z</asOfTime>
+  <withdrawal>
+    <partyTradeIdentifier>
+      <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">105BA11013</issuer>
+      <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003331235</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="ConfirmationPlatform" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3481777</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="partyA" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">*</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="partyB" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">*</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeInformation>
+      <partyReference href="partyA" />
+    </partyTradeInformation>
+    <effectiveDate>2018-10-17</effectiveDate>
+    <requestedAction>RetainRecords</requestedAction>
+  </withdrawal>
+  <quote>
+    <value>0.65</value>
+    <measureType>PriceNotation</measureType>
+    <quoteUnits>Percentage</quoteUnits>
+  </quote>
+  <party id="MarkitSERV">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+  </party>
+  <party id="partyA">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+    <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+    <country>USA</country>
+    <organizationType>SD</organizationType>
+  </party>
+  <party id="partyB">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+    <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+    <country>USA</country>
+    <organizationType>non-SD/MSP</organizationType>
+  </party>
+  <party id="ConfirmationPlatform">
+    <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+  </party>
+  <party id="beneficiary">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+  </party>
+</nonpublicExecutionReport>

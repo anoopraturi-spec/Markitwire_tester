@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nonpublicExecutionReport fpmlVersion="5-5"
+    xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">D3F05F3704725B13E0530BB0CC0A9B09</messageId>
+        <sentBy messageAddressScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300J4KS4PW5OWZ554</sentBy>
+        <sendTo>DTCCUS</sendTo>
+        <creationTimestamp>2022-01-04T05:53:41Z</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyB"/>
+    </onBehalfOf>
+    <asOfDate>2022-01-04</asOfDate>
+    <asOfTime>05:53:39Z</asOfTime>
+    <originatingEvent>Trade</originatingEvent>
+    <trade>
+        <tradeHeader>
+            <partyTradeIdentifier>
+                <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</issuer>
+                <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE38082334</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="ConfirmationPlatform"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">38082334</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyA"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">38082334</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyB"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">38082334</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeInformation>
+                <partyReference href="MarkitSERV"/>
+                <relatedParty>
+                    <partyReference href="MarkitSERV"/>
+                    <role>TradeSource</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyA"/>
+                    <role>Counterparty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyB"/>
+                    <role>ReportingParty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <category categoryScheme="http://www.dtcc.com/coding-scheme/external/trade-details/inter-affiliate">false</category>
+                <executionDateTime>2022-01-04T05:53:31Z</executionDateTime>
+                <timestamps>
+                    <confirmed>2022-01-04T05:53:39Z</confirmed>
+                </timestamps>
+                <allocationStatus>Unallocated</allocationStatus>
+                <intentToClear>true</intentToClear>
+                <clearingStatus clearingStatusScheme="http://www.fpml.org/coding-scheme/clearing-status">true</clearingStatus>
+                <collateralizationType>Fully</collateralizationType>
+                <executionVenueType>OffFacility</executionVenueType>
+                <verificationMethod>Electronic</verificationMethod>
+                <confirmationMethod>Electronic</confirmationMethod>
+            </partyTradeInformation>
+            <partyTradeInformation>
+                <partyReference href="partyB"/>
+                <relatedParty>
+                    <partyReference href="beneficiary"/>
+                    <role>Beneficiary</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <isAccountingHedge>false</isAccountingHedge>
+                <category categoryScheme="http://www.dtcc.com/trading_capacity">Principal</category>
+                <category categoryScheme="http://www.dtcc.com/coding-scheme/local-party">CA.QC.AMF</category>
+                <collateralizationType>Fully</collateralizationType>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.AB.ASC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.BC.BCSC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.MB.MSC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingRole>ReportingParty</reportingRole>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.NB.FCSC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.NL.DSS</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.NS.NSSC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.NT.NTSO</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.NU.NSO</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.ON.OSC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.PEI.OSS</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.QC.AMF</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingRole>ReportingParty</reportingRole>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.SK.FCAA</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CA.YT.OSS</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Snapshot</reportingPurpose>
+                    <reportingPurpose>RemoveJurisdiction</reportingPurpose>
+                </reportingRegime>
+                <nonStandardTerms>false</nonStandardTerms>
+            </partyTradeInformation>
+            <partyTradeInformation>
+                <partyReference href="partyA"/>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <category categoryScheme="http://www.dtcc.com/coding-scheme/local-party">CA.MB.MSC</category>
+            </partyTradeInformation>
+            <tradeDate>2019-01-31</tradeDate>
+        </tradeHeader>
+        <swap>
+            <primaryAssetClass>InterestRate</primaryAssetClass>
+            <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:IRSwap:FixedFloat</productId>
+            <swapStream id="fixedLeg">
+                <payerPartyReference href="partyA"/>
+                <receiverPartyReference href="partyB"/>
+                <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                    <effectiveDate>
+                        <unadjustedDate>2019-02-01</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>NONE</businessDayConvention>
+                        </dateAdjustments>
+                    </effectiveDate>
+                    <terminationDate>
+                        <unadjustedDate>2024-02-01</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                            <businessCenters>
+                                <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                            </businessCenters>
+                        </dateAdjustments>
+                    </terminationDate>
+                    <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </calculationPeriodDatesAdjustments>
+                    <calculationPeriodFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>1</rollConvention>
+                    </calculationPeriodFrequency>
+                </calculationPeriodDates>
+                <paymentDates id="fixedLegPaymentDates">
+                    <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+                    <paymentFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </paymentFrequency>
+                    <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                    <paymentDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </paymentDatesAdjustments>
+                </paymentDates>
+                <calculationPeriodAmount>
+                    <calculation>
+                        <notionalSchedule>
+                            <notionalStepSchedule>
+                                <initialValue>1000000</initialValue>
+                                <currency>AUD</currency>
+                            </notionalStepSchedule>
+                        </notionalSchedule>
+                        <fixedRateSchedule>
+                            <initialValue>0.06</initialValue>
+                        </fixedRateSchedule>
+                        <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+                    </calculation>
+                </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="floatingLeg">
+                <payerPartyReference href="partyB"/>
+                <receiverPartyReference href="partyA"/>
+                <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                    <effectiveDate>
+                        <unadjustedDate>2019-02-01</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>NONE</businessDayConvention>
+                        </dateAdjustments>
+                    </effectiveDate>
+                    <terminationDate>
+                        <unadjustedDate>2024-02-01</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                            <businessCenters>
+                                <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                            </businessCenters>
+                        </dateAdjustments>
+                    </terminationDate>
+                    <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </calculationPeriodDatesAdjustments>
+                    <calculationPeriodFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>1</rollConvention>
+                    </calculationPeriodFrequency>
+                </calculationPeriodDates>
+                <paymentDates id="floatingLegPaymentDates">
+                    <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                    <paymentFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </paymentFrequency>
+                    <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                    <paymentDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </paymentDatesAdjustments>
+                </paymentDates>
+                <resetDates id="floatingLegResetDates">
+                    <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                    <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                    <fixingDates>
+                        <periodMultiplier>0</periodMultiplier>
+                        <period>D</period>
+                        <businessDayConvention>PRECEDING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                        <dateRelativeTo href="floatingLegResetDates"/>
+                    </fixingDates>
+                    <resetFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </resetFrequency>
+                    <resetDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </resetDatesAdjustments>
+                </resetDates>
+                <calculationPeriodAmount>
+                    <calculation>
+                        <notionalSchedule>
+                            <notionalStepSchedule>
+                                <initialValue>1000000</initialValue>
+                                <currency>AUD</currency>
+                            </notionalStepSchedule>
+                        </notionalSchedule>
+                        <floatingRateCalculation>
+                            <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">AUD-BBR-BBSW</floatingRateIndex>
+                            <indexTenor>
+                                <periodMultiplier>6</periodMultiplier>
+                                <period>M</period>
+                            </indexTenor>
+                        </floatingRateCalculation>
+                        <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+                    </calculation>
+                </calculationPeriodAmount>
+            </swapStream>
+        </swap>
+        <documentation>
+            <masterAgreement>
+                <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+                <masterAgreementVersion>2002</masterAgreementVersion>
+                <masterAgreementDate>2002-01-01</masterAgreementDate>
+            </masterAgreement>
+            <contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA2006</contractualDefinitions>
+        </documentation>
+    </trade>
+    <tradingEvent>
+        <eventType>Trade</eventType>
+        <executionDateTime>2022-01-04T05:53:31Z</executionDateTime>
+    </tradingEvent>
+    <quote>
+        <value>6.000000</value>
+        <measureType>PriceNotation</measureType>
+        <quoteUnits>Percentage</quoteUnits>
+    </quote>
+    <quote>
+        <measureType>ReportingTimestamp</measureType>
+        <time>*</time>
+    </quote>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300J4KS4PW5OWZ554</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300FSLUWD8ETI2P24</partyId>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300V2LQD6SX1WIG70</partyId>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+    <party id="beneficiary">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300V2LQD6SX1WIG70</partyId>
+    </party>
+</nonpublicExecutionReport>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nonpublicExecutionReport
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns="http://www.fpml.org/FpML-5/recordkeeping" fpmlVersion="5-5" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">C5973AF351C4581CE05318011D0ADCDD</messageId>
+        <sentBy messageAddressScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300J4KS4PW5OWZ554</sentBy>
+        <sendTo>DTCCSG</sendTo>
+        <creationTimestamp>*</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <asOfDate>2021-07-07</asOfDate>
+    <asOfTime>06:43:48Z</asOfTime>
+    <withdrawal>
+        <partyTradeIdentifier>
+            <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</issuer>
+            <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE983536</tradeId>
+        </partyTradeIdentifier>
+        <partyTradeIdentifier>
+            <partyReference href="ConfirmationPlatform"/>
+            <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">983536</tradeId>
+        </partyTradeIdentifier>
+        <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">983536</tradeId>
+        </partyTradeIdentifier>
+        <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">983536</tradeId>
+        </partyTradeIdentifier>
+        <partyTradeInformation>
+            <partyReference href="partyA"/>
+            <relatedParty>
+                <partyReference href="partyA"/>
+                <role>ReportingParty</role>
+            </relatedParty>
+            <relatedParty>
+                <partyReference href="partyB"/>
+                <role>Counterparty</role>
+            </relatedParty>
+            <reportingRegime>
+                <supervisorRegistration>
+                    <supervisoryBody>ASIC</supervisoryBody>
+                </supervisorRegistration>
+                <reportingRole>ReportingParty</reportingRole>
+            </reportingRegime>
+        </partyTradeInformation>
+        <effectiveDate>2021-07-07</effectiveDate>
+        <requestedAction>RetainRecords</requestedAction>
+        <reason>Termination</reason>
+    </withdrawal>
+    <quote>
+        <value>2.250000</value>
+        <measureType>PriceNotation</measureType>
+        <quoteUnits>Percentage</quoteUnits>
+    </quote>
+    <quote>
+        <value>1</value>
+        <measureType>PriceMultiplier</measureType>
+    </quote>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300J4KS4PW5OWZ554</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300FSLUWD8ETI2P24</partyId>
+        <contactInfo>
+            <address>
+                <streetAddress>
+                    <streetLine>Ropemaker Place</streetLine>
+                    <streetLine>Ropemaker Street</streetLine>
+                </streetAddress>
+                <city>London</city>
+                <state>London</state>
+                <country>GBR</country>
+                <postalCode>EC2Y 9LY</postalCode>
+            </address>
+        </contactInfo>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme="http://www.markitwire.com/spec/2012/coding-scheme/legal-entity-name">LNW042bklegalentityB1_REP</partyId>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+    <party id="beneficiary">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">549300FSLUWD8ETI2P24</partyId>
+    </party>
+</nonpublicExecutionReport>

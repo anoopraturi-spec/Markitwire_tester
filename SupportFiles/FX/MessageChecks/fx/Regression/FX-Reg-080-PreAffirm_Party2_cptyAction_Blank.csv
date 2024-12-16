@@ -1,0 +1,4 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list/counterpartyAction==<<FIELD_VALUE_BLANK>>,,CANNOT_CHECK,
+2,meta/params/externalStrategyId==$Param#ExternalStrategyIdB#,,CANNOT_CHECK,
+3,success==true,,CANNOT_CHECK,

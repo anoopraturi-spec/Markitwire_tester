@@ -1,0 +1,37 @@
+AliasName,PermissionName
+irs,Single Currency Interest Rate Swap
+ois,OIS
+fra,FRA
+capfloor,CapFloor
+swaption,Swaption
+basisswap,Single Currency Basis Swap
+crosscurrencybasisswap,Cross Currency Basis Swap
+zcinflationswap,ZC Inflation Swap
+crosscurrencyirs,Cross Currency IRS
+cds,CDS
+cdsindex,CDS Index
+cdsmatrix,CDS Matrix
+cdsonMBS,CDS on MBS
+cdsonloans,CDS on Loans
+cdsmaster,CDS Master
+cdsindexswaption,CDS Index Swaption
+offlinetradecredit,Offline Trade Credit
+offlinetradecreditsummary,Offline Trade Credit Summary
+equityshareoption,Equity Share Option
+equityindexoption,Equity Index Option
+equityshareswap,Equity Share Swap
+equityindexswap,Equity Index Swap
+sharevarianceswap,Equity Share Variance Swap
+indexvarianceswap,Equity Index Variance Swap
+sharedividendswap,Equity Share Dividend Swap
+indexdividendswap,Equity Index Dividend Swap
+sharevarianceoption,Equity Share Variance Option
+indexvarianceoption,Equity Index Variance Option
+dispersionvarianceswap,Dispersion Variance Swap
+generic product,Generic Product
+blockcancel,Block Cancel
+equityindexvolatilityswap,Equity Index Volatility Swap
+fixedfixedswap,Fixed Fixed Swap
+equityaccumulator,Equity Accumulator
+equitydecumulator,Equity Decumulator
+repurchase,Repurchase

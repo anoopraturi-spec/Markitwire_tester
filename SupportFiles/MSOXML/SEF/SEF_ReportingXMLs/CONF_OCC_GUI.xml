@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nonpublicExecutionReport fpmlVersion="5-5"
+    xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.dtcc.com/ext ../../xmls/SDR/recordkeeping/dtcc-ext.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">0DD74137E9BE1CB2E05339FA020AF3F8</messageId>
+        <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">0000MH05</sentBy>
+        <sendTo>DTCCUS</sendTo>
+        <creationTimestamp>2015-02-20T04:29:22Z</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA4.0EQ3.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <onBehalfOf>
+        <partyReference href="partyB"/>
+    </onBehalfOf>
+    <originatingEvent>Trade</originatingEvent>
+    <trade>
+        <tradeHeader>
+            <partyTradeIdentifier>
+                <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">104BA11213</issuer>
+                <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003653599</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="ConfirmationPlatform"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3653599</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyA"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3653599</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyB"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3653599</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeInformation>
+                <partyReference href="Submitter"/>
+                <relatedParty>
+                    <partyReference href="Submitter"/>
+                    <role>TradeSource</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyA"/>
+                    <role>Counterparty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyB"/>
+                    <role>ReportingParty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="clearingDCO"/>
+                    <role>Clearer</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="broker"/>
+                    <role>ExecutionFacility</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+				<category categoryScheme="http://www.dtcc.com/inter-affiliate">false</category> 
+                <executionDateTime>2015-02-20T04:26:11Z</executionDateTime>
+                <timestamps>
+                    <confirmed>2015-02-20T04:27:09Z</confirmed>
+                </timestamps>
+                <intentToClear>true</intentToClear>
+                <clearingStatus clearingStatusScheme="http://www.fpml.org/coding-scheme/clearing-status">false</clearingStatus>
+                <largeSizeTrade>false</largeSizeTrade>
+                <executionVenueType>SEF</executionVenueType>
+                <verificationMethod>Electronic</verificationMethod>
+                <confirmationMethod>Electronic</confirmationMethod>
+            </partyTradeInformation>
+            <partyTradeInformation>
+                <partyReference href="partyB"/>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <isAccountingHedge>false</isAccountingHedge>
+                <category categoryScheme="http://www.dtcc.com/trading_capacity">Principal</category>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CFTC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingRole>ReportingParty</reportingRole>
+                    <reportingPurpose>Confirm</reportingPurpose>
+                    <mandatorilyClearable>false</mandatorilyClearable>
+                    <entityClassification>Financial</entityClassification>
+                </reportingRegime>
+                <endUserException>false</endUserException>
+                <nonStandardTerms>false</nonStandardTerms>
+            </partyTradeInformation>
+            <partyTradeInformation>
+                <partyReference href="partyA"/>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+				<reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CFTC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingPurpose>Confirm</reportingPurpose>
+                    <mandatorilyClearable>false</mandatorilyClearable>
+                    <entityClassification>Financial</entityClassification>
+                </reportingRegime>
+                <endUserException>false</endUserException>
+            </partyTradeInformation>
+            <tradeDate>2015-02-20</tradeDate>
+        </tradeHeader>
+        <dtcc:equityOptionTransactionSupplementDTCC xmlns:dtcc="http://www.dtcc.com/ext">
+            <primaryAssetClass>Equity</primaryAssetClass>
+            <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Equity:Option:PriceReturnBasicPerformance:SingleIndex</productId>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <optionType>Call</optionType>
+            <underlyer>
+                <singleUnderlyer>
+                    <equity>
+                        <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC">.SPX</instrumentId>
+                        <description>S&amp;P 500 INDEX</description>
+                        <currency>USD</currency>
+                        <exchangeId exchangeIdScheme="http://www.fpml.org/schemes/4.1/exchangeId">NYS</exchangeId>
+                        <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                    </equity>
+                </singleUnderlyer>
+            </underlyer>
+            <equityExercise>
+                <equityEuropeanExercise>
+                    <expirationDate>
+                        <adjustableDate>
+                            <unadjustedDate>2015-08-20</unadjustedDate>
+                            <dateAdjustments>
+                                <businessDayConvention>NotApplicable</businessDayConvention>
+                            </dateAdjustments>
+                        </adjustableDate>
+                    </expirationDate>
+                    <equityExpirationTimeType>Close</equityExpirationTimeType>
+                </equityEuropeanExercise>
+                <automaticExercise>true</automaticExercise>
+                <equityValuation id="valuationDate">
+                    <futuresPriceValuation>false</futuresPriceValuation>
+                </equityValuation>
+                <settlementDate>
+                    <relativeDate>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>D</period>
+                        <dayType>CurrencyBusiness</dayType>
+                        <businessDayConvention>NotApplicable</businessDayConvention>
+                        <dateRelativeTo href="valuationDate"/>
+                    </relativeDate>
+                </settlementDate>
+                <settlementCurrency>USD</settlementCurrency>
+                <settlementType>Cash</settlementType>
+            </equityExercise>
+            <strike>
+                <strikePrice>12</strikePrice>
+                <currency>USD</currency>
+            </strike>
+            <numberOfOptions>5000</numberOfOptions>
+            <equityPremium>
+                <payerPartyReference href="partyA"/>
+                <receiverPartyReference href="partyB"/>
+                <paymentAmount>
+                    <currency>USD</currency>
+                    <amount>50000</amount>
+                </paymentAmount>
+                <paymentDate>
+                    <unadjustedDate>2015-02-23</unadjustedDate>
+                    <dateAdjustments>
+                        <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                </paymentDate>
+                <pricePerOption>
+                    <currency>USD</currency>
+                    <amount>10</amount>
+                </pricePerOption>
+            </equityPremium>
+            <multiplier>1</multiplier>
+            <dtcc:EquityOptionTransactionSupplementExtension>
+                <dtcc:settlementTypeEnum>Cash</dtcc:settlementTypeEnum>
+                <dtcc:numberOfAveragingDates>0</dtcc:numberOfAveragingDates>
+            </dtcc:EquityOptionTransactionSupplementExtension>
+        </dtcc:equityOptionTransactionSupplementDTCC>
+        <documentation>
+            <masterConfirmation>
+                <masterConfirmationType
+                    masterConfirmationTypeScheme="http://www.fpml.org/coding-scheme/master-confirmation-type" xmlns:dtcc="http://www.dtcc.com/ext">ISDA2004EquityAmericasInterdealer</masterConfirmationType>
+                <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+            </masterConfirmation>
+        </documentation>
+    </trade>
+	<tradingEvent>
+        <eventType>Trade</eventType>
+    </tradingEvent>
+	<quote>
+		<value>50000.000000</value> 
+		<measureType>PriceNotation</measureType> 
+		<quoteUnits>USD</quoteUnits> 
+	</quote>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+        <country>USA</country>
+        <organizationType>SD</organizationType>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+        <country>NonUSA</country>
+        <organizationType>SD</organizationType>
+    </party>
+    <party id="clearingDCO">
+        <partyId partyIdScheme="http://www.markitwire.com/spec/2012/coding-scheme/legal-entity-name">OCCLECH</partyId>
+    </party>
+    <party id="broker">
+        <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">MSERVREGTESTCICI0233</partyId>
+    </party>
+    <party id="Submitter">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+</nonpublicExecutionReport>
+

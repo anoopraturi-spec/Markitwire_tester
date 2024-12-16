@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publicExecutionReport fpmlVersion="5-5"
+    xmlns="http://www.fpml.org/FpML-5/transparency"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/FpML-5/transparency ../../xmls/SDR/transparency/fpml-main-5-5.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">F5FEB27DD84C470BE04337FA020A8097</messageId>
+        <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</sentBy>
+        <sendTo>DTCCUS</sendTo>
+        <creationTimestamp>2014-04-03T15:29:52Z</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <originatingEvent>Trade</originatingEvent>
+    <trade>
+        <tradeHeader>
+            <partyTradeIdentifier>
+                <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">110BA10414</issuer>
+                <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003350676</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="ConfirmationPlatform"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3350676</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyA"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3350676</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyB"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3350676</tradeId>
+            </partyTradeIdentifier>
+            <tradeInformation>
+                <relatedParty>
+                    <partyReference href="MarkitSERV"/>
+                    <role>TradeSource</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyA"/>
+                    <role>ReportingParty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyB"/>
+                    <role>Counterparty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <executionDateTime>2014-04-03T15:29:48Z</executionDateTime>
+                <intentToClear>false</intentToClear>
+                <collateralizationType>Uncollateralized</collateralizationType>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CFTC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingRole>ReportingParty</reportingRole>
+                    <reportingPurpose>RT</reportingPurpose>
+                    <mandatorilyClearable>false</mandatorilyClearable>
+                </reportingRegime>
+                <nonStandardTerms>false</nonStandardTerms>
+                <executionVenueType>OffFacility</executionVenueType>
+            </tradeInformation>
+            <tradeDate>2011-09-23</tradeDate>
+        </tradeHeader>
+        <swap>
+            <primaryAssetClass>InterestRate</primaryAssetClass>
+            <productId productIdScheme="http://www.dtcc.com/coding-scheme/external/GTR-Product-Id">InterestRate:IRSwap:FixedFloat</productId>
+            <embeddedOptionType>false</embeddedOptionType>
+            <swapStream id="floatingLeg">
+                <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                    <effectiveDate>
+                        <unadjustedDate>2011-09-26</unadjustedDate>
+                    </effectiveDate>
+                    <terminationDate>
+                        <unadjustedDate>2016-09-26</unadjustedDate>
+                    </terminationDate>
+                </calculationPeriodDates>
+                <paymentDates id="floatingLegPaymentDates">
+                    <paymentFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </paymentFrequency>
+                </paymentDates>
+                <resetDates id="floatingLegResetDates">
+                    <resetFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </resetFrequency>
+                </resetDates>
+                <calculationPeriodAmount>
+                    <calculation>
+                        <notionalSchedule>
+                            <notionalStepSchedule>
+                                <initialValue>1000000</initialValue>
+                                <currency>AUD</currency>
+                            </notionalStepSchedule>
+                        </notionalSchedule>
+                        <floatingRateCalculation>
+                            <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">AUD-BBR-BBSW</floatingRateIndex>
+                            <indexTenor>
+                                <periodMultiplier>6</periodMultiplier>
+                                <period>M</period>
+                            </indexTenor>
+                        </floatingRateCalculation>
+                        <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+                    </calculation>
+                </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="fixedLeg">
+                <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                    <effectiveDate>
+                        <unadjustedDate>2011-09-26</unadjustedDate>
+                    </effectiveDate>
+                    <terminationDate>
+                        <unadjustedDate>2016-09-26</unadjustedDate>
+                    </terminationDate>
+                </calculationPeriodDates>
+                <paymentDates id="fixedLegPaymentDates">
+                    <paymentFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </paymentFrequency>
+                </paymentDates>
+                <calculationPeriodAmount>
+                    <calculation>
+                        <notionalSchedule>
+                            <notionalStepSchedule>
+                                <initialValue>1000000</initialValue>
+                                <currency>AUD</currency>
+                            </notionalStepSchedule>
+                        </notionalSchedule>
+                        <fixedRateSchedule>
+                            <initialValue>0.06</initialValue>
+                        </fixedRateSchedule>
+                        <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+                    </calculation>
+                </calculationPeriodAmount>
+            </swapStream>
+        </swap>
+    </trade>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+        <country>USA</country>
+        <organizationType>SD</organizationType>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+        <country>USA</country>
+        <organizationType>MSP</organizationType>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+    <party id="beneficiary">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+    </party>
+</publicExecutionReport>

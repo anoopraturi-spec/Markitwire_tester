@@ -1,0 +1,11 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list[0]/dealId==$Param#DealId#,,CANNOT_CHECK,
+2,data/list[0]/instrument==FXVANILLAOPTION,,CANNOT_CHECK,
+3,data/list[0]/status==New,,CANNOT_CHECK,
+4,data/list[0]/tradeId==$Param#DealId#,,CANNOT_CHECK,
+5,data/list[1]/dealId==$Param#DealId#,,CANNOT_CHECK,
+6,data/list[1]/instrument==FXVANILLAOPTION,,CANNOT_CHECK,
+7,data/list[1]/status==Modify,,CANNOT_CHECK,
+8,data/list[1]/tradeId==$Param#DealId#,,CANNOT_CHECK,
+9,meta/params/externalStrategyId==$Param#ExternalStrategyIdB#,,CANNOT_CHECK,
+10,success==true,,CANNOT_CHECK,

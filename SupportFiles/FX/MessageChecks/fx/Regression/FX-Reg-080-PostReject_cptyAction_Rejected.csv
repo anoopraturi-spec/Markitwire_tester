@@ -1,0 +1,5 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list/affirmationState==Accepted,,CANNOT_CHECK,
+2,data/list/counterpartyAction==Reject,,CANNOT_CHECK,
+3,meta/params/externalStrategyId==$Param#ExternalStrategyIdB#,,CANNOT_CHECK,
+4,success==true,,CANNOT_CHECK,

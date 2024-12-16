@@ -1,0 +1,3043 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
+    xmlns:fpml-annotation="http://www.fpml.org/annotation"
+    targetNamespace="http://www.fpml.org/FpML-5/confirmation"
+    xmlns:fxweb="http://www.markitserv.com/fxweb/documents"
+    xmlns:fxwebfpml="http://www.markitserv.com/fxweb/documents/fpml-extensions"
+    ecore:documentRoot="FpML" ecore:nsPrefix="conf" ecore:package="org.fpml.confirmation"
+    version="$Revision: 9239 $" elementFormDefault="qualified" attributeFormDefault="unqualified">
+    <xsd:import namespace="http://www.w3.org/2000/09/xmldsig#"
+        schemaLocation="xmldsig-core-schema.xsd"/>
+    <xsd:import namespace="http://www.markitserv.com/fxweb/documents/fpml-extensions"
+        schemaLocation="markitserv-fxwebfpml-extensions-1-0.xsd"/>
+    <xsd:import namespace="http://www.markitserv.com/fxweb/documents"
+        schemaLocation="markitserv-fxweb-1-0.xsd"/>
+    <xsd:complexType name="NotificationMessage" abstract="true">
+        <xsd:complexContent>
+            <xsd:extension base="Message">
+                <xsd:sequence>
+                    <xsd:element name="header" type="NotificationMessageHeader"/>
+                    <xsd:group ref="Validation.model" minOccurs="0"/>
+                    <xsd:group ref="CorrelationAndOptionalSequence.model" minOccurs="0"/>
+                    <xsd:group ref="OnBehalfOf.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="NotificationMessageHeader">
+        <xsd:complexContent>
+            <xsd:extension base="MessageHeader">
+                <xsd:sequence>
+                    <xsd:element name="inReplyTo" type="MessageId" minOccurs="0"/>
+                    <xsd:group ref="MessageHeader.model"/>
+                    <xsd:element ref="fxwebfpml:internalFxWebMessageId" minOccurs="0"/>
+                    <xsd:element ref="fxwebfpml:externalServiceMessageId" minOccurs="0"/>
+                    <xsd:element ref="fxwebfpml:uniqueTradeId"/>
+                    <xsd:element ref="fxwebfpml:sequenceNumber"/>
+                    <xsd:element ref="fxwebfpml:serviceName"/>
+                    <xsd:element ref="fxwebfpml:originatingAction"/>
+                    <xsd:element ref="fxwebfpml:side"/>
+                    <xsd:element ref="fxwebfpml:originatingEvent" minOccurs="0"/>
+                    <xsd:element ref="fxwebfpml:severity"/>
+                    <xsd:element ref="fxwebfpml:status"/>
+                    <xsd:element ref="fxwebfpml:error" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+
+    <xsd:complexType name="TradeReferenceInformation">
+        <xsd:sequence>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="originatingEvent" type="OriginatingEvent"/>
+                <xsd:element name="terminatingEvent" type="TerminatingEvent"/>
+            </xsd:choice>
+            <xsd:element name="partyTradeIdentifier" type="PartyTradeIdentifier" minOccurs="1"
+                maxOccurs="unbounded"/>
+            <xsd:element name="partyTradeInformation" type="PartyTradeInformation" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="productType" type="ProductType" minOccurs="0"/>
+            <xsd:element name="productId" type="ProductId" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:group name="TradeOrInfo.model">
+        <xsd:choice>
+            <xsd:sequence>
+                <xsd:element name="originatingEvent" type="OriginatingEvent" minOccurs="0"/>
+                <xsd:element name="trade" type="Trade"/>
+            </xsd:sequence>
+            <xsd:group ref="TradeReferenceInformation.model"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:group name="TradeReferenceInformation.model">
+        <xsd:sequence>
+            <xsd:element name="tradeReferenceInformation" type="TradeReferenceInformation"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:complexType name="ClearingStatusValue">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="clearingStatusScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/clearing-status"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Document" abstract="true">
+        <xsd:attributeGroup ref="VersionAttributes.atts"/>
+    </xsd:complexType>
+    <xsd:complexType name="EndUserExceptionDeclaration">
+        <xsd:sequence>
+            <xsd:element name="creditDocument" type="CreditDocument" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="organizationCharacteristic" type="OrganizationCharacteristic"
+                minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="transactionCharacteristic" type="TransactionCharacteristic"
+                minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="supervisorRegistration" type="SupervisorRegistration" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ExecutionDateTime">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:dateTime">
+                <xsd:attribute name="executionDateTimeScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ExecutionType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="executionTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/execution-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ExecutionVenueType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="executionVenueTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/execution-venue-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="IssuerId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="issuerIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="LinkId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="id" type="xsd:ID"/>
+                <xsd:attribute name="linkIdScheme" type="xsd:anyURI" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <!--
+    <xsd:complexType name="PartyPortfolioName">
+        <xsd:sequence>
+            <xsd:element name="partyReference" type="PartyReference"/>
+            <xsd:element name="portfolioName" type="PortfolioName" maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    -->
+    <xsd:complexType name="PartyTradeIdentifier">
+        <xsd:complexContent>
+            <xsd:extension base="TradeIdentifier">
+                <xsd:sequence>
+                    <xsd:element name="linkId" type="LinkId" minOccurs="0" maxOccurs="unbounded"/>
+                    <xsd:element name="allocationTradeId" type="TradeIdentifier" minOccurs="0"
+                        maxOccurs="unbounded"/>
+                    <xsd:element name="blockTradeId" type="TradeIdentifier" minOccurs="0"/>
+                    <xsd:element name="originatingTradeId" type="TradeIdentifier" minOccurs="0"
+                        maxOccurs="unbounded"/>
+                    <xsd:element name="productComponentIdentifier" type="ProductComponentIdentifier"
+                        minOccurs="0" maxOccurs="unbounded"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyTradeIdentifiers">
+        <xsd:sequence>
+            <xsd:element name="partyTradeIdentifier" type="PartyTradeIdentifier"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="PartyTradeInformation">
+        <xsd:sequence>
+            <xsd:group ref="PartyAndAccountReferences.model"/>
+            <xsd:element name="relatedParty" type="RelatedParty" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="reportingRole" type="ReportingRole" minOccurs="0"/>
+            <xsd:element name="unit" type="Unit" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="relatedBusinessUnit" type="RelatedBusinessUnit" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="relatedPerson" type="RelatedPerson" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="isAccountingHedge" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="category" type="TradeCategory" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="trader" type="Trader" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="executionDateTime" type="ExecutionDateTime" minOccurs="0"/>
+            <xsd:element name="timestamps" type="TradeProcessingTimestamps" minOccurs="0"/>
+            <xsd:element name="intentToAllocate" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="allocationStatus" type="AllocationReportingStatus" minOccurs="0"/>
+            <xsd:element name="intentToClear" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="clearingStatus" type="ClearingStatusValue" minOccurs="0"/>
+            <xsd:element name="collateralizationType" type="CollateralizationType" minOccurs="0"/>
+            <xsd:element name="reportingRegime" type="ReportingRegime" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:choice>
+                <xsd:element name="endUserException" type="xsd:boolean" minOccurs="0"/>
+                <xsd:element name="endUserExceptionDeclaration" type="EndUserExceptionDeclaration"
+                    minOccurs="0"/>
+            </xsd:choice>
+            <xsd:element name="nonStandardTerms" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="offMarketPrice" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="largeSizeTrade" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="executionType" type="ExecutionType" minOccurs="0"/>
+            <xsd:element name="executionVenueType" type="ExecutionVenueType" minOccurs="0"/>
+            <xsd:element name="verificationMethod" type="VerificationMethod" minOccurs="0"/>
+            <xsd:element name="confirmationMethod" type="ConfirmationMethod" minOccurs="0"/>
+        </xsd:sequence>
+        <!-- Extenstion, add an attribute to PartyTradeInformation -->
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+
+    <xsd:complexType name="PaymentDetail">
+        <xsd:complexContent>
+            <xsd:extension base="PaymentBase">
+                <xsd:sequence>
+                    <xsd:element name="paymentDate" type="AdjustableOrRelativeDate" minOccurs="0"/>
+                    <xsd:choice>
+                        <xsd:element name="paymentAmount" type="Money"/>
+                        <xsd:sequence>
+                            <xsd:element name="paymentRule" type="PaymentRule"/>
+                            <xsd:element name="paymentAmount" type="Money" minOccurs="0"/>
+                        </xsd:sequence>
+                    </xsd:choice>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="PaymentRule" abstract="true"/>
+    <xsd:complexType name="PercentageRule">
+        <xsd:complexContent>
+            <xsd:extension base="PaymentRule">
+                <xsd:sequence>
+                    <xsd:element name="paymentPercent" type="xsd:decimal"/>
+                    <xsd:element name="notionalAmountReference" type="NotionalAmountReference"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="RegulatorId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="regulatorIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ReportingPurpose">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="reportingPurposeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/reporting-purpose"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ReportingRegime">
+        <xsd:sequence>
+            <xsd:choice>
+                <xsd:sequence>
+                    <xsd:element name="name" type="ReportingRegimeName"/>
+                    <xsd:element name="supervisorRegistration" type="SupervisorRegistration"
+                        maxOccurs="unbounded"/>
+                </xsd:sequence>
+                <xsd:element name="supervisorRegistration" type="SupervisorRegistration"
+                    maxOccurs="unbounded"/>
+            </xsd:choice>
+            <xsd:element name="reportingRole" type="ReportingRole" minOccurs="0"/>
+            <xsd:element name="reportingPurpose" type="ReportingPurpose" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="mandatorilyClearable" type="xsd:boolean" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ReportingRegimeName">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="reportingRegimeNameScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/reporting-regime"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ReportingRole">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="reportingRoleScheme" type="xsd:anyURI" use="optional"
+                    default="http://www.fpml.org/coding-scheme/reporting-role"/>
+                <xsd:attribute name="id" type="xsd:ID"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <!--
+    <xsd:complexType name="Strategy">
+        <xsd:complexContent>
+            <xsd:extension base="Product">
+                <xsd:sequence>
+                    <xsd:element name="strategyComponentIdentifier"
+                        type="StrategyComponentIdentification" minOccurs="0" maxOccurs="unbounded"/>
+                    <xsd:element name="premiumProductReference" type="ProductReference"
+                        minOccurs="0"/>
+                    <xsd:element ref="product" maxOccurs="unbounded"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="StrategyComponentIdentification">
+        <xsd:sequence>
+            <xsd:element name="tradeIdentifierReference" type="PartyTradeIdentifierReference"/>
+            <xsd:element name="componentReference" type="ProductReference"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    -->
+    <xsd:complexType name="SupervisorRegistration">
+        <xsd:sequence>
+            <xsd:group ref="SupervisorRegistration.model"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="SupervisoryBody">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="supervisoryBodyScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/supervisory-body"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="TimestampTypeScheme">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="timestampScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Trade">
+        <xsd:sequence>
+            <xsd:element name="tradeHeader" type="TradeHeader"/>
+            <!-- Modified added Vendor -->
+            <xsd:element ref="fxwebfpml:vendor" minOccurs="0"/>
+            <xsd:element ref="product"/>
+            <xsd:element name="otherPartyPayment" type="Payment" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="brokerPartyReference" type="PartyReference" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <!-- Modified made minOccurs=0 -->
+            <xsd:group ref="CalculationAgent.model" minOccurs="0"/>
+            <xsd:element name="determiningParty" type="PartyReference" minOccurs="0" maxOccurs="2"/>
+            <xsd:element name="hedgingParty" type="PartyReference" minOccurs="0" maxOccurs="2"/>
+            <xsd:element name="collateral" type="Collateral" minOccurs="0"/>
+            <xsd:element name="documentation" type="Documentation" minOccurs="0"/>
+            <xsd:element name="governingLaw" type="GoverningLaw" minOccurs="0"/>
+            <xsd:element name="allocations" type="Allocations" minOccurs="0"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="TradeCategory">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="categoryScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/org-type-category"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="TradeHeader">
+        <xsd:sequence>
+            <xsd:element name="partyTradeIdentifier" type="PartyTradeIdentifier"
+                maxOccurs="unbounded"/>
+            <xsd:element name="partyTradeInformation" type="PartyTradeInformation" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="tradeDate" type="IdentifiedDate"/>
+            <xsd:element name="clearedDate" type="IdentifiedDate" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="TradeId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="tradeIdScheme" type="xsd:anyURI" use="required"/>
+                <xsd:attribute name="id" type="xsd:ID"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="TradeIdentifier">
+        <xsd:sequence>
+            <xsd:choice>
+                <xsd:sequence>
+                    <xsd:element name="issuer" type="IssuerId"/>
+                    <xsd:element name="tradeId" type="TradeId"/>
+                </xsd:sequence>
+                <xsd:sequence>
+                    <xsd:group ref="PartyAndAccountReferences.model"/>
+                    <xsd:choice maxOccurs="unbounded">
+                        <xsd:element name="tradeId" type="TradeId"/>
+                        <xsd:element name="versionedTradeId" type="VersionedTradeId"/>
+                    </xsd:choice>
+                </xsd:sequence>
+            </xsd:choice>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="ProductComponentIdentifier">
+        <xsd:sequence>
+            <xsd:element name="premiumProductReference" type="ProductReference" minOccurs="0"/>
+            <xsd:element name="issuer" type="IssuerId"/>
+            <xsd:element name="tradeId" type="TradeId"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="TradeProcessingTimestamps">
+        <xsd:sequence>
+            <xsd:element name="orderEntered" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="orderSubmitted" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="publiclyReported" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="publicReportUpdated" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="nonpubliclyReported" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="nonpublicReportUpdated" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="submittedForConfirmation" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="updatedForConfirmation" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="confirmed" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="submittedForClearing" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="updatedForClearing" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="cleared" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="allocationsSubmitted" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="allocationsUpdated" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="allocationsCompleted" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="timestamp" type="TradeTimestamp" minOccurs="0" maxOccurs="unbounded"
+            />
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Trader">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="traderScheme" type="xsd:anyURI" use="optional"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="TradeTimestamp">
+        <xsd:sequence>
+            <xsd:element name="type" type="TimestampTypeScheme"/>
+            <xsd:element name="value" type="xsd:dateTime"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="TransactionCharacteristic">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="transactionCharacteristicScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/transaction-characteristic"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Validation">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="validationScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="VerificationMethod">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="verificationMethodScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/verification-method"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="VersionedContractId">
+        <xsd:sequence>
+            <xsd:element name="contractId" type="ContractId"/>
+            <xsd:group ref="VersionHistory.model"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="VersionedTradeId">
+        <xsd:sequence>
+            <xsd:element name="tradeId" type="TradeId"/>
+            <xsd:group ref="VersionHistory.model"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:attributeGroup name="VersionAttributes.atts">
+        <xsd:attribute name="fpmlVersion" use="required">
+            <xsd:simpleType>
+                <xsd:restriction base="xsd:token">
+                    <xsd:pattern value="5-[0-9]+"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+        </xsd:attribute>
+        <xsd:attribute name="expectedBuild" type="xsd:positiveInteger"/>
+        <xsd:attribute name="actualBuild" type="xsd:positiveInteger" fixed="3"/>
+    </xsd:attributeGroup>
+    <!--<xsd:element name="strategy" type="Strategy" substitutionGroup="product"/>-->
+    <xsd:element name="trade" type="Trade"/>
+    <xsd:element name="originatingEvent" type="OriginatingEvent"/>
+    <xsd:group name="AccountReferenceOrPartyReference.model">
+        <xsd:choice>
+            <xsd:element name="accountReference" type="AccountReference"/>
+            <xsd:element name="partyReference" type="PartyReference"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:group name="TradeOrTradeReference.model">
+        <xsd:choice>
+            <xsd:element name="trade" type="Trade"/>
+            <xsd:element name="tradeReference" type="PartyTradeIdentifiers"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:group name="Validation.model" fpml-annotation:deprecated="true"
+        fpml-annotation:deprecatedReason="Replaced by Implementation Specification in msg header">
+        <xsd:sequence>
+            <xsd:element name="validation" type="Validation" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:simpleType name="BusinessDayConventionEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="FOLLOWING"/>
+            <xsd:enumeration value="FRN"/>
+            <xsd:enumeration value="MODFOLLOWING"/>
+            <xsd:enumeration value="PRECEDING"/>
+            <xsd:enumeration value="MODPRECEDING"/>
+            <xsd:enumeration value="NEAREST"/>
+            <xsd:enumeration value="NONE"/>
+            <xsd:enumeration value="NotApplicable"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="CashPhysicalEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Cash"/>
+            <xsd:enumeration value="Physical"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="DayOfWeekEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="MON"/>
+            <xsd:enumeration value="TUE"/>
+            <xsd:enumeration value="WED"/>
+            <xsd:enumeration value="THU"/>
+            <xsd:enumeration value="FRI"/>
+            <xsd:enumeration value="SAT"/>
+            <xsd:enumeration value="SUN"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="DayTypeEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Business"/>
+            <xsd:enumeration value="Calendar"/>
+            <xsd:enumeration value="CommodityBusiness"/>
+            <xsd:enumeration value="CurrencyBusiness"/>
+            <xsd:enumeration value="ExchangeBusiness"/>
+            <xsd:enumeration value="ScheduledTradingDay"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="DealtCurrencyEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="ExchangedCurrency1"/>
+            <xsd:enumeration value="ExchangedCurrency2"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <!-- 19/06/2013 Added new FXBarrierDirectionEnum, as supported in FpML 5.5 -->
+    <xsd:simpleType name="FxBarrierDirectionEnum">
+        <xsd:annotation>
+            <xsd:documentation source="http://www.FpML.org" xml:lang="en">The specification of whether the direction of a barrier within an FX OTC option is Down or Up.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Down">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The barrier is triggered if the observed rate is at or below the barrier level during the period of observation, or at the time of observation.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <xsd:enumeration value="Up">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The barrier is triggered if the observed rate is at or above the barrier level during the period of observation, or at the time of observation.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <!-- 19/06/2013 - removed ReverseKnockin and Reverseknockout as deprecated in 5.5 -->
+    <xsd:simpleType name="FxBarrierTypeEnum">
+        <xsd:annotation>
+            <xsd:documentation source="http://www.FpML.org" xml:lang="en">The specification of whether a barrier within an FX OTC option is a knockin or knockout.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Knockin">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The option exists if the spot rate is at or above, or at or below the barrier level according to the specified barrier direction.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <xsd:enumeration value="Knockout">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The option ceases to exist if the spot rate is at or above, or at or below the barrier level according to the specified barrier direction.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="FxTenorPeriodEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Broken"/>
+            <xsd:enumeration value="Today"/>
+            <xsd:enumeration value="Tomorrow"/>
+            <xsd:enumeration value="TomorrowNext"/>
+            <xsd:enumeration value="Spot"/>
+            <xsd:enumeration value="SpotNext"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PayoutEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Deferred"/>
+            <xsd:enumeration value="Immediate"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PeriodEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="D"/>
+            <xsd:enumeration value="W"/>
+            <xsd:enumeration value="M"/>
+            <xsd:enumeration value="Y"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PremiumQuoteBasisEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="PercentageOfCallCurrencyAmount"/>
+            <xsd:enumeration value="PercentageOfPutCurrencyAmount"/>
+            <xsd:enumeration value="CallCurrencyPerPutCurrency"/>
+            <xsd:enumeration value="PutCurrencyPerCallCurrency"/>
+            <xsd:enumeration value="Explicit"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PutCallEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Put"/>
+            <xsd:enumeration value="Call"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="QuoteBasisEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Currency1PerCurrency2"/>
+            <xsd:enumeration value="Currency2PerCurrency1"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="StrikeQuoteBasisEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="PutCurrencyPerCallCurrency"/>
+            <xsd:enumeration value="CallCurrencyPerPutCurrency"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <!-- Modified TriggerConditionEnum - values as supported in FpML 5.5. Note Above and Below have been deprecated, and AtOrAbove and AtOrBelow have been added -->
+    <xsd:simpleType name="TriggerConditionEnum">
+        <xsd:annotation>
+            <xsd:documentation source="http://www.FpML.org" xml:lang="en">The specification of whether a payout will occur on an option depending upon whether the spot rate is at or above or at or below the trigger rate.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="AtOrAbove">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The spot rate must be greater than or equal to the trigger rate.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <xsd:enumeration value="AtOrBelow">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The spot rate must be less than or equal to the trigger rate.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="TouchConditionEnum">
+        <xsd:annotation>
+            <xsd:documentation source="http://www.FpML.org" xml:lang="en">The specification of, for American-style digitals, whether the trigger level must be touched or not touched.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Touch">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The spot rate must have touched the predetermined trigger rate at any time over the life of the option for the payout to occur.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <xsd:enumeration value="Notouch">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The spot rate has not touched the predetermined trigger rate at any time over the life of the option for the payout to occur.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PointValue">
+        <xsd:restriction base="xsd:decimal">
+            <xsd:pattern value="1"/>
+            <xsd:pattern value="0.0*1"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:complexType name="CrossRate">
+        <xsd:complexContent>
+            <xsd:extension base="QuotedCurrencyPair">
+                <xsd:sequence>
+                    <xsd:element name="rate" type="PositiveDecimal"/>
+                    <xsd:sequence minOccurs="0">
+                        <xsd:element name="spotRate" type="PositiveDecimal"/>
+                        <xsd:element name="forwardPoints" type="xsd:decimal" minOccurs="0"/>
+                    </xsd:sequence>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="CutName">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="cutNameScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/cut-name"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ExchangeRate">
+        <xsd:sequence>
+            <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair"/>
+            <xsd:element name="rate" type="PositiveDecimal"/>
+            <xsd:sequence minOccurs="0">
+                <xsd:element name="spotRate" type="PositiveDecimal"/>
+                <xsd:sequence minOccurs="0">
+                    <xsd:element name="forwardPoints" type="xsd:decimal"/>
+                    <xsd:element name="pointValue" type="PointValue" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:sequence>
+            <xsd:element name="crossRate" type="CrossRate" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxAmericanExercise">
+        <xsd:complexContent>
+            <xsd:extension base="FxDigitalAmericanExercise">
+                <xsd:sequence>
+                    <xsd:element name="multipleExercise" type="FxMultipleExercise" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <!-- 19/06/2013, added in the direction element -->
+    <xsd:complexType name="FxBarrierFeature">
+        <xsd:sequence>
+            <xsd:element name="barrierType" type="FxBarrierTypeEnum">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">This specifies whether the option becomes effective ("knock-in") or is annulled ("knock-out") when the respective barrier event occurs.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="direction" type="FxBarrierDirectionEnum" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">This specifies whether the barrier direction is "Up" or "Down"; that is, that a barrier event occurs if the spot rate is at or above the trigger rate, or at or below the trigger rate during the period of observation of an american barrier, or at the times of observation of a discrete or european barrier.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair"/>
+            <xsd:element name="triggerRate" type="PositiveDecimal"/>
+            <xsd:element name="informationSource" type="InformationSource" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:sequence minOccurs="0">
+                <xsd:element name="observationStartDate" type="xsd:date"/>
+                <xsd:element name="observationEndDate" type="xsd:date" minOccurs="0"/>
+            </xsd:sequence>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxDigitalAmericanExercise">
+        <xsd:complexContent>
+            <xsd:extension base="Exercise">
+                <xsd:sequence>
+                    <xsd:element name="commencementDate" type="AdjustableOrRelativeDate"/>
+                    <xsd:element name="expiryDate" type="xsd:date"/>
+                    <xsd:element name="expiryTime" type="BusinessCenterTime" minOccurs="0"/>
+                    <xsd:element name="cutName" type="CutName" minOccurs="0"/>
+                    <xsd:element name="latestValueDate" type="xsd:date"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxDigitalOption">
+        <xsd:complexContent>
+            <xsd:extension base="Option">
+                <xsd:sequence>
+                    <xsd:element name="effectiveDate" type="AdjustableOrRelativeDate" minOccurs="0"/>
+                    <xsd:element name="tenorPeriod" type="Period" minOccurs="0"/>
+                    <xsd:sequence>
+                        <xsd:choice>
+                            <xsd:sequence>
+                                <xsd:element name="americanExercise"
+                                    type="FxDigitalAmericanExercise"/>
+                                <xsd:element name="touch" type="FxTouch" maxOccurs="unbounded"/>
+                            </xsd:sequence>
+                            <xsd:sequence>
+                                <xsd:element name="europeanExercise" type="FxEuropeanExercise"/>
+                                <xsd:element name="trigger" type="FxTrigger" maxOccurs="unbounded"/>
+                            </xsd:sequence>
+                        </xsd:choice>
+                        <xsd:element name="exerciseProcedure" type="ExerciseProcedure" minOccurs="0"
+                        />
+                    </xsd:sequence>
+                    <xsd:element name="payout" type="FxOptionPayout"/>
+                    <xsd:element name="volatility" type="xsd:decimal" minOccurs="0" maxOccurs="1" />
+                    <xsd:element name="premium" type="FxOptionPremium" minOccurs="0"
+                        maxOccurs="unbounded"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxEuropeanExercise">
+        <xsd:complexContent>
+            <xsd:extension base="Exercise">
+                <xsd:sequence>
+                    <xsd:element name="expiryDate" type="xsd:date"/>
+                    <xsd:element name="expiryTime" type="BusinessCenterTime" minOccurs="0"/>
+                    <xsd:element name="cutName" type="CutName" minOccurs="0"/>
+                    <xsd:element name="valueDate" type="xsd:date"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxMultipleExercise">
+        <xsd:sequence>
+            <xsd:element name="minimumNotionalAmount" type="NonNegativeMoney" minOccurs="0"/>
+            <xsd:element name="maximumNotionalAmount" type="NonNegativeMoney" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxOption">
+        <xsd:complexContent>
+            <xsd:extension base="Option">
+                <xsd:sequence>
+                    <xsd:element name="effectiveDate" type="AdjustableOrRelativeDate" minOccurs="0"/>
+                    <xsd:element name="tenorPeriod" type="Period" minOccurs="0"/>
+                    <xsd:sequence>
+                        <xsd:choice>
+                            <xsd:element name="americanExercise" type="FxAmericanExercise"/>
+                            <xsd:element name="europeanExercise" type="FxEuropeanExercise"/>
+                        </xsd:choice>
+                        <xsd:element name="exerciseProcedure" type="ExerciseProcedure" minOccurs="0"
+                        />
+                    </xsd:sequence>
+                    <xsd:sequence>
+                        <xsd:element name="putCurrencyAmount" type="NonNegativeMoney"/>
+                        <xsd:element name="callCurrencyAmount" type="NonNegativeMoney"/>
+                    </xsd:sequence>
+                    <xsd:element name="soldAs" type="PutCallEnum" minOccurs="0"/>
+                    <xsd:sequence>
+                        <xsd:element name="strike" type="FxStrikePrice"/>
+                        <xsd:element name="spotRate" type="PositiveDecimal" minOccurs="0"/>
+                        <xsd:element name="volatility" type="xsd:decimal" minOccurs="0" maxOccurs="1" />
+                    </xsd:sequence>
+                    <xsd:element name="features" type="FxOptionFeatures" minOccurs="0"/>
+                    <xsd:element name="premium" type="FxOptionPremium" minOccurs="0"
+                        maxOccurs="unbounded"/>
+                    <xsd:element name="cashSettlement" type="FxCashSettlement" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxOptionFeatures">
+        <xsd:sequence>
+            <xsd:element name="barrier" type="FxBarrierFeature" maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <!--
+        <xsd:choice>
+            <xsd:sequence>
+                <xsd:element name="asian" type="FxAsianFeature"/>
+                
+                <xsd:element name="barrier" type="FxBarrierFeature" minOccurs="0"
+                    maxOccurs="unbounded"/>
+            </xsd:sequence>
+            <xsd:element name="barrier" type="FxBarrierFeature" maxOccurs="unbounded"/>
+        </xsd:choice>
+        -->
+    </xsd:complexType>
+    <xsd:complexType name="FxOptionPayout">
+        <xsd:complexContent>
+            <xsd:extension base="NonNegativeMoney">
+                <xsd:sequence>
+                    <xsd:element name="payoutStyle" type="PayoutEnum"/>
+                    <xsd:element name="settlementInformation" type="SettlementInformation"
+                        minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxOptionPremium">
+        <xsd:complexContent>
+            <xsd:extension base="NonNegativePayment">
+                <xsd:sequence>
+                    <xsd:element name="settlementInformation" type="SettlementInformation"
+                        minOccurs="0"/>
+                    <xsd:element name="quote" type="PremiumQuote" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="SimplePayment">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">A complex type to specified payments in a simpler fashion than the Payment type. This construct should be used from the version 4.3 onwards.</xsd:documentation>
+            <!-- Needed for CLC
+                <xsd:appinfo>
+                <view:skip view="pretrade" rationale="Unsupported"/>
+                </xsd:appinfo>-->
+        </xsd:annotation>
+        <xsd:complexContent>
+            <xsd:extension base="PaymentBase">
+                <xsd:sequence>
+                    <xsd:group ref="PayerReceiver.model"></xsd:group>
+                    <xsd:element name="paymentAmount" type="NonNegativeMoney" />
+                    <xsd:element name="paymentDate" type="AdjustableOrRelativeDate">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The payment date. This date is subject to adjustment in accordance with any applicable business day convention.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableDate2">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">A type that is different from AdjustableDate in two regards. First, date adjustments can be specified with either a dateAdjustments element or a reference to an existing dateAdjustments element. Second, it does not require the specification of date adjustments.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:sequence>
+            <xsd:element name="unadjustedDate" type="IdentifiedDate">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">A date subject to adjustment.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="dateAdjustments" type="BusinessDayAdjustments">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The business day convention and financial business centers used for adjusting the date if it would otherwise fall on a day that is not a business dat in the specified business centers.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                <xsd:element name="dateAdjustmentsReference" type="BusinessDayAdjustmentsReference">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">A pointer style reference to date adjustments defined elsewhere in the document.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+            </xsd:choice>
+            <xsd:element name="adjustedDate" type="IdentifiedDate" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The date once the adjustment has been performed. (Note that this date may change if the business center holidays change).</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID" />
+    </xsd:complexType>
+    <xsd:complexType name="CashflowNotional">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">The notional/principal value/quantity/volume used to compute the cashflow.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:sequence>
+            <xsd:choice>
+                <xsd:element name="currency" type="Currency">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The currency in which an amount is denominated.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                <xsd:element name="units" type="xsd:normalizedString">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The units in which an amount (not monetary) is denominated.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+            </xsd:choice>
+            <xsd:element name="amount" type="xsd:decimal">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The quantity of notional (in currency or other units).</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID" />
+    </xsd:complexType>
+    <xsd:complexType name="GenericFrequency">
+        <xsd:complexContent>
+            <xsd:extension base="Frequency">
+                <xsd:choice minOccurs="0">
+                    <xsd:element name="payerPartyReference" type="PartyReference" />
+                    <xsd:element name="underlyerReference" type="UnderlyerReference" />
+                </xsd:choice>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="GenericExerciseStyle">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">The data type used to hold the exercise style description of an option in a generic product (e.g. American, European, Bermudan).</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="exerciseStyleScheme" type="xsd:anyURI" default="http://www.fpml.org/coding-scheme/generic-exercise-style">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The value scheme used with this property.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:attribute>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="GenericOptionStrike">
+        <xsd:complexContent>
+            <xsd:extension base="EquityStrike">
+                <xsd:sequence>
+                    <xsd:element name="units" type="xsd:normalizedString" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The units in which an amount (not monetary) is denominated.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:group name="GenericOptionAttributes.model">
+        <xsd:sequence>
+            <xsd:element name="optionType" type="OptionType" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">For options, what type of option it is (e.g. butterfly).</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="commencementDate" type="AdjustableDate2" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">For options, the earliest exercise date of the option (corresponds to the option lock-out period).</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="exerciseStyle" type="GenericExerciseStyle" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">For options, whether the option is a put or call option.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="strike" type="GenericOptionStrike" minOccurs="0" maxOccurs="unbounded">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The option strike or strikes.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:complexType name="EquityStrike">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">A type for defining the strike price for an equity option. The strike price is either: (i) in respect of an index option transaction, the level of the relevant index specified or otherwise determined in the transaction; or (ii) in respect of a share option transaction, the price per share specified or otherwise determined in the transaction. This can be expressed either as a percentage of notional amount or as an absolute value.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:sequence>
+            <xsd:choice>
+                <xsd:element name="strikePrice" type="xsd:decimal" minOccurs="0">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The price or level at which the option has been struck.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                <xsd:sequence>
+                    <xsd:element name="strikePercentage" type="xsd:decimal" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The price or level expressed as a percentage of the forward starting spot price.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="strikeDeterminationDate" type="AdjustableOrRelativeDate" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The date on which the strike is determined, where this is not the effective date of a forward starting option.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                </xsd:sequence>
+            </xsd:choice>
+            <xsd:element name="currency" type="Currency" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The currency in which an amount is denominated.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="IdentifiedCurrency">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">Specifies Currency with ID attribute.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleContent>
+            <xsd:extension base="Currency">
+                <xsd:attribute name="id" type="xsd:ID" />
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:simpleType name="SettlementTypeEnum">
+        <xsd:annotation>
+            <xsd:documentation source="http://www.FpML.org" xml:lang="en">Shows how the transaction is to be settled when it is exercised.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:restriction base="xsd:token">
+            <!--The SettlementTypeEnum list will be broken down into union with CashPhysicalEnum-->
+            <xsd:enumeration value="Cash">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The intrinsic value of the option will be delivered by way of a cash settlement amount determined, (i) by reference to the differential between the strike price and the settlement price; or (ii) in accordance with a bilateral agreement between the parties</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <!--The SettlementTypeEnum list will be broken down into union with CashPhysicalEnum-->
+            <xsd:enumeration value="Physical">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">The securities underlying the transaction will be delivered by (i) in the case of a call, the seller to the buyer, or (ii) in the case of a put, the buyer to the seller versus a settlement amount equivalent to the strike price per share</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <xsd:enumeration value="Election">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">Allow Election of either Cash or Physical settlement</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+            <!-- APP added for EQS PSA CFD proposal -->
+            <xsd:enumeration value="CashOrPhysical">
+                <xsd:annotation>
+                    <xsd:documentation source="http://www.FpML.org" xml:lang="en">Allow use of either Cash or Physical settlement without prior Election</xsd:documentation>
+                </xsd:annotation>
+            </xsd:enumeration>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:complexType name="GenericProduct">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">Simple product representation providing key information about a variety of different products. Generic products - for use in Transparency reporting to define a product that represents an OTC derivative transaction whose economics are not fully described using an FpML schema. In other views, generic products are present for convenience to support internal messaging and workflows that are cross-product. Generic products are not full trade representations as such they are not intended to be used for confirming trades.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:complexContent>
+            <xsd:extension base="Product">
+                <xsd:sequence>
+                    <xsd:element name="multiLeg" type="xsd:boolean" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">Indicates whether this transaction has multiple components, not all of which may be reported. The use of this field is not recommended, and it may be deprecated in a future version of this standard.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:choice minOccurs="0">
+                        <xsd:group ref="BuyerSeller.model">
+                            <xsd:annotation>
+                                <xsd:documentation xml:lang="en">The buying and selling party for the product. This is commonly used for options, but may also be used for other products.</xsd:documentation>
+                            </xsd:annotation>
+                        </xsd:group>
+                        <xsd:element name="counterpartyReference" type="PartyReference" minOccurs="0" maxOccurs="2" />
+                    </xsd:choice>
+                    <xsd:element name="premium" type="SimplePayment" minOccurs="0" />
+                    <xsd:element name="effectiveDate" type="AdjustableDate2" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The earliest of all the effective dates of all constituent streams.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="expirationDate" type="AdjustableDate2" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">For options, the last exercise date of the option.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="terminationDate" type="AdjustableDate2" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The latest of all of the termination (accrual end) dates of the constituent or underlying streams.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="underlyer" type="TradeUnderlyer2" minOccurs="0" maxOccurs="unbounded">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The set of underlyers to the trade that can be used in computing the trade's cashflows. If this information is needed to identify the trade, all of the trade's underlyers should be specified, whether or not they figure into the cashflow calculation. Otherwise, only those underlyers used to compute this particular cashflow need be supplied.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="notional" type="CashflowNotional" minOccurs="0" maxOccurs="unbounded">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The notional or notionals in effect on the reporting date.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <!--
+                    <xsd:group ref="GenericCommodityAttributes.model" minOccurs="0" />
+                    <xsd:group ref="GenericEquityAttributes.model" minOccurs="0" />
+                    -->
+                    <xsd:group ref="GenericOptionAttributes.model" minOccurs="0" />
+                    <xsd:element name="paymentFrequency" type="GenericFrequency" minOccurs="0" maxOccurs="unbounded" />
+                    <xsd:element name="resetFrequency" type="GenericResetFrequency" minOccurs="0" maxOccurs="unbounded" />
+                    <xsd:element name="settlementCurrency" type="IdentifiedCurrency" minOccurs="0" maxOccurs="unbounded">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">The currency or currencies in which the product can settle.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="settlementType" type="SettlementTypeEnum" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">How the trade settles (cash or physical). This element is also used for CFTC the "Delivery Type" field.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <!--<xsd:element name="dayCountFraction" type="DayCountFraction" minOccurs="0" maxOccurs="unbounded">
+                        <xsd:annotation>
+                        <xsd:documentation xml:lang="en">Specifies a day count fraction or fractions that apply to the trade; this is provided to meet regulatory reporting requirements, but is not sufficient to to fully represent the economics of the trade..</xsd:documentation>
+                        </xsd:annotation>
+                        </xsd:element>-->
+                    <!--
+                        <xsd:choice>
+                        <xsd:element name="dayCountFraction" type="DayCountFraction" minOccurs="0" maxOccurs="unbounded">
+                        <xsd:annotation>
+                        <xsd:documentation xml:lang="en">Specifies a day count fraction or fractions that apply to the trade; this is provided to meet regulatory reporting requirements, but is not sufficient to to fully represent the economics of the trade..</xsd:documentation>
+                        </xsd:annotation>
+                        </xsd:element>
+                        <xsd:element name="dayCountConvention" type="GenericDayCount" minOccurs="0" maxOccurs="unbounded">
+                        <xsd:annotation>
+                        <xsd:documentation xml:lang="en">Specifies a day count fraction or fractions that apply to the trade; this is provided to meet regulatory reporting requirements, but is not sufficient to to fully represent the economics of the trade. This version allows the day count to be linked to an underlying asset.</xsd:documentation>
+                        </xsd:annotation>
+                        </xsd:element>
+                        </xsd:choice>
+                    -->
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="GenericResetFrequency">
+        <xsd:complexContent>
+            <xsd:extension base="Frequency">
+                <xsd:sequence>
+                    <xsd:element name="underlyerReference" type="UnderlyerReference" minOccurs="0" />
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="OptionType">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">A flexible description of the type or characteristics of an option or strategy, e.g. butterfly, condor, chooser. For use with Generic products in Transparency reporting. Generic products define a product that represents an OTC derivative transaction whose economics are not fully described using an FpML schema. In other views, generic products are present for convenience to support internal messaging and workflows that are cross-product. Generic products are not full trade representations as such they are not intended to be used for confirming trades.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="optionTypeScheme" type="xsd:anyURI" default="http://www.fpml.org/coding-scheme/option-type">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The type scheme used with this option type.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:attribute>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="TradeUnderlyer2">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">The underlying asset/index/reference price etc. whose rate/price may be observed to compute the value of the cashflow. It can be an index, fixed rate, listed security, quoted currency pair, or a reference entity (for credit derivatives). For use with Generic products in Transparency reporting. Generic products define a product that represents an OTC derivative transaction whose economics are not fully described using an FpML schema. In other views, generic products are present for convenience to support internal messaging and workflows that are cross-product. Generic products are not full trade representations as such they are not intended to be used for confirming trades.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:sequence>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="exchangeRate" type="GenericProductExchangeRate">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The rate of exchange between two currencies.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                <!--
+                <xsd:element ref="underlyingAsset">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">Define the underlying asset, either a listed security or other instrument.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                -->
+                <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">Describes the composition of a rate that has been quoted. This includes the two currencies and the quotation relationship between the two currencies.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                <!--
+                <xsd:element name="referenceEntity" type="LegalEntity">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The corporate or sovereign entity on which you are buying or selling protection and any successor that assumes all or substantially all of its contractual and other obligations. It is vital to use the correct legal name of the entity and to be careful not to choose a subsidiary if you really want to trade protection on a parent company. Please note, Reference Entities cannot be senior or subordinated. It is the obligations of the Reference Entities that can be senior or subordinated. ISDA 2003 Term: Reference Entity</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                -->
+            </xsd:choice>
+            <!--
+            <xsd:element name="averagingMethod" type="AveragingMethodEnum" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The parties may specify a Method of Averaging where more than one pricing Dates is being specified as being applicable. This defines the averaging method applicable to this asset (used for Commodities).</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            -->
+            <xsd:choice minOccurs="0">
+                <xsd:group ref="PayerReceiver.model">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">Specifies the parties responsible for paying vs. receiving this asset.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:group>
+                <xsd:group ref="BuyerSeller.model">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">The buying and selling party for the product. This is commonly used for options, but may also be used for other products.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:group>
+            </xsd:choice>
+            <!--
+            <xsd:element name="dayCountFraction" type="DayCountFraction" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">Specifies a day count fraction or fractions that apply to this underlyer; this is provided to meet regulatory reporting requirements, but is not sufficient to to fully represent the economics of the trade..</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            -->
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID" />
+    </xsd:complexType>
+    <xsd:complexType name="GenericProductQuotedCurrencyPair">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">A type that describes the composition of a rate that has been quoted or is to be quoted. This includes the two currencies and the quotation relationship between the two currencies and is used as a building block throughout the FX specification.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:sequence>
+            <xsd:element name="currency1" type="Currency">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The first currency specified when a pair of currencies is to be evaluated.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="currency2" type="Currency">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The second currency specified when a pair of currencies is to be evaluated.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="quoteBasis" type="QuoteBasisEnum">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The method by which the exchange rate is quoted.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="GenericProductExchangeRate">
+        <xsd:annotation>
+            <xsd:documentation xml:lang="en">A type that is used for describing the exchange rate for a particular transaction.</xsd:documentation>
+        </xsd:annotation>
+        <xsd:sequence>
+            <xsd:element name="quotedCurrencyPair" type="GenericProductQuotedCurrencyPair">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">Defines the two currencies for an FX trade and the quotation relationship between the two currencies.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="rate" type="PositiveDecimal" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The rate of exchange between the two currencies of the leg of a deal. Must be specified with a quote basis.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:sequence minOccurs="0">
+                <xsd:element name="spotRate" type="PositiveDecimal" minOccurs="0">
+                    <xsd:annotation>
+                        <xsd:documentation xml:lang="en">An element used for FX forwards and certain types of FX OTC options. For deals consumated in the FX Forwards Market, this represents the current market rate for a particular currency pair. For barrier and digital/binary options, it can be useful to include the spot rate at the time the option was executed to make it easier to know whether the option needs to move "up" or "down" to be triggered.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:element>
+                <xsd:sequence minOccurs="0">
+                    <xsd:element name="forwardPoints" type="xsd:decimal" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">An optional element used for deals consumated in the FX Forwards market. Forward points represent the interest rate differential between the two currencies traded and are quoted as a preminum or a discount. Forward points are added to, or subtracted from, the spot rate to create the rate of the forward trade.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                    <xsd:element name="pointValue" type="PointValue" minOccurs="0">
+                        <xsd:annotation>
+                            <xsd:documentation xml:lang="en">An optional element that documents the size of point (pip) in which a rate was quoted (or in this case, forwardPoints are calculated). Point (pip) size varies by currency pair: major currencies are all traded in points of 0.0001, with the exception of JPY which has a point size of 0.01.</xsd:documentation>
+                        </xsd:annotation>
+                    </xsd:element>
+                </xsd:sequence>
+            </xsd:sequence>
+            <xsd:element name="crossRate" type="CrossRate" minOccurs="0" maxOccurs="unbounded">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">An optional element that allow for definition of the currency exchange rates used to cross between the traded currencies for non-base currency FX contracts.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="UnderlyerReference">
+        <xsd:annotation>
+            <xsd:documentation>Reference to an underlyer</xsd:documentation>
+        </xsd:annotation>
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" />
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    
+    
+    
+    
+    
+    <xsd:complexType name="FxSingleLeg">
+        <xsd:complexContent>
+            <xsd:extension base="Product">
+                <xsd:sequence>
+                    <xsd:group ref="FxCoreDetails.model"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxStrikePrice">
+        <xsd:sequence>
+            <xsd:element name="rate" type="PositiveDecimal"/>
+            <xsd:element name="strikeQuoteBasis" type="StrikeQuoteBasisEnum"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <!--
+    <xsd:complexType name="FxSwap">
+        <xsd:complexContent>
+            <xsd:extension base="Product">
+                <xsd:sequence>
+                    <xsd:element name="nearLeg" type="FxSwapLeg"/>
+                    <xsd:element name="farLeg" type="FxSwapLeg"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="FxSwapLeg">
+        <xsd:complexContent>
+            <xsd:extension base="Leg">
+                <xsd:sequence>
+                    <xsd:element name="tradeIdentifierReference"
+                        type="PartyTradeIdentifierReference" minOccurs="0"/>
+                    <xsd:group ref="FxCoreDetails.model"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    -->
+    <!-- 19/06/2013 Modified FxTouch structure, ading in TriggerConditionEnum, as supported in FpML 5.5 -->
+    <xsd:complexType name="FxTouch">
+        <xsd:sequence>
+            <xsd:element name="touchCondition" type="TouchConditionEnum">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">This specifies whether the applied trigger is a touch or no touch type.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="direction" type="TriggerConditionEnum" minOccurs="0">
+                <xsd:annotation>
+                    <xsd:documentation>This specifies whether the trigger direction is "AtOrAbove" or "AtOrBelow; that is, that a barrier event occurs if the spot rate is at or above the trigger rate, or at or below the trigger rate during the period of observation of an american trigger, or at the times of observation of a discrete trigger.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair"/>
+            <xsd:element name="triggerRate" type="PositiveDecimal"/>
+            <xsd:element name="spotRate" type="PositiveDecimal" minOccurs="0"/>
+            <!-- Information Source has been made non mandatory -->
+            <xsd:element name="informationSource" type="InformationSource" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:sequence minOccurs="0">
+                <xsd:element name="observationStartDate" type="xsd:date"/>
+                <xsd:element name="observationEndDate" type="xsd:date"/>
+            </xsd:sequence>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxTrigger">
+        <xsd:sequence>
+            <xsd:element name="triggerCondition" type="TriggerConditionEnum">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The condition that applies to a european trigger applied to an FX digital option. It determines where the rate at expiry date and time at must be relative to the triggerRate for the option to be exercisable. The allowed values are "AtOrAbove" and "AtOrBelow". DEPRECATE: Values "Above" and "Below" are deprecated.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair"/>
+            <xsd:element name="triggerRate" type="PositiveDecimal">
+                <xsd:annotation>
+                    <xsd:documentation xml:lang="en">The market rate is observed relative to the trigger rate, and if it is found to be on the predefined side of (above or below) the trigger rate, a barrier event is deemed to have occurred.</xsd:documentation>
+                </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="spotRate" type="PositiveDecimal" minOccurs="0"/>
+            <!-- Information Source has been made non mandatory -->
+            <xsd:element name="informationSource" type="InformationSource" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="PremiumQuote">
+        <xsd:sequence>
+            <xsd:element name="value" type="xsd:decimal"/>
+            <xsd:element name="quoteBasis" type="PremiumQuoteBasisEnum"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:group name="FxCoreDetails.model">
+        <xsd:sequence>
+            <xsd:element name="exchangedCurrency1" type="Payment"/>
+            <xsd:element name="exchangedCurrency2" type="Payment"/>
+            <xsd:element name="dealtCurrency" type="DealtCurrencyEnum" minOccurs="0"/>
+            <xsd:group ref="FxTenor.model" minOccurs="0"/>
+            <xsd:choice>
+                <xsd:element name="valueDate" type="xsd:date"/>
+                <xsd:sequence>
+                    <xsd:element name="currency1ValueDate" type="xsd:date"/>
+                    <xsd:element name="currency2ValueDate" type="xsd:date"/>
+                </xsd:sequence>
+            </xsd:choice>
+            <xsd:element name="exchangeRate" type="ExchangeRate"/>
+            <xsd:element name="nonDeliverableSettlement" type="FxCashSettlement" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="FxTenor.model">
+        <xsd:choice>
+            <xsd:element name="tenorName">
+                <xsd:simpleType>
+                    <xsd:restriction base="FxTenorPeriodEnum"/>
+                </xsd:simpleType>
+            </xsd:element>
+            <xsd:element name="tenorPeriod" type="Period"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:element name="fxSingleLeg" type="FxSingleLeg" substitutionGroup="product"/>
+    <!--<xsd:element name="fxSwap" type="FxSwap" substitutionGroup="product"/>-->
+    <xsd:element name="fxOption" type="FxOption" substitutionGroup="product"/>
+    <xsd:element name="fxDigitalOption" type="FxDigitalOption" substitutionGroup="product"/>
+    <xsd:element name="genericProduct" type="GenericProduct" substitutionGroup="product"/>
+    <xsd:complexType name="CorrectableRequestMessage">
+        <xsd:complexContent>
+            <xsd:extension base="RequestMessage">
+                <xsd:sequence>
+                    <xsd:element name="isCorrection" type="xsd:boolean" minOccurs="0"/>
+                    <xsd:group ref="CorrelationAndSequence.model" minOccurs="0"/>
+                    <xsd:group ref="OnBehalfOf.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="CorrelationId">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:normalizedString">
+                <xsd:attribute name="correlationIdScheme" type="xsd:anyURI" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="EventIdentifier">
+        <xsd:choice>
+            <xsd:sequence>
+                <xsd:group ref="CorrelationId.model"/>
+                <xsd:group ref="Sequence.model" minOccurs="0" fpml-annotation:deprecated="true"
+                    fpml-annotation:deprecatedReason="Event requests should be for the whole workflow, not a specific message"
+                />
+            </xsd:sequence>
+            <xsd:element name="tradeIdentifier" type="TradeIdentifier"/>
+        </xsd:choice>
+    </xsd:complexType>
+    <xsd:complexType name="EventStatus">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="eventStatusScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/event-status"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="EventStatusItem">
+        <xsd:sequence>
+            <xsd:element name="eventIdentifier" type="EventIdentifier"/>
+            <xsd:element name="status" type="EventStatus"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="EventStatusResponse">
+        <xsd:complexContent>
+            <xsd:extension base="ResponseMessage">
+                <xsd:sequence>
+                    <xsd:element name="statusItem" type="EventStatusItem" maxOccurs="unbounded"/>
+                    <xsd:group ref="PartiesAndAccounts.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="Message" abstract="true">
+        <xsd:complexContent>
+            <xsd:extension base="Document"/>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="MessageAddress">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="messageAddressScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MessageHeader" abstract="true">
+        <xsd:sequence>
+            <xsd:element name="messageId" type="MessageId"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="MessageId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="messageIdScheme" type="xsd:anyURI" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ImplementationSpecification">
+        <xsd:sequence>
+            <xsd:element name="name" type="xsd:normalizedString" minOccurs="0"/>
+            <xsd:element name="version" type="ImplementationSpecificationVersion" minOccurs="0"/>
+            <xsd:element name="date" type="xsd:date" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ImplementationSpecificationVersion">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="implementationSpecificationVersionScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyMessageInformation">
+        <xsd:sequence>
+            <xsd:element name="partyReference" type="PartyReference"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="RequestMessage" abstract="true">
+        <xsd:complexContent>
+            <xsd:extension base="Message">
+                <xsd:sequence>
+                    <xsd:element ref="fxweb:tradeSTPHeader" minOccurs="0"/>
+                    <xsd:element name="header" type="RequestMessageHeader"/>
+                    <!-- Modification. Made Validation.model optional -->
+                    <xsd:group ref="Validation.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="RequestMessageHeader">
+        <xsd:complexContent>
+            <xsd:extension base="MessageHeader">
+                <xsd:sequence>
+                    <xsd:group ref="MessageHeader.model"/>
+                    <xsd:element ref="fxwebfpml:uniqueTradeId"/>
+                    <xsd:element ref="fxwebfpml:sequenceNumber"/>
+                    <xsd:element ref="fxwebfpml:serviceName"/>
+                    <xsd:element ref="fxwebfpml:action"/>
+                    <xsd:element ref="fxwebfpml:side"/>
+                    <xsd:element ref="fxwebfpml:executionSource"/>
+                    <xsd:element ref="fxwebfpml:executionType" minOccurs="0" />
+                    <xsd:element ref="fxwebfpml:event" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="ResponseMessage" abstract="true">
+        <xsd:complexContent>
+            <xsd:extension base="Message">
+                <xsd:sequence>
+                    <xsd:element name="header" type="ResponseMessageHeader"/>
+                    <xsd:group ref="Validation.model" minOccurs="0"/>
+                    <xsd:group ref="CorrelationAndOptionalSequence.model" minOccurs="0"/>
+                    <xsd:group ref="OnBehalfOf.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="ResponseMessageHeader">
+        <xsd:complexContent>
+            <xsd:extension base="MessageHeader">
+                <xsd:sequence>
+                    <xsd:element name="inReplyTo" type="MessageId"/>
+                    <xsd:group ref="MessageHeader.model"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:group name="Correlation.model">
+        <xsd:sequence>
+            <xsd:element name="parentCorrelationId" type="CorrelationId" minOccurs="0"/>
+            <xsd:group ref="CorrelationId.model"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="CorrelationAndOptionalSequence.model">
+        <xsd:sequence>
+            <xsd:group ref="Correlation.model"/>
+            <xsd:group ref="Sequence.model" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="CorrelationAndSequence.model">
+        <xsd:sequence>
+            <xsd:group ref="Correlation.model"/>
+            <xsd:group ref="Sequence.model"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="CorrelationId.model">
+        <xsd:sequence>
+            <xsd:element name="correlationId" type="CorrelationId"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="MessageHeader.model">
+        <xsd:sequence>
+            <xsd:element name="sentBy" type="MessageAddress"/>
+            <xsd:element name="sendTo" type="MessageAddress" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="copyTo" type="MessageAddress" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="creationTimestamp" type="xsd:dateTime"/>
+            <xsd:element name="expiryTimestamp" type="xsd:dateTime" minOccurs="0"/>
+            <xsd:element name="implementationSpecification" type="ImplementationSpecification"
+                minOccurs="0"/>
+            <xsd:element name="partyMessageInformation" type="PartyMessageInformation" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element ref="dsig:Signature" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="Sequence.model">
+        <xsd:sequence>
+            <xsd:element name="sequenceNumber" type="xsd:positiveInteger"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:element name="eventStatusResponse" type="EventStatusResponse"/>
+    <xsd:complexType name="Option" abstract="true">
+        <xsd:complexContent>
+            <xsd:extension base="Product">
+                <xsd:sequence>
+                    <xsd:group ref="BuyerSeller.model"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:simpleType name="CorrelationValue">
+        <xsd:restriction base="xsd:decimal">
+            <xsd:minInclusive value="-1"/>
+            <xsd:maxInclusive value="1"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="HourMinuteTime">
+        <xsd:restriction base="xsd:time">
+            <xsd:pattern value="[0-2][0-9]:[0-5][0-9]:00"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="Initial">
+        <xsd:restriction base="xsd:normalizedString">
+            <xsd:length value="1"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="NonNegativeDecimal">
+        <xsd:restriction base="xsd:decimal">
+            <xsd:minInclusive value="0"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PositiveDecimal">
+        <xsd:restriction base="xsd:decimal">
+            <xsd:minExclusive value="0"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="Scheme">
+        <xsd:restriction base="xsd:normalizedString">
+            <xsd:maxLength value="255"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:complexType name="Account">
+        <xsd:sequence>
+            <xsd:element name="accountId" type="AccountId" maxOccurs="unbounded"/>
+            <xsd:element name="accountName" type="AccountName" minOccurs="0"/>
+            <xsd:element name="accountType" type="AccountType" minOccurs="0"/>
+            <xsd:choice>
+                <xsd:sequence>
+                    <xsd:element name="accountBeneficiary" type="PartyReference"/>
+                    <xsd:element name="servicingParty" type="PartyReference" minOccurs="0"/>
+                </xsd:sequence>
+                <xsd:element name="servicingParty" type="PartyReference"/>
+            </xsd:choice>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID" use="required"/>
+    </xsd:complexType>
+    <xsd:complexType name="AccountId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="accountIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="AccountName">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="accountNameScheme" type="xsd:anyURI" use="optional"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="AccountReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required" ecore:reference="Account"
+                />
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="AccountType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="accountTypeScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Address">
+        <xsd:sequence>
+            <xsd:element name="streetAddress" type="StreetAddress" minOccurs="0"/>
+            <xsd:element name="city" type="xsd:string" minOccurs="0"/>
+            <xsd:element name="state" type="xsd:string" minOccurs="0"/>
+            <xsd:element name="country" type="CountryCode" minOccurs="0"/>
+            <xsd:element name="postalCode" type="xsd:string" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableDate">
+        <xsd:group ref="AdjustableDate.model"/>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableDates">
+        <xsd:sequence>
+            <xsd:element name="unadjustedDate" type="IdentifiedDate" maxOccurs="unbounded"/>
+            <xsd:element name="dateAdjustments" type="BusinessDayAdjustments"/>
+            <xsd:element name="adjustedDate" type="IdentifiedDate" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID" use="optional"/>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableDatesOrRelativeDateOffset">
+        <xsd:choice>
+            <xsd:element name="adjustableDates" type="AdjustableDates"/>
+            <xsd:element name="relativeDate" type="RelativeDateOffset"/>
+        </xsd:choice>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableOrAdjustedDate">
+        <xsd:choice>
+            <xsd:group ref="AdjustableDate.model"/>
+            <xsd:element name="adjustedDate" type="IdentifiedDate"/>
+        </xsd:choice>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableOrRelativeDate">
+        <xsd:choice>
+            <xsd:element name="adjustableDate" type="AdjustableDate"/>
+            <xsd:element name="relativeDate" type="RelativeDateOffset"/>
+        </xsd:choice>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustableOrRelativeDates">
+        <xsd:choice>
+            <xsd:element name="adjustableDates" type="AdjustableDates"/>
+            <xsd:element name="relativeDates" type="RelativeDates"/>
+        </xsd:choice>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="AdjustedRelativeDateOffset">
+        <xsd:complexContent>
+            <xsd:extension base="RelativeDateOffset">
+                <xsd:sequence>
+                    <xsd:element name="relativeDateAdjustments" type="BusinessDayAdjustments"
+                        minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="AmountReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <!--
+    <xsd:complexType name="AmountSchedule">
+        <xsd:complexContent>
+            <xsd:extension base="Schedule">
+                <xsd:sequence>
+                    <xsd:element name="currency" type="Currency"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    -->
+    <xsd:complexType name="AssetClass">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="assetClassScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/asset-class-simple"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="AutomaticExercise">
+        <xsd:sequence>
+            <xsd:element name="thresholdRate" type="xsd:decimal"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Beneficiary">
+        <xsd:sequence>
+            <xsd:group ref="RoutingIdentification.model"/>
+            <xsd:element name="beneficiaryPartyReference" type="PartyReference" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:complexType name="BrokerConfirmation">
+        <xsd:sequence>
+            <xsd:element name="brokerConfirmationType" type="BrokerConfirmationType"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="BrokerConfirmationType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="brokerConfirmationTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/broker-confirmation-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessCenter">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="businessCenterScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/business-center"/>
+                <xsd:attribute name="id" type="xsd:ID"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessCenters">
+        <xsd:sequence>
+            <xsd:element name="businessCenter" type="BusinessCenter" maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessCentersReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"
+                    ecore:reference="BusinessCenters"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessCenterTime">
+        <xsd:sequence>
+            <xsd:element name="hourMinuteTime" type="HourMinuteTime"/>
+            <xsd:element name="businessCenter" type="BusinessCenter"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessDateRange">
+        <xsd:complexContent>
+            <xsd:extension base="DateRange">
+                <xsd:sequence>
+                    <xsd:element name="businessDayConvention" type="BusinessDayConventionEnum"/>
+                    <xsd:group ref="BusinessCentersOrReference.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessDayAdjustments">
+        <xsd:sequence>
+            <xsd:element name="businessDayConvention" type="BusinessDayConventionEnum"/>
+            <xsd:group ref="BusinessCentersOrReference.model" minOccurs="0"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessDayAdjustmentsReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"
+                    ecore:reference="BusinessDayAdjustments"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessUnit">
+        <xsd:sequence>
+            <xsd:element name="name" type="xsd:string" minOccurs="0"/>
+            <xsd:element name="businessUnitId" type="Unit" minOccurs="0"/>
+            <xsd:element name="contactInfo" type="ContactInformation" minOccurs="0"/>
+            <xsd:element name="country" type="CountryCode" minOccurs="0"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessUnitReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"
+                    ecore:reference="BusinessUnit"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="BusinessUnitRole">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="unitRoleScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/unit-role"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="CalculationAgent">
+        <xsd:choice>
+            <xsd:element name="calculationAgentPartyReference" type="PartyReference"
+                maxOccurs="unbounded"/>
+            <xsd:element name="calculationAgentParty" type="CalculationAgentPartyEnum"/>
+        </xsd:choice>
+    </xsd:complexType>
+    <xsd:complexType name="ContactInformation">
+        <xsd:sequence>
+            <xsd:element name="telephone" type="TelephoneNumber" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="email" type="xsd:normalizedString" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="address" type="Address" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ContractualDefinitions">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="contractualDefinitionsScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/contractual-definitions"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ContractualMatrix">
+        <xsd:sequence>
+            <xsd:element name="matrixType" type="MatrixType"/>
+            <xsd:element name="publicationDate" type="xsd:date" minOccurs="0"/>
+            <xsd:element name="matrixTerm" type="MatrixTerm" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ContractualSupplement">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="contractualSupplementScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/contractual-supplement"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ContractualTermsSupplement">
+        <xsd:sequence>
+            <xsd:element name="type" type="ContractualSupplement"/>
+            <xsd:element name="publicationDate" type="xsd:date" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="CorrespondentInformation">
+        <xsd:sequence>
+            <xsd:group ref="RoutingIdentification.model"/>
+            <xsd:element name="correspondentPartyReference" type="PartyReference" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="CountryCode">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:token">
+                <xsd:attribute name="countryScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/ext/iso3166"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="CreditSupportAgreement">
+        <xsd:sequence>
+            <xsd:element name="type" type="CreditSupportAgreementType"/>
+            <xsd:element name="date" type="xsd:date"/>
+            <xsd:element name="identifier" type="CreditSupportAgreementIdentifier" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="CreditSupportAgreementIdentifier">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="creditSupportAgreementIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="CreditSupportAgreementType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="creditSupportAgreementTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/credit-support-agreement-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="CreditRating">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="creditRatingScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/ext/moodys"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Currency">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="currencyScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/ext/iso4217-2001-08-15"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="DateOffset">
+        <xsd:complexContent>
+            <xsd:extension base="Offset">
+                <xsd:sequence>
+                    <xsd:element name="businessDayConvention" type="BusinessDayConventionEnum"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="DateRange">
+        <xsd:sequence>
+            <xsd:element name="unadjustedFirstDate" type="xsd:date"/>
+            <xsd:element name="unadjustedLastDate" type="xsd:date"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="DateReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="DateTimeList">
+        <xsd:sequence>
+            <xsd:element name="dateTime" type="xsd:dateTime" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Documentation">
+        <xsd:sequence>
+            <xsd:element name="masterAgreement" type="MasterAgreement" minOccurs="0"/>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="masterConfirmation" type="MasterConfirmation"/>
+                <xsd:element name="brokerConfirmation" type="BrokerConfirmation"/>
+            </xsd:choice>
+            <xsd:element name="contractualDefinitions" type="ContractualDefinitions" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="contractualTermsSupplement" type="ContractualTermsSupplement"
+                minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="contractualMatrix" type="ContractualMatrix" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="creditSupportAgreement" type="CreditSupportAgreement" minOccurs="0"/>
+            <xsd:element name="attachment" type="Resource" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="EmbeddedOptionType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="embeddedOptionTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/embedded-option-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Empty"/>
+    <xsd:complexType name="ExchangeId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="exchangeIdScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/spec/2002/exchange-id-MIC-1-0"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Exercise">
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="ExerciseNotice">
+        <xsd:sequence>
+            <xsd:element name="partyReference" type="PartyReference"/>
+            <xsd:element name="exerciseNoticePartyReference" type="PartyReference" minOccurs="0"/>
+            <xsd:element name="businessCenter" type="BusinessCenter"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ExerciseProcedure">
+        <xsd:sequence>
+            <xsd:choice>
+                <xsd:element name="manualExercise" type="ManualExercise"/>
+                <xsd:element name="automaticExercise" type="AutomaticExercise"/>
+            </xsd:choice>
+            <xsd:element name="followUpConfirmation" type="xsd:boolean"/>
+            <xsd:element name="limitedRightToConfirm" type="xsd:boolean" minOccurs="0"/>
+            <xsd:element name="splitTicket" type="xsd:boolean" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Frequency">
+        <xsd:sequence>
+            <xsd:element name="periodMultiplier" type="xsd:positiveInteger"/>
+            <xsd:element name="period" type="PeriodExtendedEnum"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="FxCashSettlement">
+        <xsd:sequence>
+            <xsd:element name="settlementCurrency" type="Currency"/>
+            <xsd:element name="fixing" type="FxFixing" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxFixing">
+        <xsd:sequence>
+            <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair"/>
+            <xsd:element name="fixingDate" type="xsd:date" minOccurs="0"/>
+            <xsd:element name="fxSpotRateSource" type="FxSpotRateSource" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxRate">
+        <xsd:sequence>
+            <xsd:element name="quotedCurrencyPair" type="QuotedCurrencyPair"/>
+            <xsd:element name="rate" type="xsd:decimal"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="FxSpotRateSource">
+        <xsd:sequence>
+            <xsd:element name="primaryRateSource" type="InformationSource"/>
+            <xsd:element name="secondaryRateSource" type="InformationSource" minOccurs="0"/>
+            <xsd:element name="fixingTime" type="BusinessCenterTime" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="GoverningLaw">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="governingLawScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/governing-law"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="IdentifiedDate">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:date">
+                <xsd:attribute name="id" type="xsd:ID"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="IndustryClassification">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="industryClassificationScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/external/north-american-industry-classification-system"
+                />
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="InformationProvider">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="informationProviderScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/information-provider"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="InformationSource">
+        <xsd:sequence>
+            <xsd:element name="rateSource" type="InformationProvider"/>
+            <xsd:element name="rateSourcePage" type="RateSourcePage" minOccurs="0"/>
+            <xsd:element name="rateSourcePageHeading" type="xsd:string" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="InstrumentId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="instrumentIdScheme" type="xsd:anyURI" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="IntermediaryInformation">
+        <xsd:sequence>
+            <xsd:group ref="RoutingIdentification.model"/>
+            <xsd:element name="intermediarySequenceNumber" type="xsd:positiveInteger"/>
+            <xsd:element name="intermediaryPartyReference" type="PartyReference" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Language">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="languageScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Leg" abstract="true">
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="ManualExercise">
+        <xsd:sequence>
+            <xsd:element name="exerciseNotice" type="ExerciseNotice" minOccurs="0"/>
+            <xsd:element name="fallbackExercise" type="xsd:boolean" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="MasterAgreement">
+        <xsd:sequence>
+            <xsd:element name="masterAgreementType" type="MasterAgreementType"/>
+            <xsd:element name="masterAgreementVersion" type="MasterAgreementVersion" minOccurs="0"/>
+            <xsd:element name="masterAgreementDate" type="xsd:date" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="MasterAgreementType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="masterAgreementTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/master-agreement-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MasterAgreementVersion">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="masterAgreementVersionScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/master-agreement-version"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MasterConfirmation">
+        <xsd:sequence>
+            <xsd:element name="masterConfirmationType" type="MasterConfirmationType"/>
+            <xsd:element name="masterConfirmationDate" type="xsd:date"/>
+            <xsd:element name="masterConfirmationAnnexDate" type="xsd:date" minOccurs="0"/>
+            <xsd:element name="masterConfirmationAnnexType" type="MasterConfirmationAnnexType"
+                minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="MasterConfirmationAnnexType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="masterConfirmationAnnexTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/master-confirmation-annex-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MasterConfirmationType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="masterConfirmationTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/master-confirmation-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MatchId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="matchIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Money">
+        <xsd:complexContent>
+            <xsd:extension base="MoneyBase">
+                <xsd:sequence>
+                    <xsd:element name="amount" type="xsd:decimal"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="MoneyBase" abstract="true">
+        <xsd:sequence>
+            <xsd:element name="currency" type="Currency"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="MultipleExercise">
+        <xsd:sequence>
+            <xsd:group ref="PartialExercise.model"/>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="maximumNotionalAmount" type="xsd:decimal"/>
+                <xsd:element name="maximumNumberOfOptions" type="NonNegativeDecimal"/>
+            </xsd:choice>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="NonNegativeMoney">
+        <xsd:complexContent>
+            <xsd:extension base="MoneyBase">
+                <xsd:sequence>
+                    <xsd:element name="amount" type="NonNegativeDecimal"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="NonNegativePayment">
+        <xsd:complexContent>
+            <xsd:extension base="PaymentBaseExtended">
+                <xsd:sequence>
+                    <xsd:element name="paymentAmount" type="NonNegativeMoney"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="NotionalAmount">
+        <xsd:complexContent>
+            <xsd:extension base="NonNegativeMoney"/>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="NotionalAmountReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="NotionalReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"
+                    ecore:reference="Notional"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="Offset">
+        <xsd:complexContent>
+            <xsd:extension base="Period">
+                <xsd:sequence>
+                    <xsd:element name="dayType" type="DayTypeEnum" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="OnBehalfOf">
+        <xsd:sequence>
+            <xsd:element name="partyReference" type="PartyReference"/>
+            <xsd:element name="accountReference" type="AccountReference" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="OrganizationType">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:token">
+                <xsd:attribute name="organizationTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/organization-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="OriginatingEvent">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="originatingEventScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/originating-event"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartialExercise">
+        <xsd:sequence>
+            <xsd:group ref="PartialExercise.model"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Party">
+        <xsd:sequence>
+            <xsd:element name="partyId" type="PartyId" maxOccurs="unbounded"/>
+            <xsd:element name="partyName" type="PartyName" minOccurs="0"/>
+            <xsd:group ref="PartyInformation.model" minOccurs="0"/>
+            <xsd:element name="contactInfo" type="ContactInformation" minOccurs="0"/>
+            <xsd:element name="businessUnit" type="BusinessUnit" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="person" type="Person" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID" use="required"/>
+    </xsd:complexType>
+    <xsd:complexType name="PartyId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="partyIdScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/ext/iso9362"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyName">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="partyNameScheme" type="xsd:anyURI" use="optional"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required" ecore:reference="Party"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyRole">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="partyRoleScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/party-role"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyRoleType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="partyRoleTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/party-role-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PersonReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required" ecore:reference="Person"
+                />
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="PartyTradeIdentifierReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required"
+                    ecore:reference="PartyTradeIdentifier"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="Payment">
+        <xsd:complexContent>
+            <xsd:extension base="PaymentBase">
+                <xsd:sequence>
+                    <xsd:group ref="PayerReceiver.model"/>
+                    <xsd:element name="paymentAmount" type="NonNegativeMoney"/>
+                    <xsd:element name="paymentDate" type="AdjustableOrAdjustedDate" minOccurs="0"/>
+                    <xsd:element name="paymentType" type="PaymentType" minOccurs="0"/>
+                    <xsd:element name="settlementInformation" type="SettlementInformation"
+                        minOccurs="0"/>
+                    <xsd:element name="discountFactor" type="xsd:decimal" minOccurs="0"/>
+                    <xsd:element name="presentValueAmount" type="Money" minOccurs="0"/>
+                </xsd:sequence>
+                <xsd:attribute name="href" type="xsd:IDREF" ecore:reference="PricingStructure"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="PaymentBase" abstract="true">
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="PaymentBaseExtended" abstract="true">
+        <xsd:complexContent>
+            <xsd:extension base="PaymentBase">
+                <xsd:sequence>
+                    <xsd:group ref="PayerReceiver.model"/>
+                    <xsd:element name="paymentDate" type="AdjustableOrRelativeDate"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="PaymentType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="paymentTypeScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Period">
+        <xsd:sequence>
+            <xsd:element name="periodMultiplier" type="xsd:integer"/>
+            <xsd:element name="period" type="PeriodEnum"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="Person">
+        <xsd:sequence>
+            <xsd:sequence minOccurs="0">
+                <xsd:element name="honorific" type="xsd:normalizedString" minOccurs="0"/>
+                <xsd:element name="firstName" type="xsd:normalizedString"/>
+                <xsd:choice minOccurs="0">
+                    <xsd:element name="middleName" type="xsd:normalizedString" maxOccurs="unbounded"/>
+                    <xsd:element name="initial" type="Initial" maxOccurs="unbounded"/>
+                </xsd:choice>
+                <xsd:element name="surname" type="xsd:normalizedString"/>
+                <xsd:element name="suffix" type="xsd:normalizedString" minOccurs="0"/>
+            </xsd:sequence>
+            <xsd:element name="personId" type="PersonId" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="businessUnitReference" type="BusinessUnitReference" minOccurs="0"/>
+            <xsd:element name="contactInfo" type="ContactInformation" minOccurs="0"/>
+            <xsd:element name="country" type="CountryCode" minOccurs="0"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="PersonId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="personIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="PersonRole">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="personRoleScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/person-role"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Product" abstract="true">
+        <xsd:group ref="Product.model" minOccurs="0"/>
+        <xsd:attribute name="id" type="xsd:string"/>
+    </xsd:complexType>
+    <xsd:complexType name="ProductId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="productIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ProductReference">
+        <xsd:complexContent>
+            <xsd:extension base="Reference">
+                <xsd:attribute name="href" type="xsd:IDREF" use="required" ecore:reference="Product"
+                />
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="ProductType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="productTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/product-taxonomy"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="QuotedCurrencyPair">
+        <xsd:sequence>
+            <xsd:element name="currency1" type="Currency"/>
+            <xsd:element name="currency2" type="Currency"/>
+            <xsd:element name="quoteBasis" type="QuoteBasisEnum"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="Rate" abstract="true">
+        <xsd:attribute name="id" type="xsd:ID"/>
+    </xsd:complexType>
+    <xsd:complexType name="RateSourcePage">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="rateSourcePageScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Reference" abstract="true"/>
+    <xsd:complexType name="RelatedBusinessUnit">
+        <xsd:sequence>
+            <xsd:element name="businessUnitReference" type="BusinessUnitReference"/>
+            <xsd:element name="role" type="BusinessUnitRole"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="RelatedParty">
+        <xsd:sequence>
+            <xsd:group ref="PartyAndAccountReferences.model"/>
+            <xsd:element name="role" type="PartyRole"/>
+            <xsd:element name="type" type="PartyRoleType" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="RelatedPerson">
+        <xsd:sequence>
+            <xsd:element name="personReference" type="PersonReference"/>
+            <xsd:element name="role" type="PersonRole"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="RelativeDateOffset">
+        <xsd:complexContent>
+            <xsd:extension base="Offset">
+                <xsd:sequence>
+                    <xsd:element name="businessDayConvention" type="BusinessDayConventionEnum"/>
+                    <xsd:group ref="BusinessCentersOrReference.model" minOccurs="0"/>
+                    <xsd:element name="dateRelativeTo" type="DateReference"/>
+                    <xsd:element name="adjustedDate" type="IdentifiedDate" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="RelativeDates">
+        <xsd:complexContent>
+            <xsd:extension base="RelativeDateOffset">
+                <xsd:sequence>
+                    <xsd:element name="periodSkip" type="xsd:positiveInteger" minOccurs="0"/>
+                    <xsd:element name="scheduleBounds" type="DateRange" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="Resource">
+        <xsd:sequence>
+            <xsd:element name="resourceId" type="ResourceId"/>
+            <xsd:element name="resourceType" type="ResourceType" minOccurs="0"/>
+            <xsd:element name="language" type="Language" minOccurs="0"/>
+            <xsd:element name="sizeInBytes" type="xsd:decimal" minOccurs="0"/>
+            <xsd:element name="length" type="ResourceLength" minOccurs="0"/>
+            <xsd:element name="mimeType" type="MimeType"/>
+            <xsd:element name="name" type="xsd:normalizedString" minOccurs="0"/>
+            <xsd:element name="comments" type="xsd:string" minOccurs="0"/>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="string" type="xsd:string"/>
+                <xsd:element name="hexadecimalBinary" type="xsd:hexBinary"/>
+                <xsd:element name="base64Binary" type="xsd:base64Binary"/>
+                <xsd:element name="url" type="xsd:anyURI"/>
+            </xsd:choice>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ResourceId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="resourceIdScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ResourceLength">
+        <xsd:sequence>
+            <xsd:element name="lengthUnit" type="LengthUnitEnum"/>
+            <xsd:element name="lengthValue" type="xsd:decimal"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="ResourceType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="resourceTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/resource-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Routing">
+        <xsd:group ref="RoutingIdentification.model"/>
+    </xsd:complexType>
+    <xsd:complexType name="RoutingExplicitDetails">
+        <xsd:group ref="RoutingExplicitDetails.model"/>
+    </xsd:complexType>
+    <xsd:complexType name="RoutingId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="routingIdCodeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/ext/iso9362"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="RoutingIds">
+        <xsd:sequence>
+            <xsd:element name="routingId" type="RoutingId" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="RoutingIdsAndExplicitDetails">
+        <xsd:sequence>
+            <xsd:element name="routingIds" type="RoutingIds" maxOccurs="unbounded"/>
+            <xsd:group ref="RoutingExplicitDetails.model"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="SettlementInformation">
+        <xsd:choice>
+            <xsd:element name="standardSettlementStyle" type="StandardSettlementStyleEnum"/>
+            <xsd:element name="settlementInstruction" type="SettlementInstruction"/>
+        </xsd:choice>
+    </xsd:complexType>
+    <xsd:complexType name="SettlementInstruction">
+        <xsd:sequence>
+            <xsd:element name="settlementMethod" type="SettlementMethod" minOccurs="0"/>
+            <xsd:element name="correspondentInformation" type="CorrespondentInformation"
+                minOccurs="0"/>
+            <xsd:element name="intermediaryInformation" type="IntermediaryInformation" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="beneficiaryBank" type="Beneficiary" minOccurs="0"/>
+            <xsd:element name="beneficiary" type="Beneficiary"/>
+            <xsd:element name="depositoryPartyReference" type="PartyReference" minOccurs="0"/>
+            <xsd:element name="splitSettlement" type="SplitSettlement" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="SettlementMethod">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="settlementMethodScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/settlement-method"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="SplitSettlement">
+        <xsd:sequence>
+            <xsd:element name="splitSettlementAmount" type="Money"/>
+            <xsd:element name="beneficiaryBank" type="Routing" minOccurs="0"/>
+            <xsd:element name="beneficiary" type="Routing"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="StreetAddress">
+        <xsd:sequence>
+            <xsd:element name="streetLine" type="xsd:string" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="TelephoneNumber">
+        <xsd:sequence>
+            <xsd:element name="type" type="TelephoneTypeEnum" minOccurs="0"/>
+            <xsd:element name="number" type="xsd:string"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="TimezoneLocation">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="timezoneLocationScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/external/tzdatabase"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Unit">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="unitScheme" type="xsd:anyURI" use="optional"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:element name="exercise" type="Exercise" abstract="true"/>
+    <xsd:element name="product" type="Product" abstract="true"/>
+    <xsd:group name="AdjustableDate.model">
+        <xsd:sequence>
+            <xsd:element name="unadjustedDate" type="IdentifiedDate"/>
+            <xsd:element name="dateAdjustments" type="BusinessDayAdjustments"/>
+            <xsd:element name="adjustedDate" type="IdentifiedDate" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="BusinessCentersOrReference.model">
+        <xsd:choice>
+            <xsd:element name="businessCentersReference" type="BusinessCentersReference"/>
+            <xsd:element name="businessCenters" type="BusinessCenters"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:group name="BuyerSeller.model">
+        <xsd:sequence>
+            <xsd:element name="buyerPartyReference" type="PartyReference"/>
+            <xsd:element name="buyerAccountReference" type="AccountReference" minOccurs="0"/>
+            <xsd:element name="sellerPartyReference" type="PartyReference"/>
+            <xsd:element name="sellerAccountReference" type="AccountReference" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="OnBehalfOf.model">
+        <xsd:sequence>
+            <xsd:element name="onBehalfOf" type="OnBehalfOf"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="PartialExercise.model">
+        <xsd:sequence>
+            <xsd:element name="notionalReference" type="NotionalReference" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="integralMultipleAmount" type="xsd:decimal" minOccurs="0"/>
+            <xsd:choice>
+                <xsd:element name="minimumNotionalAmount" type="xsd:decimal"/>
+                <xsd:element name="minimumNumberOfOptions" type="xsd:nonNegativeInteger"/>
+            </xsd:choice>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="PartiesAndAccounts.model">
+        <xsd:sequence>
+            <xsd:element name="party" type="Party" maxOccurs="unbounded"/>
+            <xsd:element name="account" type="Account" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="PartyAndAccountReferences.model">
+        <xsd:sequence>
+            <xsd:element name="partyReference" type="PartyReference"/>
+            <xsd:element name="accountReference" type="AccountReference" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="PartyInformation.model">
+        <xsd:sequence>
+            <xsd:element name="classification" type="IndustryClassification" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="creditRating" type="CreditRating" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="country" type="CountryCode" minOccurs="0"/>
+            <xsd:element name="jurisdiction" type="GoverningLaw" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="organizationType" type="OrganizationType" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+
+    <xsd:group name="PayerReceiver.model">
+        <xsd:sequence>
+            <xsd:element name="payerPartyReference" type="PartyReference"/>
+            <xsd:element name="payerAccountReference" type="AccountReference" minOccurs="0"/>
+            <xsd:element name="receiverPartyReference" type="PartyReference"/>
+            <xsd:element name="receiverAccountReference" type="AccountReference" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+
+    <xsd:group name="Period.model">
+        <xsd:sequence>
+            <xsd:element name="startDate" type="xsd:date"/>
+            <xsd:element name="endDate" type="xsd:date"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="Product.model">
+        <xsd:sequence>
+            <xsd:element name="primaryAssetClass" type="AssetClass" minOccurs="0"/>
+            <xsd:element name="secondaryAssetClass" type="AssetClass" minOccurs="0"
+                maxOccurs="unbounded"/>
+            <xsd:element name="productType" type="ProductType" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="productId" type="ProductId" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element name="assetClass" type="AssetClass" minOccurs="0" maxOccurs="unbounded"
+                fpml-annotation:deprecated="true"
+                fpml-annotation:deprecatedReason="This element has been moved to before productType"/>
+            <xsd:element name="embeddedOptionType" type="EmbeddedOptionType" minOccurs="0"
+                maxOccurs="2"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="RoutingExplicitDetails.model">
+        <xsd:sequence>
+            <xsd:element name="routingName" type="xsd:string"/>
+            <xsd:element name="routingAddress" type="Address" minOccurs="0"/>
+            <xsd:element name="routingAccountNumber" type="xsd:string" minOccurs="0"/>
+            <xsd:element name="routingReferenceText" type="xsd:string" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:group name="RoutingIdentification.model">
+        <xsd:choice>
+            <xsd:element name="routingIds" type="RoutingIds"/>
+            <xsd:element name="routingExplicitDetails" type="RoutingExplicitDetails"/>
+            <xsd:element name="routingIdsAndExplicitDetails" type="RoutingIdsAndExplicitDetails"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:group name="SettlementAmountOrCurrency.model">
+        <xsd:choice>
+            <xsd:element name="settlementAmount" type="Money"/>
+            <xsd:element name="settlementCurrency" type="Currency"/>
+        </xsd:choice>
+    </xsd:group>
+    <xsd:group name="VersionHistory.model">
+        <xsd:sequence>
+            <xsd:element name="version" type="xsd:nonNegativeInteger"/>
+            <xsd:element name="effectiveDate" type="IdentifiedDate" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <!-- Required in Trade -->
+    <xsd:group name="CalculationAgent.model">
+        <xsd:sequence>
+            <xsd:element name="calculationAgent" type="CalculationAgent" minOccurs="0"/>
+            <xsd:element name="calculationAgentBusinessCenter" type="BusinessCenter" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <!-- Required in Trade -->
+    <xsd:complexType name="Collateral">
+        <xsd:sequence>
+            <xsd:element name="independentAmount" type="IndependentAmount"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <!-- Required in Trade -->
+    <xsd:complexType name="Allocations">
+        <xsd:sequence>
+            <xsd:element name="allocation" type="Allocation" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <!-- Required in Allocations -->
+    <xsd:complexType name="Allocation">
+        <xsd:sequence>
+            <xsd:element name="allocationTradeId" type="TradeIdentifier" maxOccurs="unbounded"/>
+            <xsd:group ref="PartyAndAccountReferences.model"/>
+            <xsd:choice>
+                <xsd:element name="allocatedFraction" type="xsd:decimal"/>
+                <xsd:element name="allocatedNotional" type="Money" maxOccurs="2"/>
+            </xsd:choice>
+            <xsd:group ref="AllocationContent.model"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <!-- Required in Allocation -->
+    <xsd:group name="AllocationContent.model">
+        <xsd:sequence>
+            <xsd:element name="collateral" type="Collateral" minOccurs="0"/>
+            <xsd:element name="creditChargeAmount" type="Money" minOccurs="0"/>
+            <xsd:element name="approvals" type="Approvals" minOccurs="0"/>
+            <xsd:element name="masterConfirmationDate" type="xsd:date" minOccurs="0"/>
+            <xsd:element name="relatedParty" type="RelatedParty" minOccurs="0" maxOccurs="unbounded"
+            />
+        </xsd:sequence>
+    </xsd:group>
+    <!-- Required in Approvals -->
+    <xsd:complexType name="Approval">
+        <xsd:sequence>
+            <xsd:element name="type" type="xsd:normalizedString"/>
+            <xsd:element name="status" type="xsd:normalizedString"/>
+            <xsd:element name="approver" type="xsd:normalizedString" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <!-- Required in AllocationContent.model -->
+    <xsd:complexType name="Approvals">
+        <xsd:sequence>
+            <xsd:element name="approval" type="Approval" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <!-- Required in Collateral -->
+    <xsd:complexType name="IndependentAmount">
+        <xsd:sequence>
+            <xsd:group ref="PayerReceiver.model"/>
+            <xsd:element name="paymentDetail" type="PaymentDetail" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:group name="SupervisorRegistration.model">
+        <xsd:sequence>
+            <xsd:element name="supervisoryBody" type="SupervisoryBody"/>
+            <xsd:element name="registrationNumber" type="RegulatorId" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:group>
+    <xsd:complexType name="CollateralizationType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="collateralTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/collateral-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ConfirmationMethod">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="confirmationMethodScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/confirmation-method"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="Reason">
+        <xsd:sequence>
+            <xsd:element name="reasonCode" type="ReasonCode"/>
+            <xsd:element name="location" type="ProblemLocation" minOccurs="0"/>
+            <xsd:element name="description" type="xsd:string" minOccurs="0"/>
+            <xsd:element name="validationRuleId" type="Validation" minOccurs="0"/>
+            <xsd:element name="additionalData" type="AdditionalData" minOccurs="0"
+                maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    <xsd:complexType name="TerminatingEvent">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="terminatingEventScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/terminating-event"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="CreditDocument">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="creditDocumentScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/credit-document"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="OrganizationCharacteristic">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="organizationCharacteristicScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/organization-characteristic"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="AllocationReportingStatus">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="allocationReportingStatusScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/allocation-reporting-status"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ContractId">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="contractIdScheme" type="xsd:anyURI" use="required"/>
+                <xsd:attribute name="id" type="xsd:ID"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MimeType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="mimeTypeScheme" type="xsd:anyURI"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MatrixType">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="matrixTypeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/matrix-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="MatrixTerm">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="matrixTermScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/credit-matrix-transaction-type"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:simpleType name="CalculationAgentPartyEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="ExercisingParty"/>
+            <xsd:enumeration value="NonExercisingParty"/>
+            <xsd:enumeration value="AsSpecifiedInMasterAgreement"/>
+            <xsd:enumeration value="AsSpecifiedInStandardTermsSupplement"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="PeriodExtendedEnum">
+        <xsd:union memberTypes="PeriodEnum">
+            <xsd:simpleType>
+                <xsd:restriction base="xsd:token">
+                    <xsd:enumeration value="T"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+        </xsd:union>
+    </xsd:simpleType>
+    <xsd:simpleType name="StandardSettlementStyleEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Standard"/>
+            <xsd:enumeration value="Net"/>
+            <xsd:enumeration value="StandardAndNet"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="LengthUnitEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Pages"/>
+            <xsd:enumeration value="TimeUnit"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:simpleType name="TelephoneTypeEnum">
+        <xsd:restriction base="xsd:token">
+            <xsd:enumeration value="Work"/>
+            <xsd:enumeration value="Mobile"/>
+            <xsd:enumeration value="Fax"/>
+            <xsd:enumeration value="Personal"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    <xsd:complexType name="ReasonCode">
+        <xsd:simpleContent>
+            <xsd:extension base="Scheme">
+                <xsd:attribute name="reasonCodeScheme" type="xsd:anyURI"
+                    default="http://www.fpml.org/coding-scheme/reason-code"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="ProblemLocation">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:normalizedString">
+                <xsd:attribute name="locationType" type="xsd:token"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+    <xsd:complexType name="AdditionalData">
+        <xsd:sequence>
+            <xsd:element name="mimeType" type="MimeType"/>
+            <xsd:choice>
+                <xsd:element name="string" type="xsd:string"/>
+                <xsd:element name="hexadecimalBinary" type="xsd:hexBinary"/>
+                <xsd:element name="base64Binary" type="xsd:base64Binary"/>
+                <xsd:element name="originalMessage">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:any processContents="skip" namespace=""/>
+                        </xsd:sequence>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:choice>
+        </xsd:sequence>
+    </xsd:complexType>
+</xsd:schema>

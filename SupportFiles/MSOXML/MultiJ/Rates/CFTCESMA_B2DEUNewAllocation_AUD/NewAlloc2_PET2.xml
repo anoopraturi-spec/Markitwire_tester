@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nonpublicExecutionReport fpmlVersion="5-5"
+    xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">FEC77BF028F12365E04337FA020A65DF</messageId>
+        <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">0000MD63</sentBy>
+        <sendTo>DTCCUS</sendTo>
+        <creationTimestamp>2014-07-23T10:31:14Z</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <originatingEvent>Trade</originatingEvent>
+    <trade>
+        <tradeHeader>
+            <partyTradeIdentifier>
+                <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">110BA10714</issuer>
+                <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003348765</tradeId>
+                <blockTradeId>
+                    <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">110BA10714</issuer>
+                    <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003348762</tradeId>
+                </blockTradeId>
+                <originatingTradeId>
+                    <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">110BA10714</issuer>
+                    <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003348762</tradeId>
+                </originatingTradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="ConfirmationPlatform"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3348765</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyA"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3348765</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyB"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3348765</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeInformation>
+                <partyReference href="MarkitSERV"/>
+                <relatedParty>
+                    <partyReference href="MarkitSERV"/>
+                    <role>TradeSource</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyA"/>
+                    <role>ReportingParty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyB"/>
+                    <role>Counterparty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <category categoryScheme="http://www.dtcc.com/inter-affiliate">false</category>
+				<executionDateTime>2014-07-23T10:18:40Z</executionDateTime>
+                <timestamps>
+                    <confirmed>2014-07-23T10:30:49Z</confirmed>
+                </timestamps>
+                <allocationStatus>PostAllocation</allocationStatus>
+                <intentToClear>false</intentToClear>
+                <clearingStatus clearingStatusScheme="http://www.fpml.org/coding-scheme/clearing-status">false</clearingStatus>
+                <collateralizationType>Uncollateralized</collateralizationType>
+                <largeSizeTrade>false</largeSizeTrade>
+                <executionVenueType>OffFacility</executionVenueType>
+                <verificationMethod>Electronic</verificationMethod>
+                <confirmationMethod>Electronic</confirmationMethod>
+            </partyTradeInformation>
+            <partyTradeInformation>
+                <partyReference href="partyA"/>
+                <relatedParty>
+                    <partyReference href="beneficiary"/>
+                    <role>Beneficiary</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <isAccountingHedge>false</isAccountingHedge>
+                <category categoryScheme="http://www.dtcc.com/trading_capacity">Principal</category>
+				<collateralizationType>Uncollateralized</collateralizationType>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CFTC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingRole>ReportingParty</reportingRole>
+                    <reportingPurpose>PET</reportingPurpose>
+                    <mandatorilyClearable>false</mandatorilyClearable>
+                    <entityClassification>Financial</entityClassification>
+                </reportingRegime>
+                <nonStandardTerms>false</nonStandardTerms>
+            </partyTradeInformation>
+            <partyTradeInformation>
+                <partyReference href="partyB"/>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+            </partyTradeInformation>
+            <tradeDate>2014-07-23</tradeDate>
+        </tradeHeader>
+        <swap>
+            <primaryAssetClass>InterestRate</primaryAssetClass>
+            <productId productIdScheme="http://www.dtcc.com/coding-scheme/external/GTR-Product-Id">InterestRate:IRSwap:Basis</productId>
+            <swapStream id="floatingLeg">
+                <payerPartyReference href="partyA"/>
+                <receiverPartyReference href="partyB"/>
+                <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                    <effectiveDate>
+                        <unadjustedDate>2014-07-24</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>NONE</businessDayConvention>
+                        </dateAdjustments>
+                    </effectiveDate>
+                    <terminationDate>
+                        <unadjustedDate>2014-12-31</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                            <businessCenters>
+                                <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                            </businessCenters>
+                        </dateAdjustments>
+                    </terminationDate>
+                    <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </calculationPeriodDatesAdjustments>
+                    <calculationPeriodFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>T</period>
+                        <rollConvention>NONE</rollConvention>
+                    </calculationPeriodFrequency>
+                </calculationPeriodDates>
+                <paymentDates id="floatingLegPaymentDates">
+                    <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                    <paymentFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>T</period>
+                    </paymentFrequency>
+                    <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                    <paymentDaysOffset>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>D</period>
+                        <dayType>Business</dayType>
+                    </paymentDaysOffset>
+                    <paymentDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </paymentDatesAdjustments>
+                </paymentDates>
+                <resetDates id="floatingLegResetDates">
+                    <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                    <resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+                    <fixingDates>
+                        <periodMultiplier>0</periodMultiplier>
+                        <period>D</period>
+                        <businessDayConvention>PRECEDING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                        <dateRelativeTo href="floatingLegResetDates"/>
+                    </fixingDates>
+                    <resetFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>T</period>
+                    </resetFrequency>
+                    <resetDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </resetDatesAdjustments>
+                </resetDates>
+                <calculationPeriodAmount>
+                    <calculation>
+                        <notionalSchedule>
+                            <notionalStepSchedule>
+                                <initialValue>3000000</initialValue>
+                                <currency>AUD</currency>
+                            </notionalStepSchedule>
+                        </notionalSchedule>
+                        <floatingRateCalculation>
+                            <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">AUD-AONIA-OIS-COMPOUND</floatingRateIndex>
+                            <spreadSchedule>
+                                <initialValue>0.0002569</initialValue>
+                            </spreadSchedule>
+                        </floatingRateCalculation>
+                        <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+                    </calculation>
+                </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="floatingLeg2">
+                <payerPartyReference href="partyB"/>
+                <receiverPartyReference href="partyA"/>
+                <calculationPeriodDates id="floatingLeg2CalcPeriodDates">
+                    <effectiveDate>
+                        <unadjustedDate>2014-07-24</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>NONE</businessDayConvention>
+                        </dateAdjustments>
+                    </effectiveDate>
+                    <terminationDate>
+                        <unadjustedDate>2014-12-31</unadjustedDate>
+                        <dateAdjustments>
+                            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                            <businessCenters>
+                                <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                            </businessCenters>
+                        </dateAdjustments>
+                    </terminationDate>
+                    <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </calculationPeriodDatesAdjustments>
+                    <firstRegularPeriodStartDate>2014-09-30</firstRegularPeriodStartDate>
+                    <stubPeriodType>ShortInitial</stubPeriodType>
+                    <calculationPeriodFrequency>
+                        <periodMultiplier>3</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>EOM</rollConvention>
+                    </calculationPeriodFrequency>
+                </calculationPeriodDates>
+                <paymentDates id="floatingLeg2Short">
+                    <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+                    <paymentFrequency>
+                        <periodMultiplier>6</periodMultiplier>
+                        <period>M</period>
+                    </paymentFrequency>
+                    <firstPaymentDate>2014-09-30</firstPaymentDate>
+                    <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                    <paymentDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </paymentDatesAdjustments>
+                </paymentDates>
+                <resetDates id="floatingLeg2ResetDates">
+                    <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+                    <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                    <fixingDates>
+                        <periodMultiplier>0</periodMultiplier>
+                        <period>D</period>
+                        <businessDayConvention>PRECEDING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                        <dateRelativeTo href="floatingLeg2ResetDates"/>
+                    </fixingDates>
+                    <resetFrequency>
+                        <periodMultiplier>3</periodMultiplier>
+                        <period>M</period>
+                    </resetFrequency>
+                    <resetDatesAdjustments>
+                        <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                        <businessCenters>
+                            <businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">AUSY</businessCenter>
+                        </businessCenters>
+                    </resetDatesAdjustments>
+                </resetDates>
+                <calculationPeriodAmount>
+                    <calculation>
+                        <notionalSchedule>
+                            <notionalStepSchedule>
+                                <initialValue>3000000</initialValue>
+                                <currency>AUD</currency>
+                            </notionalStepSchedule>
+                        </notionalSchedule>
+                        <floatingRateCalculation>
+                            <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">AUD-BBR-BBSW</floatingRateIndex>
+                            <indexTenor>
+                                <periodMultiplier>3</periodMultiplier>
+                                <period>M</period>
+                            </indexTenor>
+                            <spreadSchedule>
+                                <initialValue>0.0003698</initialValue>
+                            </spreadSchedule>
+                        </floatingRateCalculation>
+                        <dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+                        <compoundingMethod>Flat</compoundingMethod>
+                    </calculation>
+                </calculationPeriodAmount>
+                <stubCalculationPeriodAmount>
+                    <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+                    <initialStub>
+                        <floatingRate>
+                            <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">AUD-BBR-BBSW</floatingRateIndex>
+                            <indexTenor>
+                                <periodMultiplier>2</periodMultiplier>
+                                <period>M</period>
+                            </indexTenor>
+                        </floatingRate>
+                        <floatingRate>
+                            <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">AUD-BBR-BBSW</floatingRateIndex>
+                            <indexTenor>
+                                <periodMultiplier>3</periodMultiplier>
+                                <period>M</period>
+                            </indexTenor>
+                        </floatingRate>
+                    </initialStub>
+                </stubCalculationPeriodAmount>
+            </swapStream>
+        </swap>
+        <documentation>
+            <masterAgreement>
+                <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA2006</contractualDefinitions>
+        </documentation>
+    </trade>
+    <tradingEvent>
+        <eventType>Trade</eventType>
+    </tradingEvent>
+    <quote>
+        <value>0.000257</value>
+        <measureType>PriceNotation</measureType>
+        <quoteUnits>BasisPoints</quoteUnits>
+    </quote>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+		<classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/esma-industrial-classification">InsuranceUndertaking</classification>	
+        <country>USA</country>
+        <organizationType>SD</organizationType>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z391</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+		<country>NonUSA</country>
+        <organizationType>MSP</organizationType>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+    <party id="beneficiary">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+    </party>
+</nonpublicExecutionReport>

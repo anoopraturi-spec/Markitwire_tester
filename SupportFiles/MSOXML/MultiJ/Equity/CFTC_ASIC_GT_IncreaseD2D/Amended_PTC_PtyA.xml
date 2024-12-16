@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nonpublicExecutionReport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                          xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+                          xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+                          fpmlVersion="5-5"
+                          xsi:schemaLocation="http://www.dtcc.com/ext ../../xmls/SDR/recordkeeping/dtcc-ext.xsd">
+  <header>
+    <messageId messageIdScheme="http://www.markitserv.com/msg_id">7DFB1BE9ADE778B1E05314011D0A08DB</messageId>
+    <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</sentBy>
+    <sendTo>DTCCSG</sendTo>
+    <creationTimestamp>2018-12-27T05:20:48Z</creationTimestamp>
+    <implementationSpecification>
+      <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA4.0EQ3.0</version>
+    </implementationSpecification>
+  </header>
+  <isCorrection>false</isCorrection>
+  <onBehalfOf>
+    <partyReference href="partyA" />
+  </onBehalfOf>
+  <asOfDate>2018-12-27</asOfDate>
+  <asOfTime>05:20:47Z</asOfTime>
+  <originatingEvent>Trade</originatingEvent>
+  <trade>
+    <tradeHeader>
+      <partyTradeIdentifier>
+        <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">103BA11218</issuer>
+        <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000038012066</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeIdentifier>
+        <partyReference href="ConfirmationPlatform" />
+        <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">38012066</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeIdentifier>
+        <partyReference href="partyA" />
+        <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">38012066</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeIdentifier>
+        <partyReference href="partyB" />
+        <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">38012066</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeInformation>
+        <partyReference href="MarkitSERV" />
+        <relatedParty>
+          <partyReference href="MarkitSERV" />
+          <role>TradeSource</role>
+        </relatedParty>
+        <relatedParty>
+          <partyReference href="partyA" />
+          <role>ReportingParty</role>
+        </relatedParty>
+        <relatedParty>
+          <partyReference href="partyB" />
+          <role>Counterparty</role>
+        </relatedParty>
+        <relatedParty>
+          <partyReference href="ConfirmationPlatform" />
+          <role>ConfirmationService</role>
+        </relatedParty>
+        <category categoryScheme="http://www.dtcc.com/inter-affiliate">false</category>
+        <executionDateTime>2018-12-27T05:19:14Z</executionDateTime>
+        <intentToClear>false</intentToClear>
+        <clearingStatus clearingStatusScheme="http://www.fpml.org/coding-scheme/clearing-status">false</clearingStatus>
+        <collateralizationType>Fully</collateralizationType>
+        <executionVenueType>OffFacility</executionVenueType>
+        <verificationMethod>Electronic</verificationMethod>
+        <confirmationMethod>NotConfirmed</confirmationMethod>
+      </partyTradeInformation>
+      <partyTradeInformation>
+        <partyReference href="partyA" />
+        <relatedParty>
+          <partyReference href="beneficiary" />
+          <role>Beneficiary</role>
+        </relatedParty>
+        <relatedParty>
+          <partyReference href="ConfirmationPlatform" />
+          <role>ConfirmationService</role>
+        </relatedParty>
+        <isAccountingHedge>false</isAccountingHedge>
+        <category categoryScheme="http://www.dtcc.com/trading_capacity">Principal</category>
+        <category categoryScheme="http://www.dtcc.com/coding-scheme/external/trade-details/emir-collateral-portfolio">N</category>
+        <collateralizationType>Fully</collateralizationType>
+        <reportingRegime>
+          <supervisorRegistration>
+            <supervisoryBody>ASIC</supervisoryBody>
+          </supervisorRegistration>
+          <reportingRole>ReportingParty</reportingRole>
+          <reportingPurpose>Snapshot</reportingPurpose>
+          <mandatorilyClearable>false</mandatorilyClearable>
+        </reportingRegime>
+        <nonStandardTerms>true</nonStandardTerms>
+      </partyTradeInformation>
+      <partyTradeInformation>
+        <partyReference href="partyB" />
+        <relatedParty>
+          <partyReference href="ConfirmationPlatform" />
+          <role>ConfirmationService</role>
+        </relatedParty>
+      </partyTradeInformation>
+      <tradeDate>2018-12-27</tradeDate>
+    </tradeHeader>
+    <dtcc:genericProductDTCC xmlns:dtcc="http://www.dtcc.com/ext">
+      <primaryAssetClass>Equity</primaryAssetClass>
+      <productType>Generic Product</productType>
+      <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Equity:Other</productId>
+      <embeddedOptionType>OptionalEarlyTermination</embeddedOptionType>
+      <buyerPartyReference href="partyA" />
+      <sellerPartyReference href="partyB" />
+      <premium>
+        <payerPartyReference href="partyA" />
+        <receiverPartyReference href="partyB" />
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>5000.00</amount>
+        </paymentAmount>
+        <paymentDate>
+          <adjustableDate>
+            <unadjustedDate>9999-01-01</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </adjustableDate>
+        </paymentDate>
+      </premium>
+      <effectiveDate>
+        <unadjustedDate>2018-12-26</unadjustedDate>
+      </effectiveDate>
+      <expirationDate>
+        <unadjustedDate>2019-09-23</unadjustedDate>
+      </expirationDate>
+      <terminationDate>
+        <unadjustedDate>2020-12-26</unadjustedDate>
+      </terminationDate>
+      <underlyer id="UnderlierID_1">
+        <basket>
+          <openUnits>1</openUnits>
+          <basketConstituent>
+            <bond>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-" />
+              <description>None</description>
+              <currency />
+            </bond>
+            <underlyerNotional>
+              <currency>CAD</currency>
+              <amount>10000000</amount>
+            </underlyerNotional>
+          </basketConstituent>
+        </basket>
+      </underlyer>
+      <notional id="NotionalID_1">
+        <currency>CAD</currency>
+        <amount>10000000</amount>
+      </notional>
+      <settlementCurrency id="SettlCurID_1">GBP</settlementCurrency>
+      <settlementType>Physical</settlementType>
+      <dtcc:genericProductExtension>
+        <dtcc:exerciseStyleEnum>European</dtcc:exerciseStyleEnum>
+        <dtcc:settlementTypeEnum>Physical</dtcc:settlementTypeEnum>
+      </dtcc:genericProductExtension>
+    </dtcc:genericProductDTCC>
+    <documentation>
+      <masterAgreement>
+        <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+        <masterAgreementVersion>2002</masterAgreementVersion>
+      </masterAgreement>
+    </documentation>
+  </trade>
+  <tradingEvent>
+    <eventType>Increase</eventType>
+    <agreementDate>2018-12-27</agreementDate>
+  </tradingEvent>
+  <quote>
+    <value>0.6</value>
+    <measureType>PriceNotation</measureType>
+    <quoteUnits>Percentage</quoteUnits>
+  </quote>
+  <quote>
+    <value>1</value>
+    <measureType>PriceMultiplier</measureType>
+  </quote>
+  <quote>
+    <value>0.4</value>
+    <measureType>AdditionalPriceNotation</measureType>
+    <quoteUnits>Percentage</quoteUnits>
+  </quote>
+  <party id="MarkitSERV">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</partyId>
+  </party>
+  <party id="partyA">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+    <partyName>SWROBOT10bklegalentityA1_REP</partyName>
+    <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+    <country>USA</country>
+    <organizationType>SD</organizationType>
+    <contactInfo>
+      <address>
+        <streetAddress>
+          <streetLine>Ropemaker Place</streetLine>
+          <streetLine>Ropemaker Street</streetLine>
+        </streetAddress>
+        <city>London</city>
+        <state>London</state>
+        <country>GBR</country>
+        <postalCode>EC2Y 9LY</postalCode>
+      </address>
+    </contactInfo>
+  </party>
+  <party id="partyB">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+    <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+    <country>NonUSA</country>
+    <organizationType>non-SD/MSP</organizationType>
+  </party>
+  <party id="ConfirmationPlatform">
+    <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+  </party>
+  <party id="beneficiary">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+  </party>
+</nonpublicExecutionReport>

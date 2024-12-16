@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nonpublicExecutionReport fpmlVersion="5-5"
+                          xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+                          xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+                          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                          xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+  <header>
+    <messageId messageIdScheme="http://www.markitserv.com/msg_id">F8CB9508AEA74550E04339FA020A8697</messageId>
+    <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</sentBy>
+    <sendTo>DTCCUS</sendTo>
+    <creationTimestamp>2014-05-12T12:27:01Z</creationTimestamp>
+    <implementationSpecification>
+      <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+    </implementationSpecification>
+  </header>
+  <isCorrection>false</isCorrection>
+  <onBehalfOf>
+    <partyReference href="partyB" />
+  </onBehalfOf>
+  <asOfDate>2014-05-12</asOfDate>
+  <asOfTime>12:26:59Z</asOfTime>
+  <withdrawal>
+    <partyTradeIdentifier>
+      <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</issuer>
+      <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE3374906</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="ConfirmationPlatform" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3374906</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="partyA" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3374906</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="partyB" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3374906</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeInformation>
+      <partyReference href="partyB" />
+      <relatedParty>
+        <partyReference href="partyB" />
+        <role>ReportingParty</role>
+      </relatedParty>
+      <relatedParty>
+        <partyReference href="partyA" />
+        <role>Counterparty</role>
+      </relatedParty>
+      <relatedParty>
+        <partyReference href="authorizedInstitution1" />
+        <role>AuthorizedInstitution</role>
+      </relatedParty>
+      <reportingRegime>
+        <supervisorRegistration>
+          <supervisoryBody>HKMA</supervisoryBody>
+        </supervisorRegistration>
+        <reportingRole>ReportingParty</reportingRole>
+      </reportingRegime>
+    </partyTradeInformation>
+    <effectiveDate>2017-08-09</effectiveDate>
+    <requestedAction>RetainRecords</requestedAction>
+    <reason>Termination</reason>
+  </withdrawal>
+  <party id="MarkitSERV">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+  </party>
+  <party id="partyA">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+    <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/hkma-industrial-classification">Corporate</classification>
+    <contactInfo>
+      <address>
+        <country>GBR</country>
+      </address>
+    </contactInfo>
+  </party>
+  <party id="partyB">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    <partyName>*</partyName>
+    <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/hkma-industrial-classification">Corporate</classification>
+    <contactInfo>
+      <address>
+        <country>GBR</country>
+      </address>
+    </contactInfo>
+  </party>
+  <party id="ConfirmationPlatform">
+    <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+  </party>
+  <party id="beneficiary">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+  </party>
+  <party id="authorizedInstitution1">
+    <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">MSERVREGTESTCICI0136</partyId>
+  </party>
+</nonpublicExecutionReport>

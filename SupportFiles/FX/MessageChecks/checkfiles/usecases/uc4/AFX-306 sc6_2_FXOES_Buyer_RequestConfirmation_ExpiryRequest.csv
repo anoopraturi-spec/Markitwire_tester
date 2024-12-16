@@ -1,0 +1,6 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,//fpml:requestConfirmation/fpml:onBehalfOf/fpml:partyReference/@href==$Party(Buyer)#Data(le_mservid)#,,CANNOT_CHECK,
+2,//fpml:requestConfirmation/fpml:optionExpiry/fpml:tradeIdentifier/fpml:partyReference/@href==$Party(Buyer)#Data(le_mservid)#,,CANNOT_CHECK,
+3,"//fpml:requestConfirmation/fpml:optionExpiry/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""TradeRefNbr""]==$Party(Buyer)#Data(Trade_Ref_Nbr)#",,CANNOT_CHECK,
+4,"//fpml:requestConfirmation/fpml:optionExpiry/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""MatchID""]==$Party(Buyer)#Data(Match_Id)#",,CANNOT_CHECK,
+5,//mtc:WorkflowData/mtc:PartyWorkflowFields/mtc:comment==Options Service: Expiry Initiated by ddl1_auto1,,CANNOT_CHECK,

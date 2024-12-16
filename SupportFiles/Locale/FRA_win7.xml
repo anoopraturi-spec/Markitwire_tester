@@ -1,0 +1,9 @@
+<gs:GlobalizationServices xmlns:gs="urn:longhornGlobalizationUnattend">
+ <!--User List-->
+ <gs:UserList> <gs:User UserID="Current"/> </gs:UserList>
+ <gs:UserLocale>
+ <gs:Locale Name="fr-FR" SetAsCurrent="true" ResetAllSettings="false"/>
+</gs:UserLocale>
+</gs:GlobalizationServices>
+
+

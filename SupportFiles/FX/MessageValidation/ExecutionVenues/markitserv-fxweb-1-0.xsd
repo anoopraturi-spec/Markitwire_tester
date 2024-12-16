@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<xsd:schema xmlns ="http://www.markitserv.com/fxweb/documents"
+	targetNamespace = "http://www.markitserv.com/fxweb/documents"
+	xmlns:fpml = "http://www.fpml.org/FpML-5/confirmation"
+	 xmlns:xsd = "http://www.w3.org/2001/XMLSchema"
+	 elementFormDefault = "qualified"
+     attributeFormDefault = "unqualified">
+		
+	<xsd:import namespace="http://www.fpml.org/FpML-5/confirmation" schemaLocation="fpml-main-fxweb-5-4.xsd"/>
+
+	<xsd:attribute name="docId" type="xsd:unsignedLong">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The docId of the underlying TradeSTP Data Document</xsd:documentation>
+		</xsd:annotation>
+	</xsd:attribute>
+	<xsd:element name="tradeSTPHeader" type ="TradeSTPHeader"/>
+	<xsd:complexType name="TradeSTPHeader">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The TradeSTP Header Message added to all FpML Documents</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="linkId" type="xsd:unsignedLong" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The unique identifier for the trade within the context of a TradeSTPCollection</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="collectionName" type="xsd:string" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The name of the TradeSTP3 Collection this FpML Document will be stored/associated against</xsd:documentation>
+				</xsd:annotation>	
+			</xsd:element>
+			<xsd:element name="tradestpVersion" type="xsd:string" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The name of the TradeSTP3 version  this FpML Document will be stored/associated against</xsd:documentation>
+				</xsd:annotation>	
+			</xsd:element>
+			<xsd:element name="storeDate" type="xsd:dateTime" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The timestamp for when this FpML Document is stored in the TradeSTP3 system</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="docType" type="xsd:string" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<!-- Maybe have to create a list of possible values -->
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The type of instument document this FpML represents</xsd:documentation>
+				</xsd:annotation>	
+			</xsd:element>
+			<xsd:element name="docKey" type="xsd:string" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The uniqiue TradeSTP3 System Id for which this FpML Document will be stored</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="label" type="xsd:string" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The name of the label set by the TradeSTP3 input module that submitted the source instrument data</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+      			<xsd:element name="routeId" type="xsd:string" minOccurs="0" maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/2007/TradeSTP3" xml:lang="en">The routing Id used to route this trade through a TradeSTP server</xsd:documentation>
+				</xsd:annotation>
+      			</xsd:element>
+			<xsd:element type="TradeSTPRoute" maxOccurs="1" minOccurs="0" name="route">
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	
+	<xsd:element name="route" type="TradeSTPRoute">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The route description </xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	
+	<xsd:complexType name="TradeSTPRoute"> 
+		<xsd:sequence>
+			<xsd:annotation>
+				<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">A route is a list of hops that defines the route a document takes as it passes through the TradeSTP system</xsd:documentation>
+			</xsd:annotation>
+			<xsd:element  ref="hop" minOccurs="0" maxOccurs="unbounded"/>
+		</xsd:sequence>
+	</xsd:complexType> 
+	
+	<xsd:element name="hop" type="TradeSTPHop">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en"></xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	
+	<xsd:complexType name="TradeSTPHop"> 
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en" source="http://www.logicscope.com/TradeSTP3/documents">Details about the hop</xsd:documentation>
+		</xsd:annotation>
+		<xsd:attribute name="instance" type="xsd:string" form="qualified" use="required">
+			<xsd:annotation>
+				<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">A name of the TradeSTP instance that the document passed through</xsd:documentation>
+			</xsd:annotation>
+		</xsd:attribute>
+		<xsd:attribute name="component" type="xsd:string" form="qualified" use="required">
+			<xsd:annotation>
+				<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">The name of the component/module that the document passed through</xsd:documentation>
+			</xsd:annotation>
+		</xsd:attribute>
+		<xsd:attribute name="operation" type="HopOperationEnum" form="qualified" use="required">
+			<xsd:annotation>
+				<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">The operation that was being performed on the document when went through the hop</xsd:documentation>
+			</xsd:annotation>
+		</xsd:attribute>
+		<xsd:attribute name="timestamp" type="xsd:dateTime" form="qualified" use="required">
+			<xsd:annotation>
+				<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">A timestamp indicated the time the message went through the hop</xsd:documentation>
+			</xsd:annotation>
+		</xsd:attribute>
+		<xsd:attribute name="id" type="xsd:unsignedLong" form="qualified">
+			<xsd:annotation>
+				<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">If available the docId of the document as it went through the hop</xsd:documentation>
+			</xsd:annotation>
+		</xsd:attribute>
+	</xsd:complexType>
+	
+	<xsd:simpleType name="HopOperationEnum">
+		<xsd:annotation>
+			<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">The operation performed on the hop</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="add">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">The hop action was the result of adding the document to the system</xsd:documentation>
+				</xsd:annotation>
+			</xsd:enumeration>
+			<xsd:enumeration value="get">
+				<xsd:annotation>
+					<xsd:documentation source="http://www.logicscope.com/TradeSTP3/documents" xml:lang="en">"The hop action was the result of getting  the document from the system</xsd:documentation>
+				</xsd:annotation>
+			</xsd:enumeration>
+		</xsd:restriction>
+	</xsd:simpleType>
+	
+</xsd:schema>
