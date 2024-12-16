@@ -1,0 +1,26 @@
+'Novation Permissions,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Remaining%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Remaining%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap

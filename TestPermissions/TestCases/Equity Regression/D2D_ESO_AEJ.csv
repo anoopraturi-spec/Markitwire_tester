@@ -1,0 +1,21 @@
+'# Script: AllocI_Prt_WeCancel_D2E,,,,,
+,,,,,
+' Product Permissions,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+,,,,,
+'#Novation Permissions,,,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+,,,,,
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%ReceiverLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Option,22-Mar-01

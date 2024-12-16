@@ -1,0 +1,25 @@
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,FRA
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,FRA
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%DS_Sender%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,FRA
+
+'Novation Permissions,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Outgoing%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Outgoing%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Remaining%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Remaining%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate

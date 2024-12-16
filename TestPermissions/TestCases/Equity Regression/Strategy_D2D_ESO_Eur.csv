@@ -1,0 +1,22 @@
+' Product Permissions,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+,,,,,
+'#Trade.Strategy Sanity Permission,,,,,
+,,,,,
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Trade.Strategy,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Trade.Strategy,T
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Receive.Strategy,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Receive.Strategy,T
+,,,,,
+' Equity Master Confirmations,,,,,
+ClearMasterConfirmationDates,%Sender%.GetLongPartNameFromUserCommunityCode
+ClearMasterConfirmationDates,%Receiver%.GetLongPartNameFromUserCommunityCode
+,,,,,
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Option,22-Mar-01
+

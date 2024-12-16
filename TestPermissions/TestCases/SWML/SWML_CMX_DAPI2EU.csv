@@ -1,0 +1,29 @@
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+
+GrantProductsToUser,%DS_Sender%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+
+' User Permissions
+' Allocation Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+
+' Set other permissions
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+
+' Credit Master Confirmations
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22/Mar/2005

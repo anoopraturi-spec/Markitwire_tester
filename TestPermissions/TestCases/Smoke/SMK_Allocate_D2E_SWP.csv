@@ -1,0 +1,30 @@
+'# Script: AllocImp_Prt_WePriorAff_D2E
+' Set LE Sub Types
+ChangeLESubType,%ReceiverDefaultLE%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%ReceiverAdminLE%.GetLENameFromLECommunityCode,Administrator
+ChangeLESubType,%ReceiverAdminAuthOnlyLE%.GetLENameFromLECommunityCode,AdminAuthOnly
+ChangeLESubType,%ReceiverThirdPartyLE%.GetLENameFromLECommunityCode,Third Party
+ChangeLESubType,%ReceiverSingleSidedLE%.GetLENameFromLECommunityCode,Single Sided LE
+  
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Swaption
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Swaption
+
+' User Permissions
+' Allocation Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation

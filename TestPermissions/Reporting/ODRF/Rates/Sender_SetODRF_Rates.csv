@@ -1,0 +1,4 @@
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%SenderLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z378
+SetLEAttribute,%SenderLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%SenderLE%.GetLEBICFromLECommunityCode,GTRMasked,F

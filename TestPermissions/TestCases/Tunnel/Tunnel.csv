@@ -1,0 +1,4 @@
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap

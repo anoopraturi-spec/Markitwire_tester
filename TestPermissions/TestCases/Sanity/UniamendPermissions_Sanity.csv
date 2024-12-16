@@ -1,0 +1,12 @@
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantLE,%We%.GetLENameFromLECommunityCode,%Sender%.GetShortUserNameFromUserCommunityCode
+GrantLE,%Cpty%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.ZeroCouponIRS
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.ZeroCouponIRS
+
+

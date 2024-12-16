@@ -1,0 +1,82 @@
+'# Script: AllocI_Prt_WeCancel_D2E,,,,,
+DataSource,,,,,
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,DataScope,,,
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index,,,
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED,,,
+,,,,,
+' Product Permissions,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductsToUser,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductsToUser,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Equity Share Option,,,
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Option,,,
+,,,,,
+' User Permissions,,,,,
+' Allocation Permissions,,,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate,,,
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.Allocate,,,
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.Allocate,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Receiver.Allocation,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Receiver.Allocation,,,
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Receiver.Allocation,,,
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Receiver.Allocation,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Allocate,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Receiver.Allocation,,,
+,,,,,
+' Set other permissions,,,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades,,,
+'Novation Permissions,,,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+,,,,,
+' Equity Master Confirmations,,,,,
+ClearMasterConfirmationDates,%Sender%.GetLongPartNameFromUserCommunityCode,,,,
+ClearMasterConfirmationDates,%Receiver%.GetLongPartNameFromUserCommunityCode,,,,
+ClearMasterConfirmationDates,%Incoming%.GetLongPartNameFromUserCommunityCode,,,,
+,,,,,
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Option,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05

@@ -1,0 +1,10 @@
+GrantProductsToUser,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+,,
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+,,
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissionsLists,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ROBOTTraderBaseSysRole

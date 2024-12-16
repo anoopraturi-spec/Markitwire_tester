@@ -1,0 +1,11 @@
+'# Script: Broker_Transfer,,
+Grant2WayLEPermissions,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode
+,,
+' Product Permissions,,
+GrantProductToPart,%ReceiverSideA1%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%ReceiverSideB1%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+,,
+' User Permissions,,
+GrantProductsToUser,%ReceiverSideA1%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideA2%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideB1%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap

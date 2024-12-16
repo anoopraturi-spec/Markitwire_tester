@@ -1,0 +1,7 @@
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z396
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z397
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T

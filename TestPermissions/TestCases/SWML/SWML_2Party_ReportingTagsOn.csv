@@ -1,0 +1,3 @@
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,OutputReportingTags,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,OutputReportingTags,T
+SetPartAttribute,%DAPI_Sender%.GetLongPartNameFromUserCommunityCode,OutputReportingTags,T

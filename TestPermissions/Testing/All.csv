@@ -1,0 +1,31 @@
+'# Participants
+GrantTradeSourceToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,FRA-Cross
+RevokeTradeSourceFromPart,%Receiver%.GetLongPartNameFromUserCommunityCode,FRA-Cross
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Commodity Option
+RevokeProductFromPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Commodity Option
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,BARC
+ClearMasterConfirmationDates,%Receiver%.GetLongPartNameFromUserCommunityCode
+'# Legal Entities
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22/Mar/2001
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.2008 ISDA,Equity Index Option,22/Mar/2001,Market Type,Open
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Index Swap,22/Mar/2001,Annex,Annex1
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Option,22/Mar/2001
+ChangeLESubType,%We%.GetLENameFromLECommunityCode,Default
+'# Users
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissionsLists,%Receiver%.GetShortUserNameFromUserCommunityCode,AllNovationsSubRole
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,FRA
+GrantBooks,%Receiver%.GetShortUserNameFromUserCommunityCode,Book5
+RevokeBooks,%Receiver%.GetShortUserNameFromUserCommunityCode,Book5
+AddUsersDefaultBooks,%Receiver%.GetShortUserNameFromUserCommunityCode,Book1
+RevokePermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantTradeSourceToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,SwitchFix
+RevokeTradeSourceFromUser,%Receiver%.GetShortUserNameFromUserCommunityCode,SwitchFix
+RevokeProductFromUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Commodity Option
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,BrokerCode5
+RevokeBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,BrokerCode5
+SetUsersTradeInputType,%Receiver%.GetShortUserNameFromUserCommunityCode,AI
+SetUsersTradeInputType,%Receiver%.GetShortUserNameFromUserCommunityCode,PI
+SetUserAttr,%Receiver%.GetShortUserNameFromUserCommunityCode,DealAlertTime,500
+SetUserAttr,%Receiver%.GetShortUserNameFromUserCommunityCode,DealAlert,F
+RevokeBooks,%Receiver%.GetShortUserNameFromUserCommunityCode,Book5

@@ -1,0 +1,54 @@
+'# Script: AllocI_Prt_WeCancel_D2E
+
+' SetLE Type
+ChangeLESubType,%ReceiverDefaultLE%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%ReceiverAdminLE%.GetLENameFromLECommunityCode,Administrator
+ChangeLESubType,%ReceiverAdminAuthOnlyLE%.GetLENameFromLECommunityCode,AdminAuthOnly
+ChangeLESubType,%ReceiverThirdPartyLE%.GetLENameFromLECommunityCode,Third Party
+ChangeLESubType,%ReceiverSingleSidedLE%.GetLENameFromLECommunityCode,Single Sided LE
+
+' LE/IG Mapping
+'GrantLEToIGByProd,%ReceiverDefaultLE%.GetLEShortNameFromLECommunityCode,CDS Index,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+'GrantLEToIGByProd,%ReceiverAdminLE%.GetLEShortNameFromLECommunityCode,CDS Index,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+'GrantLEToIGByProd,%ReceiverAdminAuthOnlyLE%.GetLEShortNameFromLECommunityCode,CDS Index,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+'GrantLEToIGByProd,%ReceiverThirdPartyLE%.GetLEShortNameFromLECommunityCode,CDS Index,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+'GrantLEToIGByProd,%ReceiverSingleSidedLE%.GetLEShortNameFromLECommunityCode,CDS Index,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+
+' Books
+'GrantBooks,%Sender%.GetLongPartNameFromUserCommunityCode,Book1
+'GrantBooks,%Receiver%.GetLongPartNameFromUserCommunityCode,Book1
+'GrantBooks,%SenderTransfer%.GetLongPartNameFromUserCommunityCode,Book1
+'GrantBooks,%ReceiverTransfer%.GetLongPartNameFromUserCommunityCode,Book1
+'GrantBooks,%Incoming%.GetLongPartNameFromUserCommunityCode,Book1
+
+' User Permissions
+' Allocation Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+RevokePermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+RevokePermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+RevokePermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+RevokePermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Receive.Allocation
+
+' Set other permissions
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+
+'Revoke Permissions so BlockActions are not allowed
+RevokePermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%Sender%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions

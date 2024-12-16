@@ -1,0 +1,27 @@
+'Novation Permissions,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+,,
+' Product Permissions,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Receiver%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Incoming%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap

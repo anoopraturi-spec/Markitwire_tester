@@ -1,0 +1,40 @@
+'# Script: TSF-1649
+
+' Books
+GrantBooks,%Sender%.GetLongPartNameFromUserCommunityCode,Book1
+GrantBooks,%Receiver%.GetLongPartNameFromUserCommunityCode,Book1
+
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS Index
+
+' User Permissions
+' Allocation Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+
+' Set other permissions
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+
+' Master Confirmations
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,09/Jan/2007
+
+'Revoke Permissions so BlockActions are not allowed
+RevokePermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%Sender%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+RevokePermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions
+RevokePermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.BlockActions

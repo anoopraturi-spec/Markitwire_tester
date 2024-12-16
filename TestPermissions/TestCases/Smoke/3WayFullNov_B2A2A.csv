@@ -1,0 +1,43 @@
+'# Script: 3WayFullNov_B2A2A
+Grant2WayLEPermissions,%User%.GetLEBICFromLECommunityCode,%RemainingUser%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%BrokerLE%.GetLEBICFromLECommunityCode,%User%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%BrokerLE%.GetLEBICFromLECommunityCode,%RemainingUser%.GetLEBICFromLECommunityCode
+' Product Permissions
+GrantProductToPart,%Broker%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Outgoing%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Remaining%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Broker%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Outgoing%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Remaining%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+' Equity Master Confirmations
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-01
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+'Novation Permissions
+GrantPermissions,%Outgoing%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Outgoing%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Outgoing%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Remaining%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Remaining%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Remaining%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,DoneNotification.Receive
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,BrokerTracker

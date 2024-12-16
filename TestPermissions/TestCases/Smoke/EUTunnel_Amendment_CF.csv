@@ -1,0 +1,46 @@
+' # Script: EUTunnel_Amendment_CF
+
+'Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CapFloor
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CapFloor
+
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,DisplayDealDetails,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,DisplayDealDetails,T
+
+'LE Permissions
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode
+
+'User Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,PreSendTransfer

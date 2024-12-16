@@ -1,0 +1,42 @@
+'# Script: EAD Processes for Swaption,,,
+,,,
+' Product Permissions,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Swaption
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Swaption
+,,,
+' User Permissions,,,
+' Allocation Permissions,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+,,,
+' Set other permissions,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+,,,
+'ParticipantAttributes,,,
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%DS_Sender%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%DS_Sender%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%DS_Sender%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%DS_Receiver%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%DS_Receiver%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%DS_Receiver%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T

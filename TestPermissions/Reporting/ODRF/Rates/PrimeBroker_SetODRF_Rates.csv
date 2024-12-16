@@ -1,0 +1,4 @@
+SetPartAttribute,%PrimeBroker%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z378
+SetLEAttribute,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,GTRMasked,F

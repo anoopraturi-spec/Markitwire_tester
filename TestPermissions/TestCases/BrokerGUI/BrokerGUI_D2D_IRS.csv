@@ -1,0 +1,15 @@
+'# Script: BrokerGUI,,
+Grant2WayLEPermissions,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%BrokerLE%.GetLEBICFromLECommunityCode,%LEA%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%BrokerLE%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode
+' Product Permissions,,
+GrantProductToPart,%BrokerGUI%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%ReceiverSideA1%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%ReceiverSideB1%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+' User Permissions,,
+GrantProductsToUser,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideA1%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideA2%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideA3%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideB1%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%ReceiverSideB2%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap

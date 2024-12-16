@@ -1,0 +1,123 @@
+'Product Permissions,,,,,
+,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductToPart,%BrokerGUI%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+,,,,,
+,,,,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+,,,,,
+,,,,,
+'Novation Permissions,,,,,
+,,,,,
+,,,,,
+,,,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter,,,
+,,,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter,,,
+,,,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter,,,
+,,,,,
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter,,,
+,,,,,
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter,,,
+,,,,,
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate,,,
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate,,,
+GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter,,,
+,,,,,
+' Product Permissions,,,,,
+,,,,,
+'ClearMasterConfirmationDates,%Sender%.GetLongPartNameFromUserCommunityCode,,,,
+'ClearMasterConfirmationDates,%Incoming%.GetLongPartNameFromUserCommunityCode,,,,
+'ClearMasterConfirmationDates,%Remaining%.GetLongPartNameFromUserCommunityCode,,,,
+,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductToPart,%Remaining%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap,,,
+,,,,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap,,,
+,,,,,
+,,,,,
+' Equity Master Confirmations,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Variance Swap,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+,,,,,
+,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+,,,,,
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Variance Swap,22-Mar-05

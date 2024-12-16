@@ -1,0 +1,41 @@
+GrantDataSource,MWTESTbankA,RED Index
+GrantDataSource,MWTESTbankA,RED
+SetPartAttribute,MWTESTbankA,Source.RERO.Default,RED
+SetPartAttribute,MWTESTbankA,Source.RERO.Preferred,RED
+
+GrantDataSource,MWTESTbankB,RED Index
+GrantDataSource,MWTESTbankB,RED
+SetPartAttribute,MWTESTbankB,Source.RERO.Default,RED
+SetPartAttribute,MWTESTbankB,Source.RERO.Preferred,RED
+
+GrantProductToPart,MWTESTbankA,Equity Index Variance Swap
+GrantProductToPart,MWTESTbankB,Equity Index Variance Swap
+GrantProductsToUser,MWTESTbankAdapi2,Equity Index Variance Swap
+GrantProductsToUser,MWTESTbankBdapi2,Equity Index Variance Swap
+
+SetMasterConfirmationDate,MWTESTBKLEA1,MWTESTBKLEB1,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05,,,T
+SetMasterConfirmationDate,MWTESTBKLEA1,MWTESTBKLEB1,PanAsia Master.2009 ISDA,Equity Share Swap,22-Mar-05,,,T
+
+GrantPermissions,MWTESTbankAdapi2,ReceiveNotifications
+GrantPermissions,MWTESTbankAdapi2,ReportingASICTab.Nothing
+GrantPermissions,MWTESTbankAdapi2,ReportingCANTab.NoJurisdiction
+GrantPermissions,MWTESTbankAdapi2,ReportingCANTab.NoReportingPreference
+GrantPermissions,MWTESTbankAdapi2,ReportingESMATab.NoJurisdiction
+GrantPermissions,MWTESTbankAdapi2,ReportingESMATab.NoReportingPreference
+GrantPermissions,MWTESTbankAdapi2,ReportingHKMATab.NoJurisdiction
+GrantPermissions,MWTESTbankAdapi2,ReportingHKMATab.NoReportingPreference
+GrantPermissions,MWTESTbankAdapi2,ReportingMASTab.Nothing
+GrantPermissions,MWTESTbankAdapi2,UseDealsinkAPI
+GrantPermissionsLists,MWTESTbankAdapi2,ROBOTDealerAPISysRole
+
+GrantPermissions,MWTESTbankBdapi2,ReceiveNotifications
+GrantPermissions,MWTESTbankBdapi2,ReportingASICTab.Nothing
+GrantPermissions,MWTESTbankBdapi2,ReportingCANTab.NoJurisdiction
+GrantPermissions,MWTESTbankBdapi2,ReportingCANTab.NoReportingPreference
+GrantPermissions,MWTESTbankBdapi2,ReportingESMATab.NoJurisdiction
+GrantPermissions,MWTESTbankBdapi2,ReportingESMATab.NoReportingPreference
+GrantPermissions,MWTESTbankBdapi2,ReportingHKMATab.NoJurisdiction
+GrantPermissions,MWTESTbankBdapi2,ReportingHKMATab.NoReportingPreference
+GrantPermissions,MWTESTbankBdapi2,ReportingMASTab.Nothing
+GrantPermissions,MWTESTbankBdapi2,UseDealsinkAPI
+GrantPermissionsLists,MWTESTbankBdapi2,ROBOTDealerAPISysRole

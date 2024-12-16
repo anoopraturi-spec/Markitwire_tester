@@ -1,0 +1,30 @@
+'# Script: Transfer_BAPI2API2API_ESO
+' Product Permissions
+GrantProductToPart,%Broker%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%DealInitiator%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%DealRecipient%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%TransferTo%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%TransferToB%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Broker%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%DealInitiator%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%DealRecipient%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%TransferTo%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%TransferToB%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+
+' Equity Master Confirmations
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Share Option,22-Mar-01
+
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,BrokerTracker
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,DoneNotification.Receive
+GrantPermissions,%Broker%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%DealInitiator%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%DealRecipient%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%TransferTo%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%TransferToB%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+
+GrantPermissions,%DealInitiator%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%DealRecipient%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%TransferTo%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%TransferToB%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+

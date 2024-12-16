@@ -1,0 +1,16 @@
+'Participant Level permission,,,,,
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+,,,,,
+'LE Level Permission,,,,,
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode
+,,,,,
+'Master Confirmation,,,,,
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05

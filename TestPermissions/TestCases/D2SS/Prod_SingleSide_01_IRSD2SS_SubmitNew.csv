@@ -1,0 +1,7 @@
+'# Prod_SingleSide_01_IRSD2SS_SubmitNew
+GrantProductsToUser,SWDWS042bankAt11,Single Currency Interest Rate Swap
+GrantProductsToUser,SWDWS042singlesidedAssu1,Single Currency Interest Rate Swap
+Grant2WayLEPermissions,DWS042BKLEA1,DWS042SSLEA1
+GrantPermissions,SWDWS042bankAt11,SingleSidedDeal.Trade
+GrantBooks,SWDWS042bankAt11,Book1
+GrantBooks,SWDWS042singlesidedAssu1,Book1

@@ -1,0 +1,15 @@
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Index
+
+GrantProductsToUser,%DS_Sender%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,CDS Index
+
+' User Permissions
+' Set other permissions
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+
+' Credit Master Confirmations
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22/Mar/2005
