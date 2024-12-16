@@ -1,0 +1,19 @@
+//fxwebfpml:tradeServiceStatus/ns1:header/ns1:inReplyTo[@messageIdScheme="MessageId"]==$Param#DealId#
+//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sentBy[@messageAddressScheme="MarkitSERVFxWeb"]==MarkitSERVFxWeb
+//fxwebfpml:tradeServiceStatus/ns1:header/ns1:sendTo[@messageAddressScheme="ExecutionVenue"]==$Community#LegalEntities|BrokerLE|mservid#
+//fxwebfpml:tradeServiceStatus/ns1:header/ns1:copyTo[@messageAddressScheme="SEFEnvironment"]==MQInput.MQReq.IDB1_AUTO
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:uniqueTradeId==$Param#DealId#
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:sequenceNumber==$Param#Request_SequenceNumber#
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:serviceName==Notify
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:originatingAction==Send
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:severity==INF
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:status/fxwebfpml:statusCode==NOE_Delivered
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:status/fxwebfpml:statusDescription==Message (Action:Send) has been forwarded to the NOE service.
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:status/fxwebfpml:fxWebState/fxwebfpml:fxWebCurrentState==NOE_Delivered_Send
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:status/fxwebfpml:fxWebState/fxwebfpml:allowedNextAction[1]==Send
+//fxwebfpml:tradeServiceStatus/ns1:header/fxwebfpml:status/fxwebfpml:fxWebState/fxwebfpml:allowedNextAction[2]==Cancel
+//fxwebfpml:tradeServiceStatus/fxwebfpml:fxWebStatusItem/ns1:tradeReferenceInformation/ns1:partyTradeIdentifier/ns1:tradeId[@tradeIdScheme="uniqueTradeId"]==$Param#DealId#
+//fxwebfpml:tradeServiceStatus/fxwebfpml:fxWebStatusItem/ns1:tradeReferenceInformation/ns1:partyTradeIdentifier/ns1:tradeId[@tradeIdScheme="dealId"]==$Param#DealId#
+//fxwebfpml:tradeServiceStatus/ns1:party[@id="ExecutionVenue"]/ns1:partyId[@partyIdScheme="MarkitSERVEntityId"]==$Community#LegalEntities|BrokerLE|mservid#
+//fxwebfpml:tradeServiceStatus/ns1:party[@id="Party1"]/ns1:partyId[@partyIdScheme="MarkitSERVEntityId"]==$Community#LegalEntities|ReceiverALE|mservid#
+//fxwebfpml:tradeServiceStatus/ns1:party[@id="Party2"]/ns1:partyId[@partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442"]==CICIFOR0000144Y

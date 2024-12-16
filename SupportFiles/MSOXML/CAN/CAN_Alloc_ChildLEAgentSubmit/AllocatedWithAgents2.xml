@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nonpublicExecutionReport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                          xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+                          xmlns="http://www.fpml.org/FpML-5/recordkeeping"
+                          fpmlVersion="5-5"
+                          xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+  <header>
+    <messageId messageIdScheme="http://www.markitserv.com/msg_id">56B7744201DA4430E0530C003B0A9437</messageId>
+    <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</sentBy>
+    <sendTo>DTCCUS</sendTo>
+    <creationTimestamp>2017-08-14T13:15:21Z</creationTimestamp>
+    <implementationSpecification>
+      <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+    </implementationSpecification>
+  </header>
+  <isCorrection>false</isCorrection>
+  <onBehalfOf>
+    <partyReference href="partyA" />
+  </onBehalfOf>
+  <asOfDate>2017-08-14</asOfDate>
+  <asOfTime>13:13:38Z</asOfTime>
+  <withdrawal>
+    <partyTradeIdentifier>
+      <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</issuer>
+      <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE3452584</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="ConfirmationPlatform" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3452584</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="partyA" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3452584</tradeId>
+    </partyTradeIdentifier>
+    <partyTradeIdentifier>
+      <partyReference href="partyB" />
+      <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3452584</tradeId>
+    </partyTradeIdentifier>
+    <effectiveDate>2017-08-14</effectiveDate>
+    <requestedAction>RetainRecords</requestedAction>
+  </withdrawal>
+  <quote>
+    <value>0.06</value>
+    <measureType>PriceNotation</measureType>
+    <quoteUnits>Percentage</quoteUnits>
+  </quote>
+  <party id="MarkitSERV">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</partyId>
+  </party>
+  <party id="partyA">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+  </party>
+  <party id="partyB">
+    <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/cftc/interim-compliant-identifier">MSERVREGTESTCICI0233</partyId>
+  </party>
+  <party id="ConfirmationPlatform">
+    <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+  </party>
+  <party id="beneficiary">
+    <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z377</partyId>
+  </party>
+</nonpublicExecutionReport>

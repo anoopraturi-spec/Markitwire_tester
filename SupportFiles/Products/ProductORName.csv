@@ -1,0 +1,54 @@
+AliasName,ORProductName
+irs,IRS
+crosscurrencyirs,Cross Currency IRS
+fra,FRA
+ois,OIS
+capfloor,CapFloor
+swaption,Swaption
+zcinflationswap,ZC Inflation Swap
+basisswap,Basis Swap
+crosscurrencybasisswap,Cross Currency Basis Swap
+cds,CDS
+cdscheckout,CDS Checkout
+cdsindexcheckout,CDS Index Checkout
+cdsindexdata,CDS Index Data
+cdsindex,CDS Index
+CDSTranche,CDS Index
+cdsindexswaption,CDS Index Swaption
+cdsmaster,CDS Master
+cdsmatrix,CDS Matrix
+cdsonloans,CDS on Loans
+cdsonmbs,CDSonMBS
+cdsonmbs,CDS on MBS
+offlinetradecredit,Offline Trade Credit
+offlinetradecreditsummary,Offline Trade Credit Summary
+commodityforward,Commodity Forward
+commodityoption,Commodity Option
+commodityspread,Commodity Spread
+commodityswap,Commodity Swap
+fxspotforward,FX SpotForward
+offlinetraderates,Offline Trade Rates
+common,Common
+blockcancel,Block Cancel
+brokerquery,Broker Query
+equitydata,Equity Data
+trackerquery,Tracker Query
+equitydispersionsharecomponent,Equity Dispersion Share Component
+rero,RERO
+equityshareoption,EqShOp
+equityindexoption,EqInOp
+equityindexswap,EqInSwap
+equityshareswap,EqShSwap
+indexvarianceswap,EqInVar
+sharevarianceswap,EqShVar
+indexvarianceoption,EqInVarOp
+sharevarianceoption,EqShVarOp
+indexdividendswap,EqInDiv
+dispersionvarianceswap,EqDispVar
+sharedividendswap,EqShDiv
+generic product,Generic Product
+equityindexvolatilityswap,Equity Index Volatility Swap
+fixedfixedswap,Fixed Fixed Swap
+equityaccumulator,Equity Accumulator
+equitydecumulator,Equity Decumulator
+repurchase,Repurchase

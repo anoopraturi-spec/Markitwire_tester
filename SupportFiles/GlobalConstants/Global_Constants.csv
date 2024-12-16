@@ -1,0 +1,8 @@
+Key+++Value
+SEP_COMMA_SPACE+++, 
+SEP_SEMICOLON+++;
+WEB_TRANSFEREE_NOPRIVILEGES+++Transferee has insufficient privileges to receive transfer
+TC_TRADEMENU_DEAL_AFFIRM+++Deal;Affirm
+TC_STRATEGY_CHILD_WARNING+++WARNING: This trade is a strategy child \(it was booked as a leg in a strategy\)
+TC_TRADEMENU_DEAL_TRANSFER+++Deal;Transfer...	Ctrl+T
+TC_TRADEMENU_DEAL_SAVECLOSE+++Deal;Save/Close	Ctrl+S

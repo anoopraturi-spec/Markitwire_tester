@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tr:eventActivityReport fpmlVersion="5-2"
+    xmlns="http://www.fpml.org/FpML-5/reporting"
+    xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping"
+    xmlns:ns6="http://www.w3.org/2000/09/xmldsig#"
+    xmlns:tr="http://www.hkicl.com.hk/tr"
+    xmlns:tr-cp="http://www.hkicl.com.hk/tr-cp"
+    xmlns:tr-ext="http://www.hkicl.com.hk/tr-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.hkicl.com.hk/tr ext/hkicl-tr-main.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.hkicl.com.hk/scheme/hktr/message-id">F01C1FCAB4FD676BE04339FA020AD425</messageId>
+        <sentBy messageAddressScheme="http://www.hkicl.com.hk/scheme/hktr/tr-entity-id">MARKITSE162T</sentBy>
+        <creationTimestamp>2014-01-17T04:45:14Z</creationTimestamp>
+    </header>
+    <correlationId correlationIdScheme="http://www.hkicl.com.hk/scheme/hktr/agent-event-ref">3425608x2x6A</correlationId>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <termination xsi:type="tr:TradeNotionalChange">
+        <tradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.hkicl.com.hk/scheme/hktr/agent-trade-ref">3425608A</tradeId>
+        </tradeIdentifier>
+        <agreementDate>2014-01-17</agreementDate>
+        <effectiveDate>2014-01-17</effectiveDate>
+        <outstandingNotionalAmount>
+            <currency currencyScheme="http://www.fpml.org/ext/iso4217-2001-08-15">AUD</currency>
+            <amount>0</amount>
+        </outstandingNotionalAmount>
+        <tr:partyEventInformation>
+            <partyReference href="partyA"/>
+            <tr:eventId eventIdScheme="http://www.hkicl.com.hk/scheme/hktr/agent-event-ref">3425608x2x6A</tr:eventId>
+            <tr:confirmed>true</tr:confirmed>
+            <tr:remarks/>
+        </tr:partyEventInformation>
+    </termination>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.hkicl.com.hk/scheme/hktr/tr-entity-id">MARKITSE162T</partyId>
+    </party>
+    <party id="CP">
+        <partyId partyIdScheme="http://www.hkicl.com.hk/scheme/hktr/cp-id">MarkitSERV</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.hkicl.com.hk/scheme/hktr/tr-entity-id">DUMMYBANK114</partyId>
+        <partyName>DUMMYBANK114</partyName>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme="http://www.hkicl.com.hk/scheme/hktr/tr-entity-id">DUMMYBANK121</partyId>
+        <partyName>DUMMYBANK121</partyName>
+    </party>
+    <party id="clearingDCO">
+        <partyId partyIdScheme="http://www.hkicl.com.hk/scheme/hktr/ccp-id">LCH</partyId>
+    </party>
+    <tr:reportingFor>
+        <tr:tradePartyReference href="partyA"/>
+        <tr:reportingPartyReference href="partyA"/>
+    </tr:reportingFor>
+</tr:eventActivityReport>

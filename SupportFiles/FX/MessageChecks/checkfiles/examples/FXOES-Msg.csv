@@ -1,0 +1,6 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,//fpml:requestConfirmation/fpml:onBehalfOf/fpml:partyReference/@href==$Param#Seller_LE#,,CANNOT_CHECK,
+2,//fpml:requestConfirmation/fpml:optionExercise/fpml:tradeIdentifier/fpml:partyReference/@href==$Param#Seller_LE#,,CANNOT_CHECK,
+3,//fpml:requestConfirmation/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme="TradeRefNbr"]==$Param#Seller_TradeRefNbr#,,CANNOT_CHECK,
+4,//fpml:requestConfirmation/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme="MatchID"]==$Param#MatchId#,,CANNOT_CHECK,
+5,//mtc:WorkflowData/mtc:PartyWorkflowFields/mtc:comment==Options Service: Automated Exercise Pre-Cut Match,,CANNOT_CHECK,

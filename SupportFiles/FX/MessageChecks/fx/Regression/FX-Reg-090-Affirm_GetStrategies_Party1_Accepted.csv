@@ -1,0 +1,7 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list/party1AffirmationState==Accepted,,CANNOT_CHECK,
+2,data/list/party1AffirmationRequired==true,,CANNOT_CHECK,
+3,data/list/party1AffirmationType==Manual,,CANNOT_CHECK,
+4,data/list/productGroup==Options,,CANNOT_CHECK,
+5,data/list/deal/list/dealId==$Param#DealId#,,CANNOT_CHECK,
+6,data/list/deal/list/leg/list/instrumentType==FXDIGITALOPTION,,CANNOT_CHECK,

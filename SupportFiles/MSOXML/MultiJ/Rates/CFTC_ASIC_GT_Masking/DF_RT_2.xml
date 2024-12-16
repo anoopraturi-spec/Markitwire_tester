@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publicExecutionReport fpmlVersion="5-5"
+    xmlns="http://www.fpml.org/FpML-5/transparency"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/FpML-5/transparency ../../xmls/SDR/transparency/fpml-main-5-5.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">FA5F70BD9D1D311DE04339FA020A8E91</messageId>
+        <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</sentBy>
+        <sendTo>DTCCUS</sendTo>
+        <creationTimestamp>2014-05-29T07:16:05Z</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <amendment>
+        <eventIdentifier>
+            <partyReference href="partyA"/>
+            <eventId>MWMV2</eventId>
+        </eventIdentifier>
+        <trade>
+            <tradeHeader>
+                <partyTradeIdentifier>
+                    <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">102BA10514</issuer>
+                    <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003452164</tradeId>
+                </partyTradeIdentifier>
+				<partyTradeIdentifier>
+					<issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">102BA10514</issuer>
+					<tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003452164</tradeId>
+				</partyTradeIdentifier>
+                <partyTradeIdentifier>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3452164</tradeId>
+                </partyTradeIdentifier>
+                <partyTradeIdentifier>
+                    <partyReference href="partyA"/>
+                    <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3452164</tradeId>
+                </partyTradeIdentifier>
+                <partyTradeIdentifier>
+                    <partyReference href="partyB"/>
+                    <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3452164</tradeId>
+                </partyTradeIdentifier>
+                <tradeInformation>
+                    <relatedParty>
+                        <partyReference href="MarkitSERV"/>
+                        <role>TradeSource</role>
+                    </relatedParty>
+                    <relatedParty>
+                        <partyReference href="partyA"/>
+                        <role>ReportingParty</role>
+                    </relatedParty>
+                    <relatedParty>
+                        <partyReference href="partyB"/>
+                        <role>Counterparty</role>
+                    </relatedParty>
+                    <relatedParty>
+                        <partyReference href="ConfirmationPlatform"/>
+                        <role>ConfirmationService</role>
+                    </relatedParty>
+                    <executionDateTime>2014-05-29T07:16:03Z</executionDateTime>
+                    <intentToClear>false</intentToClear>
+                    <collateralizationType>Uncollateralized</collateralizationType>
+                    <reportingRegime>
+                        <supervisorRegistration>
+                            <supervisoryBody>CFTC</supervisoryBody>
+                        </supervisorRegistration>
+                        <reportingRole>ReportingParty</reportingRole>
+                        <reportingPurpose>RT</reportingPurpose>
+                        <mandatorilyClearable>false</mandatorilyClearable>
+                    </reportingRegime>
+                    <nonStandardTerms>true</nonStandardTerms>
+                    <executionVenueType>OffFacility</executionVenueType>
+                </tradeInformation>
+                <tradeDate>2014-03-26</tradeDate>
+            </tradeHeader>
+            <genericProduct>
+                <primaryAssetClass>InterestRate</primaryAssetClass>
+                <productType>Generic Product</productType>
+                <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:Exotic</productId>
+                <embeddedOptionType>false</embeddedOptionType>
+                <effectiveDate>
+                    <unadjustedDate>2014-03-26</unadjustedDate>
+                </effectiveDate>
+                <terminationDate>
+                    <unadjustedDate>2014-03-26</unadjustedDate>
+                </terminationDate>
+                <underlyer id="UnderlierID_1">
+                    <cash>
+                        <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-"/>
+                        <currency/>
+                    </cash>
+                    <dayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction">30E/360.ISDA</dayCountFraction>
+                </underlyer>
+                <notional id="NotionalID_1">
+                    <currency>AED</currency>
+                    <amount>20000000</amount>
+                </notional>
+                <paymentFrequency id="PaymentFreqID_1">
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>Y</period>
+                    <underlyerReference href="UnderlierID_1"/>
+                </paymentFrequency>
+                <resetFrequency id="ResetFreqID_1">
+                    <periodMultiplier>6</periodMultiplier>
+                    <period>M</period>
+                    <underlyerReference href="UnderlierID_1"/>
+                </resetFrequency>
+                <settlementCurrency id="SettlCurID_1">CAD</settlementCurrency>				
+            </genericProduct>
+        </trade>
+        <agreementDate>2014-05-29</agreementDate>
+        <executionDateTime>2014-05-29T07:16:03Z</executionDateTime>
+    </amendment>
+    <quote>
+        <value>5.000000</value>
+        <measureType>PriceNotation</measureType>
+        <quoteUnits>CAD</quoteUnits>
+    </quote>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    </party>
+    <party id="partyA">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+        <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+        <country>USA</country>
+        <organizationType>SD</organizationType>
+    </party>
+    <party id="partyB">
+        <partyId partyIdScheme=" http://www.dtcc.com/participant-internal-identifier">Name Withheld</partyId>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+    <party id="beneficiary">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+    </party>
+</publicExecutionReport>

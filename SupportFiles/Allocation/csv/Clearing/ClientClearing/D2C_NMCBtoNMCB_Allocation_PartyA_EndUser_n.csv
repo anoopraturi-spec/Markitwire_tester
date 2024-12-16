@@ -1,0 +1,4 @@
+WeLE,CptyLE,Notional%,Notional,CBLE,Netting String,Internal trade Id
+{REPLACE}BKLEA1,{REPLACE}EULEA1,%,20,{REPLACE}BKLEA1,Desk1,s
+{REPLACE}BKLEA2,{REPLACE}EULEA1,%,70,{REPLACE}BKLEA1,Desk1,k
+

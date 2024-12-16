@@ -1,0 +1,205 @@
+AliasName,StandardName
+irs,IRS
+scirs,IRS
+singlecurrencyinterestrateswap,IRS
+single currency interest rate swap,IRS
+interestrateswap,IRS
+brlirs,IRS
+birs,IRS
+xirs,CrossCurrencyIRS
+crosscurrencyinterestrateswap,CrossCurrencyIRS
+cross currency irs,CrossCurrencyIRS
+xccy irs,CrossCurrencyIRS
+ccirs,CrossCurrencyIRS
+crosscurrencyirs,CrossCurrencyIRS
+fra,FRA
+ois,OIS
+capfloor,CapFloor
+cfl,CapFloor
+swaption,Swaption
+swp,Swaption
+zcinflationswap,ZCInflationSwap
+zc inflation swap,ZCInflationSwap
+zcinf,ZCInflationSwap
+zcis,ZCInflationSwap
+basisswap,BasisSwap
+basis swap,BasisSwap
+single currency basis swap,BasisSwap
+singlecurrencybasisswap,BasisSwap
+bsw,BasisSwap
+crosscurrencybasisswap,CrossCurrencyBasisSwap
+cross currency basis swap,CrossCurrencyBasisSwap
+xccy basis,CrossCurrencyBasisSwap
+xbs,CrossCurrencyBasisSwap
+cds,CDS
+cdscheckout,CDSCheckout
+cds checkout,CDSCheckout
+cds co,CDSCheckout
+cdo,CDSCheckout
+cdsindexcheckout,CDSIndexCheckout
+cds index checkout,CDSIndexCheckout
+cds index co,CDSIndexCheckout
+cic,CDSIndexCheckout
+cdsindex,CDSIndex
+cds index,CDSIndex
+cdstranche,CDSIndex
+cds tranche,CDSIndex
+cix,CDSIndex
+cdsindexdata,CDSIndexData
+cds index data,CDSIndexData
+cdsindexswaption,CDSIndexSwaption
+cds index swaption,CDSIndexSwaption
+cixswp,CDSIndexSwaption
+CDS Index Swaption,CDSIndexSwaption
+cdsmaster,CDSMaster
+cds master,CDSMaster
+cms,CDSMaster
+cdsmatrix,CDSMatrix
+cds matrix,CDSMatrix
+cmx,CDSMatrix
+cds on loans,CDSonLoans
+lcds,CDSonLoans
+cdsonloans,CDSonLoans
+cmbs,CDSonMBS
+cdsonmbs,CDSonMBS
+cds on mbs,CDSonMBS
+offlinetradecredit,OfflineTradeCredit
+offline trade credit,OfflineTradeCredit
+offline tc,OfflineTradeCredit
+otc,OfflineTradeCredit
+offlinetradecreditsummary,OfflineTradeCreditSummary
+offline trade credit summary,OfflineTradeCreditSummary
+offline tc summary,OfflineTradeCreditSummary
+otcs,OfflineTradeCreditSummary
+offline tcs,OfflineTradeCreditSummary
+eso,EquityShareOption
+equityshareoption,EquityShareOption
+equity share option,EquityShareOption
+eqshop,EquityShareOption
+equity share option strategy,EquityShareOption
+eq sh op,EquityShareOption
+eio,EquityIndexOption
+equityindexoption,EquityIndexOption
+equity index option,EquityIndexOption
+eqinop,EquityIndexOption
+equity index option strategy,EquityIndexOption
+eq in op,EquityIndexOption
+equityshareoptionuniversal,EquityShareOptionUniversal
+equity share option universal,EquityShareOptionUniversal
+esou,EquityShareOptionUniversal
+eiou,EquityIndexOptionUniversal
+equityindexoptionuniversal,EquityIndexOptionUniversal
+equity index option universal,EquityIndexOptionUniversal
+eis,EquityIndexSwap
+equityindexswap,EquityIndexSwap
+equity index swap,EquityIndexSwap
+eqinswap,EquityIndexSwap
+eqinsw,EquityIndexSwap
+eq in sw,EquityIndexSwap
+ess,EquityShareSwap
+equityshareswap,EquityShareSwap
+equity share swap,EquityShareSwap
+eqshswap,EquityShareSwap
+eq sh sw,EquityShareSwap
+eqshsw,EquityShareSwap
+eiv,IndexVarianceSwap
+equityindexvariance,IndexVarianceSwap
+equity index variance,IndexVarianceSwap
+index variance swap,IndexVarianceSwap
+indexvarianceswap,IndexVarianceSwap
+eqinvar,IndexVarianceSwap
+ivs,IndexVarianceSwap
+eqinvarsw,IndexVarianceSwap
+eq in var sw,IndexVarianceSwap
+equity index variance swap,IndexVarianceSwap
+esv,ShareVarianceSwap
+equitysharevariance,ShareVarianceSwap
+equity share variance,ShareVarianceSwap
+share variance swap,ShareVarianceSwap
+sharevarianceswap,ShareVarianceSwap
+eqshvar,ShareVarianceSwap
+svs,ShareVarianceSwap
+eq sh var,ShareVarianceSwap
+equity share variance swap,ShareVarianceSwap
+ivo,IndexVarianceOption
+indexvarianceoption,IndexVarianceOption
+index variance option,IndexVarianceOption
+eqinvarop,IndexVarianceOption
+eq in var op,IndexVarianceOption
+svo,ShareVarianceOption
+sharevarianceoption,ShareVarianceOption
+share variance option,ShareVarianceOption
+eqshvarop,ShareVarianceOption
+eq sh var op,ShareVarianceOption
+edv,DispersionVarianceSwap
+equitydispersionvariance,DispersionVarianceSwap
+eqdispvar,DispersionVarianceSwap
+dispersion variance swap,DispersionVarianceSwap
+dispersionvarianceswap,DispersionVarianceSwap
+dvs,DispersionVarianceSwap
+equitydispersionsharecomponent,EquityDispersionShareComponent
+equity dispersion share component,EquityDispersionShareComponent
+sds,ShareDividendSwap
+sharedividendswap,ShareDividendSwap
+share dividend swap,ShareDividendSwap
+eqshdiv,ShareDividendSwap
+equity share dividend swap,ShareDividendSwap
+eid,IndexDividendSwap
+equityindexdividend,IndexDividendSwap
+index dividend swap,IndexDividendSwap
+eqindiv,IndexDividendSwap
+indexdividendswap,IndexDividendSwap
+ids,IndexDividendSwap
+equity index dividend swap,IndexDividendSwap
+commodityforward,CommodityForward
+commodity forward,CommodityForward
+comm fwd,CommodityForward
+cfw,CommodityForward
+commodityoption,CommodityOption
+commodity option,CommodityOption
+comm opt,CommodityOption
+cop,CommodityOption
+commodityspread,CommoditySpread
+commodity spread,CommoditySpread
+comm sprd,CommoditySpread
+csp,CommoditySpread
+commodityswap,CommoditySwap
+commodity swap,CommoditySwap
+comm swap,CommoditySwap
+csw,CommoditySwap
+fxspotforward,FXSpotForward
+fx spotforward,FXSpotForward
+fx spot forward,FXSpotForward
+fsp,FXSpotForward
+offlinetraderates,OfflineTradeRates
+offline trade rates,OfflineTradeRates
+offline tr,OfflineTradeRates
+otr,OfflineTradeRates
+generic product,Generic Product
+genprod,Generic Product
+genericproduct,Generic Product
+gen prod,Generic Product
+common,Common
+rero,RERO
+blockcancel,BlockCancel
+block cancel,BlockCancel
+bcl,BlockCancel
+brokerquery,BrokerQuery
+broker query,BrokerQuery
+equitydata,EquityData
+equity data,EquityData
+trackerquery,TrackerQuery
+tracker query,TrackerQuery
+package trade,Package Trade
+equity index volatility swap,EquityIndexVolatilitySwap
+eivos,EquityIndexVolatilitySwap
+ffs,FixedFixedSwap
+fixedfixedswap,FixedFixedSwap
+fixed fixed swap,FixedFixedSwap
+eacc,EquityAccumulator
+equityaccumulator,EquityAccumulator
+equity accumulator,EquityAccumulator
+edec,EquityDecumulator
+equitydecumulator,EquityDecumulator
+equity decumulator,EquityDecumulator
+repurchase,Repurchase

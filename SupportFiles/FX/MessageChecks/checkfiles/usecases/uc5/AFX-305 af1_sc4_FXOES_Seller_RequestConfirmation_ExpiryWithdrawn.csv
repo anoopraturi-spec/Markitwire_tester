@@ -1,0 +1,6 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,//fpml:requestConfirmation/fpml:onBehalfOf/fpml:partyReference/@href==$Party(Seller)#Data(le_mservid)#,,CANNOT_CHECK,
+2,//fpml:requestConfirmation/fpml:optionExercise/fpml:tradeIdentifier/fpml:partyReference/@href==$Party(Seller)#Data(le_mservid)#,,CANNOT_CHECK,
+3,//fpml:requestConfirmation/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme="TradeRefNbr"]==$Party(Seller)#Data(Trade_Ref_Nbr)#,,CANNOT_CHECK,
+4,//fpml:requestConfirmation/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme="MatchID"]==$Party(Seller)#Data(Match_Id)#,,CANNOT_CHECK,
+5,//mtc:WorkflowData/mtc:PartyWorkflowFields/mtc:comment==Options Service: Exercise Affirmed by $Party(Seller)#Data(Username)#,,CANNOT_CHECK,

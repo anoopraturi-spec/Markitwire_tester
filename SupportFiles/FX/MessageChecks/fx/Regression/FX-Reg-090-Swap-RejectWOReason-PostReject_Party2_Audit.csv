@@ -1,0 +1,11 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list[2]/affirmationState==Rejected,,CANNOT_CHECK,
+2,data/list[2]/ourPartyRejectReason==Rejecting,,CANNOT_CHECK,
+3,data/list[2]/actionedBy==$Community#Users|ReceiverB|UserName# $Community#Users|ReceiverB|UserName#,,CANNOT_CHECK,
+4,data/list/instrument==FXFORWARD,,CANNOT_CHECK,
+5,data/list/product==FXSWAP,,CANNOT_CHECK,
+6,data/list/status==New,,CANNOT_CHECK,
+7,data/list/tradeId==$Param#DealId#,,CANNOT_CHECK,
+8,data/list[2]/dealId==$Param#DealId#,,CANNOT_CHECK,
+9,meta/params/externalStrategyId==$Param#ExternalStrategyIdB#,,CANNOT_CHECK,
+10,success==true,,CANNOT_CHECK,

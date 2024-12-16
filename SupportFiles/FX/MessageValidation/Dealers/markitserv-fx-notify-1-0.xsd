@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema targetNamespace="http://www.markitserv.com/mservfx"
+    xmlns="http://www.markitserv.com/mservfx" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.fpml.org/FpML-5/confirmation fpml-main-5-6.xsd"
+    version="mservfx_1-0">
+    <xsd:import namespace="http://www.fpml.org/FpML-5/confirmation"
+        schemaLocation="fpml-main-5-6.xsd"/>
+
+
+    <xsd:element name="executionNotification" type="ExecutionNotification"/>
+
+    <xsd:complexType name="ExecutionNotification">
+        <xsd:complexContent>
+            <xsd:extension base="fpml:CorrectableRequestMessage">
+                <xsd:sequence>
+                    <xsd:group ref="fpml:Events.model" minOccurs="1" maxOccurs="unbounded"/>
+                    <xsd:group ref="fpml:EventValuation.model" minOccurs="0"/>
+                    <xsd:element ref="additionalInformation" minOccurs="0" maxOccurs="unbounded"/>
+                    <xsd:group ref="fpml:PartiesAndAccounts.model"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+
+    <xsd:element name="executionRetracted" type="ExecutionRetracted"/>
+
+    <xsd:complexType name="ExecutionRetracted">
+        <xsd:complexContent>
+            <xsd:extension base="fpml:NonCorrectableRequestMessage">
+                <xsd:sequence>
+                    <xsd:choice>
+                        <xsd:group ref="fpml:Events.model" minOccurs="0"/>
+                        <xsd:group ref="fpml:TradeReferenceInformation.model" minOccurs="0"/>
+                    </xsd:choice>
+                    <xsd:element ref="additionalInformation" minOccurs="0" maxOccurs="unbounded"/>
+                    <xsd:group ref="fpml:PartiesAndAccounts.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+
+    <xsd:element name="executionAcknowledgement" type="ExecutionAcknowledgement"/>
+
+    <xsd:complexType name="ExecutionAcknowledgement">
+        <xsd:complexContent>
+            <xsd:extension base="fpml:ResponseMessage">
+                <xsd:sequence>
+                    <xsd:element name="originalMessage" type="fpml:UnprocessedElementWrapper"
+                        minOccurs="0"/>
+                    <xsd:group ref="fpml:TradeReferenceInformation.model" minOccurs="0"/>
+                    <xsd:element ref="additionalInformation" minOccurs="0" maxOccurs="unbounded"/>
+                    <xsd:group ref="fpml:PartiesAndAccounts.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+
+
+    <xsd:element name="executionException" type="fpml:Exception"/>
+
+    <xsd:element name="clearingStatus" type="fpml:ClearingStatus"/>
+
+    <xsd:element name="reportingStatus" type="ReportingStatus"/>
+
+    <xsd:complexType name="ReportingStatus">
+        <xsd:complexContent>
+            <xsd:extension base="fpml:NotificationMessage">
+                <xsd:sequence>
+                    <xsd:element ref="reportingStatusItem" minOccurs="0"/>
+                    <xsd:group ref="fpml:PartiesAndAccounts.model" minOccurs="0"/>
+                </xsd:sequence>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+
+    <xsd:element name="reportingStatusItem" type="ReportingStatusItem"/>
+
+    <xsd:complexType name="ReportingStatusItem">
+        <xsd:sequence>
+            <xsd:choice>
+                <xsd:element name="tradeIdentifier" type="fpml:TradeIdentifier"
+                    maxOccurs="unbounded"> </xsd:element>
+                <xsd:group ref="fpml:TradeReferenceInformation.model">
+                    <xsd:annotation>
+                        <xsd:documentation>Identifying information for the trade which is the
+                            subject of the reporting request to which this status
+                            relates.</xsd:documentation>
+                    </xsd:annotation>
+                </xsd:group>
+            </xsd:choice>
+            <xsd:element ref="reportingStatusValue"/>
+            <xsd:element ref="updatedDateTime" minOccurs="0"/>
+            <xsd:element ref="reason" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:element ref="statusAppliesTo" minOccurs="0" maxOccurs="2"/>
+        </xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:element name="reportingStatusValue" type="xsd:string"/>
+    <xsd:element name="updatedDateTime" type="xsd:dateTime"/>
+    <xsd:element name="reason" type="fpml:Reason"/>
+    <xsd:element name="statusAppliesTo" type="fpml:PartyReference"/>
+
+
+    <xsd:element name="additionalInformation" type="AdditionalInformation"/>
+
+    <xsd:complexType name="AdditionalInformation">
+        <xsd:sequence>
+            <xsd:element ref="partyReference" minOccurs="1" maxOccurs="1"/>
+            <xsd:element ref="marketTaker" minOccurs="0" maxOccurs="1"/>
+            <xsd:element ref="midMarket" minOccurs="0" maxOccurs="1"/>
+            <xsd:element ref="specialInstructions" minOccurs="0" maxOccurs="1"/>
+            <xsd:element ref="comments" minOccurs="0" maxOccurs="1"/>
+            <xsd:element ref="additionalInfo" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" use="optional"/>
+    </xsd:complexType>
+
+    <xsd:element name="partyReference" type="fpml:PartyReference"/>
+    <xsd:element name="marketTaker" type="fpml:PartyReference"/>
+    <xsd:element name="specialInstructions" type="xsd:string"/>
+    <xsd:element name="midMarket" type="xsd:decimal"/>
+    <xsd:element name="comments" type="xsd:string"/>
+
+    <xsd:element name="additionalInfo" type="CustomString"/>
+
+    <xsd:complexType name="CustomString">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:string">
+                <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+    <xsd:complexType name="CustomDate">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:date">
+                <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+    <xsd:complexType name="CustomTimestamp">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:dateTime">
+                <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+    <xsd:complexType name="CustomNumber">
+        <xsd:simpleContent>
+            <xsd:extension base="xsd:dateTime">
+                <xsd:attribute name="name" type="xsd:decimal" use="required"/>
+            </xsd:extension>
+        </xsd:simpleContent>
+    </xsd:complexType>
+
+</xsd:schema>

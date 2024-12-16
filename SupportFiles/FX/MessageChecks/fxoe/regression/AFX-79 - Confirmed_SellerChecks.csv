@@ -1,0 +1,46 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,//mtc:OTC_Matching/fpml:confirmationStatus/@fpmlVersion==5-7,,CANNOT_CHECK,
+2,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:header/fpml:messageId/@messageIdScheme==MarkitSERV,,CANNOT_CHECK,
+3,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:header/fpml:inReplyTo[@messageIdScheme=""MessageID""]==$Param#Unconfirmed_UniqueId#",,CANNOT_CHECK,
+4,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:header/fpml:sentBy[@messageAddressScheme=""MarkitSERV""]==MarkitSERV",,CANNOT_CHECK,
+5,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:header/fpml:sendTo[@messageAddressScheme=""OriginatorID""]==$Community#LegalEntities|BuysideLE|mservid#",,CANNOT_CHECK,
+6,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:header/fpml:copyTo[@messageAddressScheme=""ClearingPartyID""]==None",,CANNOT_CHECK,
+7,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:header/fpml:creationTimestamp,,CANNOT_CHECK,
+8,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:correlationId/@correlationIdScheme==MarkitSERV,,CANNOT_CHECK,
+9,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:sequenceNumber==1,,CANNOT_CHECK,
+10,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:status==Confirmed,,CANNOT_CHECK,
+11,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:tradeHeader/fpml:partyTradeIdentifier/fpml:partyReference/@href==$Community#LegalEntities|DealerLE|mservid#,,CANNOT_CHECK,
+12,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:tradeHeader/fpml:partyTradeIdentifier/fpml:tradeId[@tradeIdScheme=""TradeRefNbr""]==$Param#Buyer_TradeRefNbr#",,CANNOT_CHECK,
+13,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:tradeHeader/fpml:tradeDate==2015-02-11,,CANNOT_CHECK,
+14,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:productType[@productTypeScheme=""http://www.fpml.org/coding-scheme/product-type-simple""]==FxOption",,CANNOT_CHECK,
+15,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:buyerPartyReference/@href==$Community#LegalEntities|DealerLE|mservid#,,CANNOT_CHECK,
+16,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:sellerPartyReference/@href==$Community#LegalEntities|BuysideLE|mservid#,,CANNOT_CHECK,
+17,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:europeanExercise/fpml:expiryDate,,CANNOT_CHECK,Determined at runtime
+18,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:europeanExercise/fpml:expiryTime/fpml:hourMinuteTime==15:00:00,,CANNOT_CHECK,Determined at runtime
+19,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:europeanExercise/fpml:expiryTime/fpml:businessCenter==USNY,,CANNOT_CHECK,Determined at runtime
+20,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:europeanExercise/fpml:valueDate,,CANNOT_CHECK,Determined at runtime
+21,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:exerciseProcedure/fpml:automaticExercise/fpml:thresholdRate==0.01,,CANNOT_CHECK,
+22,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:exerciseProcedure/fpml:followUpConfirmation==true,,CANNOT_CHECK,
+23,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:putCurrencyAmount/fpml:currency[@currencyScheme=""http://www.fpml.org/ext/iso4217""]==EUR",,CANNOT_CHECK,
+24,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:putCurrencyAmount/fpml:amount,,CANNOT_CHECK,Determined at runtime
+25,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:callCurrencyAmount/fpml:currency[@currencyScheme=""http://www.fpml.org/ext/iso4217""]==USD",,CANNOT_CHECK,
+26,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:callCurrencyAmount/fpml:amount,,CANNOT_CHECK,Determined at runtime
+27,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:strike/fpml:rate==1.61000000,,CANNOT_CHECK,
+28,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:strike/fpml:strikeQuoteBasis==CallCurrencyPerPutCurrency,,CANNOT_CHECK,
+29,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:payerPartyReference/@href==$Community#LegalEntities|BuysideLE|mservid#,,CANNOT_CHECK,
+30,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:receiverPartyReference/@href==$Community#LegalEntities|DealerLE|mservid#,,CANNOT_CHECK,
+31,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:paymentDate/fpml:adjustableDate/fpml:unadjustedDate==2015-02-17,,CANNOT_CHECK,
+32,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:paymentDate/fpml:adjustableDate/fpml:dateAdjustments/fpml:businessDayConvention==FOLLOWING,,CANNOT_CHECK,
+33,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:paymentDate/fpml:adjustableDate/fpml:dateAdjustments/fpml:businessCenters/fpml:businessCenter==USNY,,CANNOT_CHECK,
+34,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:paymentAmount/fpml:currency[@currencyScheme=""http://www.fpml.org/ext/iso4217""]==EUR",,CANNOT_CHECK,
+35,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:fxOption/fpml:premium/fpml:paymentAmount/fpml:amount==1000.00,,CANNOT_CHECK,
+36,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:calculationAgent/fpml:calculationAgentPartyReference[1]/@href==$Community#LegalEntities|DealerLE|mservid#,,CANNOT_CHECK,
+37,//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:calculationAgent/fpml:calculationAgentPartyReference[2]/@href==$Community#LegalEntities|BuysideLE|mservid#,,CANNOT_CHECK,
+38,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:documentation/fpml:masterAgreement/fpml:masterAgreementType[@masterAgreementTypeScheme=""http://www.fpml.org/coding-scheme/master-agreement-type""]==ISDA",,CANNOT_CHECK,
+39,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:assertedEvent/fpml:trade/fpml:documentation/fpml:contractualDefinitions[@contractualDefinitionsScheme=""http://www.fpml.org/coding-scheme/contractual-definitions""]==ISDA1998FX",,CANNOT_CHECK,
+40,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:party[@id=""$Community#LegalEntities|BuysideLE|mservid#""]/fpml:partyId[@partyIdScheme=""MarkitSERV""]==$Community#LegalEntities|BuysideLE|mservid#",,CANNOT_CHECK,QA2 Only
+41,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:party[@id=""$Community#LegalEntities|BuysideLE|mservid#""]/fpml:partyName==$Community#LegalEntities|BuysideLE|LEName#",,CANNOT_CHECK,
+42,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:party[@id=""$Community#LegalEntities|DealerLE|mservid#""]/fpml:partyId[@partyIdScheme=""MarkitSERV""]==$Community#LegalEntities|DealerLE|mservid#",,CANNOT_CHECK,QA2 Only
+43,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:party[@id=""$Community#LegalEntities|DealerLE|mservid#""]/fpml:partyName==$Community#LegalEntities|DealerLE|LEName#",,CANNOT_CHECK,
+44,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:party[@id=""$Community#LegalEntities|CustodianLE|mservid#""]/fpml:partyId[@partyIdScheme=""MarkitSERV""]==$Community#LegalEntities|CustodianLE|mservid#",,CANNOT_CHECK,
+45,"//mtc:OTC_Matching/fpml:confirmationStatus/fpml:party[@id=""$Community#LegalEntities|CustodianLE|mservid#""]/fpml:partyName==$Community#LegalEntities|CustodianLE|LEName#",,CANNOT_CHECK,

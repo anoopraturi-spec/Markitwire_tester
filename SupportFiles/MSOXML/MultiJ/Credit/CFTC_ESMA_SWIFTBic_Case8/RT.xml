@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publicExecutionReport fpmlVersion="5-5"
+    xmlns="http://www.fpml.org/FpML-5/transparency"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/FpML-5/transparency ../../xmls/SDR/transparency/fpml-main-5-5.xsd">
+    <header>
+        <messageId messageIdScheme="http://www.markitserv.com/msg_id">09D66E5C0F7753A4E05339FA020AACFE</messageId>
+        <sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">0000MD63</sentBy>
+        <sendTo>DTCCUS</sendTo>
+        <creationTimestamp>2014-12-12T04:13:46Z</creationTimestamp>
+        <implementationSpecification>
+            <version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0CD3.0</version>
+        </implementationSpecification>
+    </header>
+    <isCorrection>false</isCorrection>
+    <onBehalfOf>
+        <partyReference href="partyA"/>
+    </onBehalfOf>
+    <originatingEvent>Trade</originatingEvent>
+    <trade>
+        <tradeHeader>
+            <partyTradeIdentifier>
+                <issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">104BA11214</issuer>
+                <tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003414408</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="ConfirmationPlatform"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3414408</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyA"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">MSERV-0CFAE7AFC0554D0BACC9CCC93D</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+                <partyReference href="partyB"/>
+                <tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3414408</tradeId>
+            </partyTradeIdentifier>
+            <tradeInformation>
+                <relatedParty>
+                    <partyReference href="MarkitSERV"/>
+                    <role>TradeSource</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyA"/>
+                    <role>ReportingParty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="partyB"/>
+                    <role>Counterparty</role>
+                </relatedParty>
+                <relatedParty>
+                    <partyReference href="ConfirmationPlatform"/>
+                    <role>ConfirmationService</role>
+                </relatedParty>
+                <executionDateTime>2014-12-12T04:13:40Z</executionDateTime>
+                <intentToClear>false</intentToClear>
+                <collateralizationType>Uncollateralized</collateralizationType>
+                <reportingRegime>
+                    <supervisorRegistration>
+                        <supervisoryBody>CFTC</supervisoryBody>
+                    </supervisorRegistration>
+                    <reportingRole>ReportingParty</reportingRole>
+                    <reportingPurpose>RT</reportingPurpose>
+                    <mandatorilyClearable>false</mandatorilyClearable>
+                </reportingRegime>
+                <nonStandardTerms>false</nonStandardTerms>
+                <executionVenueType>OffFacility</executionVenueType>
+            </tradeInformation>
+            <tradeDate>2007-10-09</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+            <primaryAssetClass>Credit</primaryAssetClass>
+            <productId productIdScheme="http://www.dtcc.com/coding-scheme/external/GTR-Product-Id">Credit:Index:iTraxx:iTraxxAustralia</productId>
+            <embeddedOptionType>false</embeddedOptionType>
+            <generalTerms>
+                <effectiveDate>
+                    <unadjustedDate>2008-03-20</unadjustedDate>
+                </effectiveDate>
+                <scheduledTerminationDate>
+                    <unadjustedDate>2018-06-20</unadjustedDate>
+                </scheduledTerminationDate>
+                <indexReferenceInformation>
+                    <indexName indexNameScheme="http://www.fpml.org/spec/2003/entity-name-RED">iTraxx Australia Series Number 9 Version 1</indexName>
+                    <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair">2I668IAI3</indexId>
+                </indexReferenceInformation>
+            </generalTerms>
+            <feeLeg>
+                <initialPayment>
+                    <paymentAmount>
+                        <currency>USD</currency>
+                        <amount>2000000</amount>
+                    </paymentAmount>
+                </initialPayment>
+                <periodicPayment>
+                    <paymentFrequency>
+                        <periodMultiplier>3</periodMultiplier>
+                        <period>M</period>
+                    </paymentFrequency>
+                    <fixedAmountCalculation>
+                        <fixedRate>0.023</fixedRate>
+                        <dayCountFraction>ACT/360</dayCountFraction>
+                    </fixedAmountCalculation>
+                </periodicPayment>
+            </feeLeg>
+            <protectionTerms>
+                <calculationAmount id="Notional">
+                    <currency>USD</currency>
+                    <amount>5000000</amount>
+                </calculationAmount>
+            </protectionTerms>
+        </creditDefaultSwap>
+    </trade>
+    <quote>
+        <value>0.023</value>
+        <measureType>PriceNotation</measureType>
+        <quoteUnits>Percentage</quoteUnits>
+    </quote>
+    <party id="MarkitSERV">
+        <partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+    </party>
+    <party id="partyA">
+               <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">MSERVREGTESTCICI0136</partyId>
+ <classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">Financial</classification>
+        <country>USA</country>
+        <organizationType>SD</organizationType>
+    </party>
+    <party id="partyB">
+                <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/cftc/interim-compliant-identifier">MSERVREGTESTCICI0233</partyId>
+<classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/cftc-industrial-classification">NonFinancial</classification>
+        <country>USA</country>
+        <organizationType>non-SD/MSP</organizationType>
+    </party>
+    <party id="ConfirmationPlatform">
+        <partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+    </party>
+    <party id="beneficiary">
+               <partyId partyIdScheme="http://www.fpml.org/coding-scheme/external/iso17442">MSERVREGTESTCICI0136</partyId>
+ </party>
+</publicExecutionReport>

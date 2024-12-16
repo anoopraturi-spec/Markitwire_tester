@@ -1,0 +1,375 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<xsd:schema xmlns="http://www.markitserv.com/fxweb/documents/fpml-extensions"
+	targetNamespace="http://www.markitserv.com/fxweb/documents/fpml-extensions"
+	xmlns:fpml="http://www.fpml.org/FpML-5/confirmation"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified"
+	attributeFormDefault="unqualified">
+	
+	<xsd:import namespace="http://www.fpml.org/FpML-5/confirmation"
+		schemaLocation="fpml-main-fxweb-5-4.xsd"/>
+	
+	<xsd:complexType name="RequestTradeService">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Multipurpose request message, sent into MarkitSERV's FXWeb. Applicable to multiple Targetable FXWeb services.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:CorrectableRequestMessage">
+				<xsd:sequence>
+					<!-- We will keep OriginatingEvent in case we need to use it in the future -->
+					<xsd:element ref="fpml:originatingEvent" minOccurs="0"/>
+					<xsd:element ref="fpml:trade"/>
+					<xsd:group ref="fpml:PartiesAndAccounts.model"/>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="TradeServiceStatus">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Multipurpose status notification/response message, sent from MarkitSERV's FXWeb.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:NotificationMessage">
+				<xsd:sequence>
+					<xsd:element name="fxWebStatusItem" type="FxWebStatusItem" minOccurs="0"/>
+					<xsd:group ref="fpml:PartiesAndAccounts.model"/>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:element name="requestTradeService" type="RequestTradeService"/>
+	<xsd:element name="tradeServiceStatus" type="TradeServiceStatus"/>
+	<xsd:element name="vendor" type="Vendor">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The vendor defined section. Allows field value pairs to be entered</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="vendorDefinedValue" type="VendorDefinedValue">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Vendor defined value</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:attribute name="fieldName" type="xsd:string">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Vendor defined field name</xsd:documentation>
+		</xsd:annotation>
+	</xsd:attribute>
+	<xsd:element name="action" type="ActionEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Action applicable to message. One of Send or Cancel</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="originatingAction" type="ActionEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The original action echoed back to the sender. One of Send or Cancel</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="originatingEvent" type="EventEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The original event echoed back to the sender</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="event" type="EventEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Additional event type info applicable to messages directed towards a specific FXWeb Service</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="executionSource" type="ExecutionSourceEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Execution Source of message. One of SEF or OffFacility</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="executionType" type="ExecutionTypeEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Execution Type of message. One of Electronic or Voice.</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="serviceName" type="ServiceNameEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Targetable Service applicable to message. One of Notify, Report or Clear</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="side" type="SideEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Side applicable to message. One of Party1, Party2 or Both</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="internalFxWebMessageId" type="FxWebMessageId">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Unique identifier for this status message within FXWeb</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="externalServiceMessageId" type="FxWebMessageId">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The external message id as provided in responses from a TargetService</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="sequenceNumber" type="xsd:unsignedLong">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The sequence Number provided by the Executing Venue. Granular to UTID, TargetableService and Reporting Sub Category</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="severity" type="SeverityEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Severity Category of Status. One of ERR, WAR or INF</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="status" type="Status">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Severity Category of Status. One of ERR, WAR or INF</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="error" type="Error">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Severity Category of Status. One of ERR, WAR or INF</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:element name="uniqueTradeId" type="FxWebUniqueId">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The uniqueTradeId (UTID) for this Trade - granular to TargetService (and reporting sub category)</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:simpleType name="ActionEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="Send"/>
+			<xsd:enumeration value="Cancel"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="EventEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="Withdrawal_GlobalCancel"/>
+			<xsd:enumeration value="Withdrawal_Exit"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="ExecutionSourceEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="SEF"/>
+			<xsd:enumeration value="OffFacility"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="ExecutionTypeEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="Voice"/>
+			<xsd:enumeration value="Electronic"/>
+			<xsd:enumeration value="Auto"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="ServiceNameEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="Notify"/>
+			<xsd:enumeration value="Report"/>
+			<xsd:enumeration value="Clear"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="SeverityEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="ERR"/>
+			<xsd:enumeration value="INF"/>
+			<xsd:enumeration value="WAR"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="SideEnum">
+		<xsd:restriction base="xsd:token">
+			<xsd:enumeration value="Party1"/>
+			<xsd:enumeration value="Party2"/>
+			<xsd:enumeration value="Both"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:simpleType name="StatusValueEnum">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">High level Status value</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:token">
+			<!-- Validation_Service_Unavailable has now been removed
+			<xsd:enumeration value="Validation_Service_Unavailable"/>
+			-->
+			<xsd:enumeration value="Validation_ACK"/>
+			<xsd:enumeration value="Validation_NAK"/>
+			<xsd:enumeration value="Notify_Service_Not_Available"/>
+			<xsd:enumeration value="Notify_Delivered"/>
+			<xsd:enumeration value="Notify_Undeliverable"/>
+			<xsd:enumeration value="Affirmation_Delivered"/>
+			<xsd:enumeration value="Affirmation_Rejected"/>
+			<xsd:enumeration value="Affirmation_Accepted"/>
+			<xsd:enumeration value="Affirmation_Suppressed"/>
+			<xsd:enumeration value="Affirmation_Not_Required"/>
+			<xsd:enumeration value="NOE_Not_Required"/>
+			<xsd:enumeration value="NOE_Delivered"/>
+			<xsd:enumeration value="NOE_Accepted"/>
+			<xsd:enumeration value="NOE_Rejected"/>
+			<xsd:enumeration value="NOE_Suppressed"/>
+			<xsd:enumeration value="Clear_Service_Not_Available"/>
+			<!-- Sent_For_Clear changed to Clear Delivered -->
+			<xsd:enumeration value="Clear_Delivered"/>
+			<xsd:enumeration value="Accepted_By_Clear_Service"/>
+			<xsd:enumeration value="Rejected_By_Clear_Service"/>
+			<xsd:enumeration value="Cancelled_By_Clear_Service"/>
+			<!--<xsd:enumeration value="Pre_Accepted_By_CB"/>-->
+			<xsd:enumeration value="Accepted_By_CB"/>
+			<xsd:enumeration value="Rejected_By_CB"/>
+			<!--<xsd:enumeration value="Pending_Acceptance_By_CB"/>-->
+			<xsd:enumeration value="Received_By_CCP"/>
+			<xsd:enumeration value="Parked_At_CCP"/>
+			<xsd:enumeration value="Novated"/>
+			<xsd:enumeration value="Rejected_By_CCP"/>
+			<xsd:enumeration value="Cancelled_By_CCP"/>
+			<xsd:enumeration value="Pending_Cancellation_By_CCP"/>
+			<xsd:enumeration value="Report_Service_Not_Available"/>
+			<xsd:enumeration value="Report_Delivered"/>
+			<xsd:enumeration value="Report_ACK"/>
+			<xsd:enumeration value="Report_NAK"/>
+			<xsd:enumeration value="Report_Request_Cancelled"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
+	<xsd:complexType name="StatusDescription">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">High Level status description associated with Status value</xsd:documentation>
+		</xsd:annotation>
+		<xsd:simpleContent>
+			<xsd:extension base="xsd:normalizedString"/>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	<xsd:complexType name="ErrorDescription">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">FXWeb Error descrption, associated with ErrorCode - only for ERR level severity</xsd:documentation>
+		</xsd:annotation>
+		<xsd:simpleContent>
+			<xsd:extension base="xsd:normalizedString"/>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	<xsd:complexType name="ErrorCode">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">FXWeb Error Code – only applicable for ERR level severity</xsd:documentation>
+		</xsd:annotation>
+		<xsd:simpleContent>
+			<xsd:extension base="xsd:normalizedString"/>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	
+	<xsd:simpleType name="FxWebCurrentState">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Current State of the FXWeb</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:token">
+			<!-- Initial State -->
+			<xsd:enumeration value="Initial"/>
+			<!-- Notify States -->
+			<xsd:enumeration value="Notify_Processing_Send"/>
+			<xsd:enumeration value="Notify_Processing_Cancel"/>
+			<xsd:enumeration value="Notify_Rejected_Send"/>
+			<xsd:enumeration value="Notify_Rejected_Cancel"/>
+			<xsd:enumeration value="Notify_Accepted_Send"/>
+			<xsd:enumeration value="Notify_Accepted_Cancel"/>
+			<xsd:enumeration value="Notify_Undeliverable_Send"/>
+			<xsd:enumeration value="Notify_Undeliverable_Cancel"/>
+			<xsd:enumeration value="Affirmation_Delivered_Send"/>
+			<xsd:enumeration value="Affirmation_Delivered_Cancel"/>
+			<xsd:enumeration value="Affirmation_Accepted_Send"/>
+			<xsd:enumeration value="Affirmation_Accepted_Cancel"/>
+			<xsd:enumeration value="Affirmation_Rejected_Send"/>
+			<xsd:enumeration value="Affirmation_Rejected_Cancel"/>	
+			<xsd:enumeration value="Affirmation_Suppressed"/>				
+			<xsd:enumeration value="NOE_Delivered_Send"/>
+			<xsd:enumeration value="NOE_Delivered_Cancel"/>
+			<xsd:enumeration value="NOE_Suppressed_Send"/>
+			<xsd:enumeration value="NOE_Suppressed_Cancel"/>
+			<xsd:enumeration value="NOE_Suppressed"/>
+			<!-- Reporting States -->
+			<xsd:enumeration value="Report_Processing_Send"/>
+			<xsd:enumeration value="Report_Processing_Cancel"/>
+			<xsd:enumeration value="Report_Rejected_Send"/>
+			<xsd:enumeration value="Report_Rejected_Cancel"/>
+			<xsd:enumeration value="Report_Accepted_Send"/>
+			<xsd:enumeration value="Report_Accepted_Cancel"/>
+			<xsd:enumeration value="Report_Terminated_Cancel"/>
+			<!-- Clearing States -->
+			<xsd:enumeration value="Clear_Processing_Send"/>
+			<xsd:enumeration value="Clear_Processing_Cancel"/>
+			<xsd:enumeration value="Clear_Rejected_Send"/>
+			<xsd:enumeration value="Clear_Rejected_Cancel"/>
+			<xsd:enumeration value="Clear_Accepted_Send"/>
+			<xsd:enumeration value="Clear_Accepted_Cancel"/>
+			<xsd:enumeration value="Clear_Rejected_Cancel_Failure"/>
+			<xsd:enumeration value="Clear_Terminated_Cancel"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	
+	
+	<xsd:complexType name="VendorDefinedValue">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A Vendor Defined Value. FpML does not define the domain values associated with this element. The intended use of this element is field/value pair listings.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:simpleContent>
+			<xsd:extension base="xsd:normalizedString">
+				<xsd:attribute ref="fieldName"/>
+			</xsd:extension>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	<xsd:simpleType name="FxWebUniqueId">
+		<xsd:restriction base="xsd:normalizedString">
+			<xsd:maxLength value="32"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+	<xsd:complexType name="FxWebMessageId">
+		<xsd:simpleContent>
+			<xsd:extension base="xsd:normalizedString"/>
+		</xsd:simpleContent>
+	</xsd:complexType>
+	<xsd:complexType name="VendorDefinedReference">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:Reference">
+				<xsd:attribute name="href" type="xsd:IDREF" use="required"/>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="Vendor">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type that allows Vendor defined data to be represented</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="vendorPartyReference" type="VendorDefinedReference" minOccurs="1"
+				maxOccurs="1">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A pointer style reference to a party identifier defined in the party element section. The party referenced must be the source Vendor, and have the fixed value of ExecutionVenue</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element ref="vendorDefinedValue" minOccurs="1" maxOccurs="unbounded"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="FxWebStatusItem">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Multipurpose FXWebStatus item, sent from MarkitSERV's FXWeb.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:group ref="fpml:TradeReferenceInformation.model"/>
+			<xsd:element name="updatedDateTime" type="xsd:dateTime" minOccurs="0"/>
+			<!-- Reason only populated on Error -->
+			<xsd:element name="reason" type="fpml:Reason" minOccurs="0" maxOccurs="unbounded"/>
+			<xsd:element name="additionalData" type="fpml:AdditionalData" minOccurs="0"/>
+			<!--
+			<xsd:element name="statusAppliesTo" type="PartyReference" minOccurs="0" maxOccurs="2"/>
+			-->
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="Error">
+		<xsd:sequence>
+			<xsd:element name="errorCode" type="ErrorCode"/>
+			<xsd:element name="errorDescription" type="ErrorDescription" minOccurs="0"/>
+			<xsd:element name="originalFxWebMessage" type="fpml:AdditionalData" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="Status">
+		<xsd:sequence>
+			<xsd:element name="statusCode" type="StatusValueEnum"/>
+			<xsd:element name="statusDescription" type="StatusDescription" minOccurs="0"/>
+			<xsd:element name="fxWebState" type="FxWebState"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="FxWebState">
+		<xsd:sequence>
+			<xsd:element name="fxWebCurrentState" type="FxWebCurrentState" maxOccurs="1"/>
+			<xsd:element name="allowedNextAction" type="ActionEnum" minOccurs="0" maxOccurs="unbounded"/>
+		</xsd:sequence>
+	</xsd:complexType>
+</xsd:schema>

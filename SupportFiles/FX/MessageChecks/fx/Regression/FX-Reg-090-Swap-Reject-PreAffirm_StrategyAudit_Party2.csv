@@ -1,0 +1,8 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list/dealId==$Param#DealId#,,CANNOT_CHECK,
+2,data/list/instrument==FXFORWARD,,CANNOT_CHECK,
+3,data/list/product==FXSWAP,,CANNOT_CHECK,
+4,data/list/status==New,,CANNOT_CHECK,
+5,data/list/tradeId==$Param#DealId#,,CANNOT_CHECK,
+6,meta/params/externalStrategyId==$Param#ExternalStrategyIdB#,,CANNOT_CHECK,
+7,success==true,,CANNOT_CHECK,

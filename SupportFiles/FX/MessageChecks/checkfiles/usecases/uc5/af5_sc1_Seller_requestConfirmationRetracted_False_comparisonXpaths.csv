@@ -1,0 +1,7 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage
+1,//fpml:requestConfirmationRetracted/fpml:sequenceNumber==1,,CANNOT_CHECK
+2,//fpml:requestConfirmationRetracted/fpml:optionExpiry/fpml:tradeIdentifier/fpml:partyReference/@href==$Party(Seller)#Data(le_mservid)#,,CANNOT_CHECK
+3,"//fpml:requestConfirmationRetracted/fpml:optionExpiry/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""TradeRefNbr""]==$Party(Seller)#Data(Trade_Ref_Nbr)#",,CANNOT_CHECK
+4,"//fpml:requestConfirmationRetracted/fpml:optionExpiry/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""MatchID""]==$Party(Seller)#Data(Match_Id)#",,CANNOT_CHECK
+5,"//fpml:requestConfirmationRetracted/fpml:optionExpiry/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""TradeRefNbrSupplement""]",,CANNOT_CHECK
+6,//mtc:WorkflowData/mtc:PartyWorkflowFields/mtc:comment==Options Service: Automated Exercise Request Withdrawal,,CANNOT_CHECK

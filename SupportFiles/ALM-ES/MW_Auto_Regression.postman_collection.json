@@ -1,0 +1,1107 @@
+{
+	"variables": [],
+	"info": {
+		"name": "MW_Auto_Regression",
+		"_postman_id": "4ca7302d-0dce-886b-f21f-4b960a7cb016",
+		"description": "",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "On-Demand",
+			"description": "",
+			"item": [
+				{
+					"name": "OD-CAN_4g015",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-CAN_4g015\",\r\n  \"queue\": \"LNP6QAMSAT4G015\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\"\r\n \r\n}\r\n \r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "OD-CFTC_4g016",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-CFTC_4g016\",\r\n  \"queue\": \"LNP6QAMSAT4G016\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n  \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "OD-ASIC_MAS_2g030",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-ASIC_MAS_2g030\",\r\n  \"queue\": \"LNP6QAMSAT2G030\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n  \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "OD-ESMA_2g029",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-ESMA_2g029\",\r\n  \"queue\": \"LNP6QAMSAT2G029\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n  \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "OD-HKMA_2g050",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-HKMA_2g050\",\r\n  \"queue\": \"LNP6QAMSAT2G050\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n  \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "OD-JFSA_2g048",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-JFSA_2g048\",\r\n  \"queue\": \"LNP6QAMSAT2G048\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n  \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "OD-DF_2g050",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"OD-JFSA_2g048\",\r\n  \"queue\": \"LNP6QAMSAT2G048\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n  \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Core_Regression",
+			"description": "",
+			"item": [
+				{
+					"name": "Allocations_2g001",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Allocations_2g001\",\r\n  \"queue\": \"LNP6QAMSAT2G001\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"labels_originator\": \"Allocations\"\r\n }\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Allocations_2g002",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Allocations_2g002\",\r\n  \"queue\": \"LNP6QAMSAT2G002\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Allocations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Allocations_4g033",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Allocations_4g033\",\r\n  \"queue\": \"LNP6QAMSAT4G033\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Allocations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Allocations_2g003",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Allocations_2g003\",\r\n  \"queue\": \"LNP6QAMSAT2G003\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Allocations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Clearing&SEF_4g001",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Clearing&SEF_4g001\",\r\n  \"queue\": \"LNP6QAMSAT4G001\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Clearing&SEF\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Clearing&SEF_4g002",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Clearing&SEF_4g002\",\r\n  \"queue\": \"LNP6QAMSAT4G002\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Clearing&SEF\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Clearing&SEF_4g003",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Clearing&SEF_4g003\",\r\n  \"queue\": \"LNP6QAMSAT4G003\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Clearing&SEF\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Clearing&SEF_4g004",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Clearing&SEF_4g001\",\r\n  \"queue\": \"LNP6QAMSAT4G001\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Clearing&SEF\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Matching_2g045",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Matching_2g045\",\r\n  \"queue\": \"LNP6QAMSAT2G045\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Matching\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Matching_4g013",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Matching_4g013\",\r\n  \"queue\": \"LNP6QAMSAT4G013\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Matching\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Matching_2g047",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Matching_2g047\",\r\n  \"queue\": \"LNP6QAMSAT2G047\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Matching\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "CeqC_2g026",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"CeqC_2g026\",\r\n  \"queue\": \"LNP6QAMSAT2G026\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"CeqC\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Novations_4g008",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Novations_4g008\",\r\n  \"queue\": \"LNP6QAMSAT4G008\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Novations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Novations_4g012",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Novations_4g012\",\r\n  \"queue\": \"LNP6QAMSAT4G012\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Novations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Novations_4g010",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Novations_4g010\",\r\n  \"queue\": \"LNP6QAMSAT4G010\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Novations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Novations_4g009",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Novations_4g009\",\r\n  \"queue\": \"LNP6QAMSAT4G009\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Novations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Novations_4g011",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Novations_4g011\",\r\n  \"queue\": \"LNP6QAMSAT4G011\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Novations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Novations_4g017",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Novations_4g017\",\r\n  \"queue\": \"LNP6QAMSAT4G017\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Novations\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "PrimeBroker_2g041",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"PrimeBroker_2g041\",\r\n  \"queue\": \"LNP6QAMSAT2G041\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"PrimeBroker\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "PrimeBroker_2g042",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"PrimeBroker_2g042\",\r\n  \"queue\": \"LNP6QAMSAT2G042\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"PrimeBroker\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_ASIC_4g015",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_ASIC_4g015\",\r\n  \"queue\": \"LNP6QAMSAT4G015\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"RR_ASIC\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_CAN_4g016",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_CAN_4g016\",\r\n  \"queue\": \"LNP6QAMSAT4G016\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"RR_CAN\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_CFTC_2g030",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_CFTC_2g030\",\r\n  \"queue\": \"LNP6QAMSAT2G030\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"RR_CFTC\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_CFTC_ODRF_2g048",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_CFTC_ODRF_2g048\",\r\n  \"queue\": \"LNP6QAMSAT2G048\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"CFTC_ODRF\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_ESMA_2g029",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_ESMA_2g029\",\r\n  \"queue\": \"LNP6QAMSAT2G029\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"ESMA\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_HKMA_2g049",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_HKMA_2g049\",\r\n  \"queue\": \"LNP6QAMSAT2G049\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"HKMA\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "RR_MJ_2g049",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"RR_MJ_2g049\",\r\n  \"queue\": \"LNP6QAMSAT2G049\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"MultiJurisdiction\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Nexus_4g017",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Nexus_4g017\",\r\n  \"queue\": \"LNP6QAMSAT4G017\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Nexus\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Report_Management_4g017",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Report_Management_4g017\",\r\n  \"queue\": \"LNP6QAMSAT4G017\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"ReportManagement\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Rules_Engine_4g017",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Rules_Engine_4g017\",\r\n  \"queue\": \"LNP6QAMSAT4G017\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"RulesEngine\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "SWML_4g014",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"SWML_4g014\",\r\n  \"queue\": \"LNP6QAMSAT4G014\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"SWML\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerAPI_2g004",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerAPI_2g004\",\r\n  \"queue\": \"LNP6QAMSAT2G004\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerAPI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerGUI_2g011",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerGUI_2g011\",\r\n  \"queue\": \"LNP6QAMSAT2G011\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerGUI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerGUI_2g033",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerGUI_2g033\",\r\n  \"queue\": \"LNP6QAMSAT2G033\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerGUI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerAPI_2g005",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerAPI_2g005\",\r\n  \"queue\": \"LNP6QAMSAT2G005\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerAPI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerAPI_2g008",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerAPI_2g008\",\r\n  \"queue\": \"LNP6QAMSAT2G008\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerAPI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerAPI_2g012",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerAPI_2g012\",\r\n  \"queue\": \"LNP6QAMSAT2G012\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerAPI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerAPI_2g006",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerAPI_2g006\",\r\n  \"queue\": \"LNP6QAMSAT2G006\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerAPI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerAPI_2g007",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerAPI_2g007\",\r\n  \"queue\": \"LNP6QAMSAT2G007\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerAPI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "BrokerGUI_2g013",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"BrokerGUI_2g013\",\r\n  \"queue\": \"LNP6QAMSAT2G013\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"BrokerGUI\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Dealer_4g015",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Dealer_4g015\",\r\n  \"queue\": \"LNP6QAMSAT4G015\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Dealer\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Dealer_2g017",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Dealer_2g017\",\r\n  \"queue\": \"LNP6QAMSAT2G017\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Dealer\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Dealer_2g021",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Dealer_2g021\",\r\n  \"queue\": \"LNP6QAMSAT2G021\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Dealer\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Dealer_2g018",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Dealer_2g021\",\r\n  \"queue\": \"LNP6QAMSAT2G021\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Dealer\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Dealer_2g019",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Dealer_2g019\",\r\n  \"queue\": \"LNP6QAMSAT2G019\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Dealer\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "Dealer_2g020",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"Dealer_2g020\",\r\n  \"queue\": \"LNP6QAMSAT2G020\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Dealer\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "DealSink_2g023",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"DealSink_2g023\",\r\n  \"queue\": \"LNP6QAMSAT2G023\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"DealSink\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "DealSink_2g024",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"DealSink_2g024\",\r\n  \"queue\": \"LNP6QAMSAT2G024\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"DealSink\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "DealSink_2g025",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"DealSink_2g025\",\r\n  \"queue\": \"LNP6QAMSAT2G025\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"DealSink\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "EUWeb_2g044",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"EUWeb_2g044\",\r\n  \"queue\": \"LNP6QAMSAT2G044\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"EUWeb\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				},
+				{
+					"name": "EUWeb_2g043",
+					"request": {
+						"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"testsuite\": \"EUWeb_2g043\",\r\n  \"queue\": \"LNP6QAMSAT2G043\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"EUWeb\"\r\n}\r\n"
+						},
+						"description": ""
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Legacy",
+			"description": "",
+			"item": [
+				{
+					"name": "False_Part",
+					"description": "",
+					"item": [
+						{
+							"name": "LEG-Clearing_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Clearing_False\",\r\n  \"queue\": \"LNP6QAMSAT4G001\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"labels_originator\": \"Legacy-Clearing\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity Reporting_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity Reporting_False\",\r\n  \"queue\": \"LNP6QAMSAT2G049\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity Reporting\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Credit Reporting_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Credit Reporting_False\",\r\n  \"queue\": \"LNP6QAMSAT2G030\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Credit Reporting\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity_EIO_ESO_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity_EIO_ESO_False\",\r\n  \"queue\": \"LEG-EIO_ESO\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity_EIO_ESO\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity_EIS_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity_EIS_False\",\r\n  \"queue\": \"LNP6QAMSAT2G038\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity_EIS\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity_EIVS_ESVS_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity_EIVS_ESVS_False\",\r\n  \"queue\": \"LEG-EIVS_ESVS\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity_EIVS_ESVS_False\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Rates_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Rates_False\",\r\n  \"queue\": \"LNP6QAMSAT2G037\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Rates\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Reporting_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Reporting_False\",\r\n  \"queue\": \"LNP6QAMSAT2G050\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Reporting\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Smoke_False",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Smoke_False\",\r\n  \"queue\": \"LNP6QAMSAT2G035\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Smoke\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						}
+					],
+					"_postman_isSubFolder": true
+				},
+				{
+					"name": "True_Part",
+					"description": "",
+					"item": [
+						{
+							"name": "LEG-Clearing_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Clearing_True\",\r\n  \"queue\": \"LNP6QAMSAT4G001\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"labels_originator\": \"Legacy-Clearing\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity Reporting_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity Reporting_True\",\r\n  \"queue\": \"LNP6QAMSAT2G049\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity Reporting\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Credit Reporting_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Credit Reporting_True\",\r\n  \"queue\": \"LNP6QAMSAT2G030\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Credit Reporting\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity_EIO_ESO_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity_EIO_ESO_True\",\r\n  \"queue\": \"LNP6QAMSAT2G001\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity_EIO_ESO\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity_EIS_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity_EIS_True\",\r\n  \"queue\": \"LNP6QAMSAT2G038\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity_EIS\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Equity_EIVS_ESVS_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Equity_EIVS_ESVS_True\",\r\n  \"queue\": \"LNP6QAMSAT2G002\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Equity_EIVS_ESVS\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Rates_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Rates_True\",\r\n  \"queue\": \"LNP6QAMSAT2G037\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Rates\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Reporting_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Reporting_True\",\r\n  \"queue\": \"LNP6QAMSAT2G050\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Reporting\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						},
+						{
+							"name": "LEG-Smoke_True",
+							"request": {
+								"url": "http://test-control.qa-infra.a3.mdevlab.com/mw/testset/execute",
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \"testsuite\": \"LEG-Smoke_True\",\r\n  \"queue\": \"LNP6QAMSAT2G035\",\r\n  \"platform\": \"T&H Rig 5\",\r\n  \"tmsServerVersion\": \"15.2.2\",\r\n  \"testArea\": \"Release\",\r\n  \"apiClientVersion\":\"SW_13_2_319462\",\r\n \"apiStyle\": \"Thin API\",\r\n \"labels_type\": \"Build-SW_15_2B_378010\",\r\n \"testrun_id\": \"a3fe60eaa19a4d369e262df7d569063b\",\r\n \"labels_originator\": \"Legacy-Smoke\"\r\n}\r\n"
+								},
+								"description": ""
+							},
+							"response": []
+						}
+					],
+					"_postman_isSubFolder": true
+				}
+			]
+		}
+	]
+}

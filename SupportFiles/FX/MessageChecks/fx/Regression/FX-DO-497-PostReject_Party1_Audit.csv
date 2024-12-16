@@ -1,0 +1,10 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list[1]/affirmationState==Rejected,,CANNOT_CHECK,
+2,data/list/instrument==FXDIGITALOPTION,,CANNOT_CHECK,
+3,data/list[1]/actionedBy==$Community#Users|ReceiverA|UserName# $Community#Users|ReceiverA|UserName#,,CANNOT_CHECK,
+4,data/list/instrument==FXDIGITALOPTION,,CANNOT_CHECK,
+5,data/list/status==New,,CANNOT_CHECK,
+6,data/list/tradeId==$Param#DealId#,,CANNOT_CHECK,
+7,data/list[1]/dealId==$Param#DealId#,,CANNOT_CHECK,
+8,meta/params/externalStrategyId==$Param#ExternalStrategyIdA#,,CANNOT_CHECK,
+9,success==true,,CANNOT_CHECK,

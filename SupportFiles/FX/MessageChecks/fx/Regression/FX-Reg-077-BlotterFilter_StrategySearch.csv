@@ -1,0 +1,2 @@
+key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
+1,data/list[0]/deal/list/dealId==$Param#DealId#,,CANNOT_CHECK,

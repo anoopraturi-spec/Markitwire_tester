@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nonpublicExecutionReport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping" xmlns="http://www.fpml.org/FpML-5/recordkeeping" fpmlVersion="5-5" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+	<header>
+		<messageId messageIdScheme="http://www.markitserv.com/msg_id">F7EF8D068D616803E04337FA020A85B9</messageId>
+		<sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">00009Z16</sentBy>
+		<sendTo>DTCCEU</sendTo>
+		<creationTimestamp>2014-05-06T07:11:15Z</creationTimestamp>
+		<implementationSpecification>
+			<version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+		</implementationSpecification>
+	</header>
+	<isCorrection>false</isCorrection>
+	<onBehalfOf>
+		<partyReference href="partyB"/>
+	</onBehalfOf>
+	<asOfDate>2014-05-06</asOfDate>
+	<asOfTime>07:02:55Z</asOfTime>
+	<originatingEvent>Trade</originatingEvent>
+	<trade>
+		<tradeHeader>
+			<partyTradeIdentifier>
+				<issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</issuer>
+				<tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE3447101</tradeId>
+			</partyTradeIdentifier>
+			<partyTradeIdentifier>
+				<partyReference href="ConfirmationPlatform"/>
+				<tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3447101</tradeId>
+			</partyTradeIdentifier>
+			<partyTradeIdentifier>
+				<partyReference href="partyA"/>
+				<tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3447101</tradeId>
+			</partyTradeIdentifier>
+			<partyTradeIdentifier>
+				<partyReference href="partyB"/>
+				<tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">3447101</tradeId>
+			</partyTradeIdentifier>
+			<partyTradeInformation>
+				<partyReference href="MarkitSERV"/>
+				<relatedParty>
+					<partyReference href="MarkitSERV"/>
+					<role>TradeSource</role>
+				</relatedParty>
+				<relatedParty>
+					<partyReference href="partyA"/>
+					<role>Counterparty</role>
+				</relatedParty>
+				<relatedParty>
+					<partyReference href="partyB"/>
+					<role>ReportingParty</role>
+				</relatedParty>
+				<relatedParty>
+					<partyReference href="ConfirmationPlatform"/>
+					<role>ConfirmationService</role>
+				</relatedParty>
+				<category categoryScheme="http://www.dtcc.com/intragroup">false</category>
+				<executionDateTime>2014-05-06T07:02:22Z</executionDateTime>
+				<timestamps>
+					<confirmed>2014-05-06T07:02:55Z</confirmed>
+				</timestamps>
+				<intentToClear>false</intentToClear>
+				<clearingStatus clearingStatusScheme="http://www.fpml.org/coding-scheme/clearing-status">false</clearingStatus>
+				<collateralizationType>Uncollateralized</collateralizationType>
+				<executionVenueType>OffFacility</executionVenueType>
+				<verificationMethod>Electronic</verificationMethod>
+				<confirmationMethod>Electronic</confirmationMethod>
+			</partyTradeInformation>
+			<partyTradeInformation>
+				<partyReference href="partyB"/>
+				<relatedParty>
+					<partyReference href="beneficiary"/>
+					<role>Beneficiary</role>
+				</relatedParty>
+				<relatedParty>
+					<partyReference href="ConfirmationPlatform"/>
+					<role>ConfirmationService</role>
+				</relatedParty>
+				<isAccountingHedge>false</isAccountingHedge>
+				<category categoryScheme="http://www.dtcc.com/compressed_trade">false</category>
+				<category categoryScheme="http://www.dtcc.com/trading_capacity">Principal</category>
+				<reportingRegime>
+					<supervisorRegistration>
+						<supervisoryBody>ESMA</supervisoryBody>
+					</supervisorRegistration>
+					<reportingRole>ReportingParty</reportingRole>
+					<reportingPurpose>Snapshot</reportingPurpose>
+					<mandatorilyClearable>false</mandatorilyClearable>
+					<entityClassification>Financial</entityClassification>
+				</reportingRegime>
+				<nonStandardTerms>false</nonStandardTerms>
+			</partyTradeInformation>
+			<partyTradeInformation>
+				<partyReference href="partyA"/>
+				<relatedParty>
+					<partyReference href="ConfirmationPlatform"/>
+					<role>ConfirmationService</role>
+				</relatedParty>
+			</partyTradeInformation>
+			<tradeDate>2011-08-23</tradeDate>
+		</tradeHeader>
+		<swap>
+			<primaryAssetClass>InterestRate</primaryAssetClass>
+			<productId productIdScheme="http://www.dtcc.com/coding-scheme/external/GTR-Product-Id">InterestRate:IRSwap:FixedFloat</productId>
+			<swapStream id="floatingLeg">
+				<payerPartyReference href="partyB"/>
+				<receiverPartyReference href="partyA"/>
+				<calculationPeriodDates id="floatingLegCalcPeriodDates">
+					<effectiveDate>
+						<unadjustedDate>2011-08-25</unadjustedDate>
+						<dateAdjustments>
+							<businessDayConvention>NONE</businessDayConvention>
+						</dateAdjustments>
+					</effectiveDate>
+					<terminationDate>
+						<unadjustedDate>2015-08-25</unadjustedDate>
+						<dateAdjustments>
+							<businessDayConvention>MODFOLLOWING</businessDayConvention>
+							<businessCenters>
+								<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+								<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+							</businessCenters>
+						</dateAdjustments>
+					</terminationDate>
+					<calculationPeriodDatesAdjustments>
+						<businessDayConvention>MODFOLLOWING</businessDayConvention>
+						<businessCenters>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+						</businessCenters>
+					</calculationPeriodDatesAdjustments>
+					<calculationPeriodFrequency>
+						<periodMultiplier>6</periodMultiplier>
+						<period>M</period>
+						<rollConvention>25</rollConvention>
+					</calculationPeriodFrequency>
+				</calculationPeriodDates>
+				<paymentDates id="floatingLegPaymentDates">
+					<calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+					<paymentFrequency>
+						<periodMultiplier>6</periodMultiplier>
+						<period>M</period>
+					</paymentFrequency>
+					<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+					<paymentDatesAdjustments>
+						<businessDayConvention>MODFOLLOWING</businessDayConvention>
+						<businessCenters>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+						</businessCenters>
+					</paymentDatesAdjustments>
+				</paymentDates>
+				<resetDates id="floatingLegResetDates">
+					<calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+					<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+					<fixingDates>
+						<periodMultiplier>-2</periodMultiplier>
+						<period>D</period>
+						<dayType>Business</dayType>
+						<businessDayConvention>NONE</businessDayConvention>
+						<businessCenters>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+						</businessCenters>
+						<dateRelativeTo href="floatingLegResetDates"/>
+					</fixingDates>
+					<resetFrequency>
+						<periodMultiplier>6</periodMultiplier>
+						<period>M</period>
+					</resetFrequency>
+					<resetDatesAdjustments>
+						<businessDayConvention>MODFOLLOWING</businessDayConvention>
+						<businessCenters>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+						</businessCenters>
+					</resetDatesAdjustments>
+				</resetDates>
+				<calculationPeriodAmount>
+					<calculation>
+						<notionalSchedule>
+							<notionalStepSchedule>
+								<initialValue>100000000</initialValue>
+								<currency>JPY</currency>
+							</notionalStepSchedule>
+						</notionalSchedule>
+						<floatingRateCalculation>
+							<floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">JPY-LIBOR-BBA</floatingRateIndex>
+							<indexTenor>
+								<periodMultiplier>6</periodMultiplier>
+								<period>M</period>
+							</indexTenor>
+						</floatingRateCalculation>
+						<dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/360</dayCountFraction>
+					</calculation>
+				</calculationPeriodAmount>
+			</swapStream>
+			<swapStream id="fixedLeg">
+				<payerPartyReference href="partyA"/>
+				<receiverPartyReference href="partyB"/>
+				<calculationPeriodDates id="fixedLegCalcPeriodDates">
+					<effectiveDate>
+						<unadjustedDate>2011-08-25</unadjustedDate>
+						<dateAdjustments>
+							<businessDayConvention>NONE</businessDayConvention>
+						</dateAdjustments>
+					</effectiveDate>
+					<terminationDate>
+						<unadjustedDate>2015-08-25</unadjustedDate>
+						<dateAdjustments>
+							<businessDayConvention>MODFOLLOWING</businessDayConvention>
+							<businessCenters>
+								<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+								<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+							</businessCenters>
+						</dateAdjustments>
+					</terminationDate>
+					<calculationPeriodDatesAdjustments>
+						<businessDayConvention>MODFOLLOWING</businessDayConvention>
+						<businessCenters>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+						</businessCenters>
+					</calculationPeriodDatesAdjustments>
+					<calculationPeriodFrequency>
+						<periodMultiplier>6</periodMultiplier>
+						<period>M</period>
+						<rollConvention>25</rollConvention>
+					</calculationPeriodFrequency>
+				</calculationPeriodDates>
+				<paymentDates id="fixedLegPaymentDates">
+					<calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+					<paymentFrequency>
+						<periodMultiplier>6</periodMultiplier>
+						<period>M</period>
+					</paymentFrequency>
+					<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+					<paymentDatesAdjustments>
+						<businessDayConvention>MODFOLLOWING</businessDayConvention>
+						<businessCenters>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+							<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">JPTO</businessCenter>
+						</businessCenters>
+					</paymentDatesAdjustments>
+				</paymentDates>
+				<calculationPeriodAmount>
+					<calculation>
+						<notionalSchedule>
+							<notionalStepSchedule>
+								<initialValue>100000000</initialValue>
+								<currency>JPY</currency>
+							</notionalStepSchedule>
+						</notionalSchedule>
+						<fixedRateSchedule>
+							<initialValue>0.05999999</initialValue>
+						</fixedRateSchedule>
+						<dayCountFraction dayCountFractionScheme="http://www.fpml.org/coding-scheme/day-count-fraction">ACT/365.FIXED</dayCountFraction>
+					</calculation>
+				</calculationPeriodAmount>
+			</swapStream>
+		</swap>
+		<documentation>
+			<masterAgreement>
+				<masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+			</masterAgreement>
+			<contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA2006</contractualDefinitions>
+		</documentation>
+	</trade>
+	<tradingEvent>
+		<eventType>Trade</eventType>
+	</tradingEvent>
+	<party id="MarkitSERV">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+	</party>
+	<party id="partyA">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+		<region>EEA</region>
+	</party>
+	<party id="partyB">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z390</partyId>
+		<classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/esma-industrial-classification">InsuranceUndertaking</classification>
+		<region>EEA</region>
+		<contactInfo>
+			<address>
+				<streetAddress>
+					<streetLine>Ropemaker Place</streetLine>
+					<streetLine>Ropemaker Street</streetLine>
+				</streetAddress>
+				<city>London</city>
+				<state>London</state>
+				<country>GBR</country>
+				<postalCode>EC2Y 9LY</postalCode>
+			</address>
+		</contactInfo>
+	</party>
+	<party id="ConfirmationPlatform">
+		<partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+	</party>
+	<party id="beneficiary">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z390</partyId>
+	</party>
+</nonpublicExecutionReport>

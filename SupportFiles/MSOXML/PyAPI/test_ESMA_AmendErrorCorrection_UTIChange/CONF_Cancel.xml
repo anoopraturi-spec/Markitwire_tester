@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nonpublicExecutionReport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fpml="http://www.fpml.org/FpML-5/recordkeeping" xmlns="http://www.fpml.org/FpML-5/recordkeeping" fpmlVersion="5-5" xsi:schemaLocation="http://www.fpml.org/FpML-5/recordkeeping ../../xmls/SDR/recordkeeping/fpml-main-5-5.xsd">
+	<header>
+		<messageId messageIdScheme="http://www.markitserv.com/msg_id">167A0FA96E131057E05339FA020A2022</messageId>
+		<sentBy messageAddressScheme="http://www.dtcc.com/coding-scheme/party-id">0000452A</sentBy>
+		<sendTo>DTCCEU</sendTo>
+		<creationTimestamp>2015-05-20T13:24:37Z</creationTimestamp>
+		<implementationSpecification>
+			<version implementationSpecificationVersionScheme="http://www.dtcc.com">CA3.0IR1.0</version>
+		</implementationSpecification>
+	</header>
+	<isCorrection>false</isCorrection>
+	<onBehalfOf>
+		<partyReference href="partyA"/>
+	</onBehalfOf>
+	<asOfDate>2015-05-20</asOfDate>
+	<asOfTime>13:16:30Z</asOfTime>
+	<withdrawal>
+		<partyTradeIdentifier>
+			<issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</issuer>
+			<tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">*</tradeId>
+		</partyTradeIdentifier>
+		<partyTradeIdentifier>
+			<partyReference href="ConfirmationPlatform"/>
+			<tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">*</tradeId>
+		</partyTradeIdentifier>
+		<partyTradeIdentifier>
+			<partyReference href="partyA"/>
+			<tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">*</tradeId>
+		</partyTradeIdentifier>
+		<partyTradeIdentifier>
+			<partyReference href="partyB"/>
+			<tradeId tradeIdScheme="http://www.dtcc.com/internal_Referenceid">*</tradeId>
+		</partyTradeIdentifier>
+		<effectiveDate>2015-05-20</effectiveDate>
+		<requestedAction>RetainRecords</requestedAction>
+	</withdrawal>
+	<party id="MarkitSERV">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">*</partyId>
+	</party>
+	<party id="partyA">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+		<classification industryClassificationScheme="http://www.dtcc.org/coding-scheme/external/esma-industrial-classification">InsuranceUndertaking</classification>
+		<region>EEA</region>
+		<contactInfo>
+			<address>
+				<streetAddress>
+					<streetLine>Ropemaker Place</streetLine>
+					<streetLine>Ropemaker Street</streetLine>
+				</streetAddress>
+				<city>London</city>
+				<state>London</state>
+				<country>GBR</country>
+				<postalCode>EC2Y 9LY</postalCode>
+			</address>
+		</contactInfo>
+	</party>
+	<party id="partyB">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z390</partyId>
+		<region>EEA</region>
+	</party>
+	<party id="ConfirmationPlatform">
+		<partyId partyIdScheme="http://www.dtcc.com/free-format-text">MarkitSERV</partyId>
+	</party>
+	<party id="beneficiary">
+		<partyId partyIdScheme="http://www.dtcc.com/coding-scheme/party-id">0000Z376</partyId>
+	</party>
+</nonpublicExecutionReport>
