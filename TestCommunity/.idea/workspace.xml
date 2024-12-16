@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="06e65b6e-784f-49c2-9012-459f4fd8dd2f" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/../Auto_Python/KeywordTest/platform_unification/system/functionality/ValidationFramework/tests/fxDigitaloption_field_format_type_XmlValidations.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Auto_Python/KeywordTest/platform_unification/system/functionality/ValidationFramework/tests/fxDigitaloption_field_format_type_XmlValidations.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Auto_Python/KeywordTest/platform_unification/system/functionality/ValidationFramework/tests/fxcash_field_format_type_XmlValidations.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Auto_Python/KeywordTest/platform_unification/system/functionality/ValidationFramework/tests/fxcash_field_format_type_XmlValidations.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TESTCOMMUNITY.txt" beforeDir="false" afterPath="$PROJECT_DIR$/TESTCOMMUNITY.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestPermissions/Process/Novations/IRS/NovRENovate_Permissions.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestPermissions/Process/Novations/IRS/NovRENovate_Permissions.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestPermissions/Process/Novations/IRS/NovationProcessAPI_Permissions.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestPermissions/Process/Novations/IRS/NovationProcessAPI_Permissions.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestPermissions/Process/Novations/IRS/NovationProcess_Permissions.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestPermissions/Process/Novations/IRS/NovationProcess_Permissions.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestPermissions/TestCases/Clearing/Reporting/Clearing_MAS_StandardPermissions.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestPermissions/TestCases/Clearing/Reporting/Clearing_MAS_StandardPermissions.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/Broker_SEF/EVLEI_Checks/BrokerAPI_Auto_PreLEI_Check.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/Broker_SEF/EVLEI_Checks/BrokerAPI_Auto_PreLEI_Check.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/IntroducingBroker/BrkGUI_Auto_IntroBrk_SEF_Ext_n.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/IntroducingBroker/BrkGUI_Auto_IntroBrk_SEF_Ext_n.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/OriginatingEvent_Indicator/BrkSEFD2D_NoAuto_Blank.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/OriginatingEvent_Indicator/BrkSEFD2D_NoAuto_Blank.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/D2C_MtoNMCB_TD_BetaBiAmend.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/D2C_MtoNMCB_TD_BetaBiAmend.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/D2C_MtoNMCB_TD_DuplicateAlpha.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/D2C_MtoNMCB_TD_DuplicateAlpha.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/D2D_TD_UnifiedClearing.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/D2D_TD_UnifiedClearing.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/Netting/StubLength_FrontBackTrue.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/Netting/StubLength_FrontBackTrue.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/Netting/StubLength_Short.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Clearing/TradeDivision/Netting/StubLength_Short.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/D2D/D2D_STUVerifyIG.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/D2D/D2D_STUVerifyIG.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/EquitiesMatching/M2M/API/API_M2M_exit_legacy.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/EquitiesMatching/M2M/API/API_M2M_exit_legacy.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Equities_HL/PostTrade_BiAmend_EIO_DAPI.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Equities_HL/PostTrade_BiAmend_EIO_DAPI.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/MarkitWire/Locale_IRS_Rolls_French5.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/MarkitWire/Locale_IRS_Rolls_French5.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/APICreate/Nov4WayPartial_Pull.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/APICreate/Nov4WayPartial_Pull.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/DealSinkNotifications/NovDealSink_WithdrawD2D_2.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/DealSinkNotifications/NovDealSink_WithdrawD2D_2.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/Nov4Full_Chat2.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/Nov4Full_Chat2.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/Nov4Full_Pull10Eq.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/Nov4Full_Pull10Eq.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/Nov4Full_Pull2.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Novation/Nov4Full_Pull2.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Rates_Legacy/PyPTE_BiAmend.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Rates_Legacy/PyPTE_BiAmend.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/CAN/CAN_Rates_1/test_CAN_Alloc_LELERCP.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/CAN/CAN_Rates_1/test_CAN_Alloc_LELERCP.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/CAN/CAN_Rates_1/test_CAN_CanDeriv.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/CAN/CAN_Rates_1/test_CAN_CanDeriv.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/CANADA/CAN_UniAmendChangeJurisdiction.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/CANADA/CAN_UniAmendChangeJurisdiction.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_CFTC_1StepAlloc_Workflow.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_CFTC_1StepAlloc_Workflow.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_Credit_1/test_ESMA_DirectDeal1.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_Credit_1/test_ESMA_DirectDeal1.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_D2SS_CCP_CB.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_D2SS_CCP_CB.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_Equities_1/test_ESMA_Exercise.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_Equities_1/test_ESMA_Exercise.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_NewDeal.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/ESMA/ESMA_NewDeal.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/JFSA_CFTC/AllocParent_JFSACFTC.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/JFSA_CFTC/AllocParent_JFSACFTC.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/JFSA_CFTC/BlockTrades_NoRep_JFSA.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/JFSA_CFTC/BlockTrades_NoRep_JFSA.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/MultiJurisdiction/Uni_Clearing_AgencyModel.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/MultiJurisdiction/Uni_Clearing_AgencyModel.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/MultiJurisdiction/Uni_Clearing_PrincipalModel.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/MultiJurisdiction/Uni_Clearing_PrincipalModel.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_BiAmend_API.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_BiAmend_API.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_DeskLoc.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_DeskLoc.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_DeskLocation_API.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_DeskLocation_API.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_ExecTraderLoc_API.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/Nexus/Nexus_ExecTraderLoc_API.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/RulesEngine/CAN_ESMA_FixedLegPartyAsReceivr.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/RulesEngine/CAN_ESMA_FixedLegPartyAsReceivr.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/RulesEngine/CAN_RCPRules_DD_Other.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/RulesEngine/CAN_RCPRules_DD_Other.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/SEF/SEF_NonClearing_AutoProcessing.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/Reporting/SEF/SEF_NonClearing_AutoProcessing.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Exported/SWML/ESO/DAPI2EU/SWML_Biamend_DAPI2EU.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Exported/SWML/ESO/DAPI2EU/SWML_Biamend_DAPI2EU.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestProcesses/Uniamends_D2D.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestProcesses/Uniamends_D2D.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_03_LCH .xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_03_LCH .xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_03_OCC.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_03_OCC.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_CME.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_CME.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_LCH.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_LCH.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_OCC.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_OCC.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_SEF_REP_CME.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_SEF_REP_CME.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_SEF_REP_LCH.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_SEF_REP_LCH.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_SEF_REP_OCC.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR001_SEF_REP_OCC.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_LCH.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_LCH.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_LCH_TradeDivision.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_LCH_TradeDivision.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_OCC.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_OCC.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_PrincipalModel_EUREX.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CLR002_PrincipalModel_EUREX.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CMECE1.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_CMECE1.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_HKX001.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_HKX001.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_HKX001_TakeUpPrior.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_HKX001_TakeUpPrior.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_LCH002.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_LCH002.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_OCC001_TakeUpPrior.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingCommunitysetup_OCC001_TakeUpPrior.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ClearingLegacy/D2D_MtoM_NewReleased1_IRS_LCH.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ClearingLegacy/D2D_MtoM_NewReleased1_IRS_LCH.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/ExternalCommunity/DefaultCommunity.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/ExternalCommunity/DefaultCommunity.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/FX/FXWEB_Community_QA1.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/FX/FXWEB_Community_QA1.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/Reporting/ESMA_Rates_1/Usermap.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/Reporting/ESMA_Rates_1/Usermap.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/Reporting/ExternalCommunity/Legacy/ReportingLegacy_DFES_3WayNov_LegacyReleased_OIS.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/Reporting/ExternalCommunity/Legacy/ReportingLegacy_DFES_3WayNov_LegacyReleased_OIS.xls" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../TestUserMappings/Reporting/ExternalCommunity/Legacy/TradeDivision-UniBiAmend.xls" beforeDir="false" afterPath="$PROJECT_DIR$/../TestUserMappings/Reporting/ExternalCommunity/Legacy/TradeDivision-UniBiAmend.xls" afterDir="false" />
+    </list>
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectId" id="1wqmisScTMOrnaaQVnhe4fYtHOi" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="PropertiesComponent">
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../MarkitWire_QTP" />
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="06e65b6e-784f-49c2-9012-459f4fd8dd2f" name="Default Changelist" comment="" />
+      <created>1629194624699</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1629194624699</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="COLUMN_ORDER" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
