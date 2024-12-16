@@ -1,0 +1,373 @@
+
+Pinging lon14mstst001.markit.partners [10.75.130.118] with 32 bytes of data:
+
+Reply from 10.75.130.118: bytes=32 time=148ms TTL=127
+
+Ping statistics for 10.75.130.118:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 148ms, Maximum = 148ms, Average = 148ms
+
+Pinging lon14mstst002.markit.partners [10.75.130.122] with 32 bytes of data:
+
+Reply from 10.75.130.122: bytes=32 time<1ms TTL=127
+
+Ping statistics for 10.75.130.122:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging lon14mstst003.markit.partners [10.75.130.130] with 32 bytes of data:
+
+Reply from 10.75.130.130: bytes=32 time=28ms TTL=127
+
+Ping statistics for 10.75.130.130:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 28ms, Maximum = 28ms, Average = 28ms
+
+Pinging lon14mstst004.markit.partners [10.75.130.128] with 32 bytes of data:
+
+Reply from 10.75.130.128: bytes=32 time=33ms TTL=127
+
+Ping statistics for 10.75.130.128:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 33ms, Maximum = 33ms, Average = 33ms
+
+Pinging lon14mstst005.markit.partners [10.75.130.127] with 32 bytes of data:
+
+Reply from 10.75.130.127: bytes=32 time=8ms TTL=127
+
+Ping statistics for 10.75.130.127:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 8ms, Maximum = 8ms, Average = 8ms
+
+Pinging mswin7tst006.mserv.local [10.75.130.32] with 32 bytes of data:
+
+Reply from 10.75.130.32: bytes=32 time=16ms TTL=127
+
+Ping statistics for 10.75.130.32:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 16ms, Maximum = 16ms, Average = 16ms
+
+Pinging mswin7tst007.mserv.local [10.75.130.28] with 32 bytes of data:
+
+Reply from 10.75.130.28: bytes=32 time=20ms TTL=127
+
+Ping statistics for 10.75.130.28:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 20ms, Maximum = 20ms, Average = 20ms
+
+Pinging mswin7tst008.mserv.local [10.75.130.31] with 32 bytes of data:
+
+Reply from 10.75.130.31: bytes=32 time=4ms TTL=127
+
+Ping statistics for 10.75.130.31:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+Pinging mswin7tst009.mserv.local [10.75.130.35] with 32 bytes of data:
+
+Reply from 10.75.130.35: bytes=32 time=2ms TTL=127
+
+Ping statistics for 10.75.130.35:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 2ms, Average = 2ms
+
+Pinging mswin7tst010.mserv.local [10.75.130.36] with 32 bytes of data:
+
+Reply from 10.75.130.36: bytes=32 time=9ms TTL=127
+
+Ping statistics for 10.75.130.36:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 9ms, Maximum = 9ms, Average = 9ms
+
+Pinging mswin7tst014.mserv.local [10.75.130.17] with 32 bytes of data:
+
+Reply from 10.75.130.17: bytes=32 time=2ms TTL=127
+
+Ping statistics for 10.75.130.17:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 2ms, Average = 2ms
+
+Pinging mswin7tst015.mserv.local [10.75.130.11] with 32 bytes of data:
+
+Reply from 10.75.130.11: bytes=32 time=12ms TTL=127
+
+Ping statistics for 10.75.130.11:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 12ms, Maximum = 12ms, Average = 12ms
+
+Pinging mswin7tst016.mserv.local [10.75.130.12] with 32 bytes of data:
+
+Reply from 10.75.130.12: bytes=32 time=38ms TTL=127
+
+Ping statistics for 10.75.130.12:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 38ms, Maximum = 38ms, Average = 38ms
+
+Pinging mswin7tst017.mserv.local [10.75.130.14] with 32 bytes of data:
+
+Reply from 10.75.130.14: bytes=32 time=22ms TTL=127
+
+Ping statistics for 10.75.130.14:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 22ms, Maximum = 22ms, Average = 22ms
+
+Pinging mswin7tst018.mserv.local [10.75.130.37] with 32 bytes of data:
+
+Reply from 10.75.130.37: bytes=32 time=3ms TTL=127
+
+Ping statistics for 10.75.130.37:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 3ms, Average = 3ms
+
+Pinging mswin7tst019.mserv.local [10.75.130.19] with 32 bytes of data:
+
+Reply from 10.75.130.19: bytes=32 time=4ms TTL=127
+
+Ping statistics for 10.75.130.19:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+Pinging mswin7tst020.mserv.local [10.75.130.46] with 32 bytes of data:
+
+Reply from 10.75.130.46: bytes=32 time=3ms TTL=127
+
+Ping statistics for 10.75.130.46:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 3ms, Average = 3ms
+path does not exists \\lon14mstst001.markit.partners\c$\documents and settings\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst002.markit.partners\c$\documents and settings\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst003.markit.partners\c$\documents and settings\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst004.markit.partners\c$\documents and settings\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst005.markit.partners\c$\documents and settings\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\mswin7tst006\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst007\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst008\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst009\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst010\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst014\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst015\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst016\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst017\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst018\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst019\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst020\c$\documents and settings\robot\local settings\temp
+[Error 53] The network path was not found
+Total Time Taken :  7.60899996758 seconds for ClearTemp
+
+Pinging lon14mstst001.markit.partners [10.75.130.118] with 32 bytes of data:
+
+Reply from 10.75.130.118: bytes=32 time=1ms TTL=127
+
+Ping statistics for 10.75.130.118:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+Pinging lon14mstst002.markit.partners [10.75.130.122] with 32 bytes of data:
+
+Reply from 10.75.130.122: bytes=32 time=2ms TTL=127
+
+Ping statistics for 10.75.130.122:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 2ms, Average = 2ms
+
+Pinging lon14mstst003.markit.partners [10.75.130.130] with 32 bytes of data:
+
+Reply from 10.75.130.130: bytes=32 time=3ms TTL=127
+
+Ping statistics for 10.75.130.130:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 3ms, Average = 3ms
+
+Pinging lon14mstst004.markit.partners [10.75.130.128] with 32 bytes of data:
+
+Reply from 10.75.130.128: bytes=32 time=2ms TTL=127
+
+Ping statistics for 10.75.130.128:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 2ms, Average = 2ms
+
+Pinging lon14mstst005.markit.partners [10.75.130.127] with 32 bytes of data:
+
+Reply from 10.75.130.127: bytes=32 time=1ms TTL=127
+
+Ping statistics for 10.75.130.127:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+Pinging mswin7tst006.mserv.local [10.75.130.32] with 32 bytes of data:
+
+Reply from 10.75.130.32: bytes=32 time=8ms TTL=127
+
+Ping statistics for 10.75.130.32:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 8ms, Maximum = 8ms, Average = 8ms
+
+Pinging mswin7tst007.mserv.local [10.75.130.28] with 32 bytes of data:
+
+Reply from 10.75.130.28: bytes=32 time=40ms TTL=127
+
+Ping statistics for 10.75.130.28:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 40ms, Maximum = 40ms, Average = 40ms
+
+Pinging mswin7tst008.mserv.local [10.75.130.31] with 32 bytes of data:
+
+Reply from 10.75.130.31: bytes=32 time=44ms TTL=127
+
+Ping statistics for 10.75.130.31:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 44ms, Maximum = 44ms, Average = 44ms
+
+Pinging mswin7tst009.mserv.local [10.75.130.35] with 32 bytes of data:
+
+Reply from 10.75.130.35: bytes=32 time=4ms TTL=127
+
+Ping statistics for 10.75.130.35:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 4ms, Average = 4ms
+
+Pinging mswin7tst010.mserv.local [10.75.130.36] with 32 bytes of data:
+
+Reply from 10.75.130.36: bytes=32 time=5ms TTL=127
+
+Ping statistics for 10.75.130.36:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+Pinging mswin7tst014.mserv.local [10.75.130.17] with 32 bytes of data:
+
+Reply from 10.75.130.17: bytes=32 time=5ms TTL=127
+
+Ping statistics for 10.75.130.17:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+Pinging mswin7tst015.mserv.local [10.75.130.11] with 32 bytes of data:
+
+Reply from 10.75.130.11: bytes=32 time=5ms TTL=127
+
+Ping statistics for 10.75.130.11:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 5ms, Average = 5ms
+
+Pinging mswin7tst016.mserv.local [10.75.130.12] with 32 bytes of data:
+
+Reply from 10.75.130.12: bytes=32 time=12ms TTL=127
+
+Ping statistics for 10.75.130.12:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 12ms, Maximum = 12ms, Average = 12ms
+
+Pinging mswin7tst017.mserv.local [10.75.130.14] with 32 bytes of data:
+
+Reply from 10.75.130.14: bytes=32 time=2ms TTL=127
+
+Ping statistics for 10.75.130.14:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 2ms, Average = 2ms
+
+Pinging mswin7tst018.mserv.local [10.75.130.37] with 32 bytes of data:
+
+Request timed out.
+
+Ping statistics for 10.75.130.37:
+    Packets: Sent = 1, Received = 0, Lost = 1 (100% loss),
+
+Pinging mswin7tst019.mserv.local [10.75.130.19] with 32 bytes of data:
+
+Reply from 10.75.130.19: bytes=32 time=3ms TTL=127
+
+Ping statistics for 10.75.130.19:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 3ms, Average = 3ms
+
+Pinging mswin7tst020.mserv.local [10.75.130.46] with 32 bytes of data:
+
+Reply from 10.75.130.46: bytes=32 time=19ms TTL=127
+
+Ping statistics for 10.75.130.46:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 19ms, Maximum = 19ms, Average = 19ms
+path does not exists \\lon14mstst001.markit.partners\c$\users\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst002.markit.partners\c$\users\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst003.markit.partners\c$\users\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst004.markit.partners\c$\users\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\lon14mstst005.markit.partners\c$\users\robot\local settings\temp
+[Error 2] The system cannot find the file specified
+path does not exists \\mswin7tst006\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst007\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst008\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst009\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst010\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst014\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst015\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst016\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst017\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst018\c$\users\robot\local settings\temp
+path does not exists \\mswin7tst019\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+path does not exists \\mswin7tst020\c$\users\robot\local settings\temp
+[Error 53] The network path was not found
+Total Time Taken :  4.57899999619 seconds for ClearTemp

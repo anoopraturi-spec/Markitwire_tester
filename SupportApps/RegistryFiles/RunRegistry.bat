@@ -1,0 +1,1 @@
+regedit /s %1

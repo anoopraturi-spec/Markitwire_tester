@@ -1,0 +1,5 @@
+Call PyCOM_GetVersionX.bat SW_8_0_117139
+Call PyCOM_GetVersionX.bat SW_8_2_126191
+Call PyCOM_GetVersionX.bat SW_8_2_128887
+Call PyCOM_GetVersionX.bat SW_8_2A_133351
+Call PyCOM_GetVersionX.bat SW_9_0_135059

@@ -1,0 +1,3 @@
+CD /D %1
+set DATABASE=%2
+Call %1\SetReporting_USINOAUTO_ORMSPRPNONEESD.bat %3

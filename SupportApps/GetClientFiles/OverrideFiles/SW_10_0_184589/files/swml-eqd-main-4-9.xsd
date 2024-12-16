@@ -1,0 +1,1769 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2011 rel. 3 (http://www.altova.com) by Abiola Adejemilua (Markit Group Ltd) -->
+<xsd:schema xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.fpml.org/2010/FpML-4-9" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xsd:include schemaLocation="swml-shared-4-9.xsd"/>
+	<xsd:include schemaLocation="swml-eqd-enum-4-9.xsd"/>
+	<xsd:include schemaLocation="swml-reporting-1-0.xsd"/>
+	<xsd:element name="SWML" type="SWML">
+		<xsd:annotation>
+			<xsd:documentation>The SWML root element forms the root for any conforming SWML instance document.</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:complexType name="SWML">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The root element in an SWML document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swHeader" type="SW_Header">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The trade's id and version, source of the trade, status of the trade and the parties involved in the conversation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swGiveUp" type="SW_GiveUp" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The swGiveUp element captures details specific to Prime Brokerage, and defines a tri-party agreement on the primary prime-brokered trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="novation" type="SW_ConfirmedNovationAgreement" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The Novation Agreement details and any related fee associated with the transfer of the trade. This element will be present if the trade has a trade status of 'Novated' or 'New-Novated'. This is an FpML 4.1 element.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAllocations" type="SW_Allocations" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Defines details of allocation splits that will be applied to the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swBackLoadingFlag" type="xsd:boolean"/>
+				<xsd:element name="swMigrationReference" type="SW_MigrationReference" minOccurs="0" maxOccurs="2">
+					<xsd:annotation>
+						<xsd:documentation>A component to record migration identifiers.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+			<xsd:element name="swComplianceElection" type="SW_ComplianceElection" minOccurs="0"/>
+			<xsd:choice>
+				<xsd:element name="swBlockAction" type="SW_BlockAction">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of a block action, e.g. a block cancel.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swStructuredTradeDetails">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of the transaction defined in a formal structure.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:complexType>
+						<xsd:complexContent>
+							<xsd:extension base="SW_EqdStructuredTradeDetails">
+								<xsd:sequence>
+									<xsd:element name="swWorkFlowDetails" type="SW_WorkFlowDetails" minOccurs="0">
+										<xsd:annotation>
+											<xsd:documentation xml:lang="en">Captures fields required for mixed mode workflow (Matcher - Affirmer flow)</xsd:documentation>
+										</xsd:annotation>
+									</xsd:element>
+								</xsd:sequence>
+							</xsd:extension>
+						</xsd:complexContent>
+					</xsd:complexType>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="swNegotiation" type="SW_Negotiation" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The set of conversation dialogs recording the conversation that took place on the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPrivateData" type="SW_PrivateData" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Data which is private to an individual party. The private data consists of a mixture of process state information and private data entered through the SwapsWire Trader application, e.g. trading book identifier. Note that the element will not be present in SWML extracted via the Dealer API prior to that side picking up the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="version" use="required">
+			<xsd:simpleType>
+				<xsd:restriction base="xsd:token">
+					<xsd:enumeration value="4-9"/>
+				</xsd:restriction>
+			</xsd:simpleType>
+		</xsd:attribute>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BlockAction">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">An entity for identifying summary information for trades involved in a block action.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swProductType">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The SwapsWire product type e.g. Block Cancel</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTemplateName" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The name of the SwapsWire template associated with the deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice>
+				<xsd:element name="swBlockCancel" type="SW_BlockCancel">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of a block cancel.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swBlockAmend" type="SW_BlockAmend">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of a block amend.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swBlockNovate" type="SW_BlockNovate">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The details of a block cancel.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="party" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>Parties of a BlockCancel</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BlockAmend">
+		<xsd:annotation>
+			<xsd:documentation>An entity for identifying summary information for trades involved in a block amend.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swStructuredTradeDetails" type="SW_EqdStructuredTradeDetails"/>
+			<xsd:element name="swAllocations" type="SW_Allocations"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BlockCancel">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">An entity for identifying summary information for trades involved in a block cancel.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swProductType" type="SW_EqdProductTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BlockNovate">
+		<xsd:annotation>
+			<xsd:documentation>An entity for identifying summary information for trades involved in a block novation.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swStructuredTradeDetails" type="SW_EqdStructuredTradeDetails"/>
+			<xsd:element name="swNovations" type="swNovations"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ComplianceElection">
+		<xsd:annotation>
+			<xsd:documentation>A component that holds a list of rules.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="rule15A-6" type="xsd:boolean" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EqdExtendedTradeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for definining additional structured trade details that are not captured within the FpML component of the document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swTradeHeader" type="SW_EqdTradeHeader">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining additional bilateral non-economic trade details.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDocsSelection" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, the reference FX rate used to calculate the reference currency.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExitReason" type="xsd:string" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">This element will hold the reason for any exit events. It will not be displayed if there has been no exit.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIndependentAmountPercentage" type="SW_IndependentAmountPercentage" minOccurs="0"/>
+			<xsd:element name="swNovationReporting" type="SW_NovationReporting" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">This element will hold the novation reporting boolean flags.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice minOccurs="0">
+				<xsd:element name="swDividendSwapDetails" type="SW_DividendSwapDetails" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Additional trade details specific to the 'Share Dividend Swap' and 'Index Dividend Swap' products.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swEquityOptionDetails" type="SW_EquityOptionDetails" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Additional trade details specific to the 'Equity Share Option' and 'Equity Index Option' products.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swEquitySwapDetails" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Additional trade details specific to the 'Equity Share Swap' and 'Equity Index Swap' products.</xsd:documentation>
+					</xsd:annotation>
+					<xsd:complexType>
+						<xsd:complexContent>
+							<xsd:extension base="SW_EquitySwapDetails"/>
+						</xsd:complexContent>
+					</xsd:complexType>
+				</xsd:element>
+				<xsd:element name="swVarianceSwapDetails" type="SW_VarianceSwapDetails" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Additional trade details specific to the 'Share Variance Swap' and 'Index Variance Swap' products.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swDispersionVarianceSwapDetails" type="SW_DispersionVarianceSwapDetails" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Additional trade details specific to the 'Share Variance Swap' and 'Index Variance Swap' products.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swVarianceOptionDetails" type="SW_VarianceOptionDetails" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Additional trade details specific to the 'Share Variance Option' and 'Index Variance Option' products.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EqdStructuredTradeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for defining the structured details of a SwapsWire trade.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swProductType" type="SW_EqdProductTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The SwapsWire product type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTemplateName" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The name of the SwapsWire template associated with the trade. </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="FpML" type="DataDocument">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The FpML 4.4 compliant sub-tree that describes the Transaction. This sub-tree uses the FpML DataDocument type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExtendedTradeDetails" type="SW_EqdExtendedTradeDetails">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining additional structured trade details that are not captured within the FpML component of the message.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTradeEventReportingDetails" type="SW_TradeEventReportingDetails" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_WorkFlowDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for capturing fields required for mixed mode workflow (Matcher - Affirmer flow).</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:sequence>
+				<xsd:choice>
+					<xsd:element name="swParentId" type="xsd:normalizedString" minOccurs="0"/>
+					<xsd:element name="swProxyId" type="xsd:normalizedString" minOccurs="0"/>
+				</xsd:choice>
+				<xsd:element name="swHibernated" type="xsd:boolean" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Indicates is a trade is hibernated or to be considered eligible for matching</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionDecrease">
+		<xsd:annotation>
+			<xsd:documentation>A type allowing a decrease to be recorded on an equity option deal.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNumberOfOptions" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The number of options prior to the decrease occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNumberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, the number of shares prior to the decrease occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNotionalAmount" type="SW_Notional" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Cliquet Option, the notional amount prior to the decrease occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseNumberOfOptions" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The number of options to be decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseNumberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, the implied decrease in the number of shares as a result of the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseNotionalAmount" type="SW_Notional" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Cliquet Option, the notional amount prior to the decrease occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="equityPremium" type="EquityPremium">
+				<xsd:annotation>
+					<xsd:documentation>The premium associated with the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swReferenceFXRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For AEJ and Japanese Underlier Percentage input options FX can be input where the trade uses two currencies for valuation for a decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPremiumPercentage" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The percentage of the notional premium applicable to this trade decrease</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swHedgeLevel" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Hedge Level of the Underlier for the increase. If basis/implied level not supplied this value will be used for all calculations requiring a spot value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBasis" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For Index options, optional basis over cash level for the decrease. Can be a positive or negative value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swImpliedLevel" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For Index options, the hedge level of the the underlier plus basis for the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNotional" type="Money" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Notional USD value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPositionChangeFeeDetails" type="SW_PositionChangeFeeDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Fee payments supporting payment direction</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for definining additional structured trade details that are not captured within the FpML component of the document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="numberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">In respect of an Equity Share Option, the number of shares obtained by multiplying the number of options by the option entitlement.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice minOccurs="0">
+				<xsd:element name="swCap" type="xsd:decimal" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Contains the Cap for an Equity Spread Option.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swCapPercentage" type="xsd:decimal" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Contains the Cap Percentage for Cliquet or Spread Options.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swFloor" type="xsd:decimal" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Contains the Floor for an Equity Spread Option.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swFloorPercentage" type="xsd:decimal" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Contains the Floor Percentage for Equity Spread Options.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="swDesignatedContract" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="swDeltaCross" type="SW_DeltaCross" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A structure to hold the details of a delta cross on an equity option transaction.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice minOccurs="0">
+				<xsd:element name="swEquityOptionDecrease" type="SW_EquityOptionDecrease">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">A structure to hold the details of a decrease on an equity option transaction.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swEquityOptionIncrease" type="SW_EquityOptionIncrease">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">A structure to hold the details of an increase on an equity option transaction.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swEquityOptionExercise" type="SW_EquityOptionExercise">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">A structure to hold the details of a partial or a full exercise on an equity option transaction.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="swEquityValuationMethod" type="xsd:string" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Contains the equity valuation method for Equity Cliquet Options.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDefaultSettlementMethod" type="xsd:string" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">When Settlement Method Election is applicable, this element stores the Default Settlement Method i.e. either Physical or Cash.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementMethodElectionParty" type="SW_SettlementMethodElectionPartyEnum" minOccurs="0"/>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swCashSettlementType" type="xsd:normalizedString" minOccurs="0"/>
+				<xsd:element name="swFxDeterminationMethod" type="SW_FxDeterminationMethodEnum"/>
+				<xsd:element name="swFxSource" type="SW_FxSource" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Specifies the methodology (reference source and, optionally, fixing time) to be used for determining a currency conversion rate.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+			<xsd:element name="swReferenceFXRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">For AEJ and Japanese Underlier Percentage input options FX can be input where the trade uses two currencies for valuation</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swEquityOptionPercentInput" type="SW_EquityOptionPercentInput" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A structure to hold the details of percentage input AEJ and Japanese Equity Options.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAveragingDates" type="SW_AveragingDates" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining additional equity option details for Averaging Dates.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swValuationDates" type="SW_ValuationDates" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Used for Equity Cliquet Options, this component contains a list of equity valuation dates when 'Frequency' is specified as the equity valuation method.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBermudaExercise" type="SW_BermudaExercise" minOccurs="0"/>
+			<xsd:element name="swEquityOptionStrategy" type="SW_EquityOptionStrategy" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A structure to hold the details of an Equity Option Strategy</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementPriceDefaultElection" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A component that specifies the Default Election for Settlement Price </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionExercise">
+		<xsd:annotation>
+			<xsd:documentation>A type allowing exercise events to be recorded on an equity option deal.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swExerciseDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The exercise date corresponding to the exercise event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNumberOfOptions" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The number of options prior to the exercise occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNumberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, the number of shares prior to the exercise occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExerciseNumberOfOptions" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The number of options to be exercised.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExerciseNumberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, in the case of physical settlement the number of shares to be delivered, or in the case of cash settlement the number to be multiplied by the Strike Price Differential to give the Option Cash Settlement Amount.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExercisePrice" type="Money" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The exercise price related to the exercise event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionIncrease">
+		<xsd:annotation>
+			<xsd:documentation>A type allowing an increase to be recorded on an equity option deal.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNumberOfOptions" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The number of options prior to the increase occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNumberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, the number of shares prior to the increase occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousNotionalAmount" type="SW_Notional" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Cliquet Option, the notional amount prior to the increase occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIncreaseNumberOfOptions" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The number of options to be increased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIncreaseNumberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share Option, the implied increase in the number of shares as a result of the increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIncreaseNotionalAmount" type="SW_Notional" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Cliquet Option, the notional amount prior to the increase occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="equityPremium" type="EquityPremium">
+				<xsd:annotation>
+					<xsd:documentation>The premium associated with the increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swReferenceFXRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For AEJ and Japanese Underlier Percentage input options FX can be input where the trade uses two currencies for valuation for an increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPremiumPercentage" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The percentage of the notional premium applicable to this trade increase.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swHedgeLevel" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Hedge Level of the Underlier for the increase. If basis/implied level not supplied this value will be used for all calculations requiring a spot value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBasis" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For Index options, optional basis over cash level for the increase. Can be a positive or negative value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swImpliedLevel" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For Index options, the hedge level of the the underlier plus basis for the increase</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNotional" type="Money" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Notional USD value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPositionChangeFeeDetails" type="SW_PositionChangeFeeDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Fee payments supporting payment direction</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionPercentInput">
+		<xsd:annotation>
+			<xsd:documentation>A type allowing percentage inputs for AEJ and Japanese underlier equity option deals.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swHedgeLevel" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Hedge Level of the Underlier. If basis/implied level not supplied this value will be used for all calculations requiring a spot value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBasis" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For Index options, optional basis over cash level. Can be a positive or negative value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swImpliedLevel" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For Index options, the hedge level of the the underlier plus basis </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPremiumPercentage" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The percentage of the notional premium applicable to this trade</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swStrikePercentage" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Strike as Percentage of the hedge/implied level.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNotional" type="Money" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Notional USD value.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquitySwapDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Additional trade details specific to the 'Equity Share Swap' and 'Equity Index Swap' products.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:choice minOccurs="0">
+				<xsd:element name="swFullyFunded" type="Money" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">A component to hold details of a fully funded synthetic future transaction.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swSpreadDetails" type="SW_SpreadInOut" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">A component to hold details of a synthetic future transaction for which a spread applies to the Initial Price and to the Final Price.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:choice minOccurs="0">
+				<xsd:element name="swEquitySwapIncrease" type="SW_EquitySwapPositionChange"/>
+				<xsd:element name="swEquitySwapTermination" type="SW_EquitySwapPositionChange"/>
+			</xsd:choice>
+			<xsd:element name="swMultiplier" type="xsd:integer" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Specifies the contract multiplier that can be associated with a Swap.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBulletIndicator" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A Boolean for the purpose of  passing through bullet indication where required, e.g. xml as input message.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swInterestLegDriven" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A Boolean to indicate interest leg driven scheduling where it is set to 'true'</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swSchedulingMethod" type="SW_EqdSchedulingMethodEnum" minOccurs="0"/>
+				<xsd:choice minOccurs="0">
+					<xsd:element name="swScheduleDates" type="SW_ScheduleDates" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation>A component to hold system  generated lists of dates, allowing the FpML subtree to hold scheduling rules based on parameters.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swScheduleFrequencies" type="SW_ScheduleFrequencies" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation>A component to hold the schedule frequencies (optional entry) in a List Date Entry mode.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:sequence>
+			<xsd:element name="swStubControl" type="SW_StubControl" minOccurs="0"/>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swEarlyFinalValuationDateElection" type="SW_EarlyFinalValuationDateElectionEnum" minOccurs="0"/>
+				<xsd:choice minOccurs="0">
+					<xsd:element name="swEarlyTerminationElectingParty" type="PartyOrTradeSideReference" maxOccurs="2">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Optional Early Termination Electing Parties</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swEarlyTerminationElectingPartyMethod" type="SW_ASIMCEnum">
+						<xsd:annotation>
+							<xsd:documentation>Optional Early Termination Electing Party Method</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:sequence>
+			<xsd:element name="swFixedRateIndicator" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A Boolean to indicate whether the interest leg is fixed rate. If true, fixed rate.
+
+</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swOtherValuationBusinessCenter" type="xsd:normalizedString" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>An element to hold additional holiday centres to be applied to the valuation schedule.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swReferenceInitialPrice" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Initial Price in the Reference Currency</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swReferenceFXRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>FX Rate between the reference currency and the selected initial price currency</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNotionalCurrency" type="Currency" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The Notional Currency. Should be present for Forward Starting Swaps where the notional is unknown.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDeltaCross" type="SW_DeltaCross" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A structure to hold the details of a delta cross on an equity swap transaction.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swAveragingDatesIndicator" type="xsd:boolean" minOccurs="0"/>
+				<xsd:element name="swAveragingDates2" type="SW_AveragingDates2" minOccurs="0"/>
+			</xsd:sequence>
+			<xsd:element name="swADTVIndicator" type="xsd:boolean" minOccurs="0"/>
+			<xsd:sequence minOccurs="0">
+				<xsd:element name="swStockLoanRateIndicator" type="xsd:boolean" minOccurs="0"/>
+				<xsd:element name="swStockLoanRate" type="SW_StockLoanRate" minOccurs="0"/>
+			</xsd:sequence>
+			<xsd:element name="swAdditionalDisruptionEventIndicator" type="xsd:boolean" minOccurs="0"/>
+			<xsd:element name="swFinalPriceFee" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>An element to hold Final Price Fee (%) in relation to Optional Early Termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBulletCompoundingSpread" type="xsd:decimal" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ScheduleFrequencies">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold the optional schedule frequency details when in a list date entry mode.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="swValuationDate" type="SW_Frequency" minOccurs="0"/>
+			<xsd:element name="swPaymentDateOffset" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>An element to hold an offset value between valuation and payment dates.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swCompoundingDate" type="SW_Frequency" minOccurs="0"/>
+			<xsd:element name="swInterestLegPaymentDate" type="SW_Frequency" minOccurs="0"/>
+			<xsd:element name="rollConvention" type="SW_rollConventionSwaps" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Used in conjunction with a frequency and the regular period start date of a calculation period, determines each calculation period end date within the regular part of a calculation period schedule.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_Frequency">
+		<xsd:sequence>
+			<xsd:element name="periodMultiplier" type="xsd:integer">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A time period multiplier, e.g. 1, 2 or 3 etc. A negative value can be used when specifying an offset relative to another date, e.g. -2 days. If the period value is T (Term) then periodMultiplier must contain the value 1.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="period" type="PeriodExtendedEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A time period, e.g. a day, week, month, year or term of the stream. If the periodMultiplier value is 0 (zero) then period must contain the value D (day).</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquitySwapPositionChange">
+		<xsd:annotation>
+			<xsd:documentation>A type allowing a decrease to be recorded on an equity option deal.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPositionChangeEffectiveDate" type="xsd:date"/>
+			<xsd:element name="swPreviousNumberOfUnits" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The number of options prior to the decrease occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swModifiedNumberOfUnits" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The number of options to be decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSharePrice" type="Money" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The premium associated with the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swReferenceSharePrice" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Initial Price in the Reference Currency</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPositionChangeReferenceFXRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>FX Rate between the reference currency and the selected initial price currency</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPositionChangeFeeDetails" type="SW_PositionChangeFeeDetails" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_FxSource">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type defining the source and time for an fx rate.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="swRateSource" type="xsd:string" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">An information source for obtaining a market rate. For example Bloomberg, Reuters, Telerate etc.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swRateSourcePage" type="xsd:string" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A specific page for the rate source for obtaining a market rate.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="hourMinuteTime" type="HourMinuteTime" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A time specified in hh:mm:ss format where the second component must be '00', e.g. 11am would be represented as 11:00:00.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="businessCenter" type="BusinessCenter" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ScheduleDates">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold details of a synthetic future transaction for which a spread applies to the Initial Price and to the Final Price.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="swValuationDatesInterim" type="AdjustableDates" minOccurs="0"/>
+			<xsd:element name="swInterestLegPaymentDates" type="AdjustableDates" minOccurs="0"/>
+			<xsd:element name="swEquityLegPaymentDates" type="AdjustableDates" minOccurs="0"/>
+			<xsd:element name="swCompoundingDates" type="AdjustableDates" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_rollConventionSwaps">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold details of roll Conventions used by the Return and Interest Legs of trade.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="returnLeg" type="RollConventionEnum" minOccurs="0"/>
+			<xsd:element name="interestLeg" type="RollConventionEnum" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_StubControl">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold details of a synthetic future transaction for which a spread applies to the Initial Price and to the Final Price.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="swEquityFrontStub" type="xsd:normalizedString" minOccurs="0"/>
+			<xsd:element name="swEquityEndStub" type="xsd:normalizedString" minOccurs="0"/>
+			<xsd:element name="swInterestFrontStub" type="xsd:normalizedString" minOccurs="0"/>
+			<xsd:element name="swInterestEndStub" type="xsd:normalizedString" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_PositionChangeFeeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold details of fee payment relating to an position change event.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:group ref="PayerReceiver.model"/>
+			<xsd:element name="swPositionChangeFee" type="Money"/>
+			<xsd:element name="swFeeSettlementDate" type="xsd:date"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_SpreadInOut">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold details of a synthetic future transaction for which a spread applies to the Initial Price and to the Final Price.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swSpreadIn" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The spread applicable to the Initial Price of a synthetic future.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSpreadOut" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The spread applicable to the Final Price of a synthetic future.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_StockLoanRate">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Contains Stock Loan Rate information</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="maximumStockLoanRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Specifies the maximum stock loan rate for Loss of Stock Borrow</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="initialStockLoanRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Specifies the initial stock loan rate for Increased Cost of Stock Borrow</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EqdTradeHeader">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for defining additional non-economic trade details.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swManualConfirmationRequired" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether a follow-up manual confirmation is required.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNovationExecution" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade is a novation execution trade or not. This element will be true for Novation Execution trade</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingNotRequired" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade needs to be excluded from clearing through a central clearing house or clearing system.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAutoSendForClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade should be automatically sent for clearing if it satisfies the eligibility criteria.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClientClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade is a client clearing trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingHouse" type="SW_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>element to provide details of clearing house involved in trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingBroker" type="SW_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>element to provide details of clearing broker involved in trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPartyClearingBroker" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>The BIC of the Clearing Broker</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">The party reference specifying if this is the EB or Client corresponding to the CB below.  This is for each allocation on the trade.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swClearingBroker" type="SW_PartyDetails" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Definition of Clearing Broker for each allocation</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swFuturesCommissionMerchant" type="xsd:boolean" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">A true/false flag to indicate whether specified clearing broker is Futures Commission Merchant or not.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swExecutingBroker" type="PartyOrTradeSideReference" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The party reference of the Executing Broker</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingClient" type="PartyOrTradeSideReference" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The party reference of the Client</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClientFund" type="SW_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The BIC of the private fund for the Client</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPartyNettingString" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>Element which defines the netting string for the Client and/or Executing Broker </xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference"/>
+						<xsd:element name="swNettingString"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swBackLoadingFlag" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Flag to identify backloaded trades</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_VarianceSwapDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Additional trade details specific to the 'Share Variance Swap' and 'Index Variance Swap' products.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="volatilityStrikePrice" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The volatility strike price. The volatility strike is the square root of the variance strike.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTotalVarianceCap" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The full variance cap. The variance cap is equal to unadjustedVarianceCap^ * the variance strike price.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTotalVolatilityCap" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The full volatility cap. The volatility cap is equal to unadjustedVarianceCap * the volatility strike price.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExpectedNOverride" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A flag to indicate that the Expected N calculated by the SwapsWire system has been overridden by the user. Please note that this will mean that any holiday dates recorded in the swVarianceSwapHolidayDate array will NOT necessarily reflect the final Expected N figure. Further comments as to why the N was overridden may have been recorded in the chat messages associated with this deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The Vega Notional Amount denominated in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element should not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVegaFxSpotRate" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">This element holds the FX rate used to convert the Settlement Currency Vega Notional Amount into the Reference Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element should not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVarianceSwapHolidayDate" type="xsd:date" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">An array of holidays for the exchange on which the underlyer trades that will occur during the term of the variance swap, agreed at the commencement of the trade, and used in the calculation of the Expected N.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVarianceSwapTermination" type="SW_VarianceSwapTermination" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component to hold the details of a termination performed on a variance swap.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swFxDeterminationMethod" type="SW_FxDeterminationMethodEnum" minOccurs="0"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_VarianceSwapTermination">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold the details of a termination performed on a variance swap.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swPreviousVegaNotionalAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount prior to the partial termination event ocurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyPreviousVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount prior to the partial termination event ocurring expressed in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element will not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseVegaNotionalAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount by which the trade is being decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyDecreaseVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount by which the trade is being decreased expressed in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element will not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseVarianceAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The variance amount by which the trade is being decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="payerPartyReference" type="PartyOrTradeSideReference">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party paying the premium resulting from the termination event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="receiverPartyReference" type="PartyOrTradeSideReference">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party receiving the premium resulting from the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The termination date.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPremium" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The termination premium amount.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPremiumCurrency" type="Currency">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The termination premium currency.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPremiumSettlementDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The payment due date of termination premium.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DividendSwapDetails">
+		<xsd:annotation>
+			<xsd:documentation>Additional trade details specific to the 'Share Dividend Swap' and 'Index Dividend Swap' products.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="numberOfShares" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>In respect of a Dividend Swap transaction, the number of shares/baskets applicable to the transaction</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swStartDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>On a Dividend Swap transaction, represents the date of the start of the first dividend period on the trade </xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swLastDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>On a Dividend Swap transaction, represents the date of the end of the last dividend period on the trade</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBreakOutTrade" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for determining if the Dividend Swap trade should be broken out into child trades upon affirmation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSplitCollateral" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for determining if collateral payments should all be represented on the first broken out child.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDividendSwapDecrease" type="SW_DividendSwapDecrease" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining details of a decrease on a Dividend Swap transaction.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDividendSwapPeriodDetails" type="SW_DividendSwapPeriodDetails" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>A component to hold additional dividend period details for Japanese Dividend Swaps</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DividendSwapPeriodDetails">
+		<xsd:sequence>
+			<xsd:element name="swDividendAmountPaymentDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>For a Japanese Dividend Swap Transaction, the Dividend Amount Payment date for the relevant Leg of the transaction</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swFixedAmountPaymentDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>For a Japanese Dividend Swap Transaction, the Fixed Amount Payment date for the relevant Leg of the transaction</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="href">
+			<xsd:annotation>
+				<xsd:documentation>Relative to dividendPeriod element</xsd:documentation>
+			</xsd:annotation>
+		</xsd:attribute>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DividendSwapDecrease">
+		<xsd:annotation>
+			<xsd:documentation>A structure to hold the details of a decrease on a dividend swap transaction.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the decrease</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPreviousOpenUnits" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>For a Dividend Swap transaction, the number of shares/baskets prior to the decrease occurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseOpenUnits" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>For a Dividend Swap transaction, the implied decrease in the number of shares/baskets as a result of the decrease.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swPositionChangeFeeDetails" type="SW_PositionChangeFeeDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Fee payments supporting payment direction</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionStrategy">
+		<xsd:annotation>
+			<xsd:documentation>A structure to hold the details of a Equity Option Strategies.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swStrategy">
+				<xsd:annotation>
+					<xsd:documentation>A structure to hold supplementary data regarding Strategy trades.</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="swStrategyType" type="xsd:normalizedString">
+							<xsd:annotation>
+								<xsd:documentation>Field indicates the Strategy type and much match one of the predesignated values.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swStrategyParent" type="xsd:decimal" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation>Indicates the Swapswire Trade ID of the original parent trade.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swStrategyLegId" type="xsd:normalizedString" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation>Contains the leg identifier of the trade, carried over from the original parent trade.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swStrategyComments" type="xsd:normalizedString" minOccurs="0">
+							<xsd:annotation>
+								<xsd:documentation>Bilaterally agreed comments pertaining to the Strategy trade.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swEquityOptionStrategyDetails" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The swEquityOptionStrategyDetails structure contains core financial data for supplementary strategy legs.</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:complexContent>
+						<xsd:extension base="SW_EquityOptionStrategyDetails">
+							<xsd:attribute name="id"/>
+						</xsd:extension>
+					</xsd:complexContent>
+				</xsd:complexType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_EquityOptionStrategyDetails">
+		<xsd:annotation>
+			<xsd:documentation>A structure to hold the details of a decrease on a dividend swap transaction.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:group ref="BuyerSeller.model"/>
+			<xsd:element name="numberOfOptions" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The number of options comprised in the option transaction. Reuse of 4.1 FpmL element.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="optionType" type="OptionTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The type of option transaction. Reuse of 4.1 FpmL element.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="strike" type="EquityStrike">
+				<xsd:annotation>
+					<xsd:documentation>Defines whether it is a price or level at which the option has been, or will be, struck.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="pricePerOption" type="Money">
+				<xsd:annotation>
+					<xsd:documentation>The Price Per Option.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAveragingDates" type="SW_AveragingDates" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining additional equity option details for Averaging Dates.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="expirationDate" type="AdjustableOrRelativeDate">
+				<xsd:annotation>
+					<xsd:documentation>The last day within an exercise period for an American style option. For a European style option it is the only day within the exercise period.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="paymentAmount" type="Money">
+				<xsd:annotation>
+					<xsd:documentation>The equity option premium payable by the buyer to the seller.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swEquityOptionPercentInput" type="SW_EquityOptionPercentInput" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Notional input parameters related to strategy legs.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="swNovations">
+		<xsd:annotation>
+			<xsd:documentation>A component for defining details of subtrades involved in a block novation.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="novation" type="SW_ConfirmedNovationAgreement" maxOccurs="unbounded"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DispersionVarianceSwapDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Additional trade details specific to the 'Dispersion Variance Swap' product.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swShareComponentCount" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Provides a count of the number of share component legs associated with the Dispersion Variance Swap.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVarianceSwapShareHolidayDate" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>An array of holidays for the exchange on which the underlyer trades that will occur during the term of the variance swap, agreed at the commencement of the trade, and used in the calculation of the Expected N. This is a cumulative list of all shre leg holidays.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swLegComponentDetails" type="SW_LegComponentDetails" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>Provides additional information related to each component leg associated with the Dispersion Variance Swap.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTotalVarianceCap" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The full index leg variance cap. The variance cap is equal to unadjustedVarianceCap^ * the variance strike price.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTotalVolatilityCap" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The full index leg volatility cap. The volatility cap is equal to unadjustedVarianceCap * the volatility strike price.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDispersionVarianceSwapTermination" type="SW_DispersionVarianceSwapTermination" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Details of a Dispersion Variance Swap Termination Event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDispersionIndexCancellationDetails" type="SW_DispersionIndexCancellationDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Details of a Dispersion Variance Swap Index Cancellation Event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_LegComponentDetails">
+		<xsd:annotation>
+			<xsd:documentation>A structure to hold the details of a decrease on a dividend swap transaction.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="volatilityStrikePrice" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The volatility strike price. The volatility strike is the square root of the variance strike.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExpectedNOverride" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A flag to indicate that the Expected N calculated by the SwapsWire system has been overridden by the user. Please note that this will mean that any holiday dates recorded in the swVarianceSwapHolidayDate array will NOT necessarily reflect the final Expected N figure. Further comments as to why the N was overridden may have been recorded in the chat messages associated with this deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVarianceSwapHolidayDate" type="xsd:date" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">An array of holidays for the exchange on which the underlyer trades that will occur during the term of the variance swap, agreed at the commencement of the trade, and used in the calculation of the Expected N. This is for the index leg only.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swComponentWeighting" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The weighting of the component as a portion of the overall Share position.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="id"/>
+	</xsd:complexType>
+	<xsd:complexType name="SW_AveragingDates">
+		<xsd:annotation>
+			<xsd:documentation>Additional trade details specific to US Equity Share and Index Options for averaging</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swAveragingFrequency" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share and Equity Index Option, the Hedge/Cash Level.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAveragingStart" type="xsd:date" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For a US Equity Share and Equity Index Option, the start date for Averaging observations.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAveragingEnd" type="xsd:date" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For a US Equity Share and Equity Index Option, the end date for Averaging observations.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swAveragingBusinessDayConvention" type="SW_BusinessDayConventionEnum" minOccurs="0"/>
+			<xsd:element name="swAveragingDateAdjustments" type="SW_DateAdjustments" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>Averaging dates adjustments for Equity Index Options.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_AveragingDates2">
+		<xsd:annotation>
+			<xsd:documentation>Additional trade details specific to US Equity Share and Index Options for averaging</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="SW_AveragingDates">
+				<xsd:sequence>
+					<xsd:element name="averagingInOut" type="AveragingInOutEnum"/>
+					<xsd:element name="averagingDateTimes" type="DateTimeList" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Averaging DateTimes</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="marketDisruption" type="MarketDisruption">
+						<xsd:annotation>
+							<xsd:documentation>The market disruption event as defined by ISDA 2002 Definitions.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_BermudaExercise">
+		<xsd:annotation>
+			<xsd:documentation>Additional trade details specific to US Equity Share and Index Options for averaging</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swBermudaFrequency" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For an Equity Share and Equity Index Option, the Hedge/Cash Level.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBermudaFirstDate" type="xsd:date" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For a US Equity Share and Equity Index Option, the start date for Averaging observations.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBermudaFinalDate" type="xsd:date" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>For a US Equity Share and Equity Index Option, the end date for Averaging observations.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DispersionVarianceSwapTerminationLeg">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold the details of a termination performed on a variance swap.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swPreviousVegaNotionalAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount prior to the partial termination event ocurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyPreviousVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount prior to the partial termination event ocurring expressed in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element will not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseVegaNotionalAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount by which the trade is being decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyDecreaseVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount by which the trade is being decreased expressed in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element will not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseVarianceAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The variance amount by which the trade is being decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="href"/>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DispersionVarianceSwapTermination">
+		<xsd:annotation>
+			<xsd:documentation>A component to hold the details of a  Dispersion Variance Swap termination</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swDispersionVarianceSwapTerminationLeg" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component to hold the details of a termination performed on a dispersion variance swap.</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:complexContent>
+						<xsd:extension base="SW_DispersionVarianceSwapTerminationLeg"/>
+					</xsd:complexContent>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:sequence>
+				<xsd:element name="swTerminationDate" type="xsd:date">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The termination date.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swTerminationPremium" type="xsd:decimal">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The termination premium amount.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swTerminationPremiumCurrency" type="Currency">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The termination premium currency.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swTerminationPremiumSettlementDate" type="xsd:date">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The payment due date of termination premium.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="payerPartyReference" type="PartyOrTradeSideReference">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The party paying the premium resulting from the termination event.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="receiverPartyReference" type="PartyOrTradeSideReference">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The party receiving the premium resulting from the termination.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:sequence>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DispersionIndexCancellationDetails">
+		<xsd:annotation>
+			<xsd:documentation>A component to hold the details of a  Dispersion Variance Swap index leg cancellation</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="swIndexCancellationDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The index leg cancellation date.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIndexCancellationPremium" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The index leg cancellation premium amount.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIndexCancellationPremiumCurrency" type="Currency">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The index leg cancellation premium currency.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swIndexCancellationPremiumSettlementDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The payment due date of index leg cancellation premium.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="payerPartyReference" type="PartyOrTradeSideReference">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party paying the premium resulting from the index leg cancellation event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="receiverPartyReference" type="PartyOrTradeSideReference">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party receiving the premium resulting from the index leg cancellation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_VarianceOptionDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Additional trade details specific to the 'Share Variance Option' and 'Index Variance Option' products.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence minOccurs="0">
+			<xsd:element name="volatilityStrikePrice" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The volatility strike price. The volatility strike is the square root of the variance strike.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTotalVarianceCap" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The full variance cap. The variance cap is equal to unadjustedVarianceCap^ * the variance strike price.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTotalVolatilityCap" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The full volatility cap. The volatility cap is equal to unadjustedVarianceCap * the volatility strike price.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swExpectedNOverride" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A flag to indicate that the Expected N calculated by the SwapsWire system has been overridden by the user. Please note that this will mean that any holiday dates recorded in the swVarianceSwapHolidayDate array will NOT necessarily reflect the final Expected N figure. Further comments as to why the N was overridden may have been recorded in the chat messages associated with this deal.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVarianceOptionHolidayDate" type="xsd:date" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">An array of holidays for the exchange on which the underlyer trades that will occur during the term of the variance option, agreed at the commencement of the trade, and used in the calculation of the Expected N.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swVarianceOptionTermination" type="SW_VarianceOptionTermination" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component to hold the details of a termination performed on a variance option.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_VarianceOptionTermination">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold the details of a termination performed on a variance Option.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swPreviousVegaNotionalAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount prior to the partial termination event ocurring.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyPreviousVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount prior to the partial termination event ocurring expressed in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element will not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseVegaNotionalAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount by which the trade is being decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swSettlementCurrencyDecreaseVegaNotionalAmount" type="xsd:decimal" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The vega notional amount by which the trade is being decreased expressed in the Settlement Currency. This is an element designed for use with non-deliverable currencies. Where the Settlement Currency and the Reference Currency are the same, this element will not be present.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swDecreaseVarianceAmount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The variance amount by which the trade is being decreased.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="payerPartyReference" type="PartyOrTradeSideReference">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party paying the premium resulting from the termination event.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="receiverPartyReference" type="PartyOrTradeSideReference">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party receiving the premium resulting from the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The termination date.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPremium" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The termination premium amount.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPremiumCurrency" type="Currency">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The termination premium currency.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swTerminationPremiumSettlementDate" type="xsd:date">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The payment due date of termination premium.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_MigrationReference">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component to hold details of a synthetic future transaction for which a spread applies to the Initial Price and to the Final Price.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swMigrationID" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation>Holds Migration ID relevant to the party referenced by the href attribute.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="href" use="required"/>
+	</xsd:complexType>
+	<xsd:complexType name="SW_PartyDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type allowing ability to specifiy party id and party name.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyId" type="xsd:normalizedString">
+				<xsd:annotation>
+					<xsd:documentation>The trade date of the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="partyName" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The effective date of the termination.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_ValuationDates">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">For Equity Cliquet Options, this component contains a list of equity valuation dates when 'Frequency' is specified as the equity valuation method.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="unadjustedDate" type="xsd:date" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation>Contains an equity valuation date</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="dateAdjustments" type="SW_DateAdjustments">
+				<xsd:annotation>
+					<xsd:documentation>Valuation dates adjustments</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_DateAdjustments">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Date Adjustments</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="businessDayConvention" type="SW_BusinessDayConventionEnum">
+				<xsd:annotation>
+					<xsd:documentation>The business day convention that applies to the unadjusted dates</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="businessCenters" type="BusinessCenters" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The business centers that apply to the unadjusted dates</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_Notional">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Used for Cliquet Options, represents the previous and affected notional amounts as a result of an increase or decrease.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="currency" type="Currency">
+				<xsd:annotation>
+					<xsd:documentation>The currency in which the previous or affected notional amount is denominated</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="amount" type="xsd:decimal">
+				<xsd:annotation>
+					<xsd:documentation>The previous or affected notional amount</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SW_NovationReporting">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for the novation reporting flags.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="novated" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Novated</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="newNovated" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">New-Novated</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+</xsd:schema>
