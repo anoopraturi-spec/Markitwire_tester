@@ -1,0 +1,1 @@
+RunTestSet.exe /s:http://alm/qcbin /n:MARKITSERV /d:MarkitWire /u:nick /p:nick /f:"Root\QTPTests\01 CopyToRelease\04 P2\PrimeBroker" /t:PB_D2E_P2

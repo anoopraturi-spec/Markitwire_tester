@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2010 (http://www.altova.com) by Anupa Thaker (Markitserv Ltd) -->
+<xsd:schema xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.fpml.org/2009/FpML-4-6" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xsd:include schemaLocation="swbml-shared-4-6.xsd"/>
+	<xsd:include schemaLocation="swbml-cd-enum-4-6.xsd"/>
+	<xsd:include schemaLocation="swbml-reporting-1-0.xsd"/>
+	<xsd:element name="SWBML" type="SWBML">
+		<xsd:annotation>
+			<xsd:documentation>The SWBML root element forms the root for any conforming SWBML instance document.</xsd:documentation>
+		</xsd:annotation>
+	</xsd:element>
+	<xsd:complexType name="SWBML">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">The root element in an SWBML document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swbHeader" type="SWB_Header">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A component for defining information about the transaction including the broker's trade id and version, source and information linking the message recipients to a particular side of the transaction.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbGiveUp" type="SWB_GiveUp" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Defines details of the give up relationships for a prime brokered transaction. This element will be present if the trade has a trade status of PrimeBrokered.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:choice>
+				<xsd:element name="swbBlockTrade" type="Empty" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Flag used to identify an allocation Block with empty split details</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+				<xsd:element name="swbAllocations" type="SWB_Allocations" minOccurs="0">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">Defines details of allocation splits that will be applied to the trade.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+			<xsd:element name="swbStructuredTradeDetails" type="SWB_CdStructuredTradeDetails">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The details of the transaction defined in a formal structure.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbTradeEventReportingDetails" type="SWB_CdTradeEventReportingDetails" minOccurs="0"/>
+			<xsd:element name="swbPrivatePartyTradeEventReportingDetails" type="SWB_PrivatePartyTradeEventReportingDetails" minOccurs="0" maxOccurs="unbounded"/>
+		</xsd:sequence>
+		<xsd:attribute name="version" use="required">
+			<xsd:simpleType>
+				<xsd:restriction base="xsd:token">
+					<xsd:enumeration value="4-6"/>
+				</xsd:restriction>
+			</xsd:simpleType>
+		</xsd:attribute>
+	</xsd:complexType>
+	<xsd:complexType name="SWB_CdStructuredTradeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for defining the structured details of a brokered trade.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swbProductType" type="SWB_CdProductTypeEnum">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The SwapsWire product type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="FpML" type="DataDocument">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The FpML compliant sub-tree that describes the transaction. This sub-tree uses the FpML DataDocument type.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbExtendedTradeDetails" type="SWB_CdExtendedTradeDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Additional structured trade details that are not captured within the FpML trade representation.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SWB_CdExtendedTradeDetails">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for definining additional structured trade details that are not captured within the FpML component of the document.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swbTradeHeader" type="SWB_TradeHeader" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Additional bilateral non-economic trade details.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbProductTerm" type="Interval" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The nominal term (tenor) of the credit default swap expressed as a number of months or years. This element must be included for a Credit Default Swap transaction but excluded for a Credit Default Swap Index</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbMessageText" type="xsd:normalizedString" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A free format text message that will be displayed to both dealers alongside the structured trade details. The message should not exceed 200 characters in length.   Note that if the ampersand character (&amp;) and the left (&lt;) and right (&gt;) angle brackets are entered as part of the description they should be escaped using the strings "&amp;amp;", "&amp;lt;" and "&amp;gt;" respectively in the character data of the element content (see http://www.w3.org/TR/2000/REC-xml-20001006#syntax for further explanation).</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SWB_TradeHeader">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A component for defining additional non-economic trade details.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="swbAutoSendForClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the tradeshould be automatically sent for clearing if it satisfies the eligibility criteria.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbMandatoryClearing" type="SWB_MandatoryClearing" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Element to provide details of Mandatory Clearing.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbClientClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the tradeis a client clearing trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbClearingHouse" type="SWB_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The BIC of the Clearing House - this should only be submitted currently for client clearing deals.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbPartyTraderId" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>Indicates Trader Account Id</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">The party reference for which the Account Trader Id is specified.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swbTraderId" type="xsd:normalizedString">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Trader Account Id</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swbPartyClearingBroker" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>The BIC of the Clearing Broker</xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">The party reference specifying if this is the EB or Client corresponding to the CB below.  This is for each allocation on the trade.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swbClearingBroker" type="SWB_PartyDetails">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Definition of Clearing Broker for each allocation</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+			<xsd:element name="swbExecutingBroker" type="PartyOrTradeSideReference" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The party reference of the Executing Broker</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbClearingClient" type="PartyOrTradeSideReference" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The party reference of the Client</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbClientFund" type="SWB_PartyDetails" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>The BIC of the private fund for the Client</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swbPartyNettingString" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation>Element which defines the netting string for the Client and/or Executing Broker </xsd:documentation>
+				</xsd:annotation>
+				<xsd:complexType>
+					<xsd:sequence>
+						<xsd:element name="partyReference" type="PartyOrTradeSideReference"/>
+						<xsd:element name="swbNettingString"/>
+					</xsd:sequence>
+				</xsd:complexType>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="SWB_CdTradeEventReportingDetails">
+		<xsd:annotation>
+			<xsd:documentation>A type wrapping around type SWB_TradeReportingDetails to provide a layer of indirection and include price notation</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="SWB_TradeReportingDetails">
+				<xsd:group ref="SWB_TradePriceNotation.Model"/>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+</xsd:schema>

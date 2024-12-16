@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!ELEMENT swAllocationReportingDetails (swJurisdiction?,swUniqueTransactionId?, swObligatoryReporting?, swReportingCounterpartyReference?)>
+
+<!ELEMENT swPrivateTradeEventReportingDetails (((swEventId?,swPriceFormingEvent, swRegulatoryReportable?, swPartyTradeInformation), swPartyReportingRegimeInformation*), ((swNovationFeeTradePrivateReportingDetails | swNovatedTradePrivateReportingDetails | swNewNovatedTradePrivateReportingDetails | swPBClientTradePrivateReportingDetails)?, swPartyExtension?, swAdditionalParty*)?)>
+
+<!ELEMENT swTradeEventReportingDetails (swUniqueTransactionId?,(swReportingRegimeInformation*, swReportableProduct, (swPriceNotation*, swAdditionalPriceNotation*)), (((swNewNovatedTradeReportingDetails | swExerciseReportingDetails*), swEventIdentifierReference) | (swNovationFeeTradeReportingDetails, swEventIdentifierReference?) | swNovatedTradeReportingDetails | swPBClientTradeReportingDetails | swEventIdentifierReference)?)>
+<!ELEMENT swUniqueTransactionId (swIssuer, swTradeId)>
+<!ATTLIST swUniqueTransactionId
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swObligatoryReporting (#PCDATA)>
+<!ELEMENT swReportingRole (#PCDATA)>
+<!ELEMENT swReportingObligation (#PCDATA)>
+
+<!ELEMENT swReportingCounterpartyReference EMPTY>
+<!ATTLIST swReportingCounterpartyReference
+	href CDATA #REQUIRED
+>
+
+<!ELEMENT swNovationFeeTradePrivateReportingDetails ((swPriceFormingEvent, swRegulatoryReportable, swPartyTradeInformation), swPartyReportingRegimeInformation*)>
+
+<!ELEMENT swNovatedTradePrivateReportingDetails ((swPriceFormingEvent, swRegulatoryReportable, swPartyTradeInformation), swPartyReportingRegimeInformation*)>
+
+<!ELEMENT swNewNovatedTradePrivateReportingDetails ((swPriceFormingEvent, swRegulatoryReportable, swPartyTradeInformation), swPartyReportingRegimeInformation*)>
+
+<!ELEMENT swPBClientTradePrivateReportingDetails ((swPriceFormingEvent, swRegulatoryReportable, swPartyTradeInformation), swPartyReportingRegimeInformation*)>
+
+<!ELEMENT swPartyExtension (swBusinessUnit*, swReferencedPerson*)>
+<!ATTLIST swPartyExtension
+	href CDATA #REQUIRED
+>
+
+<!ELEMENT swAdditionalParty (swCountry)>
+<!ATTLIST swAdditionalParty
+	id CDATA #REQUIRED
+>
+
+<!ELEMENT swPartyReportingRegimeInformation (((swJurisdiction), (swSupervisoryBodyCategory)?), (swObligatoryReporting?,swReportingRole?,swPriceFormingEvent?,swRegulatoryReportable?,swReportingObligation?),(swEventId?, swRelatedTradeId*, swEndUserException?, swReportingSpecification*,swReportTo?)?)>
+<!ATTLIST swPartyReportingRegimeInformation
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swRelationshipType (#PCDATA)>
+<!ATTLIST swRelationshipType
+	swRelatedTradeRelationshipTypeScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/trade-relationship-type"
+>
+<!ELEMENT swPrimaryAssetClass (#PCDATA)>
+<!ATTLIST swPrimaryAssetClass
+	assetClassScheme CDATA "http://www.fpml.org/coding-scheme/asset-class-simple"
+>
+
+<!ELEMENT swSecondaryAssetClass (#PCDATA)>
+<!ATTLIST swSecondaryAssetClass
+	assetClassScheme CDATA "http://www.fpml.org/coding-scheme/asset-class-simple"
+>
+
+<!ELEMENT swProductId (#PCDATA)>
+<!ATTLIST swProductId
+	productIdScheme CDATA #IMPLIED
+>
+
+<!ELEMENT swMandatoryClearingIndicator (#PCDATA)>
+<!ELEMENT swLargeSizeTrade (#PCDATA)>
+<!ELEMENT swEventId (swEventIdentifier?, ((swCorrelationId, swCorrelationId?), swSequenceNumber)?, (swBulkProcessingEventId)?)>
+<!ATTLIST swEventId
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swRelatedTradeId ((swIssuer, swTradeId), (swRelationshipType))>
+<!ATTLIST swRelatedTradeId
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swEndUserException (#PCDATA)>
+<!ELEMENT swReportingSpecification (swReportingPurpose?, swReportingInstruction?)>
+
+<!ELEMENT swReportingPurpose (#PCDATA)>
+<!ATTLIST swReportingPurpose
+	swReportingPurposeScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose"
+>
+
+<!ELEMENT swReportingInstruction (#PCDATA)>
+<!ATTLIST swReportingInstruction
+	swReportingInstructionScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification"
+>
+
+<!ELEMENT swNewNovatedTradeReportingDetails (swUniqueTransactionId?,swReportingRegimeInformation+, swReportableProduct, (swPriceNotation*, swAdditionalPriceNotation*))>
+
+<!ELEMENT swNovationFeeTradeReportingDetails (swReportingRegimeInformation+, swReportableProduct, (swPriceNotation*, swAdditionalPriceNotation*))>
+<!ELEMENT swExerciseReportingDetails (swJurisdiction?, swUniqueTransactionId)>
+
+<!ELEMENT swEventIdentifierReference EMPTY>
+<!ATTLIST swEventIdentifierReference
+	href CDATA #REQUIRED
+>
+
+<!ELEMENT swNovatedTradeReportingDetails (swUniqueTransactionId?, swReportingRegimeInformation+, swReportableProduct, (swPriceNotation*, swAdditionalPriceNotation*))>
+
+<!ELEMENT swPBClientTradeReportingDetails (swUniqueTransactionId?, swReportingRegimeInformation+, swReportableProduct, (swPriceNotation*, swAdditionalPriceNotation*))>
+
+<!ELEMENT swRelatedParty (swPartyReference, swRole, swType?)>
+
+<!ELEMENT swExecutionType (#PCDATA)>
+<!ATTLIST swExecutionType
+	executionTypeScheme CDATA "http://www.fpml.org/coding-scheme/execution-type"
+>
+
+<!ELEMENT swTimestamps (swCleared?, swConfirmed?)>
+
+<!ELEMENT swReportingRegimeInformation (
+                                                                   (
+                                                                     (swJurisdiction),
+                                                                     (swSupervisoryBodyCategory)?
+                                                                   ),
+                                                                   (
+                                                                     swUniqueTransactionId?,
+                                                                     swObligatoryReporting?,
+                                                                     swReportingCounterpartyReference?,
+																	 swReportTo*,
+                                                                     swMandatoryClearingIndicator?,
+                                                                     swLargeSizeTrade?
+                                                                   )
+                                                                 )>
+<!ATTLIST swReportingRegimeInformation
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swReportableProduct (swPrimaryAssetClass?, swSecondaryAssetClass*, (swProductId, swProductId?), swEmbeddedOptionOnSwap?)>
+
+<!ELEMENT swPriceNotation (swAmount, swUnit)>
+
+<!ELEMENT swAdditionalPriceNotation (swAmount, swUnit)>
+
+<!ELEMENT swPriceFormingEvent (#PCDATA)>
+
+<!ELEMENT swRegulatoryReportable (#PCDATA)>
+
+<!ELEMENT swPartyTradeInformation (swRelatedParty*, swRelatedBusinessUnit*, swRelatedPerson*, swTimestamps?, swExecutionDateTime?, swNonStandardTerms?, swCollateralizationType?, swExecutionVenueType?, swVerificationMethod?, swConfirmationMethod?,swRelatedTradeId*)>
+
+<!ELEMENT swEventIdentifier ANY>
+<!ATTLIST swEventIdentifier
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swCorrelationId (#PCDATA)>
+<!ATTLIST swCorrelationId
+	correlationIdScheme CDATA "http://www.fpml.org/coding-scheme/external/unique-transaction-identifier"
+>
+
+<!ELEMENT swSequenceNumber (#PCDATA)>
+
+<!ELEMENT swBulkProcessingEventId (#PCDATA)>
+<!ATTLIST swBulkProcessingEventId
+	swEventProcessingIDScheme CDATA #IMPLIED
+>
+
+<!ELEMENT swIssuer (#PCDATA)>
+<!ATTLIST swIssuer
+	issuerIdScheme CDATA "http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier"
+>
+
+<!ELEMENT swPartyReference EMPTY>
+<!ATTLIST swPartyReference
+	href CDATA #REQUIRED
+>
+
+<!--An identifier used to uniquely identify organization unitRequirement: Desk IdRequirement: Sales Id-->
+<!ELEMENT swBusinessUnitId (#PCDATA)>
+<!ATTLIST swBusinessUnitId
+	swBusinessUnitIdScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/business-unit-type"
+>
+
+<!ELEMENT swCountry (#PCDATA)>
+<!ATTLIST swCountry
+	countryScheme CDATA "http://www.fpml.org/ext/iso3166"
+>
+
+<!ELEMENT swPartyId (#PCDATA)>
+<!ATTLIST swPartyId
+	partyIdScheme CDATA "http://www.fpml.org/ext/iso9362"
+>
+
+<!ELEMENT swBusinessUnit (swBusinessUnitId?, swCountry?)>
+<!ATTLIST swBusinessUnit
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swPerson (swPersonId*, swBusinessUnitReference?, swCountry?)>
+<!ATTLIST swPerson
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swReferencedPerson (swBusinessUnitReference?, swCountry?)>
+<!ATTLIST swReferencedPerson
+	id CDATA #IMPLIED
+>
+
+<!ELEMENT swRelatedBusinessUnit (swBusinessUnitReference, swRole)>
+
+<!ELEMENT swRelatedPerson (swPersonReference, swRole)>
+
+<!ELEMENT swExecutionDateTime (#PCDATA)>
+<!ATTLIST swExecutionDateTime
+	executionDateTimeScheme CDATA #IMPLIED
+>
+
+<!ELEMENT swNonStandardTerms (#PCDATA)>
+
+<!ELEMENT swCollateralizationType (#PCDATA)>
+<!ATTLIST swCollateralizationType
+	collateralTypeScheme CDATA "http://www.fpml.org/coding-scheme/collateral-type"
+>
+
+<!ELEMENT swExecutionVenueType (#PCDATA)>
+<!ATTLIST swExecutionVenueType
+	executionVenueTypeScheme CDATA "http://www.fpml.org/coding-scheme/execution-venue-type"
+>
+
+<!ELEMENT swVerificationMethod (#PCDATA)>
+<!ATTLIST swVerificationMethod
+	confirmationMethodScheme CDATA "http://www.fpml.org/coding-scheme/confirmation-method"
+>
+
+<!ELEMENT swConfirmationMethod (#PCDATA)>
+<!ATTLIST swConfirmationMethod
+	confirmationMethodScheme CDATA "http://www.fpml.org/coding-scheme/confirmation-method"
+>
+
+<!ELEMENT swEmbeddedOptionOnSwap (#PCDATA)>
+<!ATTLIST swEmbeddedOptionOnSwap
+	embeddedOptionTypeScheme CDATA #IMPLIED
+>
+
+<!ELEMENT swPersonId (#PCDATA)>
+<!ATTLIST swPersonId
+	personIdScheme CDATA #IMPLIED
+>
+
+<!ELEMENT swBusinessUnitReference EMPTY>
+<!ATTLIST swBusinessUnitReference
+	href CDATA #REQUIRED
+>
+
+<!ELEMENT swAmount (#PCDATA)>
+
+<!ELEMENT swUnit (#PCDATA)>
+<!ATTLIST swUnit
+	unitScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units"
+>
+
+<!ELEMENT swRole (#PCDATA)>
+<!ATTLIST swRole
+	unitRoleScheme CDATA "http://www.fpml.org/coding-scheme/unit-role"
+>
+
+<!ATTLIST swRole
+	partyRoleScheme CDATA "http://www.fpml.org/coding-scheme/party-role"
+>
+
+<!ELEMENT swType (#PCDATA)>
+<!ATTLIST swType
+	partyRoleTypeScheme CDATA "http://www.fpml.org/coding-scheme/party-role-type"
+>
+
+<!ELEMENT swPersonReference EMPTY>
+<!ATTLIST swPersonReference
+	href CDATA #REQUIRED
+>
+
+<!ATTLIST swRole
+	personRoleScheme CDATA "http://www.fpml.org/coding-scheme/person-role"
+>
+<!ELEMENT swJurisdiction (#PCDATA)>
+<!ATTLIST swJurisdiction
+	swJurisdictionNameScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name"
+>
+
+<!ELEMENT swSupervisoryBodyCategory (#PCDATA)>
+<!ATTLIST swSupervisoryBodyCategory
+	swSupervisoryBodyCategoryScheme CDATA "http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category"
+>
+
+<!ELEMENT swTradeId (#PCDATA)>
+<!ATTLIST swTradeId
+	tradeIdScheme CDATA "http://www.fpml.org/coding-scheme/external/unique-transaction-identifier"
+>
+
+<!ELEMENT swCleared (#PCDATA)>
+<!ELEMENT swConfirmed (#PCDATA)>
+
+<!ELEMENT swOrganizationType (#PCDATA)>
+<!ATTLIST swOrganizationType
+	organizationTypeScheme CDATA #IMPLIED
+>
+
+<!ELEMENT swDestination (#PCDATA)>
+<!ELEMENT swIntermediary (#PCDATA)>
+<!ELEMENT swRoute (swDestination, swIntermediary?)>
+<!ELEMENT swReportTo (swPartyReference, swRoute+)>

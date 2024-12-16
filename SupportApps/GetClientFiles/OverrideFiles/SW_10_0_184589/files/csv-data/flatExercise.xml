@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<SWGenericXML version="1-0">
+  <data idx="1" name="Exercise">
+    <data name="addpayamount">1234</data>
+    <data name="addpayconvention">MODF</data>
+    <data name="addpaycurrency">USD</data>
+    <data name="addpaydate">21-feb-2007</data>
+    <data name="addpayholidays">LDN;NY;</data>
+    <data name="optionsettlement">Cash</data>
+    <data name="recordtype">Exercise</data>
+    <data name="settlementrate">12</data>
+    <data name="shortforminput">false</data>
+    <data name="straddle">payers</data>
+    <data name="version">3.0</data>
+  </data>
+</SWGenericXML>

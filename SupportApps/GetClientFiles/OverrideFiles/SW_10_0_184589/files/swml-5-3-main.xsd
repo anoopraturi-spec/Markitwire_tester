@@ -1,0 +1,592 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+== Copyright (c) 2002-2011 All rights reserved. 
+== Financial Products Markup Language is subject to the FpML public license. 
+== A copy of this license is available at http://www.fpml.org/license/license.html
+-->
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:swml="http://namespaces.swapswire.com/messaging/swml/5-3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:swml42="http://www.fpml.org/2005/FpML-4-2" targetNamespace="http://namespaces.swapswire.com/messaging/swml/5-3" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<!-- import FpML schema -->
+	<xsd:import namespace="http://www.fpml.org/FpML-5/confirmation" schemaLocation="confirmation/fpml-main-5-3.xsd"/>
+	<!--<xsd:import namespace="http://www.fpml.org/FpML-5/recordkeeping" schemaLocation="recordkeeping/fpml-main-5-3.xsd"/> -->
+	<!--
+	<xsd:import namespace="http://www.fpml.org/FpML-5/recordkeeping" schemaLocation="recordkeeping/fpml-recordkeeping-processes-5-3.xsd"/>
+	<xsd:import namespace="http://www.fpml.org/FpML-5/transparency" schemaLocation="transparency/fpml-main-5-3.xsd"/>
+	<xsd:import namespace="http://www.fpml.org/FpML-5/transparency" schemaLocation="transparency/fpml-main-5-3.xsd"/>
+	-->
+	<!-- pull in slightly modified old SWDML for now -->
+	<xsd:import namespace="http://www.fpml.org/2005/FpML-4-2" schemaLocation="C:\Reg Reporting SWML\swdml-ird-main-5-3-alpha.xsd"/>
+	<xsd:include schemaLocation="swml-generic-main-5-3.xsd"/>
+	<xsd:element name="PrivateData" type="swml:PrivateDataSubmission"/>
+	<xsd:element name="SWDML" type="swml:EventSubmission"/>
+	<xsd:element name="SWML_stub" type="swml:TradeVersion"/>
+	<xsd:element name="capFloor" type="swml:CapFloor" substitutionGroup="fpml:product"/>
+	<xsd:element name="eventSubmission" type="swml:EventSubmission"/>
+	<xsd:element name="fra" type="swml:Fra" substitutionGroup="fpml:product"/>
+	<xsd:element name="privateDataSubmission" type="swml:PrivateDataSubmission"/>
+	<xsd:element name="swap" type="swml:Swap" substitutionGroup="fpml:product"/>
+	<xsd:element name="swaption" type="swml:Swaption" substitutionGroup="fpml:product"/>
+	<xsd:element name="swShortFormProduct" substitutionGroup="fpml:product">
+		<xsd:complexType>
+			<xsd:complexContent>
+				<xsd:extension base="swml:ShortFormProduct">
+					<xsd:choice>
+						<xsd:element name="swCapFloorParameters" type="swml42:SW_CapFloorParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form CapFloor trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swFraParameters" type="swml42:SW_FraParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form FRA trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swIrsParameters" type="swml42:SW_IrsParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form IRS trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swOisParameters" type="swml42:SW_OisParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form OIS trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swSwaptionParameters" type="swml42:SW_SwaptionParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form Swaption trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swZCInflationSwapParameters" type="swml42:SW_ZCInflationSwapParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form ZCInflationSwap trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="swBasisSwapParameters" type="swml42:SW_BasisSwapParameters">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Defines details of a short form Basis Swap trade message.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:choice>
+				</xsd:extension>
+			</xsd:complexContent>
+		</xsd:complexType>
+	</xsd:element>
+	<xsd:element name="tradeVersion" type="swml:TradeVersion"/>
+	<xsd:complexType name="CapFloor">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:CapFloor">
+				<xsd:sequence>
+					<xsd:element name="swCollateralizedCashPrice" type="fpml:YieldCurveMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 28, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (g).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swCrossCurrencyMethod" type="fpml:CashPriceMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 23, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (f).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swStub" type="swml42:SW_Stub" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Stub details.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swSettlementProvision" type="swml42:SW_SettlementProvision" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">definining the details for settlement of a non deliverable currency.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="DeClear">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:DeClear"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="Event" abstract="true">
+		<xsd:sequence>
+			<xsd:element name="header" type="swml:RequestMessageHeader"/>
+			<xsd:element name="onBehalfOf" type="fpml:OnBehalfOf"/>
+			<xsd:group ref="swml:Events.model"/>
+			<xsd:group ref="fpml:PartiesAndAccounts.model"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="EventSubmission">
+		<xsd:complexContent>
+			<xsd:extension base="swml:Event">
+				<xsd:sequence>
+					<xsd:element name="swWorkflow" type="swml:SW_Workflow"/>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="Fra">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:Fra">
+				<xsd:sequence>
+					<xsd:element name="swCollateralizedCashPrice" type="fpml:YieldCurveMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 28, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (g).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swCrossCurrencyMethod" type="fpml:CashPriceMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 23, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (f).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swStub" type="swml42:SW_Stub" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Stub details.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swSettlementProvision" type="swml42:SW_SettlementProvision" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">definining the details for settlement of a non deliverable currency.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="OptionExercise">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:OptionExercise"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="OptionExpiry">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:OptionExpiry"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="PartyTradeInformationSubmission">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:PartyTradeInformation">
+				<xsd:sequence>
+					<xsd:element name="swBatchId" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swClearIfEligible" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swClearingBatchId" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swDSMatchSupplementId" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swDSMatchWorkflowFields" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swExecutionMode" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swInterOpSupplementId" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swMarginRunPreference" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swNettingString" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swNormalisation" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swOutgoingReAffirmsNovation" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swPriceFormingEvent" type="xsd:boolean" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation>Whether or not the post trade event is considered to be price forming</xsd:documentation>
+							<xsd:documentation>Requirement: M7</xsd:documentation>
+							<xsd:documentation>Requirement: CRT3</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swRegulatoryReportable" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swReAffirmNotRequired" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swSalesCredit" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swSendForConfirmation" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swSwaptionExercise" type="xsd:boolean" minOccurs="0"/>
+					<xsd:element name="swTradingBookId" type="xsd:string" minOccurs="0"/>
+					<xsd:element name="swAdditionalField" type="xsd:string" minOccurs="0" maxOccurs="unbounded"/>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="PrivateDataSubmission">
+		<xsd:sequence>
+			<xsd:element name="header" type="swml:RequestMessageHeader"/>
+			<xsd:element name="onBehalfOf" type="fpml:OnBehalfOf"/>
+			<xsd:element name="partyTradeIdentifier" type="fpml:PartyTradeIdentifier" minOccurs="0" maxOccurs="unbounded"/>
+			<xsd:element name="partyTradeInformation" type="swml:PartyTradeInformationSubmission" minOccurs="0" maxOccurs="unbounded"/>
+			<xsd:group ref="fpml:PartiesAndAccounts.model"/>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="RequestMessageHeader">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:RequestMessageHeader">
+				<xsd:sequence>
+					<xsd:element name="sampleElement"/>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="ShortFormProduct">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">This container for a short form SWDML trade message.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:Product"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="SW_Workflow">
+		<xsd:sequence>
+			<xsd:element name="swAutoSendForClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the tradeshould be automatically sent for clearing if it satisfies the eligibility criteria.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearedPhysicalSettlement" type="xsd:boolean" fixed="true" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A flag which can only contain the value 'true', which if present indicates that the underlying swap is to be cleared.  This should only be submitted for physical settlement of swaptions.  This property is defined in Supplement 28, ISDA 2006 Definitions, Section 15.2 Cleared Physical Settlement.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingNotRequired" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade needs to be excluded from clearing through a central clearing house or clearing system.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClearingTakeup" type="swml42:SW_ClearingTakeup" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A ClearingTakeup trade indicator</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swClientClearing" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the tradeis a client clearing trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swInteroperable" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether the trade should be considered interoperable and tested against the interoperability eligibilty criteria. Note that this flag only applies when the recipient participant's primary platform is not MarkitWire.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swManualConfirmationRequired" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether a follow-up manual confirmation is required. This element will always contain a value of true for a SwapsWire Single Sided Deal</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swNormalised" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether any of the trade data (trade date, effective date or termination date) was normalised as part of the submission process to SwapsWire. This element will only be present for a normalised trade. Currently, normalisation only has applicability for trades with a product type of 'SingleCurrencyInterestRateSwap' submitted to SwapsWire for backloading into LCH.Clearnet's SwapClear service.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swStandardSettlementInstructions" type="xsd:boolean">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">A true/false flag to indicate whether standard settlement instructions are applicable. Note that the corresponding SwapsWire Trader checkbox field label is Non-Standard Settlement Instructions, i.e. a checked screen field corresponds to an element value of false.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="swBackLoadingFlag" type="xsd:boolean" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation>A flag to identify backloaded trades.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="Swap">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:Swap">
+				<xsd:sequence>
+					<xsd:element name="swAssociatedBonds" type="swml42:SW_AssociatedBonds" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">The underlying bond details if the swap price was negotiated as a spread over underlying bond reference instruments. Note that this element should not be present for a FRA, OIS, CapFloor or Swaption trade.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swCollateralizedCashPrice" type="fpml:YieldCurveMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 28, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (g).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swCrossCurrencyMethod" type="fpml:CashPriceMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 23, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (f).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swEarlyTerminationProvision" type="swml42:SW_EarlyTerminationProvision" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Early termination provision information relating to the Swap Transaction. Either Mandatory or Optional Early Termination can be specified. Note that this element should not be present for a FRA or CapFloor trade. For a Swaption trade the early termination is assumed to apply to the underlying swap.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swFutureValue" type="swml42:SW_FutureValue" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">This element will be present if the trade is a BRL-CDI non deliverable swap</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swFxCutoffTime" type="swml42:SW_FxCutoffTime" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">The Mark-To-Market fixing cutoff time for cross currency basis swaps</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swInflationSwapDetails" type="swml42:SW_InflationSwapDetails" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">This element will be present if the trade is an Inflation Swap</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swStub" type="swml42:SW_Stub" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Stub details.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swSettlementProvision" type="swml42:SW_SettlementProvision" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">definining the details for settlement of a non deliverable currency.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="Swaption">
+		<xsd:complexContent>
+			<xsd:extension base="fpml:Swaption">
+				<xsd:sequence>
+					<xsd:element name="swCollateralizedCashPrice" type="fpml:YieldCurveMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 28, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (g).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swCrossCurrencyMethod" type="fpml:CashPriceMethod" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">An ISDA defined settlement method used for the determination of the applicable cash settlement amount. The method is defined in Supplement 23, ISDA 2006 Definitions, Section 18.3 Cash Settlement Methods, paragraph (f).</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swEarlyTerminationProvision" type="swml42:SW_EarlyTerminationProvision" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Early termination provision information relating to the Swap Transaction. Either Mandatory or Optional Early Termination can be specified. Note that this element should not be present for a FRA or CapFloor trade. For a Swaption trade the early termination is assumed to apply to the underlying swap.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+					<xsd:element name="swStub" type="swml42:SW_Stub" minOccurs="0">
+						<xsd:annotation>
+							<xsd:documentation xml:lang="en">Stub details.</xsd:documentation>
+						</xsd:annotation>
+					</xsd:element>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="TerminatingEvent">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:TerminatingEvent"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="Trade">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type defining an FpML trade.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="tradeHeader" type="swml:TradeHeaderSubmission">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The information on the trade which is not product specific, e.g. trade date.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element ref="fpml:product"/>
+			<xsd:element name="otherPartyPayment" type="fpml:Payment" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Other fees or additional payments associated with the trade, e.g. broker commissions, where one or more of the parties involved are not principal parties involved in the trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="brokerPartyReference" type="fpml:PartyReference" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Identifies that party (or parties) that brokered this trade.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:group ref="fpml:CalculationAgent.model"/>
+			<xsd:element name="determiningParty" type="fpml:PartyReference" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party referenced is the ISDA Determination Party that specified in the related Confirmation as Determination Party.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="hedgingParty" type="fpml:PartyReference" minOccurs="0" maxOccurs="2">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The party referenced is the ISDA Hedging Party that specified in the related Confirmation as Hedging, or if no Hedging Party is specified, either party to the Transaction.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="collateral" type="fpml:Collateral" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Defines collateral obiligations of a Party</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="documentation" type="fpml:Documentation" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Defines the definitions that govern the document and should include the year and type of definitions referenced, along with any relevant documentation (such as master agreement) and the date it was signed.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="governingLaw" type="fpml:GoverningLaw" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Identification of the law governing the transaction.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="allocations" type="fpml:Allocations" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">"Short-form" representation of allocations in which the key block economics are stated once within the trade structure, and the allocation data is contained in this allocations structure.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+		</xsd:sequence>
+		<xsd:attribute name="id" type="xsd:ID"/>
+	</xsd:complexType>
+	<xsd:complexType name="TradeAmendmentContent">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:TradeAmendmentContent"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="TradeChangeBase">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a trade change.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:AbstractEvent">
+				<xsd:sequence>
+					<!-- choice of trade ID or complete original change added for SDR reporting 2011-03 BAL -->
+					<xsd:choice>
+						<xsd:element name="tradeIdentifier" type="fpml:PartyTradeIdentifier" maxOccurs="unbounded"/>
+						<xsd:element name="trade" type="swml:Trade"/>
+					</xsd:choice>
+					<xsd:group ref="fpml:AgreementAndEffectiveDates.model"/>
+					<xsd:group ref="fpml:TradeAlterationPayment.model"/>
+				</xsd:sequence>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="TradeHeaderSubmission">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">A type defining trade related information which is not product specific.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:sequence>
+			<xsd:element name="partyTradeIdentifier" type="fpml:PartyTradeIdentifier" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The trade reference identifier(s) allocated to the trade by the parties involved.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="partyTradeInformation" type="swml:PartyTradeInformationSubmission" minOccurs="0" maxOccurs="unbounded">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">Additional trade information that may be provided by each involved party.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<xsd:element name="tradeDate" type="fpml:IdentifiedDate">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">The trade date. This is the date the trade was originally executed. In the case of a novation, the novated part of the trade should be reported (by both the remaining party and the transferee) using a trade date corresponding to the date the novation was agreed. The remaining part of a trade should be reported (by both the transferor and the remaining party) using a trade date corresponding to the original execution date.</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<!-- RPTWG 2009-11-12 begin-->
+			<xsd:element name="clearedDate" type="fpml:IdentifiedDate" minOccurs="0">
+				<xsd:annotation>
+					<xsd:documentation xml:lang="en">If the trade was cleared (novated) through a central counterparty clearing service, this represents the date the trade was cleared (transferred to the central counterparty).</xsd:documentation>
+				</xsd:annotation>
+			</xsd:element>
+			<!-- RPTWG 2009-11-12 end -->
+		</xsd:sequence>
+	</xsd:complexType>
+	<xsd:complexType name="TradeNotionalChange">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a change to the trade notional.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="swml:TradeChangeBase">
+				<xsd:choice>
+					<xsd:sequence>
+						<xsd:element name="changeInNotionalAmount" type="fpml:NonNegativeMoney">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Specifies the fixed amount by which the Notional Amount changes. The direction of the change (increase or decrease) is specified by the event type (Termination =&gt; reduction, Increase =&gt; greater.)</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="outstandingNotionalAmount" type="fpml:Money">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Specifies the Notional amount after the Change</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+					<xsd:sequence>
+						<xsd:element name="changeInNumberOfOptions" type="xsd:decimal">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Specifies the fixed amount by which the Number of Options changes</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="outstandingNumberOfOptions" type="xsd:decimal">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Specifies the Number of Options after the Change.</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+					<xsd:sequence>
+						<xsd:element name="changeInNumberOfUnits" type="xsd:decimal">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Specifies the fixed amount by which the Number of Units changes</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+						<xsd:element name="outstandingNumberOfUnits" type="xsd:decimal">
+							<xsd:annotation>
+								<xsd:documentation xml:lang="en">Specifies the Number of Units</xsd:documentation>
+							</xsd:annotation>
+						</xsd:element>
+					</xsd:sequence>
+				</xsd:choice>
+			</xsd:extension>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="TradeNovationContent">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:TradeNovationContent"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="TradeVersion">
+		<xsd:complexContent>
+			<xsd:extension base="swml:Event"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="Withdrawal">
+		<xsd:annotation>
+			<xsd:documentation>A structure describing a negotiated amendment.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:complexContent>
+			<xsd:extension base="fpml:Withdrawal"/>
+		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:group name="AdditonalPlatformData.Model">
+		<xsd:sequence>
+			<xsd:element name="sampleElement"/>
+		</xsd:sequence>
+	</xsd:group>
+	<xsd:group name="Events.model">
+		<xsd:annotation>
+			<xsd:documentation xml:lang="en">Choice between a trade and a post-trade event.</xsd:documentation>
+		</xsd:annotation>
+		<xsd:choice>
+			<!-- BAL - end 2011-10-18 additions to address gaps with DTCC requirements -->
+			<!-- modified from the below for SDR reporting, BAL 2011-03
+                        <xsd:element name="trade" type="Trade"/>
+                        <xsd:element name="amendment" type="TradeAmendmentContent"/>
+-->
+			<xsd:choice>
+				<xsd:sequence>
+					<xsd:element name="originatingEvent" type="fpml:OriginatingEvent" minOccurs="0"/>
+					<xsd:element name="trade" type="swml:Trade"/>
+				</xsd:sequence>
+				<xsd:element name="amendment" type="swml:TradeAmendmentContent"/>
+				<xsd:element name="increase" type="swml:TradeNotionalChange"/>
+				<xsd:sequence>
+					<xsd:element name="terminatingEvent" type="swml:TerminatingEvent" minOccurs="0"/>
+					<xsd:element name="termination" type="swml:TradeNotionalChange"/>
+				</xsd:sequence>
+				<xsd:element name="novation" type="swml:TradeNovationContent"/>
+				<xsd:element name="optionExercise" type="swml:OptionExercise"/>
+				<xsd:element name="optionExpiry" type="swml:OptionExpiry" maxOccurs="unbounded">
+					<!-- made repeatable so multiple options expiring can be specified in a single message -->
+				</xsd:element>
+				<xsd:element name="deClear" type="swml:DeClear"/>
+				<xsd:element name="withdrawal" type="swml:Withdrawal"/>
+				<xsd:element ref="fpml:additionalEvent">
+					<xsd:annotation>
+						<xsd:documentation xml:lang="en">The additionalEvent element is an extension/substitution point to customize FpML and add additional events.</xsd:documentation>
+					</xsd:annotation>
+				</xsd:element>
+			</xsd:choice>
+		</xsd:choice>
+	</xsd:group>
+</xsd:schema>

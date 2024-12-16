@@ -1,0 +1,47 @@
+body
+{
+	font-family: Arial, Helvetica, sans-serif;
+}
+.dark
+{
+	color: white;
+	background-color: #165788;
+	font-size: 12px;
+	}
+.light
+{
+	background-color: #c3d3df;
+	font-size: 12px;
+}
+.light3
+{
+	background-color: #e1e1e1;
+}
+.bright
+{
+	background-color: #ff6d22;
+}
+.emph
+{
+	color: #165788;
+}
+.mismatch
+{
+	color: #ff6d22;
+}
+.error
+{
+	background-color: red;
+}
+.link
+{
+	color: darkblue;
+	font-size: 12px;
+}
+.grid
+{
+	border-style: solid;
+	border-width: 1px;
+	border-color: #165788;
+	border-collapse:collapse;
+}

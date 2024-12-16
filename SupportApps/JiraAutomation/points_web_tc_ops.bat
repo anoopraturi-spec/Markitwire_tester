@@ -1,0 +1,1 @@
+python M:\MarkitWire_QTP\SupportApps\JiraAutomation\jira_iteration_points.py "Web TC & Ops"

@@ -1,0 +1,100 @@
+<!ELEMENT SCML ((StatusUpdate |
+                 Accept |
+                 Reject |
+                 AcceptDeclear |
+                 RejectDeclear |
+                 AcceptDereclear |
+                 RejectDereclear |
+                 RegulatoryReportingUpdate),
+                 MatchingService,
+                 MatchingServiceTradeReference)>
+
+<!ATTLIST SCML version CDATA  #IMPLIED >
+
+<!ELEMENT StatusUpdate ((LchMatchedTradeReference |
+                         ClearingServiceTradeReference |
+                         (ClearingServicePartyATradeReference, ClearingServicePartyBTradeReference) |
+                         ClearingServiceLETradeReference*),
+                         (ClearingServiceStatusUpdate |
+                         (ClearingServicePartyAStatusUpdate, ClearingServicePartyBStatusUpdate) |
+                         ClearingServiceLEStatusUpdate*))>
+
+<!ELEMENT Accept ((LchMatchedTradeReference |
+                   ClearingServiceTradeReference |
+                   (ClearingServicePartyATradeReference, ClearingServicePartyBTradeReference) |
+                   (ClearingServiceLETradeReference*)),
+                   ClearingHouseUpfrontFeeSettlementDate?,
+                   ClearingHousePreferredISIN?,
+                   ClearingServiceLEStatusUpdate*,
+                   RegulatoryReportingUpdate?,
+                   AcceptText?)>
+
+<!ELEMENT Reject (RejectReason+)>
+
+<!ELEMENT AcceptDeclear (#PCDATA)>
+
+<!ELEMENT RejectDeclear (RejectReason+)>
+
+<!ELEMENT AcceptDereclear ((LchMatchedTradeReference |
+                            ClearingServiceTradeReference |
+                            (ClearingServicePartyATradeReference, ClearingServicePartyBTradeReference) |
+                            (ClearingServiceLETradeReference*)),
+                            RegulatoryReportingUpdate?,
+                            AcceptText?)>
+
+<!ELEMENT RegulatoryReportingUpdate ((ClearingServicePartyUpdate, ClearingServicePartyUpdate?))>
+
+<!ELEMENT ClearingServicePartyUpdate (LegalEntityID, ClearedTradeUSI, ClearedTradeTimestamp?)>
+
+<!ELEMENT RejectDereclear (RejectReason+)>
+
+<!ELEMENT LchMatchedTradeReference (#PCDATA)>
+
+<!ELEMENT ClearingServiceTradeReference (#PCDATA)>
+
+<!ELEMENT ClearingServicePartyATradeReference (#PCDATA)>
+
+<!ELEMENT ClearingServicePartyBTradeReference (#PCDATA)>
+
+<!ELEMENT ClearingServiceLETradeReference (LegalEntityID, TradeReference)>
+
+<!ELEMENT LegalEntityID (#PCDATA)>
+
+<!ELEMENT TradeReference (#PCDATA)>
+
+<!ELEMENT ClearingServiceStatusUpdate (#PCDATA)>
+
+<!ELEMENT ClearingServicePartyAStatusUpdate (#PCDATA)>
+
+<!ELEMENT ClearingServicePartyBStatusUpdate (#PCDATA)>
+
+<!ELEMENT ClearingServiceLEStatusUpdate (LegalEntityID, StatusMessage)>
+
+<!ELEMENT StatusMessage (#PCDATA)>
+
+<!ELEMENT ClearingHouseUpfrontFeeSettlementDate (#PCDATA)>
+
+<!ELEMENT ClearingHousePreferredISIN (#PCDATA)>
+
+<!ELEMENT AcceptText (#PCDATA)>
+
+<!ELEMENT RejectReason (ReasonCode , ReasonText)>
+
+<!ELEMENT ReasonCode (#PCDATA)>
+
+<!ELEMENT ReasonText (#PCDATA)>
+
+<!ELEMENT MatchingService (#PCDATA)>
+
+<!ELEMENT MatchingServiceTradeReference (#PCDATA)>
+
+<!ELEMENT ClearedTradeUSI (Issuer, TradeID)>
+
+<!ELEMENT TradeID (#PCDATA)>
+<!ATTLIST TradeID tradeIdScheme CDATA "http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">
+
+<!ELEMENT Issuer (#PCDATA)>
+<!ATTLIST Issuer issuerIdScheme CDATA "http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">
+
+<!ELEMENT ClearedTradeTimestamp (#PCDATA)>
+
