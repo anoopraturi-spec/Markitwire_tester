@@ -1,0 +1,26 @@
+Regime,Deal type,Product,Sender Name,Receiver Name,Deal Id,Amended deal ID 
+ESMA,Partial Termination,IRS,0860bankAdapi1,0860bankBdapi1,3431251,NA
+ESMA,KnockIn,Equity Index Option,0860bankAdapi1,0860bankBdapi1,3431252,NA
+ESMA,KnockOut,Equity Accumulator,0860bankAdapi1,0860bankBdapi1,3431253,NA
+ESMA,KnockOut,Equity Share Option,0860bankAdapi1,0860bankBdapi1,3431254,NA
+ESMA,Exit,Generic Product,0860bankAdapi1,0860bankBdapi1,3431255,NA
+ESMA,Biamend,Equity Share Option,0860bankAdapi1,0860bankBdapi1,3431256,NA
+ESMA,Corporate Action,Equity Share Swap,0860bankAdapi1,0860bankBdapi1,3431257,3431258
+ESMA,Corporate Action Amendment,Equity Share Swap,0860bankAdapi1,0860bankBdapi1,3431257,3431259
+ESMA,Full Termination,Equity Index Swap,0860bankAdapi1,0860bankBdapi1,3431260,3431261
+ESMA,Broker,CDS Index,0860bankAdapi1,0860bankBdapi1,3431262,9d68bee1-f944-11e8-843e-f8b156cf506f
+ESMA,Prime Broker,IRS,0860bankAdapi1,0860bankBdapi1,3431264,NA
+ESMA,Direct Dealer,IRS,0860bankAdapi1,0860bankBdapi1,3431267,NA
+ESMA,Error Correction,Generic Product,0860bankAdapi1,0860bankBdapi1,3431268,NA
+ESMA,Novation,Equity Index Option,0860bankAdapi1,0860bankBdapi1,3431269,3431271
+ESMA,Matching,Equity Index Swap,0860bankAdapi1,0860bankBdapi1,3431273,NA
+ESMA,Partial Exercise,Equity Index Option,0860bankAdapi1,0860bankBdapi1,3431275,NA
+ESMA,Partial Novation,IRS,0860bankAdapi1,0860bankBdapi1,3431276,3431279
+ESMA,Single Sided Deal,Equity Index Swap,0860bankAdapi1,0860bankBdapi1,3431280,NA
+ESMA,Increase,Equity Index Swap,0860bankAdapi1,0860bankBdapi1,3431281,3431282
+ESMA,Increase Amendment,Equity Index Swap,0860bankAdapi1,0860bankBdapi1,3431281,3431283
+ESMA,Booked in Error,IRS,0860bankAdapi1,0860bankBdapi1,3431284,NA
+ESMA,Cancellation,Equity Share Swap,0860bankAdapi1,0860bankBdapi1,3431285,3431286
+ESMA,Full Exercise,Equity Share Option,0860bankAdapi1,0860bankBdapi1,3431287,NA
+ESMA,Uniamend,CDS Index,0860bankAdapi1,0860bankBdapi1,3431288,NA
+ESMA,1 step allocation,Generic Product,0860bankAdapi1,0860bankBdapi1,3431289,"[u'3431290', u'3431291']"

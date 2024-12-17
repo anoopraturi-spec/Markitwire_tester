@@ -1,0 +1,10 @@
+DE,Biamend,Basis Swap,0860bankAdapi1,0860bankBdapi1,38079495
+DE,Biamend,Cross Currency Basis Swap,0860bankAdapi1,0860bankBdapi1,38079496
+DE,Biamend,IRS,0860bankAdapi1,0860bankBdapi1,38079497
+DE,Biamend,OIS,0860bankAdapi1,0860bankBdapi1,38079498
+DE,Full Decrease,Share Dividend Swap,0860bankAdapi1,0860bankBdapi1,38079501
+DE,Full Decrease,Equity Share Option,0860bankAdapi1,0860bankBdapi1,38079502
+DE,Partial decrease,Index Variance Swap,0860bankAdapi1,0860bankBdapi1,38079503
+Full Termination,Equity Share Volatility Swap,0860bankAdapi1,0860bankBdapi1,38079504
+
+DE,Increase,Equity Index Option,0860bankAdapi1,0860bankBdapi1,38079506

@@ -1,0 +1,12 @@
+Workflow,Product,Sender_Username,Receiver_Username,Trade ID,Amended Trade ID/Broker ID/Novation ID/Allocation ID
+Direct Dealer,Equity Share Option,0852bankAdapi1,0852bankBdapi1,38021385,NA
+Direct Dealer,Equity Share Volatility Swap,0852bankAdapi1,0852bankBdapi1,38021388,NA
+Direct Dealer,Equity Accumulator,0852bankAdapi1,0852bankBdapi1,38021393,NA
+Direct Dealer,Share Variance Swap,0852bankAdapi1,0852bankBdapi1,38021398,NA
+Direct Dealer,Index Dividend Swap,0852bankAdapi1,0852bankBdapi1,38021399,NA
+Single Sided Deal,Equity Index Swap,0852bankAdapi1,0852bankBdapi1,38021444,NA
+Single Sided Deal,Equity Share Option,0852bankAdapi1,0852bankBdapi1,38021445,NA
+Single Sided Deal,Equity Share Swap,0852bankAdapi1,0852bankBdapi1,38021446,NA
+Single Sided Deal,Equity Share Volatility Swap,0852bankAdapi1,0852bankBdapi1,38021447,NA
+Single Sided Deal,Share Variance Swap,0852bankAdapi1,0852bankBdapi1,38021449,NA
+Single Sided Deal,Index Dividend Swap,0852bankAdapi1,0852bankBdapi1,38021450,NA
