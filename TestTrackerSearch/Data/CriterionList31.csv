@@ -1,0 +1,30 @@
+Booking State|is:Trader:Trade Date|is in the range
+Book ID:End Date|is in the range:Contract State
+Currency:Sub-Product Type:Option Expiry Date|is in the range
+Book ID:Counterparty:End Date|is in the range
+Book ID:End Date|is in the range:Trade Date|is in the range
+Activity Date|is in the range:End Date|is in the range:Entity
+Activity Date|is in the range:Eligible For Clearing:Trade Date|is in the range
+Activity Date|is in the range:Counterparty:Contract State
+Currency:Termination Date:Sub-Product Type
+Trader:Activity Date|is in the range:Counterparty
+Booking State|is:Product Type:Counterparty
+Book ID:Counterparty:Contract State
+Book ID:Counterparty:Contract State
+Booking State|is:Eligible For Clearing:Trade Date|is in the range
+Booking State|is:Activity Date|is in the range:Contract State
+Currency:Sub-Product Type:Counterparty
+Booking State|is:Product Type:Contract State
+Novation Trade Date|is:Currency:Sub-Product Type
+Booking State|is:Activity Date|is in the range:Entity
+Booking State|is:Trade Date|is in the range:Contract State
+Option Style:Trader:Activity Date|is in the range
+Currency:Sub-Product Type:Trade Date|is in the range
+Currency:Sub-Product Type:Effective Date
+Book ID:Trader:Trade Date|is in the range
+Book ID:Trader:Product Type
+Book ID:Booking State|is:Activity Date|is in the range
+Booking State|is:Activity Date|is in the range:Contract State
+Product Type:Counterparty:Contract State
+Currency:Sub-Product Type:Contract State
+Book ID:Counterparty:Trade Date|is in the range

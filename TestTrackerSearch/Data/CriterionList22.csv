@@ -1,0 +1,45 @@
+Booking State|is:Trade Date|is in the range
+Booking State|is:Trade Date|is in the range
+Activity Date|is in the range:Client Clearing
+Booking State|is:Activity Date|is in the range
+Trade ID|is in the range:Booking State|is
+Clearing House:Activity Date|is in the range
+Trader:Counterparty
+Book ID:Product Type
+Counterparty:End Date|is in the range
+Adjustment Method:Trade Date|is in the range
+Book ID:InterOp Trade ID
+Draft Flag:Trade Date|is in the range
+Book ID:Activity Date|is in the range
+Termination Date:Trade Date|is in the range
+Activity Date|is in the range:Contract State
+Book ID:Termination Date
+Activity Date|is in the range:Trade Date|is in the range
+Product Type:Trade Date|is in the range
+Counterparty:Floating Rate Index
+Novation Date|is in the range:Trade Date|is in the range
+Product Type:Novation Date|is in the range
+End Date|is in the range:Trade Date|is in the range
+Novation Trade Date|is:Book ID
+Book ID:Activity Date|is in the range
+Clearing House:Trade Date|is in the range
+Trade Date|is in the range:Entity
+Book ID:Trade Date|is in the range
+End Date|is in the range:Effective Date
+Eligible For Clearing:Trade Date|is in the range
+Product Type:Counterparty
+Book ID:Booking State|is
+Counterparty:Effective Date
+Novation Trade Date|is:Booking State|is
+Termination Date:Counterparty
+Trader:Trade Date|is in the range
+Trade Date|is in the range:Contract State
+Option Expiry Date|is in the range:Product Type
+Trader:Product Type
+Booking State|is:Contract State
+Product Type:Entity
+Booking State|is:Product Type
+Counterparty:Contract State
+Book ID:End Date|is in the range
+Option Expiry Date|is in the range:Counterparty
+Booking State|is:Activity Date|is in the range

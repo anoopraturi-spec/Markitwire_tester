@@ -1,0 +1,40 @@
+Activity Date|is in the range:Entity
+Booking State|is:Activity Date|is in the range
+Book ID:Novation Date|is in the range
+Booking State|is:Activity Date|is in the range
+Activity Date|is in the range:Product Type
+Booking State|is:Activity Date|is in the range
+Option Expiry Date|is in the range:Activity Date|is in the range
+End Date|is in the range:Trade Date|is in the range
+Activity Date|is in the range:Eligible For Clearing
+Currency:Sub-Product Type
+Activity Date|is in the range:Counterparty
+Book ID:Counterparty
+Activity Date|is in the range:Draft Flag
+Option Expiry Date|is in the range:Activity Date|is in the range
+Product Type:Counterparty
+Trade Date|is in the range:Effective Date
+Counterparty:Trade Date|is in the range
+Booking State|is:Counterparty
+Option Expiry Date|is in the range:Manual Confirmation
+Booking State|is:Activity Date|is in the range
+Counterparty:End Date|is in the range
+Trader:Counterparty
+Book ID:Trade ID|is internal ID
+Booking State|is:Activity Date|is in the range
+Counterparty:Trade Date|is in the range
+Released By:Activity Date|is in the range
+Released By:Trade Date|is in the range
+Broker:Trade Date|is in the range
+Option Expiry Date|is in the range:Effective Date
+Activity Date|is in the range:Counterparty
+Trader:Activity Date|is in the range
+Book ID:Draft Flag
+RIC:Trade Date|is in the range
+Booking State|is:Activity Date|is in the range
+Book ID:Counterparty
+Book ID:Option Expiry Date|is in the range
+Booking State|is:Trader
+Book ID:Effective Date
+Client Clearing:Trade Date|is in the range
+Termination Date:Effective Date
