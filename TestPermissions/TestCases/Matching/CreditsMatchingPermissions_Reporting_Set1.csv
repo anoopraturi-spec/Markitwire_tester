@@ -1,0 +1,73 @@
+'# Script: CreditMatching,,,,,,,,,,,
+,,,,,,,,,,,
+'Participant Level permission,,,,,,,,,,,
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,vcm_ny
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,vcm_ny
+
+'userleve permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissionsLists,%Sender%.GetShortUserNameFromUserCommunityCode,MatchingSubRole
+GrantPermissionsLists,%Receiver%.GetShortUserNameFromUserCommunityCode,MatchingSubRole
+'LE Level Permission
+
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode
+
+'Master Confirmation,,,,,,,,,,,
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05
+
+'UserLevel Permission,,,,,,,,,,,
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,vcm_ny
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,vcm_ny
+
+'ReportingPermission,,,,,,,,,,,
+
+GrantLE,%SenderLE%.GetLENameFromLECommunityCode,%Sender%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverLE%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+
+'LEReportingClassifaction  -LE->ReportingConfiguration,,,,,,,,,,,
+,,,,,,,,,,,
+SetReportingClassification,%SenderLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,SD,,F,F,F,F,F,1
+SetReportingClassification,%ReceiverLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,SD,,F,F,F,F,F,1
+SetLEIdentifier,%SenderLE%.GetLEBICFromLECommunityCode,LEI,549300FSLUWD8ETI2P24
+SetLEIdentifier,%ReceiverLE%.GetLEBICFromLECommunityCode,LEI,549300V2LQD6SX1WIG70
+SetLECountry,%SenderLE%.GetLEBICFromLECommunityCode,USA
+SetLECountry,%ReceiverLE%.GetLEBICFromLECommunityCode,USA
+,,,,,,,,,,,
+'LE Reporting Preferences #SWADMIN --  LE->ReportingPreferences,,,,,,,,,,,
+SetReportTypePreference,%SenderLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%SenderLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%SenderLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,CONF,,,Yes if RCP,,,
+SetReportTypePreference,%SenderLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,PTE,,,Yes if RCP,,,F
+,,,,,,,,,,,
+SetReportTypePreference,%ReceiverLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%ReceiverLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%ReceiverLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,CONF,,,Yes if RCP,,,
+SetReportTypePreference,%ReceiverLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,PTE,,,Yes if RCP,,,F
+,,,,,,,,,,,
+,,,,,,,,,,,
+SetReportProductPreference,%SenderLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,T,F,T,F,,,,DTCCSDR
+SetReportProductPreference,%ReceiverLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,T,F,T,F,,,,DTCCSDR

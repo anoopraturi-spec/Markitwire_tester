@@ -1,0 +1,661 @@
+'Master Confirmation,,,,,,,
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Index Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2006 Interdealer,Equity Index Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2008 ISDA,Equity Index Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2008 ISDA (Rev 1),Equity Index Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2008 ISDA,Equity Index Option,22-Mar-05,Market Type,Open
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2005 ISDA,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Share Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2006 Interdealer,Equity Share Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2008 ISDA,Equity Share Option,22-Mar-05,Market Type,Open
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.Private,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Share Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2005 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2008 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Share Swap,22-Mar-05,Annex,Annex 1
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.Private,Equity Share Swap,22-Mar-05,Annex,Annex 1
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Variance Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,AEJ Master.2007 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Americas Master.2007 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Japanese Master.2006 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,CDX EM,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,CDX EM DIV,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,CDX NA,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,iTraxx AEJ,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,iTraxx Australia,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,iTraxx Europe,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,iTraxx Japan,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,2003 Asia-Pacific,CDS Master,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,2003 European-North American,CDS Master,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,2004 Sovereign,CDS Master,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Spread Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2007 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Japanese Master.2006 ISDA,Equity Index Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Share Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2006 Interdealer,Equity Share Dividend Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.2005 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.Private,Equity Share Swap,22-Mar-05,Annex,Annex 1
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.2007 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2007 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Japanese Master.2006 ISDA,Equity Share Variance Swap,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-01
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Share Option,22-Mar-01
+'Trade Request,,,,,,,
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%Cpty1%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode
+'ParticipantAttributes,,,,,,,
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+'Participant data sources,,,,,,,
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+'Participant products bank A,,,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,OIS
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,FRA
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Swaption
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CapFloor
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Master
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Cross Currency IRS
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Generic Product
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products bank C,,,,,,,
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,OIS
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,FRA
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Swaption
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,CapFloor
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,CDS
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,CDS Master
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Cross Currency IRS
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Generic Product
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products bank CT11,,,,,,,
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,OIS
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,CDS
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,CDS Master
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Cross Currency IRS
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Generic Product
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products End user A,,,,,,,
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,OIS
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,FRA
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Swaption
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CapFloor
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Master
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Cross Currency IRS
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Generic Product
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products bank AT11,,,,,,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,OIS
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS Master
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Cross Currency IRS
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Generic Product
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products bank AT13,,,,,,,
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,OIS
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Share Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Index Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CDS
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,CDS Master
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Cross Currency IRS
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Generic Product
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductsToUser,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products bank AT12,,,,,,,
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,OIS
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Share Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Index Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,CDS
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,CDS Master
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Cross Currency IRS
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Generic Product
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductsToUser,%Sender2%.GetShortUserNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products enduser1,,,,,,,
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,OIS
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS Master
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Cross Currency IRS
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Generic Product
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'Participant products bank enduser2,,,,,,,
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,OIS
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,FRA
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Swaption
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,CapFloor
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Share Option
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Share Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Index Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Share Dividend Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Index Dividend Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Option
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Share Variance Option
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,CDS
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,CDS Master
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,ZC Inflation Swap
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Cross Currency IRS
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Generic Product
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Universal Equity Index Option
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Universal Equity Share Option
+GrantProductsToUser,%Receiver2%.GetShortUserNameFromUserCommunityCode,Equity Dispersion Variance Swap
+'User Permissions,,,,,,,
+''User BankAT11,,,,,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,OneStepPhysicalExercise
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,RetrieveData
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Report.ActiveTradesByUser
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.AffirmAllocations
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Exercise
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,TraderAccess
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalIndex
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalRERO
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOthers
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOwn
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.RequestRevision
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.UpdateBookingState
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trades.Withdraw
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+'GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,UseDealerAPI
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Transfer.SuperUser
+''User BankAT12,,,,,,,
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,OneStepPhysicalExercise
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,RetrieveData
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Report.ActiveTradesByUser
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.AffirmAllocations
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Exercise
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,TraderAccess
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalIndex
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalRERO
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOthers
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOwn
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.RequestRevision
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.UpdateBookingState
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trades.Withdraw
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+'GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,UseDealerAPI
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Transfer.SuperUser
+''User BankAT13,,,,,,,
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,OneStepPhysicalExercise
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,RetrieveData
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Report.ActiveTradesByUser
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.AffirmAllocations
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.Exercise
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,TraderAccess
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalIndex
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalRERO
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOthers
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOwn
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.RequestRevision
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.UpdateBookingState
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Trades.Withdraw
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+'GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,UseDealerAPI
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%Sender2%.GetShortUserNameFromUserCommunityCode,Transfer.SuperUser
+'User enduser1,,,,,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,OneStepPhysicalExercise
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,RetrieveData
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Report.ActiveTradesByUser
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.AffirmAllocations
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Exercise
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,TraderAccess
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalIndex
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalRERO
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOthers
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOwn
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.RequestRevision
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.UpdateBookingState
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trades.Withdraw
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+'GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,UseDealerAPI
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Transfer.SuperUser
+''User enduser2,,,,,,,
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,OneStepPhysicalExercise
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,RetrieveData
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Report.ActiveTradesByUser
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.AffirmAllocations
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.Exercise
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,TraderAccess
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalIndex
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalRERO
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOthers
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOwn
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.RequestRevision
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.UpdateBookingState
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Trades.Withdraw
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+'GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,UseDealerAPI
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%Receiver2%.GetShortUserNameFromUserCommunityCode,Transfer.SuperUser
+''User BankCT11,,,,,,,
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,AllowFurtherActionsOnAllocatedTrade
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,NonDeliverable
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,OneStepPhysicalExercise
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,PreSendTransfer
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ReceiveNotifications
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,PreSendTransfer.Affirm
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,RetrieveData
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Report.ActiveTradesByUser
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.AffirmAllocations
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.CapFloorStraddle
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Exercise
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,TraderAccess
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.AmendBilateralData
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalIndex
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.AmendInternalRERO
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.Cancel
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.Initiate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOthers
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.ReleaseOwn
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.RequestRevision
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.UpdateBookingState
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trades.Withdraw
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Transfer
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Transfer.Receive
+'GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Transfer.SetDefaultBook
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Transfer.ToLoggedOffUsers
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,UseDealerAPI
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,UseDealsinkAPI
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Transfer.SuperUser

@@ -1,0 +1,89 @@
+GrantLE,%We%.GetLENameFromLECommunityCode,%Sender%.GetShortUserNameFromUserCommunityCode
+GrantLE,%Cpty%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%PB%.GetLENameFromLECommunityCode,%PrimeBroker%.GetShortUserNameFromUserCommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%PB%.GetLEBICFromLECommunityCode
+ChangeLESubType,%We%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%Cpty%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%PB%.GetLENameFromLECommunityCode,Default
+
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Cross Currency Basis Swap
+GrantProductToPart,%PrimeBroker%.GetLongPartNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductToPart,%PrimeBroker%.GetLongPartNameFromUserCommunityCode,Cross Currency Basis Swap
+
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%PrimeBrokerLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%Cpty%.GetLEBICFromLECommunityCode,%PB%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode
+
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ProcessState.Change
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+
+
+GrantPermissions,%PrimeBroker%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%PrimeBroker%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%PrimeBroker%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantProductsToUser,%PrimeBroker%.GetShortUserNameFromUserCommunityCode,Single Currency Basis Swap
+GrantProductsToUser,%PrimeBroker%.GetShortUserNameFromUserCommunityCode,Cross Currency Basis Swap
+
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,DSMatchID,0000Z376
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetPartAttribute,%PrimeBroker%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z378
+SetLEAttribute,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+' DF setup
+
+SetReportingClassification,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,SD,,F,F,F,F,F,1
+SetReportingClassification,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,NON,,F,F,F,F,F,1
+SetReportingClassification,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,SD,,F,F,F,F,F,1
+
+SetLEIdentifier,%We%.GetLEBICFromLECommunityCode,DDRL,0000Z376
+SetLEIdentifier,%Cpty%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+SetLEIdentifier,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DDRL,0000Z378
+
+SetLECountry,%We%.GetLEBICFromLECommunityCode,USA
+SetLECountry,%Cpty%.GetLEBICFromLECommunityCode,USA
+SetLECountry,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,USA
+
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportTypePreference,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportProductPreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+SetReportProductPreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+SetReportProductPreference,%PrimeBrokerLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+

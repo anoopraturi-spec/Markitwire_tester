@@ -1,0 +1,4 @@
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.ZeroCouponIRS
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.ZeroCouponIRS
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,Trade.ZeroCouponIRS
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.ZeroCouponIRS

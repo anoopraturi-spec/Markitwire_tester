@@ -1,0 +1,180 @@
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED Index
+
+GrantDataSource,%Incoming%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Incoming%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Incoming%.GetLongPartNameFromUserCommunityCode,RED Index
+
+ChangeLESubType,%RemainingLE%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%IncomingLE%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%RemainingLE2%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%OutgoingLE%.GetLENameFromLECommunityCode,Single Sided LE
+
+Grant2WayLEPermissions,%RemainingLE%.GetLEBICFromLECommunityCode,%OutgoingLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%IncomingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%IncomingLE2%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%RemainingLE%.GetLEBICFromLECommunityCode,%Incoming_NonDFLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%IncomingLE%.GetLEBICFromLECommunityCode,%Remaining_NonDFLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%OutgoingLE%.GetLEBICFromLECommunityCode,%Incoming_NonDFLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%OutgoingLE%.GetLEBICFromLECommunityCode,%Remaining_NonDFLE%.GetLEBICFromLECommunityCode
+
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+GrantPermissions,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,Trade.AffirmNovations
+SetPartAttribute,%Outgoing%.GetLongPartNameFromUserCommunityCode,EffectiveFromReadOnly,FALSE
+SetPartAttribute,%Outgoing%.GetLongPartNameFromUserCommunityCode,NoUseOfModEffectiveDate,FALSE
+
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,EffectiveFromReadOnly,FALSE
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,NoUseOfModEffectiveDate,FALSE
+
+SetPartAttribute,%Incoming%.GetLongPartNameFromUserCommunityCode,EffectiveFromReadOnly,FALSE
+SetPartAttribute,%Incoming%.GetLongPartNameFromUserCommunityCode,NoUseOfModEffectiveDate,FALSE
+
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,NonStandardDefaults
+
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,NonStandardDefaults
+
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,NonStandardDefaults
+GrantPermissions,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+GrantPermissions,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,NonStandardDefaults
+
+SetPartAttribute,%Outgoing%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%OutgoingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z378
+SetLEAttribute,%OutgoingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+SetLEAttribute,%OutgoingLE2%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z378
+SetLEAttribute,%OutgoingLE2%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+
+SetPartAttribute,%Remaining%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%RemainingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z391
+SetLEAttribute,%RemainingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+SetLEAttribute,%RemainingLE2%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z391
+SetLEAttribute,%RemainingLE2%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+
+SetPartAttribute,%Incoming%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%IncomingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z378
+SetLEAttribute,%IncomingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+SetLEAttribute,%IncomingLE2%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z378
+SetLEAttribute,%IncomingLE2%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T
+
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Report.Allocation
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Report.Allocation
+
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,Trade.PrimeBroker
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ReceivePrimeBrokered
+GrantPermissions,%Incoming%.GetShortUserNameFromUserCommunityCode,ViewPrimeBrokered
+
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Index Option,22-Mar-05
+
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,Americas Master.2004 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,Americas Master.2004 ISDA,Equity Index Option,22-Mar-05
+
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,European Master.2004 ISDA,Equity Index Option,22-Mar-05
+
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Index Option,22-Mar-05
+
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Option,22-Mar-05
+
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%RemainingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%RemainingLE2%.GetLEBICFromLECommunityCode,%RemainingLE%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%IncomingLE%.GetLEBICFromLECommunityCode,%IncomingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+'SetMasterConfirmationDate,%OutgoingLE%.GetLEBICFromLECommunityCode,%OutgoingLE2%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Index Option,22-Mar-05
+
+SetUserAttr,%DAPI_Incoming%.GetShortUserNameFromUserCommunityCode,OutputReportingTags,T
+SetUserAttr,%DAPI_Incoming2%.GetShortUserNameFromUserCommunityCode,OutputReportingTags,T

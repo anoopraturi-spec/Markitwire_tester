@@ -1,0 +1,77 @@
+'# Script: CeqC - Summary Trade,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+' Participant Mapping,,,,,,,,,,,
+GrantDataSource,%Transferee%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Transferee%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Transferee%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Transferee%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+,,,,,,,,,,,
+' LE Mapping,,,,,,,,,,,
+Grant2WayLEPermissions,%TransferorLE%.GetLEBICFromLECommunityCode,%TransfereeLE%.GetLEBICFromLECommunityCode
+,,,,,,,,,,,
+'Master Confirmation,,,,,,,,,,,
+SetMasterConfirmationDate,%TransfereeLE%.GetLEBICFromLECommunityCode,%TransferorLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%TransfereeLE%.GetLEBICFromLECommunityCode,%TransferorLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05
+,,,,,,,,,,,
+'Grant product to participant,,,,,,,,,,,
+GrantProductToPart,%Transferor%.GetLongPartNameFromUserCommunityCode,Offline Trade Credit
+GrantProductToPart,%Transferor%.GetLongPartNameFromUserCommunityCode,Offline Trade Credit Summary
+GrantProductToPart,%Transferee%.GetLongPartNameFromUserCommunityCode,Offline Trade Credit
+GrantProductToPart,%Transferee%.GetLongPartNameFromUserCommunityCode,Offline Trade Credit Summary
+GrantProductToPart,%RemainingParty%.GetLongPartNameFromUserCommunityCode,Offline Trade Credit
+GrantProductToPart,%RemainingParty%.GetLongPartNameFromUserCommunityCode,Offline Trade Credit Summary
+,,,,,,,,,,,
+'Grant product to user,,,,,,,,,,,
+GrantProductsToUser,%Transferor%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit
+GrantProductsToUser,%Transferor%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit Summary
+GrantProductsToUser,%Transferee%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit
+GrantProductsToUser,%Transferee%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit Summary
+GrantProductsToUser,%RemainingParty%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit
+GrantProductsToUser,%RemainingParty%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit Summary
+GrantProductsToUser,%DS_Transferee%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit
+GrantProductsToUser,%DS_Transferee%.GetShortUserNameFromUserCommunityCode,Offline Trade Credit Summary
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+'User Permissions,,,,,,,,,,,
+GrantPermissions,%Transferor%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%Transferor%.GetShortUserNameFromUserCommunityCode,ViewAllLEs
+GrantPermissions,%Transferor%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%Transferor%.GetShortUserNameFromUserCommunityCode,ViewNovationsTracker
+GrantPermissionsLists,%Transferor%.GetShortUserNameFromUserCommunityCode,AllNovationsSubRole
+GrantPermissionsLists,%Transferor%.GetShortUserNameFromUserCommunityCode,DealerAPISysRole
+GrantPermissionsLists,%Transferor%.GetShortUserNameFromUserCommunityCode,DealSinkSysRole
+GrantPermissionsLists,%Transferor%.GetShortUserNameFromUserCommunityCode,NovateSubRole
+GrantPermissionsLists,%Transferor%.GetShortUserNameFromUserCommunityCode,PartialNovateSubRole
+GrantPermissionsLists,%Transferor%.GetShortUserNameFromUserCommunityCode,ROBOTDealerAPISysRole
+,,,,,,,,,,,
+,,,,,,,,,,,
+GrantPermissionsLists,%Transferee%.GetShortUserNameFromUserCommunityCode,AllNovationsSubRole
+GrantPermissionsLists,%Transferee%.GetShortUserNameFromUserCommunityCode,DealerAPISysRole
+GrantPermissionsLists,%Transferee%.GetShortUserNameFromUserCommunityCode,ROBOTDealerAPISysRole
+,,,,,,,,,,,
+GrantPermissions,%DS_Transferee%.GetShortUserNameFromUserCommunityCode,Matching.View
+GrantPermissions,%DS_Transferee%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+,,,,,,,,,,,
+'GrantLE to the matching users ,,,,,,,,,,,
+GrantLE,%TransfereeLE%.GetLENameFromLECommunityCode,%Transferee%.GetShortUserNameFromUserCommunityCode
+,,,,,,,,,,,
+'ReportingPermission,,,,,,,,,,,
+,,,,,,,,,,,
+'LEReportingClassifaction  -LE->ReportingConfiguration,,,,,,,,,,,
+,,,,,,,,,,,
+SetReportingClassification,%TransfereeLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,SD,,F,F,F,F,F,1
+SetLEIdentifier,%TransfereeLE%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+SetLECountry,%TransfereeLE%.GetLEBICFromLECommunityCode,USA
+,,,,,,,,,,,
+'Setting USINamespace,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+'LE Reporting Preferences #SWADMIN --  LE->ReportingPreferences,,,,,,,,,,,
+SetReportTypePreference,%TransfereeLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%TransfereeLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%TransfereeLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,CONF,,,Yes if RCP,,,
+SetReportTypePreference,%TransfereeLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,PTE,,,Yes if RCP,,,F
+,,,,,,,,,,,
+SetReportProductPreference,%TransfereeLE%.GetLEBICFromLECommunityCode,DF,Credit Derivatives,T,F,T,F,,,,DTCCSDR

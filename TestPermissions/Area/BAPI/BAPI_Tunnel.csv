@@ -1,0 +1,4 @@
+'Participant data sources,,,,,,,
+GrantDataSource,%Broker%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Broker%.GetLongPartNameFromUserCommunityCode,RED Index
+GrantDataSource,%Broker%.GetLongPartNameFromUserCommunityCode,RED

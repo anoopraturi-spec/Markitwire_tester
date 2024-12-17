@@ -1,0 +1,44 @@
+'# Script: AllocI_Prt_WeCancel_D2E
+
+' SetLE Type
+ChangeLESubType,%ReceiverDefaultLE%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%ReceiverAdminLE%.GetLENameFromLECommunityCode,Administrator
+ChangeLESubType,%ReceiverAdminAuthOnlyLE%.GetLENameFromLECommunityCode,AdminAuthOnly
+ChangeLESubType,%ReceiverThirdPartyLE%.GetLENameFromLECommunityCode,Third Party
+ChangeLESubType,%ReceiverSingleSidedLE%.GetLENameFromLECommunityCode,Single Sided LE
+
+' LE/IG Mapping
+GrantLEToIGByProd,%ReceiverDefaultLE%.GetLEShortNameFromLECommunityCode,Single Currency Interest Rate Swap,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+GrantLEToIGByProd,%ReceiverAdminLE%.GetLEShortNameFromLECommunityCode,Single Currency Interest Rate Swap,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+GrantLEToIGByProd,%ReceiverAdminAuthOnlyLE%.GetLEShortNameFromLECommunityCode,Single Currency Interest Rate Swap,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+GrantLEToIGByProd,%ReceiverThirdPartyLE%.GetLEShortNameFromLECommunityCode,Single Currency Interest Rate Swap,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+GrantLEToIGByProd,%ReceiverSingleSidedLE%.GetLEShortNameFromLECommunityCode,Single Currency Interest Rate Swap,%ReceiverInterestGroup%.GetIGNameFromIGCommunityCode
+
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Single Currency Interest Rate Swap
+
+' User Permissions
+' Allocation Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%ReceiverAdminAuthOnly%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+
+' Set other permissions
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades

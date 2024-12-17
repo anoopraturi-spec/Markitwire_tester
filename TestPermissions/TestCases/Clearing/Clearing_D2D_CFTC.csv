@@ -1,0 +1,10 @@
+
+'# Clearing,,
+Grant2WayLEPermissions,%SenderLE_LCH%.GetLEBICFromLECommunityCode,%ClearingHouseLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%RemainingLE3%.GetLEBICFromLECommunityCode,%ClearingHouseLE%.GetLEBICFromLECommunityCode
+
+GrantClearingHouseMembership,%ClearingHouseLE%.GetLEBICFromLECommunityCode,%SenderLE_LCH%.GetLEBICFromLECommunityCode
+GrantClearingHouseMembership,%ClearingHouseLE%.GetLEBICFromLECommunityCode,%RemainingLE3%.GetLEBICFromLECommunityCode
+
+SetDefaultClearingHouse,%SenderLE_LCH%.GetLEBICFromLECommunityCode,%RemainingLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%ClearingHouseLE%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE_LCH%.GetLEBICFromLECommunityCode,%RemainingLE3%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%ClearingHouseLE%.GetLEBICFromLECommunityCode

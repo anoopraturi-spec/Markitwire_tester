@@ -1,0 +1,25 @@
+'# Script: SMK_Allocate_DAPI2SS_CIX
+  
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS Index
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS Index
+
+' User Permissions
+' Allocation Permissions
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+
+'Single Sided Permission
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,SingleSidedDeal.Trade
+
+' LE Master Confirmations
+ClearMasterConfirmationDates,%Sender%.GetLongPartNameFromUserCommunityCode
+ClearMasterConfirmationDates,%Receiver%.GetLongPartNameFromUserCommunityCode
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22/Mar/2001
+

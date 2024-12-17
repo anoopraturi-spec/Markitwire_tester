@@ -1,0 +1,32 @@
+'# Script: Sanity_Equity_BiA_FlipToMCA_B2D2D_ESO,,,,,
+GrantDataSource,%BrokerGUI%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%ReceiverSideA1%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%ReceiverSideB1%.GetLongPartNameFromUserCommunityCode,DataScope
+Grant2WayLEPermissions,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%BrokerLE%.GetLEBICFromLECommunityCode,%LEA%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%BrokerLE%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode
+,,,,,
+' Product Permissions,,,,,
+GrantProductToPart,%BrokerGUI%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Outgoing%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Remaining%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductToPart,%Incoming%.GetLongPartNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%BrokerGUI%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Outgoing%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Remaining%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+GrantProductsToUser,%Incoming%.GetShortUserNameFromUserCommunityCode,Equity Index Option
+,,,,,
+' Equity Master Confirmations,,,,,
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,AEJ Master.2006 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,AEJ Master.2008 ISDA,Equity Share Option,22-Mar-01,Market Type,Open
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,Americas Master.2008 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,EMEA Master.2010 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,EMEA Master.Private,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,European Master.2004 Interdealer,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,European Master.Private,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,Japanese Master.2005 ISDA,Equity Share Option,22-Mar-01
+SetMasterConfirmationDate,%LEA%.GetLEBICFromLECommunityCode,%LEB%.GetLEBICFromLECommunityCode,Japanese Master.2008 ISDA,Equity Share Option,22-Mar-01

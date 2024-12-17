@@ -1,0 +1,33 @@
+'# Script: CeqC - Detail Trade
+
+'ReportingPermission
+
+'GrantLE to the matching users 
+GrantLE,%TransfereeLE%.GetLENameFromLECommunityCode,%Transferee%.GetShortUserNameFromUserCommunityCode
+GrantLE,%RemainingPartyLE%.GetLENameFromLECommunityCode,%RemainingParty%.GetShortUserNameFromUserCommunityCode
+GrantLE,%OtherRemainingPartyLE%.GetLENameFromLECommunityCode,%RemainingParty%.GetShortUserNameFromUserCommunityCode
+
+'User permission
+GrantPermissions,%RemainingParty%.GetShortUserNameFromUserCommunityCode,DealSetReportingStatusUser
+GrantPermissions,%Transferee%.GetShortUserNameFromUserCommunityCode,DealSetReportingStatusUser
+
+'LEReportingClassifaction  -LE->ReportingConfiguration
+
+SetReportingClassification,%TransfereeLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,FIN,,F,,,,,1
+SetLEIdentifier,%TransfereeLE%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+SetLECountry,%TransfereeLE%.GetLEBICFromLECommunityCode,USA
+
+SetReportingClassification,%RemainingPartyLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,FIN,,F,,,,,1
+SetLEIdentifier,%RemainingPartyLE%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+SetLECountry,%RemainingPartyLE%.GetLEBICFromLECommunityCode,USA
+
+SetReportingClassification,%OtherRemainingPartyLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,FIN,,F,,,,,1
+SetLEIdentifier,%OtherRemainingPartyLE%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+SetLECountry,%OtherRemainingPartyLE%.GetLEBICFromLECommunityCode,USA
+
+'LE Reporting Preferences #SWADMIN --  LE->ReportingPreferences
+SetReportTypePreference,%TransfereeLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,PTC,,,Yes if ESMA
+SetReportProductPreference,%TransfereeLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,T,F,T,F,F,T,,ETR
+
+SetReportTypePreference,%RemainingPartyLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,PTC,,,Yes if ESMA
+SetReportProductPreference,%RemainingPartyLE%.GetLEBICFromLECommunityCode,EMIR,Credit Derivatives,T,F,T,F,F,T,,ETR

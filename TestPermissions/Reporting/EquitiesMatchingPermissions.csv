@@ -1,0 +1,24 @@
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED Index
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,DataScope
+
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode
+
+ClearMasterConfirmationDates,%Sender%.GetLongPartNameFromUserCommunityCode
+ClearMasterConfirmationDates,%Receiver%.GetLongPartNameFromUserCommunityCode
+
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,AEJ Master.2005 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,European Master.2009 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Americas Master.2004 Interdealer,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Global Master.Private,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,PanAsia Master.2009 ISDA,Equity Share Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Americas Master.Private,Equity Share Swap,22-Mar-05,Annex,Annex 1
+
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,European Master.2007 ISDA,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Americas Master.2009 ISDA,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Global Master.Private,Equity Index Swap,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,PanAsia Master.2009 ISDA,Equity Index Swap,22-Mar-05

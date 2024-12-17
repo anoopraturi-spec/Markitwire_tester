@@ -1,0 +1,42 @@
+GrantLE,%We%.GetLENameFromLECommunityCode,%Sender%.GetShortUserNameFromUserCommunityCode
+GrantLE,%Cpty%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%Cpty%.GetLENameFromLECommunityCode,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode
+ChangeLESubType,%We%.GetLENameFromLECommunityCode,Default
+ChangeLESubType,%Cpty%.GetLENameFromLECommunityCode,Default
+
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,DSMatchID,0000Z376
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%Cpty%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetPartAttribute,%ReceiverTransfer%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+
+' DF setup
+
+SetReportingClassification,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,SD,,F,F,F,F,F,1
+SetReportingClassification,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,SD,,F,F,F,F,F,1
+
+SetLEIdentifier,%We%.GetLEBICFromLECommunityCode,DDRL,0000Z376
+SetLEIdentifier,%Cpty%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+
+SetLECountry,%We%.GetLEBICFromLECommunityCode,USA
+SetLECountry,%Cpty%.GetLEBICFromLECommunityCode,USA
+
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportProductPreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+SetReportProductPreference,%Cpty%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR

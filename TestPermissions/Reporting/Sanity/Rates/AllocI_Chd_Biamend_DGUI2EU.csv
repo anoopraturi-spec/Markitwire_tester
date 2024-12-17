@@ -1,0 +1,83 @@
+' Grant reporting LEs to users
+GrantLE,%We%.GetLENameFromLECommunityCode,%Sender%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverDefaultLE%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverAdminLE%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverAdminAuthOnlyLE%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverThirdPartyLE%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverSingleSidedLE%.GetLENameFromLECommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
+GrantLE,%ReceiverAdminLE%.GetLENameFromLECommunityCode,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode
+
+' Setup LE Trade Requests
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%We%.GetLEBICFromLECommunityCode,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode
+
+' ODRF setup
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,DSMatchID,0000Z376
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%We%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
+SetLEAttribute,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetLEAttribute,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetLEAttribute,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%ReceiverAdminAuthOnlyLE%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetLEAttribute,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%ReceiverThirdPartyLE%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+SetLEAttribute,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,DSMatchID,0000Z377
+SetLEAttribute,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,GTRExcluded,F
+SetLEAttribute,%ReceiverSingleSidedLE%.GetLEBICFromLECommunityCode,GTRMasked,F
+
+
+' DF setup
+
+SetReportingClassification,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,SD,,F,F,F,F,F,1
+SetReportingClassification,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,NON,,F,F,F,F,F,1
+SetReportingClassification,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,NON,,F,F,F,F,F,1
+
+SetLEIdentifier,%We%.GetLEBICFromLECommunityCode,DDRL,0000Z376
+SetLEIdentifier,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+SetLEIdentifier,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DDRL,0000Z377
+
+SetLECountry,%We%.GetLEBICFromLECommunityCode,USA
+SetLECountry,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,USA
+SetLECountry,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,USA
+
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportTypePreference,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportTypePreference,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,RT,,,Yes if RCP,F,F,
+SetReportTypePreference,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PET,,,Yes if RCP,F,F,F
+SetReportTypePreference,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,PTE,,,Yes if RCP,,,F
+SetReportTypePreference,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,CONF,,,Yes if RCP,,,
+
+SetReportProductPreference,%We%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+SetReportProductPreference,%ReceiverDefaultLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+SetReportProductPreference,%ReceiverAdminLE%.GetLEBICFromLECommunityCode,DF,Interest Rate Products,T,F,,F,,,,DTCCSDR
+
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ProcessState.Change
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,ViewTrades
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+GrantPermissions,%ReceiverAdmin%.GetShortUserNameFromUserCommunityCode,ProcessState.Change

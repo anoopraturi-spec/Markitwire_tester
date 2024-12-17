@@ -1,0 +1,13 @@
+'Novation Permissions,,
+,,
+' Product Permissions,,
+,,
+GrantProductsToUser,%ReceiverTransfer%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Option
+,,
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter
+,,
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Novate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
+GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,BreakOveride.Enter

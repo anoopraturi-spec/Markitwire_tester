@@ -1,0 +1,56 @@
+'# Script: EAD Processes for CDS Matrix,,,,,
+,,,,,
+' Product Permissions,,,,,
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CDS Matrix
+,,,,,
+GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%DS_Sender%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+GrantProductsToUser,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,CDS Matrix
+,,,,,
+' User Permissions,,,,,
+' Allocation Permissions,,,,,
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.Allocate
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ReceiveAllocation
+GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ViewAllocation
+
+' Data Source Permissions
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,DataScope
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED Index
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED
+
+,,,,,
+' Set other permissions,,,,,
+GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+,,,,,
+,,,,,
+' Credit Master Confirmations,,,,,
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05
+SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05
+,,,,,
+'ParticipantAttributes,,,,,
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%DS_Sender%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%DS_Sender%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%DS_Sender%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T
+SetPartAttribute,%DS_Receiver%.GetLongPartNameFromUserCommunityCode,IndependentAmount,T
+SetPartAttribute,%DS_Receiver%.GetLongPartNameFromUserCommunityCode,PrimaryPlatform,MarkitWire
+SetPartAttribute,%DS_Receiver%.GetLongPartNameFromUserCommunityCode,BreakOverride.Accept,T

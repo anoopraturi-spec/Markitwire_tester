@@ -1,0 +1,40 @@
+'# Script: CreditMatching
+
+'Participant Level permission
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Sender%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Sender%.GetLongPartNameFromUserCommunityCode,vcm_ny
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED
+GrantDataSource,%Receiver%.GetLongPartNameFromUserCommunityCode,RED Index
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Source.RERO.Default,RED
+SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Source.RERO.Preferred,RED
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Receiver%.GetLongPartNameFromUserCommunityCode,vcm_ny
+
+'LE Level Permission
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode
+
+'Master Confirmation
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Index,22-Mar-05
+SetMasterConfirmationDate,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Master Agreement,CDS Matrix,22-Mar-05
+
+'UserLevel Permission
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Sender%.GetShortUserNameFromUserCommunityCode,vcm_ny
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,tullett_bah
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,tullett_ldn
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,vcm_ln
+GrantBrokercode,%Receiver%.GetShortUserNameFromUserCommunityCode,vcm_ny
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,Matching.View
+GrantPermissions,%DS_Sender%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,Matching.View
+GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ViewNonPickedUpTrades

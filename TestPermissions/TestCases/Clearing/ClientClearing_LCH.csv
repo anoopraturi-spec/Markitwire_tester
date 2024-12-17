@@ -1,0 +1,93 @@
+'# Legal Entities,,
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%RemainingLE%.GetLEBICFromLECommunityCode,%IncomingLE%.GetLEBICFromLECommunityCode
+
+'# Clearing,,
+Grant2WayLEPermissions,%SenderLE3%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%SenderLE4%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%SenderLE5%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ReceiverLE3%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%SenderLE2%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ReceiverLE2%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%SenderLE%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ReceiverLE%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ReceiverLE4%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ReceiverLE5%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ClearingBrokerLE5%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+Grant2WayLEPermissions,%ClearingBroker2LE5%.GetLEBICFromLECommunityCode,%CH%.GetLEBICFromLECommunityCode
+
+GrantClearingHouseMembership,%CH%.GetLEBICFromLECommunityCode,%SenderLE3%.GetLEBICFromLECommunityCode
+GrantClearingHouseMembership,%CH%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode
+GrantClearingHouseMembership,%CH%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode
+GrantClearingHouseMembership,%CH%.GetLEBICFromLECommunityCode,%ClearingBrokerLE5%.GetLEBICFromLECommunityCode
+GrantClearingHouseMembership,%CH%.GetLEBICFromLECommunityCode,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode
+GrantClearingHouseMembership,%CH%.GetLEBICFromLECommunityCode,%ClearingBroker2LE5%.GetLEBICFromLECommunityCode
+
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode,OIS,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode,Single Currency Basis Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode,FRA,%CH%.GetLEBICFromLECommunityCode
+
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ClearingBroker2LE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBroker2LE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE4%.GetLEBICFromLECommunityCode,%ClearingBroker2LE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE5%.GetLEBICFromLECommunityCode,%ClearingBroker2LE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE4%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ReceiverLE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+
+GrantPermissions,%EndUser2%.GetShortUserNameFromUserCommunityCode,TrackerViewer.Use
+
+SetDefaultClearingHouse,%SenderLE3%.GetLEBICFromLECommunityCode,%ClearingBrokerLE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE4%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE5%.GetLEBICFromLECommunityCode,%ClearingBrokerLE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE4%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE5%.GetLEBICFromLECommunityCode,%ReceiverLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE3%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%ReceiverLE2%.GetLEBICFromLECommunityCode,%ClearingBrokerLE5%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+
+SetDefaultClearingHouse,%SenderLE4%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode
+SetDefaultClearingHouse,%SenderLE5%.GetLEBICFromLECommunityCode,%ReceiverLE2%.GetLEBICFromLECommunityCode,Single Currency Interest Rate Swap,%CH%.GetLEBICFromLECommunityCode

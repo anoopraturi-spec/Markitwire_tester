@@ -1,0 +1,3 @@
+'Revoke uniamend Permission
+RevokePermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
+RevokePermissionsLists,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ROBOTDealSinkSysRole

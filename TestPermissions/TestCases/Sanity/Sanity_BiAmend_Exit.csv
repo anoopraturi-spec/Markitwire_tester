@@ -1,0 +1,3 @@
+' Product Permissions
+GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,CapFloor
+GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,CapFloor
