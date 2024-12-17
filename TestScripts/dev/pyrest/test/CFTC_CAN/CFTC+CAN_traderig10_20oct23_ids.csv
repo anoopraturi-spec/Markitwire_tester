@@ -1,0 +1,66 @@
+Partial Termination,Cross Currency Basis Swap,0859bankAdapi1,0859bankBdapi1,38094315,NA
+Partial Termination,Generic Product,0859bankAdapi1,0859bankBdapi1,38094316,NA
+Decrease Amendment,Share Dividend Swap,0859bankAdapi1,0859bankBdapi1,38094317,38094317
+
+KnockOut,Equity Accumulator,0859bankAdapi1,0859bankBdapi1,38094318,NA
+
+Partial Novation,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38094319,38094321
+2 step Allocation,Fixed Fixed Swap,0859bankAdapi1,0859bankBdapi1,38094323,NA
+Biamend,Fixed Fixed Swap,0859bankAdapi1,0859bankBdapi1,38094327,NA
+Biamend,Index Dividend Swap,0859bankAdapi1,0859bankBdapi1,38094328,NA
+Biamend,Equity Decumulator,0859bankAdapi1,0859bankBdapi1,38094329,NA
+CFTC+CAN,Partial_termination,Share Variance Swap,0859bankAdapi1,0859bankBdapi1,38094330
+CFTC+CAN,Partial_termination,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38094331
+CFTC+CAN,Partial_termination,Equity Share Volatility Swap,0859bankAdapi1,0859bankBdapi1,38094332
+CFTC+CAN,Partial_termination,Equity Index Volatility Swap,0859bankAdapi1,0859bankBdapi1,38094333
+CFTC+CAN,Corporate Action,Equity Share Swap,0859bankAdapi1,0859bankBdapi1,38094334,38094335
+Partial decrease,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38094336
+CFTC+CAN,Decrease,Equity Index Option,0859bankAdapi1,0859bankBdapi1,38094337
+Full Termination,Equity Share Volatility Swap,0859bankAdapi1,0859bankBdapi1,38094338
+
+
+Broker,Cross Currency IRS,0859bankAdapi1,0859bankBdapi1,38094343,79b4ca8f-6f12-11ee-b14f-005056835151
+
+Cancellation,Equity Share Volatility Swap,0859bankAdapi1,0859bankBdapi1,38094347,NA
+Cancellation,OIS,0859bankAdapi1,0859bankBdapi1,38094348,NA
+
+
+Error Correction,ZC Inflation Swap,0859bankAdapi1,0859bankBdapi1,38094349,NA
+Swaption Exercise cash,Swaption,0859bankAdapi1,0859bankBdapi1,38094350
+Swaption Exercise Physical,Swaption,0859bankAdapi1,0859bankBdapi1,38094351
+Swaption Exercise Physical,Swaption,0859bankAdapi1,0859bankBdapi1,38094353
+Exit,CapFloor,0859bankAdapi1,0859bankBdapi1,38094355,NA
+
+
+
+
+
+1 step allocation,Generic Product,0859bankAdapi1,0859bankBdapi1,38094368
+1 step allocation,OIS,0859bankAdapi1,0859bankBdapi1,38094371,"[u'38094372', u'38094373']"
+EIO Exercise Partial,Equity Index Option,0859bankAdapi1,0859bankBdapi1,38094374
+Partial Novation,IRS,0859bankAdapi1,0859bankBdapi1,38094375,38094377
+CFTC+CAN, 2 step Prime Broker,FRA,0859bankAdapi1,0859bankBdapi1,38094379,38094381,NA
+
+Single Sided Deal,Equity Index Swap,0859bankAdapi1,0859bankBdapi1,38094382,NA
+Single Sided Deal,Generic Product,0859bankAdapi1,0859bankBdapi1,38094383,NA
+Single Sided Deal,IRS,0859bankAdapi1,0859bankBdapi1,38094384,NA
+Single Sided Deal,IRS,0859bankAdapi1,0859bankBdapi1,38094385,NA
+CFTC+CAN,Amendment,Fixed Fixed Swap,0859bankAdapi1,0859bankBdapi1,38094386
+CFTC+CAN,Decrease_Amendment,Equity Share Option,0859bankAdapi1,0859bankBdapi1,38094387
+
+CFTC+CAN,Decrease_Amendment,Index Dividend Swap,0859bankAdapi1,0859bankBdapi1,38094388
+CFTC+CAN,Increase,Generic Product,0859bankAdapi1,0859bankBdapi1,38094389
+CFTC+CAN,Increase_Amendment,Equity Share Swap,0859bankAdapi1,0859bankBdapi1,38094390,38094392
+CFTC+CAN,Increase,Equity Index Swap,0859bankAdapi1,0859bankBdapi1,38094393,38094394
+CFTC+CAN,Partial Decrease,Index Dividend Swap,0859bankAdapi1,0859bankBdapi1,38094395
+
+CFTC+CAN,Booked in Error,IRS,0859bankAdapi1,0859bankBdapi1,38094396,NA
+CFTC+CAN,Booked in Error,CapFloor,0859bankAdapi1,0859bankBdapi1,38094397,NA
+Full Exercise,Equity Share Option,0859bankAdapi1,0859bankBdapi1,38094398,NA
+
+
+Uniamend,FRA,0859bankAdapi1,0859bankBdapi1,38094399,NA
+
+
+Direct Dealer,Generic Product,0859bankAdapi1,0859bankBdapi1,38094400,NA
+Direct Dealer,IRS,0859bankAdapi1,0859bankBdapi1,38094401,NA

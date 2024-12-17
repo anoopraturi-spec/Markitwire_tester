@@ -1,0 +1,23 @@
+Direct Dealer2,Cross Currency Basis Swap,0860bankAdapi1,0860bankBdapi1,38086541,NA
+Direct Dealer2,IRS,0860bankAdapi1,0860bankBdapi1,38086542,NA
+Direct Dealer2,Swaption,0860bankAdapi1,0860bankBdapi1,38086545,NA
+Direct Dealer,OIS,0860bankAdapi1,0860bankBdapi1,38086546,NA
+Direct Dealer,Fixed Fixed Swap,0860bankAdapi1,0860bankBdapi1,38086547,NA
+Direct Dealer,FRA,0860bankAdapi1,0860bankBdapi1,38086548,NA
+Direct Dealer,ZC Inflation Swap,0860bankAdapi1,0860bankBdapi1,38086549,NA
+Direct Dealer,Cross Currency Basis Swap,0860bankAdapi1,0860bankBdapi1,38086550,NA
+Direct Dealer,CapFloor,0860bankAdapi1,0860bankBdapi1,38086553,NA
+Direct Dealer,Basis Swap,0860bankAdapi1,0860bankBdapi1,38086554,NA
+Direct Dealer,Cross Currency IRS,0860bankAdapi1,0860bankBdapi1,38086555,NA
+Direct Dealer,Swaption,0860bankAdapi1,0860bankBdapi1,38086556,NA
+Direct Dealer,IRS,0860bankAdapi1,0860bankBdapi1,38086557,NA
+Direct Dealer,OIS,0860bankAdapi1,0860bankBdapi1,38086558,NA
+Direct Dealer,IRS,0860bankAdapi1,0860bankBdapi1,38086559,NA
+Direct Dealer_feedback_mechanism,IRS,0860bankAdapi1,0860bankBdapi1,38086560,NA
+Direct Dealer_feedback_mechanism,OIS,0860bankAdapi1,0860bankBdapi1,38086561,NA
+Uniamend,Cross Currency Basis Swap,0860bankAdapi1,0860bankBdapi1,38086562,NA
+Uniamend,Cross Currency IRS,0860bankAdapi1,0860bankBdapi1,38086563,NA
+Uniamend,IRS,0860bankAdapi1,0860bankBdapi1,38086564,NA
+Uniamend_feedback_mechanism,Cross Currency Basis Swap,0860bankAdapi1,0860bankBdapi1,38086565,NA
+Uniamend_feedback_mechanism,Cross Currency IRS,0860bankAdapi1,0860bankBdapi1,38086570,NA
+Uniamend_feedback_mechanism,IRS,0860bankAdapi1,0860bankBdapi1,38086577,NA

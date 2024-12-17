@@ -1,0 +1,26 @@
+Deal type,Product,Sender Name,Receiver Name,Deal Id,Amended deal ID 
+KnockIn,Equity Index Option,0862bankAdapi1,0862bankBdapi1,38013283,NA
+KnockOut,Equity Accumulator,0862bankAdapi1,0862bankBdapi1,38013284,NA
+KnockOut,Equity Share Option,0862bankAdapi1,0862bankBdapi1,38013285,NA
+Exit,Generic Product,0862bankAdapi1,0862bankBdapi1,38013286,NA
+Biamend,Equity Share Option,0862bankAdapi1,0862bankBdapi1,38013287,NA
+Corporate Action,Equity Share Swap,0862bankAdapi1,0862bankBdapi1,38013288,38013289
+Corporate Action Amendment,Equity Share Swap,0862bankAdapi1,0862bankBdapi1,38013288,38013290
+Full Termination,Equity Index Swap,0862bankAdapi1,0862bankBdapi1,38013291,38013292
+Broker,CDS Index,0862bankAdapi1,0862bankBdapi1,38013293,8fbf100f-2f85-11e9-8677-e3c37fc5b810
+Prime Broker,IRS,0862bankAdapi1,0862bankBdapi1,38013295,NA
+Direct Deal,IRS,0862bankAdapi1,0862bankBdapi1,38013298,NA
+Error Correction,Generic Product,0862bankAdapi1,0862bankBdapi1,38013299,NA
+Novation,Equity Index Option,0862bankAdapi1,0862bankBdapi1,38013300,38013303
+Matching,Equity Index Swap,0862bankAdapi1,0862bankBdapi1,38013304,NA
+1 step allocation,Generic Product,0862bankAdapi1,0862bankBdapi1,38013306,"[u'38013308', u'38013307']"
+Partial Exercise,Equity Index Option,0862bankAdapi1,0862bankBdapi1,38013309,NA
+Partial Novation,IRS,0862bankAdapi1,0862bankBdapi1,38013310,38013312
+Single Sided Deal,Equity Index Swap,0862bankAdapi1,0862bankBdapi1,38013314,NA
+Increase,Equity Index Swap,0862bankAdapi1,0862bankBdapi1,38013315,38013316
+Increase Amendment,Equity Index Swap,0862bankAdapi1,0862bankBdapi1,38013315,38013317
+Booked in Error,IRS,0862bankAdapi1,0862bankBdapi1,38013318,NA
+Cancellation,Equity Share Swap,0862bankAdapi1,0862bankBdapi1,38013320,38013321
+Full Exercise,Equity Share Option,0862bankAdapi1,0862bankBdapi1,38013322,NA
+Uniamend,CDS Index,0862bankAdapi1,0862bankBdapi1,38013323,NA
+Partial Termination,IRS,0862bankAdapi1,0862bankBdapi1,38013328,NA

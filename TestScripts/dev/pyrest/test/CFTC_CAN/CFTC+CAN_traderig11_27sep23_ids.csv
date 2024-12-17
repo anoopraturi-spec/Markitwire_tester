@@ -1,0 +1,66 @@
+Partial Termination,Cross Currency Basis Swap,0859bankAdapi1,0859bankBdapi1,38097507,NA
+Partial Termination,Generic Product,0859bankAdapi1,0859bankBdapi1,38097508,NA
+Decrease Amendment,Share Dividend Swap,0859bankAdapi1,0859bankBdapi1,38097509,38097509
+KnockIn,Equity Index Option,0859bankAdapi1,0859bankBdapi1,38097510,NA
+KnockOut,Equity Accumulator,0859bankAdapi1,0859bankBdapi1,38097511,NA
+
+Partial Novation,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38097513,38097515
+2 step Allocation,Fixed Fixed Swap,0859bankAdapi1,0859bankBdapi1,38097517,NA
+Biamend,Fixed Fixed Swap,0859bankAdapi1,0859bankBdapi1,38097521,NA
+Biamend,Index Dividend Swap,0859bankAdapi1,0859bankBdapi1,38097522,NA
+Biamend,Equity Decumulator,0859bankAdapi1,0859bankBdapi1,38097523,NA
+CFTC+CAN,Partial_termination,Share Variance Swap,0859bankAdapi1,0859bankBdapi1,38097524
+CFTC+CAN,Partial_termination,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38097525
+CFTC+CAN,Partial_termination,Equity Share Volatility Swap,0859bankAdapi1,0859bankBdapi1,38097526
+CFTC+CAN,Partial_termination,Equity Index Volatility Swap,0859bankAdapi1,0859bankBdapi1,38097529
+CFTC+CAN,Corporate Action,Equity Share Swap,0859bankAdapi1,0859bankBdapi1,38097530,38097531
+Partial decrease,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38097532
+CFTC+CAN,Decrease,Equity Index Option,0859bankAdapi1,0859bankBdapi1,38097533
+Full Termination,Equity Share Volatility Swap,0859bankAdapi1,0859bankBdapi1,38097534
+
+
+Broker,Cross Currency IRS,0859bankAdapi1,0859bankBdapi1,38097539,fdeb6d80-5dc1-11ee-be0f-005056835151
+
+Cancellation,Equity Share Volatility Swap,0859bankAdapi1,0859bankBdapi1,38097543,NA
+Cancellation,OIS,0859bankAdapi1,0859bankBdapi1,38097544,NA
+
+
+Error Correction,ZC Inflation Swap,0859bankAdapi1,0859bankBdapi1,38097549,NA
+Swaption Exercise cash,Swaption,0859bankAdapi1,0859bankBdapi1,38097550
+Swaption Exercise Physical,Swaption,0859bankAdapi1,0859bankBdapi1,38097551
+Swaption Exercise Physical,Swaption,0859bankAdapi1,0859bankBdapi1,38097553
+Exit,CapFloor,0859bankAdapi1,0859bankBdapi1,38097555,NA
+Full Novation,Index Variance Swap,0859bankAdapi1,0859bankBdapi1,38097556,38097558
+Matching,Equity Index Swap,0859bankAdapi1,0859bankBdapi1,38097562,NA
+Matching,Equity Share Swap,0859bankAdapi1,0859bankBdapi1,38097564,NA
+Matching,IRS,0859bankAdapi1,0859bankBdapi1,38097566,NA
+Matching,Equity Index Swap,0859bankAdapi1,0859bankBdapi1,38097568,NA
+1 step allocation,Generic Product,0859bankAdapi1,0859bankBdapi1,38097570
+1 step allocation,OIS,0859bankAdapi1,0859bankBdapi1,38097575,"[u'38097577', u'38097576']"
+EIO Exercise Partial,Equity Index Option,0859bankAdapi1,0859bankBdapi1,38097578
+Partial Novation,IRS,0859bankAdapi1,0859bankBdapi1,38097579,38097582
+CFTC+CAN, 2 step Prime Broker,FRA,0859bankAdapi1,0859bankBdapi1,38097583,38097585,NA
+
+Single Sided Deal,Equity Index Swap,0859bankAdapi1,0859bankBdapi1,38097586,NA
+Single Sided Deal,Generic Product,0859bankAdapi1,0859bankBdapi1,38097587,NA
+Single Sided Deal,IRS,0859bankAdapi1,0859bankBdapi1,38097588,NA
+Single Sided Deal,IRS,0859bankAdapi1,0859bankBdapi1,38097589,NA
+CFTC+CAN,Amendment,Fixed Fixed Swap,0859bankAdapi1,0859bankBdapi1,38097590
+CFTC+CAN,Decrease_Amendment,Equity Share Option,0859bankAdapi1,0859bankBdapi1,38097591
+CFTC+CAN,Decrease,Share Dividend Swap,0859bankAdapi1,0859bankBdapi1,38097592
+CFTC+CAN,Decrease_Amendment,Index Dividend Swap,0859bankAdapi1,0859bankBdapi1,38097593
+CFTC+CAN,Increase,Generic Product,0859bankAdapi1,0859bankBdapi1,38097594
+CFTC+CAN,Increase_Amendment,Equity Share Swap,0859bankAdapi1,0859bankBdapi1,38097595,38097597
+CFTC+CAN,Increase,Equity Index Swap,0859bankAdapi1,0859bankBdapi1,38097598,38097599
+CFTC+CAN,Partial Decrease,Index Dividend Swap,0859bankAdapi1,0859bankBdapi1,38097600
+CFTC+CAN,Decrease_Amendment,Share Dividend Swap,0859bankAdapi1,0859bankBdapi1,38097601
+CFTC+CAN,Booked in Error,IRS,0859bankAdapi1,0859bankBdapi1,38097602,NA
+CFTC+CAN,Booked in Error,CapFloor,0859bankAdapi1,0859bankBdapi1,38097603,NA
+Full Exercise,Equity Share Option,0859bankAdapi1,0859bankBdapi1,38097604,NA
+
+
+Uniamend,FRA,0859bankAdapi1,0859bankBdapi1,38097605,NA
+
+
+Direct Dealer,Generic Product,0859bankAdapi1,0859bankBdapi1,38097606,NA
+Direct Dealer,IRS,0859bankAdapi1,0859bankBdapi1,38097607,NA
