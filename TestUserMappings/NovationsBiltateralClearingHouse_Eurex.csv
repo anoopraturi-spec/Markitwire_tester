@@ -1,0 +1,2 @@
+Active,PartIndex,PartyTypeCode,ShortPartName,PartName,LongPartName,LEIndex,LEName,LEBIC,LongUserName,ShortUserName,UserName,Password,PARTMAPPING_NAME,LEMAPPING_NAME,USERMAPPING_NAME
+TRUE,1,1008,EUREX,EUREX,EUREX,1,Eurex,EUXCDEFFXXX,EUREX dealsink1,EUREX dealsink1,eurex_dealsink1,eurex_dealsink1,LCH2,LCH2LE,ClearingHouseLCH2
