@@ -1,0 +1,12 @@
+FieldName,Xpath
+TRADE_DATE,//tradeDate
+START_DATE,//calculationPeriodDates[@id='floatingCalcPeriodDates']/effectiveDate/unadjustedDate
+END_DATE,//calculationPeriodDates[@id='floatingCalcPeriodDates']/terminationDate/unadjustedDate
+NOTIONAL1,//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/notionalSchedule/notionalStepSchedule/initialValue
+LEGAL_ENTITY,//party[@id='partyA']/partyId
+COUNTERPARTY,//party[@id='partyB']/partyId
+PRIMARY_ASSET_CLASS,//swProductType
+ACTION_DATE_TIME,//swTimestamps/swConfirmed
+MAJOR_VERSION_NUMBER,//swTradeVersionId
+CURRENCY1_CCY_CODE,//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/notionalSchedule/notionalStepSchedule/currency
+EXECUTION_TIME,//swExecutionDateTime

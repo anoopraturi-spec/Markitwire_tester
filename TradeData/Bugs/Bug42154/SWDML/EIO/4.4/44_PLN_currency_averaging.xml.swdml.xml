@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-4" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4 swdml-eqd-main-4-4.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Equity Index Option</swProductType>
+      <FpML version="4-4" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1799497</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1799497</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2010-01-29</tradeDate>
+          </tradeHeader>
+          <equityOptionTransactionSupplement>
+            <buyerPartyReference href="partyB"/>
+            <sellerPartyReference href="partyA"/>
+            <optionType>Call</optionType>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.WIG20</instrumentId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">WSE</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityExercise>
+              <equityAmericanExercise>
+                <commencementDate>
+                  <adjustableDate>
+                    <unadjustedDate>2010-02-18</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </commencementDate>
+                <expirationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2012-03-16</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </expirationDate>
+                <equityExpirationTimeType>Close</equityExpirationTimeType>
+                <equityMultipleExercise>
+                  <integralMultipleExercise>1</integralMultipleExercise>
+                  <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                  <maximumNumberOfOptions>10000</maximumNumberOfOptions>
+                </equityMultipleExercise>
+              </equityAmericanExercise>
+              <automaticExercise>true</automaticExercise>
+              <equityValuation id="valuationDate"/>
+              <settlementDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </settlementDate>
+              <settlementCurrency>PLN</settlementCurrency>
+              <settlementType>Cash</settlementType>
+            </equityExercise>
+            <feature>
+              <asian>
+                <averagingInOut>Out</averagingInOut>
+                <averagingPeriodOut>
+                  <averagingDateTimes>
+                    <dateTime>2010-03-18T00:00:00</dateTime>
+                  </averagingDateTimes>
+                  <marketDisruption marketDisruptionScheme="http://www.fpml.org/coding-scheme/market-disruption-1-0">Modified Postponement</marketDisruption>
+                </averagingPeriodOut>
+              </asian>
+            </feature>
+            <strike>
+              <strikePercentage>0.05</strikePercentage>
+              <strikeDeterminationDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-02-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </strikeDeterminationDate>
+            </strike>
+            <numberOfOptions>10000</numberOfOptions>
+            <equityPremium>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <paymentAmount>
+                <currency>PLN</currency>
+                <amount>20000</amount>
+              </paymentAmount>
+              <paymentDate>
+                <unadjustedDate>2010-02-02</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </paymentDate>
+              <pricePerOption>
+                <currency>PLN</currency>
+                <amount>2</amount>
+              </pricePerOption>
+            </equityPremium>
+            <exchangeTradedContractNearest>false</exchangeTradedContractNearest>
+            <multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback>
+          </equityOptionTransactionSupplement>
+          <collateral>
+            <independentAmount>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <paymentDetail>
+                <paymentAmount>
+                  <currency>PLN</currency>
+                  <amount>34000</amount>
+                </paymentAmount>
+              </paymentDetail>
+            </independentAmount>
+          </collateral>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2007EquityEuropean</masterConfirmationType>
+              <masterConfirmationDate>2011-02-08</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>WS045BKLEA1</partyId>
+          <partyName>SWWS045bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>WS045BKLEB1</partyId>
+          <partyName>SWWS045bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swEquityOptionDetails>
+          <swDeltaCross>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <future>
+              <instrumentId instrumentIdScheme="http://www.swapswire.com/spec/2005/future-id-1-0">WIG20 INDEX Future</instrumentId>
+              <maturity>2011-12-16</maturity>
+            </future>
+            <swPrice>
+              <currency>PLN</currency>
+              <amount>45</amount>
+            </swPrice>
+            <swQuantity>3000</swQuantity>
+            <swDelta>3</swDelta>
+          </swDeltaCross>
+          <swAveragingDates>
+            <swAveragingFrequency>Custom</swAveragingFrequency>
+            <swAveragingStart>2010-01-29</swAveragingStart>
+            <swAveragingEnd>2012-03-16</swAveragingEnd>
+          </swAveragingDates>
+        </swEquityOptionDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>

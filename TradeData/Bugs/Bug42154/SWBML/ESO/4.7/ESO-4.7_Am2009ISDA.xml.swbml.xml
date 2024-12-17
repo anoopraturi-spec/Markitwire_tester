@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-7" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-7 swbml-eqd-main-4-7.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>4.7_ESO</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+	<!--swbAllocations>
+		<swbAllocation>
+			<buyerPartyReference href="partyA"/>
+			<sellerPartyReference href="partyB"/>
+           <swbAllocatedNumberOfOptions>600000</swbAllocatedNumberOfOptions> 
+			<swbBrokerTradeId>20090302.ABCBank.Options.123.1</swbBrokerTradeId>
+		</swbAllocation>
+	<swbAllocation>
+			<buyerPartyReference href="partyA"/>
+			<sellerPartyReference href="partyB"/>
+           <swbAllocatedNumberOfOptions>400000</swbAllocatedNumberOfOptions> 
+			<swbBrokerTradeId>20090302.ABCBank.Options.123.1</swbBrokerTradeId>
+		</swbAllocation>
+	</swbAllocations-->
+	<swbStructuredTradeDetails>
+		<swbProductType>Equity Share Option</swbProductType>
+		<FpML xmlns="http://www.fpml.org/2009/FpML-4-7" version="4-7" xsi:type="DataDocument">
+     <trade>
+       <tradeHeader>
+         <partyTradeIdentifier>
+           <partyReference href="partyA"/>
+           <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">407534</tradeId>
+         </partyTradeIdentifier>
+         <partyTradeIdentifier>
+           <partyReference href="partyB"/>
+           <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">407534</tradeId>
+         </partyTradeIdentifier>
+         <tradeDate>2007-06-15</tradeDate>
+       </tradeHeader>
+       <equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Call</optionType><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">RJI.W</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId></equity></singleUnderlyer></underlyer><equityExercise><equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2007-06-15</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2011-09-22</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <!--latestExerciseTimeType>AsSpecifiedInMasterConfirmation</latestExerciseTimeType-->
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+              <!--equityMultipleExercise>
+                <integralMultipleExercise>1</integralMultipleExercise>
+                <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                <maximumNumberOfOptions>200</maximumNumberOfOptions>
+              </equityMultipleExercise-->
+            </equityAmericanExercise><automaticExercise>true</automaticExercise><equityValuation/><settlementCurrency>USD</settlementCurrency><settlementType>Physical</settlementType></equityExercise><strike>
+            <strikePrice>10</strikePrice>
+            <currency>USD</currency>
+          </strike><numberOfOptions>200</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>4000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2011-03-07</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>USD</currency>
+              <amount>20</amount>
+            </pricePerOption>
+          </equityPremium><optionEntitlement>1</optionEntitlement></equityOptionTransactionSupplement>
+       <otherPartyPayment>
+         <payerPartyReference href="partyA"/>
+         <receiverPartyReference href="broker"/>
+         <paymentAmount>
+           <currency>EUR</currency>
+           <amount>10000</amount>
+         </paymentAmount>
+       </otherPartyPayment>
+       <otherPartyPayment>
+         <payerPartyReference href="partyB"/>
+         <receiverPartyReference href="broker"/>
+         <paymentAmount>
+           <currency>EUR</currency>
+           <amount>9000</amount>
+         </paymentAmount>
+       </otherPartyPayment>
+       <brokerPartyReference href="broker"/>
+       <documentation>
+         <brokerConfirmation>
+           <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2009EquityAmericas</brokerConfirmationType>
+         </brokerConfirmation>
+       </documentation>
+     </trade>
+			<party id="partyB">
+<partyId>DWS015BKLEB1</partyId> 
+  <partyName>SWDWS015bklegalentityB1</partyName> 
+</party><party id="broker">
+<partyId>BrokerCode1</partyId> 
+  <partyName>SWDWS015brlegalentityA1</partyName> 
+</party><party id="partyA">
+<partyId>DWS015BKLEA1</partyId> 
+  <partyName>SWDWS015bklegalentityA1</partyName>
+</party>
+		</FpML>
+		<swbExtendedTradeDetails>
+			<swbMessageText>swbml_4_6_testOptions</swbMessageText>
+		</swbExtendedTradeDetails>
+	</swbStructuredTradeDetails>
+</SWBML>

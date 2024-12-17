@@ -1,0 +1,12 @@
+ClearingXML_Xpath,Fix_Xpath
+//tradeDate,//tradeDate
+//swapStream[@id='floatingLeg']/calculationPeriodDates/effectiveDate/unadjustedDate,//swapStream[@id='floatingLeg']/calculationPeriodDates/effectiveDate/unadjustedDate
+//swapStream[@id='fixedLeg']/calculationPeriodDates/terminationDate/unadjustedDate,//swapStream[@id='fixedLeg']/calculationPeriodDates/terminationDate/unadjustedDate
+//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/notionalSchedule/notionalStepSchedule/currency,//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/notionalSchedule/notionalStepSchedule/currency
+//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/notionalSchedule/notionalStepSchedule/initialValue,//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/notionalSchedule/notionalStepSchedule/initialValue
+//swapStream[@id='fixedLeg']/calculationPeriodAmount/calculation/fixedRateSchedule/initialValue,//swapStream[@id='fixedLeg']/calculationPeriodAmount/calculation/fixedRateSchedule/initialValue
+//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/floatingRateCalculation/floatingRateIndex,//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/floatingRateCalculation/floatingRateIndex
+//swapStream[@id='fixedLeg']/calculationPeriodAmount/calculation/dayCountFraction,//swapStream[@id='fixedLeg']/calculationPeriodAmount/calculation/dayCountFraction
+//swapStream[@id='fixedLeg']/paymentDates/paymentFrequency/periodMultiplier,//swapStream[@id='fixedLeg']/paymentDates/paymentFrequency/periodMultiplier
+//swapStream[@id='fixedLeg']/paymentDates/paymentFrequency/period,//swapStream[@id='fixedLeg']/paymentDates/paymentFrequency/period
+//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/dayCountFraction,//swapStream[@id='floatingLeg']/calculationPeriodAmount/calculation/dayCountFraction

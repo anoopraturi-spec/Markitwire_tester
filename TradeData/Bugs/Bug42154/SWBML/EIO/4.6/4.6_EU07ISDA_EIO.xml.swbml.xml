@@ -1,0 +1,192 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-eqd-main-4-6.xsd">
+
+   <swbHeader>
+    <swbBrokerTradeId>4.6_EIO</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="one">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="two">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+
+  <!--swAllocations>
+    <swAllocation>
+      <swStreamReference href="dividendLeg"/>
+      <payerPartyReference href="partyB"/>
+      <receiverPartyReference href="partyA"/>
+      <swAllocatedUnits>5000</swAllocatedUnits>
+      <swPrivateTradeId>123456EIDS</swPrivateTradeId>
+    </swAllocation>
+    <swAllocation>
+      <swStreamReference href="dividendLeg"/>
+      <payerPartyReference href="partyB"/>
+      <receiverPartyReference href="partyA"/>
+      <swAllocatedUnits>5000</swAllocatedUnits>
+      <swPrivateTradeId>123456EIDS</swPrivateTradeId>
+    </swAllocation>
+    <swAllocation>
+      <swStreamReference href="dividendLeg"/>
+      <payerPartyReference href="partyB"/>
+      <receiverPartyReference href="partyA"/>
+      <swAllocatedUnits>5000</swAllocatedUnits>
+      <swPrivateTradeId>123456EIDS</swPrivateTradeId>
+    </swAllocation>
+    <swAllocation>
+      <swStreamReference href="dividendLeg"/>
+      <payerPartyReference href="partyB"/>
+      <receiverPartyReference href="partyA"/>
+      <swAllocatedUnits>5000</swAllocatedUnits>
+      <swPrivateTradeId>123456EIDS</swPrivateTradeId>
+    </swAllocation>
+    <swAllocation>
+      <swStreamReference href="dividendLeg"/>
+      <payerPartyReference href="partyB"/>
+      <receiverPartyReference href="partyA"/>
+      <swAllocatedUnits>5000</swAllocatedUnits>
+      <swPrivateTradeId>123456EIDS</swPrivateTradeId>
+    </swAllocation>
+  </swAllocations-->
+
+  <swbStructuredTradeDetails>
+    <swbProductType>Equity Index Option</swbProductType>
+    <!--swTemplateName>European Master DIV IN SW</swTemplateName-->
+    <FpML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:type="DataDocument">
+      <trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">2794042</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">2794042</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2011-03-10</tradeDate>
+        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Call</optionType><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTSE</instrumentId><currency>GBP</currency><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId></index></singleUnderlyer></underlyer><equityExercise><equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2012-11-16</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>Close</equityExpirationTimeType>
+            </equityEuropeanExercise><automaticExercise>true</automaticExercise><equityValuation id="valuationDate"/><settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>GBP</settlementCurrency><settlementType>Cash</settlementType></equityExercise><strike>
+            <strikePrice>10</strikePrice>
+          </strike><numberOfOptions>100000</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>2000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2011-03-14</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>GBP</currency>
+              <amount>20</amount>
+            </pricePerOption>
+          </equityPremium>
+		  <!-- <exchangeTradedContractNearest>false</exchangeTradedContractNearest> -->
+		  <!-- <multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback> -->
+		  </equityOptionTransactionSupplement>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>10000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>9000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+        <documentation>
+        <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2007EquityEuropean</brokerConfirmationType>
+          </brokerConfirmation>
+          <!--masterConfirmation>
+            <masterConfirmationType>2006DividendSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2002-10-29</masterConfirmationDate>
+          </masterConfirmation-->
+        </documentation>
+      </trade>
+      <party id="partyB">
+<partyId>DWS015BKLEB1</partyId> 
+  <partyName>SWDWS015bklegalentityB1</partyName> 
+</party><party id="broker">
+<partyId>BrokerCode1</partyId> 
+  <partyName>SWDWS015brlegalentityA1</partyName> 
+</party><party id="partyA">
+<partyId>DWS015BKLEA1</partyId> 
+  <partyName>SWDWS015bklegalentityA1</partyName>
+</party>
+    </FpML>
+    <!--swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDividendSwapDetails>
+        <numberOfShares>25000</numberOfShares>
+        <swStartDate>2010-12-17</swStartDate>
+        <swLastDate>2011-12-16</swLastDate>
+      </swDividendSwapDetails>
+    </swExtendedTradeDetails-->
+  </swbStructuredTradeDetails>
+
+  <!--swNegotiation>
+    <swDialog>
+      <swDialogId>0C321026E34E11DF74B400505692017A</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2010-10-29T11:16:59Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>EIDS _ Europe 2006 interdealer</swMessageText>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+
+  <swPrivateData>
+    <partyReference href="broker"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>123456EIDS</swPrivateTradeId>
+    <swTradingBookId/>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>123456EIDS</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>EUR</currency>
+      <amount>100</amount>
+    </swBrokerageAmount>
+    <swBrokerageAmount2>
+      <currency>EUR</currency>
+      <amount>100</amount>
+    </swBrokerageAmount2>
+  </swPrivateData-->
+
+</SWBML>
