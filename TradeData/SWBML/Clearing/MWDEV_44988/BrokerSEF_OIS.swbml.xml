@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWBML version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<swbHeader>
+		<swbBrokerTradeId>TPMX_628199_91234</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="_1">
+			<partyReference href="partyA"/>
+			<swbUserName>Richard Lamolet</swbUserName>
+		</swbRecipient>
+		<swbRecipient id="_2">
+			<partyReference href="partyB"/>
+			<swbUserName>Andrea Girometti</swbUserName>
+		</swbRecipient>
+	</swbHeader>
+	<swbStructuredTradeDetails>
+		<swbProductType>OIS</swbProductType>
+		<FpML version="4-2">
+			<trade>
+				<tradeHeader>
+					<partyTradeIdentifier>
+						<partyReference href="partyA"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">TPMX_628199_91234</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeIdentifier>
+						<partyReference href="partyB"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">TPMX_628199_91234</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeInformation>
+						<partyReference href="partyA"/>
+						<trader>Richard Lamolet</trader>
+					</partyTradeInformation>
+					<partyTradeInformation>
+						<partyReference href="partyB"/>
+						<trader>Andrea Girometti</trader>
+					</partyTradeInformation>
+					<tradeDate>2015-02-03</tradeDate>
+				</tradeHeader>
+				<swap>
+					<swapStream id="fixedLeg">
+						<payerPartyReference href="partyA"/>
+						<receiverPartyReference href="partyB"/>
+						<calculationPeriodDates id="fixedCalcPeriodDates1">
+							<effectiveDate>
+								<unadjustedDate>2015-02-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>NONE</businessDayConvention>
+								</dateAdjustments>
+							</effectiveDate>
+							<terminationDate>
+								<unadjustedDate>2025-02-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>EUTA</businessCenter>
+									</businessCenters>
+								</dateAdjustments>
+							</terminationDate>
+							<calculationPeriodDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>EUTA</businessCenter>
+								</businessCenters>
+							</calculationPeriodDatesAdjustments>
+							<calculationPeriodFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+								<rollConvention>5</rollConvention>
+							</calculationPeriodFrequency>
+						</calculationPeriodDates>
+						<paymentDates id="fixedPaymentDates1">
+							<calculationPeriodDatesReference href="fixedCalcPeriodDates1"/>
+							<paymentFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+							</paymentFrequency>
+							<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+							<paymentDaysOffset>
+								<periodMultiplier>1</periodMultiplier>
+								<period>D</period>
+								<dayType>Business</dayType>
+							</paymentDaysOffset>
+							<paymentDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>EUTA</businessCenter>
+								</businessCenters>
+							</paymentDatesAdjustments>
+						</paymentDates>
+						<calculationPeriodAmount>
+							<calculation>
+								<notionalSchedule>
+									<notionalStepSchedule>
+										<initialValue>35000000</initialValue>
+										<currency>EUR</currency>
+									</notionalStepSchedule>
+								</notionalSchedule>
+								<fixedRateSchedule>
+									<initialValue>0.004</initialValue>
+								</fixedRateSchedule>
+								<dayCountFraction>ACT/360</dayCountFraction>
+							</calculation>
+						</calculationPeriodAmount>
+					</swapStream>
+					<swapStream id="floatingLeg">
+						<payerPartyReference href="partyB"/>
+						<receiverPartyReference href="partyA"/>
+						<calculationPeriodDates id="floatingCalcPeriodDates1">
+							<effectiveDate>
+								<unadjustedDate>2015-02-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>NONE</businessDayConvention>
+								</dateAdjustments>
+							</effectiveDate>
+							<terminationDate>
+								<unadjustedDate>2025-02-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>EUTA</businessCenter>
+									</businessCenters>
+								</dateAdjustments>
+							</terminationDate>
+							<calculationPeriodDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>EUTA</businessCenter>
+								</businessCenters>
+							</calculationPeriodDatesAdjustments>
+							<calculationPeriodFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+								<rollConvention>5</rollConvention>
+							</calculationPeriodFrequency>
+						</calculationPeriodDates>
+						<paymentDates id="floatingPaymentDates1">
+							<calculationPeriodDatesReference href="floatingCalcPeriodDates1"/>
+							<paymentFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+							</paymentFrequency>
+							<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+							<paymentDaysOffset>
+								<periodMultiplier>1</periodMultiplier>
+								<period>D</period>
+								<dayType>Business</dayType>
+							</paymentDaysOffset>
+							<paymentDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>EUTA</businessCenter>
+								</businessCenters>
+							</paymentDatesAdjustments>
+						</paymentDates>
+						<resetDates id="floatingResetDates1">
+							<calculationPeriodDatesReference href="floatingCalcPeriodDates1"/>
+							<resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+							<fixingDates>
+								<periodMultiplier>0</periodMultiplier>
+								<period>D</period>
+								<businessDayConvention>PRECEDING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>EUTA</businessCenter>
+								</businessCenters>
+								<dateRelativeTo href="floatingResetDates1"/>
+							</fixingDates>
+							<resetFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+							</resetFrequency>
+							<resetDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>EUTA</businessCenter>
+								</businessCenters>
+							</resetDatesAdjustments>
+						</resetDates>
+						<calculationPeriodAmount>
+							<calculation>
+								<notionalSchedule>
+									<notionalStepSchedule>
+										<initialValue>35000000</initialValue>
+										<currency>EUR</currency>
+									</notionalStepSchedule>
+								</notionalSchedule>
+								<floatingRateCalculation>
+									<floatingRateIndex>EUR-EONIA-OIS-COMPOUND</floatingRateIndex>
+								</floatingRateCalculation>
+								<dayCountFraction>ACT/360</dayCountFraction>
+							</calculation>
+						</calculationPeriodAmount>
+						<principalExchanges>
+							<initialExchange>false</initialExchange>
+							<finalExchange>false</finalExchange>
+							<intermediateExchange>false</intermediateExchange>
+						</principalExchanges>
+					</swapStream>
+				</swap>
+				<otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>EUR</currency>
+						<amount>0</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>EUR</currency>
+						<amount>2778.89</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<documentation>
+					<masterAgreement>
+						<masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+					</masterAgreement>
+				<contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>				
+			</trade>
+			<party id="partyA">
+				<partyId>MSLNGB2X</partyId>
+				<partyName>SELT</partyName>
+			</party>
+			<party id="partyB">
+				<partyId>NYKBDKKK</partyId>
+				<partyName>BB1</partyName>
+			</party>
+			<party id="broker">
+				<partyId>TULL_LN</partyId>
+				<partyName>SELT123</partyName>
+			</party>
+		</FpML>
+		<swbExtendedTradeDetails>
+			<swbTradeHeader>
+				<swbAutoSendForClearing>true</swbAutoSendForClearing>
+				<swbClientClearing>true</swbClientClearing>
+				<swbClearingHouse>
+					<!--
+          JIRA:TPT_103_001-694 - rendering an alternative BIC of LCHLGB22XXX for LCH Clearing House
+          when the deal is client cleared, and the clearing house BIC for LCH is LCHLGB22XXX.
+        -->
+					<partyId>LCHLGB22XXX</partyId>
+					<partyName>London Clearing House</partyName>
+				</swbClearingHouse>
+				<swbPartyClearingBroker>
+					<partyReference href="partyB"/>
+					<swbClearingBroker>
+						<partyId>CLR001BKLED3</partyId>
+						<!--partyName>Morgan Stanley Dean Witter</partyName-->
+					</swbClearingBroker>
+				</swbPartyClearingBroker>
+				<swbExecutingBroker href="partyA"/>
+				<swbClearingClient href="partyB"/>
+			</swbTradeHeader>
+			<swbProductTerm>
+				<periodMultiplier>10</periodMultiplier>
+				<period>Y</period>
+			</swbProductTerm>
+			<swbStubPosition>Start</swbStubPosition>
+			<swbStubLength href="fixedLeg">Short</swbStubLength>
+			<swbStubLength href="floatingLeg">Short</swbStubLength>
+			<swbEarlyTerminationProvision>
+				<swbOptionalEarlyTermination>
+					<swbOptionalEarlyTerminationDate>
+						<periodMultiplier>10</periodMultiplier>
+						<period>Y</period>
+					</swbOptionalEarlyTerminationDate>
+				</swbOptionalEarlyTermination>
+			</swbEarlyTerminationProvision>
+		</swbExtendedTradeDetails>
+	</swbStructuredTradeDetails>
+	<swbTradeEventReportingDetails>
+		<swbReportingRegimeInformation>
+			<swbJurisdiction>DoddFrank</swbJurisdiction>
+			<swbSupervisoryBodyCategory>BroadBased</swbSupervisoryBodyCategory>
+			<!--swbUniqueTransactionId>
+				<swbIssuer>1010000280</swbIssuer>
+				<swbTradeId>2015012807abc0150127100bbb001830</swbTradeId>
+			</swbUniqueTransactionId-->
+			<swbObligatoryReporting>true</swbObligatoryReporting>
+			<swbReportingCounterpartyReference href="partyA"/>
+		</swbReportingRegimeInformation>
+	</swbTradeEventReportingDetails>
+	<swbPrivatePartyTradeEventReportingDetails>
+		<swbPriceFormingEvent>true</swbPriceFormingEvent>
+		<swbPartyTradeInformation>
+			<swbExecutionDateTime>2015-01-28T12:55:52Z</swbExecutionDateTime>
+			<swbNonStandardTerms>false</swbNonStandardTerms>
+			<swbCollateralizationType>Partially</swbCollateralizationType>
+			<swbExecutionVenueType>SEF</swbExecutionVenueType>
+		</swbPartyTradeInformation>
+		<swbPartyReportingRegimeInformation>
+			<swbJurisdiction>DoddFrank</swbJurisdiction>
+			<swbReportingSpecification>
+				<swbReportingPurpose>PET</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+			<swbReportingSpecification>
+				<swbReportingPurpose>RT</swbReportingPurpose>
+				<swbReportingInstruction>Do Not Report</swbReportingInstruction>
+			</swbReportingSpecification>
+			<swbReportingSpecification>
+				<swbReportingPurpose>CONF</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+			<swbLargeSizeTrade>No</swbLargeSizeTrade>
+		</swbPartyReportingRegimeInformation>
+	</swbPrivatePartyTradeEventReportingDetails>
+</SWBML>

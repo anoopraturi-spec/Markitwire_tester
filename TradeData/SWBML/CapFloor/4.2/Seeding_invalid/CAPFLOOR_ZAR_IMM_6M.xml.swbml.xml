@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Sample trade for bug 34336-->
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>G448646289</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="z_madeup_SWDWS067BKA">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="z_madeup_SWDWS067BKB">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>CapFloor</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">G448646289</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">G448646289</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeInformation>
+            <partyReference href="partyA"/>
+          </partyTradeInformation>
+          <partyTradeInformation>
+            <partyReference href="partyB"/>
+          </partyTradeInformation>
+          <tradeDate>2009-12-07</tradeDate>
+        </tradeHeader>
+        <capFloor>
+	<capFloorStream id="someId">
+          <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="floatingCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-17</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+		<businessCenters>
+                    <businessCenter>ZAJO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2039-12-21</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>ZAJO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ZAJO</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+                <rollConvention>IMM</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates>
+              <calculationPeriodDatesReference href="floatingCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+		<paymentDaysOffset>
+                <periodMultiplier>88</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ZAJO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="resetDates">
+              <calculationPeriodDatesReference href="floatingCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ZAJO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="resetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ZAJO</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>15000000.00</initialValue>
+                    <currency>ZAR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>ZAR-JIBAR-SAFEX</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+			<spreadSchedule>
+                      <initialValue>0.0123123</initialValue>
+                    </spreadSchedule>
+                  <floorRateSchedule>
+                    <initialValue>0.02</initialValue>
+                    <buyer>Receiver</buyer>
+                    <seller>Payer</seller>
+                  </floorRateSchedule>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </capFloorStream>
+          <premium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>ZAR</currency>
+              <amount>1667.49</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2012-04-24</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ZAJO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </premium>
+		
+        </capFloor>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>TRY</currency>
+            <amount>0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>TWD</currency>
+            <amount>0.01</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2000</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>DWS067BKLEA1</partyId>
+        <partyName>SWDWS067BKA</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>DWS067BKLEB1</partyId>
+        <partyName>SWDWS067BKB</partyName>
+      </party>
+      <party id="broker">
+        <partyId>BrokerCode1</partyId>
+        <partyName>Best Brokerage Inc London</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbProductTerm>
+        <periodMultiplier>2</periodMultiplier>
+        <period>Y</period>
+      </swbProductTerm>
+      <swbMessageText>34336 CAPFLOOR_ZAR_IMM_6M</swbMessageText>
+          <swbStubPosition>Start</swbStubPosition>
+          <swbStubLength href="someId">Long</swbStubLength>
+<swbEarlyTerminationProvision>
+				<swbOptionalEarlyTermination>
+					<swbOptionalEarlyTerminationDate>
+						<periodMultiplier>4</periodMultiplier>
+						<period>Y</period>
+					</swbOptionalEarlyTerminationDate>
+					<swbOptionalEarlyTerminationFrequency>
+						<periodMultiplier>1</periodMultiplier>
+						<period>Y</period>
+					</swbOptionalEarlyTerminationFrequency>
+				</swbOptionalEarlyTermination>
+			</swbEarlyTerminationProvision>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

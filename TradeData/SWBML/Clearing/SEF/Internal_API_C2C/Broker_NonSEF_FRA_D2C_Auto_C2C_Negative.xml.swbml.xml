@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>_broker_tradeid_3556656667434</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="one">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="two">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>FRA</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2004-08-23</tradeDate>
+        </tradeHeader>
+        <fra>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <adjustedEffectiveDate id="resetDate">2014-08-29</adjustedEffectiveDate>
+          <adjustedTerminationDate>2015-02-27</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2014-08-29</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>NOOS</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset>
+            <periodMultiplier>-2</periodMultiplier>
+            <period>D</period>
+            <dayType>Business</dayType>
+            <businessDayConvention>NONE</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NOOS</businessCenter>
+            </businessCenters>
+            <dateRelativeTo href="resetDate"/>
+          </fixingDateOffset>
+          <dayCountFraction>ACT/360</dayCountFraction>
+          <calculationPeriodNumberOfDays>182</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>NOK</currency>
+            <amount>43000000</amount>
+          </notional>
+          <fixedRate>0.06</fixedRate>
+          <floatingRateIndex>NOK-NIBOR-NIBR</floatingRateIndex>
+          <indexTenor>
+            <periodMultiplier>6</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <indexTenor>
+            <periodMultiplier>3</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <fraDiscounting>ISDA</fraDiscounting>
+        </fra>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>CAD</currency>
+            <amount>10000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>CAD</currency>
+            <amount>10000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+        </documentation>
+      </trade>
+        <party id="partyA">
+                 <partyId>RVC043BKLEA1</partyId> 
+                 <partyName>RVC043bklegalentityA1</partyName> 
+        </party>
+        <party id="partyB">
+                   <partyId>RVC043BKLEB1</partyId> 
+                   <partyName>RVC043bklegalentityB1</partyName> 
+        </party>
+        <party id="broker">
+                <partyId>BrokerCode1</partyId> 
+                <partyName>RVC043brlegalentityA1</partyName> 
+        </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+	        <swbTradeHeader>
+			     <swbAutoProcessing>true</swbAutoProcessing>
+				<swbAutoSendForClearing>true</swbAutoSendForClearing>
+				<swbClientClearing>true</swbClientClearing>
+				<swbClearingHouse>
+					<partyId>LCHLGB22XXX</partyId>
+				</swbClearingHouse>
+				<swbExecutingBroker href="partyA"/>
+				<swbClearingClient href="partyB"/>
+				<!--swbAnonymousTrade>false</swbAnonymousTrade-->
+			</swbTradeHeader>
+      <swbMessageText>No message</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+   <!--swbTradeEventReportingDetails>
+         <swbReportingRegimeInformation>
+           <swbJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swbJurisdiction>
+           <swbSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>
+          <swbUniqueTransactionId>
+            <swbIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101BRKTEST</swbIssuer>
+            <swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">cver59676566767</swbTradeId>
+          </swbUniqueTransactionId>
+          <swbObligatoryReporting>true</swbObligatoryReporting>
+          <swbReportingCounterpartyReference href="partyA"/>
+        <swbMandatoryClearingIndicator>true</swbMandatoryClearingIndicator>
+        </swbReportingRegimeInformation>
+   </swbTradeEventReportingDetails-->
+               <swbPrivatePartyTradeEventReportingDetails>
+        <swbPartyReference href="broker" /> 
+        <swbPriceFormingEvent>true</swbPriceFormingEvent>
+       <swbPartyTradeInformation>
+       <!--swbTimestamps>
+             <swbConfirmed>2013-01-16T00:00:00Z</swbConfirmed> 
+        </swbTimestamps-->
+        <swbExecutionDateTime>2013-01-08T09:11:17Z</swbExecutionDateTime> 
+         <swbNonStandardTerms>true</swbNonStandardTerms> 
+        <swbCollateralizationType>Fully</swbCollateralizationType> 
+        <swbExecutionVenueType>OffFacility</swbExecutionVenueType> 
+        <swbVerificationMethod>Electronic</swbVerificationMethod> 
+        <!--swbConfirmationMethod>Electronic</swbConfirmationMethod--> 
+        </swbPartyTradeInformation>
+      <swbPartyReportingRegimeInformation>
+      <swbJurisdiction>DoddFrank</swbJurisdiction> 
+        <swbSupervisoryBodyCategory>CFTC</swbSupervisoryBodyCategory> 
+     <swbEventId>
+        <swbBulkProcessingEventId>1234</swbBulkProcessingEventId> 
+        </swbEventId>
+       <!--swbRelatedTradeId>
+        <swbIssuer>1234567890</swbIssuer> 
+        <swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">123456789012345678901234567890WE</swbTradeId> 
+        <swbRelationshipType>BlockUSI</swbRelationshipType> 
+        </swbRelatedTradeId-->
+        <swbEndUserException>false</swbEndUserException> 
+       <!--swbReportingSpecification>
+        <swbReportingPurpose>RT</swbReportingPurpose> 
+        <swbReportingInstruction>Yes</swbReportingInstruction> 
+        </swbReportingSpecification>
+       <swbReportingSpecification>
+        <swbReportingPurpose>PET</swbReportingPurpose> 
+        <swbReportingInstruction>Yes</swbReportingInstruction> 
+       
+        </swbReportingSpecification-->
+     <swbLargeSizeTrade>Yes</swbLargeSizeTrade>
+        </swbPartyReportingRegimeInformation>
+      </swbPrivatePartyTradeEventReportingDetails>
+</SWBML>

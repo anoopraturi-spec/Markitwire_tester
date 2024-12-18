@@ -1,0 +1,226 @@
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>_broker_tradeid_</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>OIS</swbProductType>
+    <FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">38086279</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">38086279</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2023-05-26</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2023-05-29</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2023-08-29</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDaysOffset>
+                <periodMultiplier>1</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLegResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>1000000</initialValue>
+                    <currency>CAD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>CAD-CORRA-OIS Compound</floatingRateIndex>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="fixedLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2023-05-29</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2023-08-29</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="fixedLegPaymentDates">
+              <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDaysOffset>
+                <periodMultiplier>1</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>1000000</initialValue>
+                    <currency>CAD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.02</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+        </swap>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>10000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>10000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2021</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT19BKLEA1</partyId>
+        <partyName>SWROBOT19bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT19BKLEB1</partyId>
+        <partyName>SWROBOT19bklegalentityB1</partyName>
+      </party>
+      <party id="broker">
+        <partyId>BBroker</partyId>
+        <partyName>Test Broker</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbProductTerm>
+        <periodMultiplier>1</periodMultiplier>
+        <period>Y</period>
+      </swbProductTerm>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

@@ -1,0 +1,290 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-4" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4 swbml-eqd-main-4-4.xsd">
+
+  <swbHeader>
+    <swbBrokerTradeId>12345</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href ="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  
+  <swbStructuredTradeDetails>
+    <swbProductType>Index Dividend Swap</swbProductType>
+    <FpML version="4-4" xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+       <trade>
+
+      <tradeHeader>
+        <partyTradeIdentifier>
+          <partyReference href="partyA"/>
+          <tradeId tradeIdScheme="http://www.icap.com">12345</tradeId>
+        </partyTradeIdentifier>
+        <partyTradeIdentifier>
+          <partyReference href="partyB"/>
+          <tradeId tradeIdScheme="http://www.icap.com">12345</tradeId>
+        </partyTradeIdentifier>
+        <partyTradeInformation>
+          <partyReference href="partyA"/>
+          <trader>Jack Trader</trader>
+        </partyTradeInformation>
+        <partyTradeInformation>
+          <partyReference href="partyB"/>
+          <trader>Jill Trader</trader>
+        </partyTradeInformation>
+        <tradeDate>2007-02-20</tradeDate>
+      </tradeHeader>
+
+       <dividendSwapTransactionSupplement>
+          <dividendLeg>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTSE</instrumentId>
+                  <description>FTSE 100 INDEX</description>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId>
+                </index>
+                <openUnits>1500</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementCurrency>GBP</settlementCurrency>
+            <declaredCashDividendPercentage>1.00</declaredCashDividendPercentage>
+            <declaredCashEquivalentDividendPercentage>0.90</declaredCashEquivalentDividendPercentage>
+            <dividendPeriod id="d1">
+              <unadjustedStartDate>2007-12-21</unadjustedStartDate>
+              <unadjustedEndDate id="e1">2008-12-19</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>1.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e1"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d2">
+              <unadjustedStartDate>2008-12-19</unadjustedStartDate>
+              <unadjustedEndDate id="e2">2009-12-18</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>2.00</fixedStrike>
+              <paymentDate id="p2">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e2"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d3">
+              <unadjustedStartDate>2009-12-18</unadjustedStartDate>
+              <unadjustedEndDate id="e3">2010-12-17</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>3.00</fixedStrike>
+              <paymentDate id="p3">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e3"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d4">
+              <unadjustedStartDate>2010-12-17</unadjustedStartDate>
+              <unadjustedEndDate id="e4">2011-12-16</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>4.00</fixedStrike>
+              <paymentDate id="p4">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e4"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d5">
+              <unadjustedStartDate>2011-12-16</unadjustedStartDate>
+              <unadjustedEndDate id="e5">2012-12-21</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>5.00</fixedStrike>
+              <paymentDate id="p5">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e5"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d6">
+              <unadjustedStartDate>2012-12-21</unadjustedStartDate>
+              <unadjustedEndDate id="e6">2013-12-20</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>6.00</fixedStrike>
+              <paymentDate id="p6">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e6"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+          </dividendLeg>
+          <fixedLeg>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>1500.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p1"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>3000.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p2"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>4500.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p3"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>6000.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p4"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>7500.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p5"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>9000.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p6"/>
+              </paymentDate>
+            </fixedPayment>
+          </fixedLeg>
+        </dividendSwapTransactionSupplement>
+      
+      <otherPartyPayment>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="broker"/>
+        <paymentAmount>
+          <currency>EUR</currency>
+          <amount>10000</amount>
+        </paymentAmount>
+      </otherPartyPayment>
+      
+      <otherPartyPayment>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="broker"/>
+        <paymentAmount>
+          <currency>EUR</currency>
+          <amount>9000</amount>
+        </paymentAmount>
+      </otherPartyPayment>
+      
+      <brokerPartyReference href="broker"/>
+      
+      <documentation>
+        <brokerConfirmation>
+          <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">2006DividendSwapEuropeanInterdealer</brokerConfirmationType>
+      </brokerConfirmation>
+      </documentation>
+    </trade>
+   
+    <party id="partyA">
+      <partyId>GSCMUS33</partyId>
+      <partyName>Goldman Sachs International</partyName>
+    </party>
+    
+    <party id="partyB">
+      <partyId>UBSWGB2L</partyId>
+      <partyName>UBS AG, London Branch</partyName>
+    </party>
+    
+    <party id="broker">
+      <partyId>ICAPGB2L</partyId>
+      <partyName>ICAP London</partyName>
+    </party>
+    
+  </FpML>
+  
+  <swbExtendedTradeDetails>
+    <swbMessageText>This is a EUR Share Dividend Swap</swbMessageText>
+    <swbDividendSwapDetails>
+      <swbBreakOutTrade>1</swbBreakOutTrade>
+    </swbDividendSwapDetails>
+  </swbExtendedTradeDetails> 
+
+    
+  </swbStructuredTradeDetails>
+
+</SWBML>          
+

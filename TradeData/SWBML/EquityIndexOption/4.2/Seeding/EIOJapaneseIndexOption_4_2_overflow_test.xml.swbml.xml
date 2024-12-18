@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-main-4-2.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>12345</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Equity Index Option</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.icap.com">12345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.icap.com">12345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeInformation>
+            <partyReference href="partyA"/>
+            <trader>Jack Trader</trader>
+          </partyTradeInformation>
+          <partyTradeInformation>
+            <partyReference href="partyB"/>
+            <trader>Jill Trader</trader>
+          </partyTradeInformation>
+          <tradeDate>2005-01-18</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <index>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.TOPX</instrumentId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TYO</relatedExchangeId>
+              </index>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2006-06-09</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityEuropeanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation>
+<!-- empty equityValuation Element -->
+            </equityValuation>
+            <settlementCurrency>JPY</settlementCurrency>
+            <settlementType>Cash</settlementType>
+          </equityExercise>
+          <strike>
+            <strikePrice>1325.0</strikePrice>
+          </strike>
+          <numberOfOptions>900999999.99</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>JPY</currency>
+              <amount>13514999999</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2005-01-20</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>JPY</currency>
+              <amount>15.0</amount>
+            </pricePerOption>
+          </equityPremium>
+        </equityOptionTransactionSupplement>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>JPY</currency>
+            <amount>10000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>JPY</currency>
+            <amount>9000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+        <documentation>
+          <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2005EquityJapaneseInterdealer</brokerConfirmationType>
+          </brokerConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+                <partyId>_recip1_pid_</partyId>
+					<partyName>_recip1_pname_</partyName>
+            </party>
+            <party id="partyB">
+                <partyId>_recip2_pid_</partyId>
+					<partyName>_recip2_pname_</partyName>
+            </party>
+      <party id="broker">
+        <partyId>ICAPGB2L</partyId>
+        <partyName>ICAP London</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>This is a standard Equity Index Option Trade with delta cross</swbMessageText>
+      <swbDeltaCross>
+        <buyerPartyReference href="partyB"/>
+        <sellerPartyReference href="partyA"/>
+        <future>
+          <instrumentId instrumentIdScheme="http://www.swapswire.com/spec/2005/future-id-1-0">TOPIX PRICE INDEX Future</instrumentId>
+          <maturity>2006-06-17</maturity>
+        </future>
+        <swbPrice>
+          <currency>JPY</currency>
+          <amount>1300.0</amount>
+        </swbPrice>
+        <swbQuantity>45050</swbQuantity>
+        <swbDelta>0.5</swbDelta>
+      </swbDeltaCross>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

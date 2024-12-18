@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+
+  <swbHeader>
+		<swbBrokerTradeId>_broker_tradeid_</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="_recip1_bid_">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="_recip2_bid_">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+  
+  <swbStructuredTradeDetails>
+    <swbProductType>FRA</swbProductType>
+    
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+      <trade>
+        
+        <tradeHeader>
+					<partyTradeIdentifier>
+						<partyReference href="partyA"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeIdentifier>
+						<partyReference href="partyB"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+					</partyTradeIdentifier>
+					<tradeDate>2004-08-23</tradeDate>
+        </tradeHeader>
+
+                
+        
+        <fra>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <adjustedEffectiveDate id="resetDate">2004-09-27</adjustedEffectiveDate>
+          <adjustedTerminationDate>2004-12-29</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2004-09-27</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>GBLO</businessCenter>
+                <businessCenter>USNY</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset><periodMultiplier>-2</periodMultiplier><period>D</period><dayType>Business</dayType><businessDayConvention>NONE</businessDayConvention><businessCenters>
+              <businessCenter>GBLO</businessCenter>
+            </businessCenters><dateRelativeTo href="resetDate"/></fixingDateOffset>
+          <dayCountFraction>ACT/360</dayCountFraction>
+          <calculationPeriodNumberOfDays>93</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>USD</currency>
+            <amount>100000000.0</amount>
+          </notional>
+          <fixedRate>0.05999999</fixedRate>
+          <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+          
+            <indexTenor>
+            <periodMultiplier>3</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          
+          <fraDiscounting>ISDA</fraDiscounting>
+        </fra>
+
+        
+        
+        
+          <otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+        
+          <otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+        
+        
+        
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">AFB/FBF</masterAgreementType>
+          </masterAgreement>
+        </documentation>
+        
+      </trade>
+      
+        <party id="partyA">
+					<partyId>_recip1_pid_</partyId>
+					<partyName>_recip1_pname_</partyName>
+				</party>
+      
+        <party id="partyB">
+					<partyId>_recip2_pid_</partyId>
+					<partyName>_recip2_pname_</partyName>
+				</party>
+      
+        <party id="broker">
+					<partyId>TestBrokerCode1</partyId>
+					<partyName>Best Brokerage Inc London</partyName>
+				</party>
+      
+    </FpML>
+
+    
+    <swbExtendedTradeDetails>
+      
+      <swbMessageText>brid: _broker_tradeid_, File: FRA_USD_AFB_MASTER_SWBML_42</swbMessageText>
+      
+      
+      
+      
+    </swbExtendedTradeDetails>
+
+  </swbStructuredTradeDetails>
+
+</SWBML>
+

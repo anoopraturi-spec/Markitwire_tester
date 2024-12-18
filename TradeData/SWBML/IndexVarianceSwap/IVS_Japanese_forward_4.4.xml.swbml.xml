@@ -1,0 +1,140 @@
+<?xml version="1.0"?>
+<!-- pyapi: submit_only="true" -->
+<SWBML xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-4" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4 swbml-eqd-main-4-4.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>12345</swbBrokerTradeId>
+    <swbBrokerLegId>2/3</swbBrokerLegId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Index Variance Swap</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-4" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.icap.com">12345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.icap.com">12345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeInformation>
+            <partyReference href="partyA"/>
+            <trader>Jack Trader</trader>
+          </partyTradeInformation>
+          <partyTradeInformation>
+            <partyReference href="partyB"/>
+            <trader>Jill Trader</trader>
+          </partyTradeInformation>
+          <tradeDate>2006-08-29</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <varianceLeg>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.TOPX</instrumentId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TYO</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2006-12-08</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </equityValuation>
+            <equityAmount>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>JPY</currency>
+                  <amount>214285.71</amount>
+                </varianceAmount>
+                <varianceStrikePrice>12.25</varianceStrikePrice>
+                <expectedN>66</expectedN>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>1500000.0</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>4</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2006-09-01</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount>
+          </varianceLeg>
+        </equitySwapTransactionSupplement>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>JPY</currency>
+            <amount>20000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>JPY</currency>
+            <amount>19000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+        <documentation>
+          <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2006VarianceSwapJapaneseInterdealer</brokerConfirmationType>
+          </brokerConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT48BKLEA1</partyId>
+        <partyName>ROBOT48bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT48BKLEB1</partyId>
+        <partyName>ROBOT48bklegalentityB1</partyName>
+      </party>
+      <party id="broker">
+        <partyId>ICAPGB2L</partyId>
+        <partyName>ICAP London</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>This is a forward starting Index Variance Swap deal with cash settlement payment date of Valuation Date + 4 currency business days.</swbMessageText>
+      <swbVarianceSwapDetails>
+        <volatilityStrikePrice>3.5</volatilityStrikePrice>
+        <swbExpectedNOverride>false</swbExpectedNOverride>
+      </swbVarianceSwapDetails>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

@@ -1,0 +1,107 @@
+<SWBML xmlns="http://www.markitserv.com/swml-5-11" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="5-11" xsi:schemaLocation="http://www.markitserv.com/swml-5-11 swbml-repo-main-5-11.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>_broker_tradeid_ku</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swStructuredTradeDetails>
+    <swProductType>Repurchase</swProductType>
+    <dataDocument xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-11" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">38070402</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">38070402</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2022-05-13</tradeDate>
+        </tradeHeader>
+        <repo>
+          <productType>Repurchase</productType>
+          <floatingRateCalculation>
+            <floatingRateIndex>EUR-EURIBOR</floatingRateIndex>
+            <spreadSchedule>
+              <initialValue>3.4526</initialValue>
+            </spreadSchedule>
+          </floatingRateCalculation>
+          <dayCountFraction>ACT/360</dayCountFraction>
+          <duration>Open</duration>
+          <initialMargin>
+            <marginType>Instrument</marginType>
+            <margin>
+              <haircut>-0.2276</haircut>
+            </margin>
+          </initialMargin>
+          <nearLeg id="Purchase">
+            <buyerPartyReference href="partyB"/>
+            <sellerPartyReference href="partyA"/>
+            <settlementDate>
+              <adjustableDate>
+                <unadjustedDate>2022-05-13</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </settlementDate>
+            <settlementAmount>
+              <currency>EUR</currency>
+              <amount>134567898765.450</amount>
+            </settlementAmount>
+            <deliveryMethod>DeliveryVersusPayment</deliveryMethod>
+            <collateral>
+              <quantity>134526757489</quantity>
+              <assetReference href="Collateral"/>
+            </collateral>
+          </nearLeg>
+          <equity id="Collateral">
+            <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/external/instrument-id-CUSIP-1-0">912828P46</instrumentId>
+            <currency>EUR</currency>
+          </equity>
+        </repo>
+		<otherPartyPayment>
+			<payerPartyReference href="partyA"/>
+			<receiverPartyReference href="broker"/>
+			<paymentAmount>
+			    <currency>EUR</currency>
+				<amount>123</amount>
+			</paymentAmount>
+		</otherPartyPayment>
+		<otherPartyPayment>
+			<payerPartyReference href="partyB"/>
+			<receiverPartyReference href="broker"/>
+			<paymentAmount>
+				<currency>EUR</currency>
+				<amount>123</amount>
+			</paymentAmount>
+		</otherPartyPayment>		
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">GMRA</masterAgreementType>
+          </masterAgreement>
+        </documentation>
+      </trade>
+	 <party id="broker">
+		<partyId partyIdScheme="http://www.markitwire.com/spec/2021/coding-scheme/party-id">BrokerCode1</partyId>
+		<partyName>Broker</partyName>
+		</party>	  
+      <party id="partyA">
+        <partyId partyIdScheme="http://www.markitwire.com/spec/2021/coding-scheme/party-id">TST086BKLEA1</partyId>
+        <partyName>TST086bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId partyIdScheme="http://www.markitwire.com/spec/2021/coding-scheme/party-id">TST086BKLEB1</partyId>
+        <partyName>TST086bklegalentityB1</partyName>
+      </party>
+    </dataDocument>
+
+  </swStructuredTradeDetails>
+</SWBML>

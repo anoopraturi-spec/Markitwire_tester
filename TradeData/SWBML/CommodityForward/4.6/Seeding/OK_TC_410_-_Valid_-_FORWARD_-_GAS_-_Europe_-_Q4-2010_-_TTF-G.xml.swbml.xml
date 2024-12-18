@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
+<!-- pyapi: submit_only="true"-->
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-com-main-4-6.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>abc</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="JAron">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="MS">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Commodity Forward</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">12345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">12345</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2008-10-14</tradeDate>
+        </tradeHeader>
+        <commoditySwap>
+          <effectiveDate>
+            <adjustableDate>
+              <unadjustedDate>2010-10-01</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </effectiveDate>
+          <terminationDate>
+            <adjustableDate>
+              <unadjustedDate>2010-12-31</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </terminationDate>
+          <settlementCurrency>EUR</settlementCurrency>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodsSchedule id="fixedLegCalculationPeriods">
+              <periodMultiplier>1</periodMultiplier>
+              <period>T</period>
+              <balanceOfFirstPeriod>false</balanceOfFirstPeriod>
+            </calculationPeriodsSchedule>
+            <fixedPrice>
+              <price>36.0</price>
+              <priceCurrency>EUR</priceCurrency>
+              <priceUnit>MW</priceUnit>
+            </fixedPrice>
+            <quantityReference href="deliveryQuantity"/>
+            <masterAgreementPaymentDates>true</masterAgreementPaymentDates>
+          </fixedLeg>
+          <gasPhysicalLeg id="gasLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <deliveryPeriods>
+              <calculationPeriodsScheduleReference href="fixedLegCalculationPeriods"/>
+            </deliveryPeriods>
+            <gas>
+              <type>NaturalGas</type>
+            </gas>
+            <deliveryConditions>
+              <deliveryPoint>TTF-G</deliveryPoint>
+              <deliveryType>Firm</deliveryType>
+            </deliveryConditions>
+            <deliveryQuantity id="deliveryQuantity">
+              <physicalQuantity>
+                <quantityUnit>MW</quantityUnit>
+                <quantityFrequency>PerCalendarDay</quantityFrequency>
+                <quantity>40</quantity>
+              </physicalQuantity>
+              <totalPhysicalQuantity>
+                <quantityUnit>MW</quantityUnit>
+                <quantity>3680</quantity>
+              </totalPhysicalQuantity>
+            </deliveryQuantity>
+          </gasPhysicalLeg>
+        </commoditySwap>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>1000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>900</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+      </trade>
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>TestBrokerCode1</partyId>
+        <partyName>ICAP London</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>OK_TC 410 - Valid - FORWARD - GAS - Q4 2010 - Europe - TTF-G</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

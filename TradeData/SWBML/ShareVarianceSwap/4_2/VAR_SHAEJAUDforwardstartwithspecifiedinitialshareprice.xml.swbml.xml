@@ -1,0 +1,130 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-main-4-2.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>12345</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Share Variance Swap</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">83315</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">83315</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2007-07-03</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <varianceLeg>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">TLS.AX</instrumentId>
+                </equity>
+              </singleUnderlyer>
+            </underlyer>
+            <equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2008-12-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </equityValuation>
+            <equityAmount>
+              <variance>
+                <initialLevel>45.0</initialLevel>
+                <varianceAmount>
+                  <currency>AUD</currency>
+                  <amount>9090.91</amount>
+                </varianceAmount>
+                <varianceStrikePrice>484.0</varianceStrikePrice>
+                <expectedN>362</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                <vegaNotionalAmount>400000.0</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2007-07-19</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount>
+          </varianceLeg>
+        </equitySwapTransactionSupplement>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>EUR</currency>
+            <amount>10000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>EUR</currency>
+            <amount>9000</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+        <documentation>
+          <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2007VarianceSwapAsiaExcludingJapan</brokerConfirmationType>
+          </brokerConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT48BKLEA1</partyId>
+        <partyName>SWROBOT48bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT48BKLEB1</partyId>
+        <partyName>SWROBOT48bklegalentityB1</partyName>
+      </party>
+      <party id="broker">
+        <partyId>BrokerCode1</partyId>
+        <partyName>SWDWS015brlegalentityA1</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>AUD Share Variance Swap forward starting and specified initial share price</swbMessageText>
+      <swbVarianceSwapDetails>
+        <volatilityStrikePrice>22.0</volatilityStrikePrice>
+        <swbExpectedNOverride>false</swbExpectedNOverride>
+      </swbVarianceSwapDetails>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

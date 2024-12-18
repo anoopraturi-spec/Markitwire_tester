@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWBML version="5-3" xmlns="http://www.markitserv.com/swml" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.markitserv.com/swml file:///C:/p4_1666_UKMSERV068/dev/api/files/swbml-generic-main-5-3.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>BR6</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<!--swbTradeSource>Voice</swbTradeSource-->
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+	<swStructuredTradeDetails>
+		<swProductType>Generic Product</swProductType>
+		<dataDocument xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-3" xsi:type="DataDocument">
+			<trade>
+				<tradeHeader>
+					<partyTradeIdentifier>
+						<partyReference href="partyA"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3655780</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeIdentifier>
+						<partyReference href="partyB"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3655780</tradeId>
+					</partyTradeIdentifier>
+					<tradeDate>2012-03-28</tradeDate>
+				</tradeHeader>
+				<sw:swGenericProduct xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:sw="http://www.markitserv.com/swml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+				          <primaryAssetClass>InterestRate</primaryAssetClass>
+				          <productType>Generic Product</productType>
+				          <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:Exotic</productId>
+				          <embeddedOptionType>CancellableProvision</embeddedOptionType>
+				          <buyerPartyReference href="partyA"/>
+				          <sellerPartyReference href="partyB"/>
+				          <premium>
+				            <payerPartyReference href="partyA"/>
+				            <receiverPartyReference href="partyB"/>
+				            <paymentAmount>
+				              <currency>COP</currency>
+				              <amount>2323.00</amount>
+				            </paymentAmount>
+				            <paymentDate>
+				              <adjustableDate>
+				                <unadjustedDate>9999-01-01</unadjustedDate>
+				                <dateAdjustments>
+				                  <businessDayConvention>NotApplicable</businessDayConvention>
+				                </dateAdjustments>
+				              </adjustableDate>
+				            </paymentDate>
+				          </premium>
+				          <effectiveDate>
+				            <unadjustedDate>2013-10-01</unadjustedDate>
+				          </effectiveDate>
+				          <expirationDate>
+				            <unadjustedDate>2013-10-17</unadjustedDate>
+				          </expirationDate>
+				          <terminationDate>
+				            <unadjustedDate>2014-03-14</unadjustedDate>
+				          </terminationDate>
+				          <underlyer id="UnderlierID_1">
+				            <bond>
+				              <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-"/>
+				              <description>Bond</description>
+				              <currency/>
+				            </bond>
+				            <payerPartyReference href="partyA"/>
+				            <receiverPartyReference href="partyB"/>
+				          </underlyer>
+				          <notional id="NotionalID_1">
+				            <currency>CHW</currency>
+				            <amount>3000000</amount>
+				          </notional>
+				          <optionType>Floor</optionType>
+				          <settlementCurrency id="SettlCurID_1">BZD</settlementCurrency>
+				          <sw:swOptionStrike>
+				            <sw:swStrikePrice>2323.000000</sw:swStrikePrice>
+				            <sw:swStrikeUnits>MJ</sw:swStrikeUnits>
+				          </sw:swOptionStrike>
+				          <sw:swOptionStyle>American</sw:swOptionStyle>
+				          <sw:swOptionFirstExerciseDate>2013-10-30</sw:swOptionFirstExerciseDate>
+						  <sw:swSettlementType>Election</sw:swSettlementType>
+        </sw:swGenericProduct>
+				<otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>10000.0</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>9000.0</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<brokerPartyReference href="broker"/>
+				<!--collateral>
+					<independentAmount>
+						<payerPartyReference href="partyA"/>
+						<receiverPartyReference href="partyB"/>
+						<paymentDetail>
+							<paymentAmount>
+								<currency>EUR</currency>
+								<amount>123456</amount>
+							</paymentAmount>
+						</paymentDetail>
+					</independentAmount>
+				</collateral-->
+			</trade>
+			<party id="partyA">
+				              <partyId>DPC083BKLEA3R</partyId>
+				              <partyName>DPC083bklegalentityA3_REP</partyName>
+				            </party>
+				            <party id="partyB">
+				              <partyId>DPC083BKLEB3R</partyId>
+				              <partyName>DPC083bklegalentityB3_REP</partyName>
+				            </party>
+				            <party id="broker">
+				        <partyId>BrokerCode1</partyId> 
+	        <partyName>DPC083brlegalentityA1_REP</partyName>
+	        </party>
+		</dataDocument>
+		<swExtendedTradeDetails>
+			<swTradeHeader>
+				<swbAutoSendForClearing>false</swbAutoSendForClearing>
+			</swTradeHeader>
+			<swbProductTerm>
+				<fpml:periodMultiplier>2</fpml:periodMultiplier>
+				<fpml:period>W</fpml:period>
+			</swbProductTerm>
+			<swbMessageText>Thanks for using MS</swbMessageText>
+		</swExtendedTradeDetails>
+	</swStructuredTradeDetails>
+	<swbTradeEventReportingDetails>
+	      <swbReportingRegimeInformation>
+	        <swbJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swbJurisdiction>
+	        <swbSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">Mixed</swbSupervisoryBodyCategory>
+		      <!--swbUniqueTransactionId>
+		        <swbIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101BRKTEST</swbIssuer>
+		        <swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">661</swbTradeId>
+		      </swbUniqueTransactionId-->
+		      <swbObligatoryReporting>true</swbObligatoryReporting>
+		      <swbReportingCounterpartyReference href="partyA"/>
+      <swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+	       	      </swbReportingRegimeInformation>
+	       <swbPriceNotation id="PriceID_1">
+	       <swbAmount>23.230000</swbAmount>
+	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Percentage</swbUnit>
+	       </swbPriceNotation>
+	       <swbPriceNotation id="PriceID_2">
+	       	       <swbAmount>0.044000</swbAmount>
+	       	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Percentage</swbUnit>
+	       </swbPriceNotation>
+	       <swbPriceNotation id="PriceID_3">
+	       	       	       <swbAmount>0.044000</swbAmount>
+	       	       	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">BasisPoints</swbUnit>
+	       </swbPriceNotation>
+	      
+	       <swbAdditionalPriceNotation id="AdditionalPriceID_1">
+	       <swbAmount>444444.000000</swbAmount>
+	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Price</swbUnit>
+	       </swbAdditionalPriceNotation>
+	       <swbAdditionalPriceNotation id="AdditionalPriceID_2">
+	       <swbAmount>0.9999999999</swbAmount>
+	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Percentage</swbUnit>
+</swbAdditionalPriceNotation>
+<swbAdditionalPriceNotation id="AdditionalPriceID_3">
+	       <swbAmount>0.055000</swbAmount>
+	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Percentage</swbUnit>
+</swbAdditionalPriceNotation>
+
+    </swbTradeEventReportingDetails>
+</SWBML>

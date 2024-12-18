@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
+<!-- pyapi: submit_only="true"-->
+<!--  pyapi: submit_only="true" -->
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:fpml-annotation="http://www.fpml.org/annotation" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-com-main-4-6.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>abc</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="JAron">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="UBS">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Commodity Forward</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.PartyA.com/com-trade-id">1234</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.PartyB.com/com-trade-id">2345</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-01-28</tradeDate>
+        </tradeHeader>
+        <commodityForward>
+          <valueDate id="valueDate">
+            <adjustableDate>
+              <unadjustedDate>2009-05-12</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <businessCenters>
+                  <businessCenter id="cashSettlementHolidayCentre">USNY</businessCenter>
+                  <businessCenter businessCenterScheme="http://www.markit.com/spec/2009/business-center" id="physicalSettlementHolidayCentre">JM UK POOL-RHODIUM (SPONGE)</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </adjustableDate>
+          </valueDate>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <fixedPrice>
+              <price>1295.00</price>
+              <priceCurrency>USD</priceCurrency>
+              <priceUnit>ozt</priceUnit>
+            </fixedPrice>
+            <quantityReference href="deliveryQuantity"/>
+            <paymentDates>
+              <relativeDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valueDate"/>
+              </relativeDate>
+            </paymentDates>
+          </fixedLeg>
+          <bullionPhysicalLeg id="bullionLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <bullionType>RhodiumSponge</bullionType>
+            <deliveryLocation>JM UK Pool</deliveryLocation>
+            <physicalQuantity id="deliveryQuantity">
+              <quantityUnit>ozt</quantityUnit>
+              <quantityFrequency>Term</quantityFrequency>
+              <quantity>1000.0</quantity>
+            </physicalQuantity>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valueDate"/>
+              </relativeDate>
+            </settlementDate>
+          </bullionPhysicalLeg>
+        </commodityForward>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>350.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>375.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+      </trade>
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>SWAP_LN</partyId>
+        <partyName>Markit Wire Broker</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>Rhodium Forward May 12 2009 - JM UK Pool</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

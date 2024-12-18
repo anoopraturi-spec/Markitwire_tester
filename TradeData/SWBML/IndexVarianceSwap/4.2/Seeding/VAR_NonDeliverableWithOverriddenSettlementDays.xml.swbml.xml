@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<!-- pyapi: submit_only="true" -->
+<SWBML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-main-4-2.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>G552815901</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>2</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="z_madeup_SWDWS067BKA">
+      <partyReference href="partyA" />
+    </swbRecipient>
+    <swbRecipient id="z_madeup_SWDWS067BKB">
+      <partyReference href="partyB" />
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Index Variance Swap</swbProductType>
+    <FpML version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-main-4-2.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA" />
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">G552815901</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB" />
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">G552815901</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeInformation>
+            <partyReference href="partyA" />
+          </partyTradeInformation>
+          <partyTradeInformation>
+            <partyReference href="partyB" />
+          </partyTradeInformation>
+          <tradeDate>2009-10-05</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <buyerPartyReference href="partyA" />
+          <sellerPartyReference href="partyB" />
+          <varianceLeg>
+            <payerPartyReference href="partyA" />
+            <receiverPartyReference href="partyB" />
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.AXJO</instrumentId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2011-10-21</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </equityValuation>
+            <equityAmount>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>HKD</currency>
+                  <amount>0.73</amount>
+                </varianceAmount>
+                <varianceStrikePrice>225</varianceStrikePrice>
+                <expectedN>518</expectedN>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>22</vegaNotionalAmount>
+                <fxFeature>
+                  <referenceCurrency>AUD</referenceCurrency>
+                  <crossCurrency>
+                    <fxSpotRateSource>
+                      <primaryRateSource>
+                        <rateSource>Reuters</rateSource>
+                        <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">HSRA</rateSourcePage>
+                      </primaryRateSource>
+                      <fixingTime>
+                        <hourMinuteTime>14:10:00</hourMinuteTime>
+                        <businessCenter>AUSY</businessCenter>
+                      </fixingTime>
+                    </fxSpotRateSource>
+                  </crossCurrency>
+                </fxFeature>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>5</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate" />
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-10-05</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount>
+          </varianceLeg>
+        </equitySwapTransactionSupplement>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA" />
+          <receiverPartyReference href="broker" />
+          <paymentAmount>
+            <currency>HKD</currency>
+            <amount>11</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB" />
+          <receiverPartyReference href="broker" />
+          <paymentAmount>
+            <currency>HKD</currency>
+            <amount>12</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker" />
+        <documentation>
+          <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2007VarianceSwapAsiaExcludingJapan</brokerConfirmationType>
+          </brokerConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>DWS067BKLEA1</partyId>
+        <partyName>SWDWS067BKA</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>DWS067BKLEB1</partyId>
+        <partyName>SWDWS067BKB</partyName>
+      </party>
+      <party id="broker">
+        <partyId>BrokerCode1</partyId>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>36134 VIS SANDP AUS NON DELIVER</swbMessageText>
+      <swbVarianceSwapDetails>
+        <volatilityStrikePrice>15</volatilityStrikePrice>
+        <swbExpectedNOverride>false</swbExpectedNOverride>
+        <swbSettlementCurrencyVegaNotionalAmount>11</swbSettlementCurrencyVegaNotionalAmount>
+        <swbVegaFxSpotRate>2</swbVegaFxSpotRate>
+      </swbVarianceSwapDetails>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

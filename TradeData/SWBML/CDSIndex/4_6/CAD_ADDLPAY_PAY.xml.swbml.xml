@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<SWBML version="4-1"  xmlns="http://www.fpml.org/2004/FpML-4-1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2004/FpML-4-1 swbml-main-4-1.xsd">
+
+	<swbHeader>
+		<swbBrokerTradeId>_broker_tradeid_</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+	<swbStructuredTradeDetails>
+		<swbProductType>CDS Index</swbProductType>
+		<FpML version="4-1" xmlns="http://www.fpml.org/2004/FpML-4-1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2004/FpML-4-1 fpml-main-4-1.xsd" xsi:type="DataDocument">
+			<trade>
+				<tradeHeader>
+					<partyTradeIdentifier>
+						<partyReference href="partyA"/>
+						<tradeId tradeIdScheme="http://www.icap.com">_broker_tradeid_</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeIdentifier>
+						<partyReference href="partyB"/>
+						<tradeId tradeIdScheme="http://www.icap.com">_broker_tradeid_</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeInformation>
+						<partyReference href="partyA"/>
+					</partyTradeInformation>
+					<partyTradeInformation>
+						<partyReference href="partyB"/>
+					</partyTradeInformation>
+					<tradeDate>2008-10-16</tradeDate>
+				</tradeHeader>
+
+				<creditDefaultSwap>
+					<generalTerms>
+						<effectiveDate>
+							<unadjustedDate>2008-10-17</unadjustedDate>
+						</effectiveDate>
+						<scheduledTerminationDate>
+							<adjustableDate>
+								<unadjustedDate>2013-12-20</unadjustedDate>
+							</adjustableDate>
+						</scheduledTerminationDate>
+						<sellerPartyReference href="partyA"/>
+						<buyerPartyReference href="partyB"/>
+						<indexReferenceInformation>
+							<indexName>CDX.NA.IG.11</indexName>
+							<indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BYAS4</indexId>
+						</indexReferenceInformation>
+					</generalTerms>
+					
+					<feeLeg>
+						<initialPayment>
+							<payerPartyReference href="partyB"/>
+							<receiverPartyReference href="partyA"/>
+							<paymentAmount>
+							  <currency>USD</currency>
+							  <amount>1891314</amount>
+							</paymentAmount>
+						</initialPayment>
+						<periodicPayment>			
+							 <fixedAmountCalculation>
+								<fixedRate>0.015</fixedRate>
+							</fixedAmountCalculation>
+						</periodicPayment>						
+					</feeLeg>
+					
+					<protectionTerms>
+						<calculationAmount>
+							<currency>USD</currency>
+							<amount>10000000</amount>
+						</calculationAmount>
+					</protectionTerms>
+				</creditDefaultSwap>
+
+				<otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>10000</amount>
+					</paymentAmount>					
+				</otherPartyPayment>
+
+				<otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>9000</amount>
+					</paymentAmount>					
+				</otherPartyPayment>
+
+				<brokerPartyReference href="broker"/>
+
+				<documentation>
+					<brokerConfirmation>
+						<brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">DJ CDX NA</brokerConfirmationType>
+					</brokerConfirmation>
+				</documentation>
+
+			</trade>
+<party id="partyA">
+  <partyId>DWS056BKLEA1</partyId> 
+  <partyName>SWDWS056bklegalentityA1</partyName> 
+  </party>
+ <party id="partyB">
+  <partyId>DWS056BKLEB1</partyId> 
+  <partyName>SWDWS056bklegalentityB1</partyName> 
+  </party>
+ <party id="broker">
+  <partyId>BrokerCode1</partyId> 
+  <partyName>SWDWS056brlegalentityA1</partyName> 
+  </party>
+		</FpML>
+
+		<swbExtendedTradeDetails>
+			<swbMessageText>brid: _broker_tradeid_, File: CDX_USD_CDX_NA_IG_SWBML_4_1</swbMessageText>
+		</swbExtendedTradeDetails>
+
+	</swbStructuredTradeDetails>
+
+</SWBML>

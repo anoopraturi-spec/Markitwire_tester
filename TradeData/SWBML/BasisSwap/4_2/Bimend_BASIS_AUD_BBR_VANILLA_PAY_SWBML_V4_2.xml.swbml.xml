@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+
+  <swbHeader>
+		<swbBrokerTradeId>_broker_tradeid_</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="_recip1_bid_">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="_recip2_bid_">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+  
+  <swbStructuredTradeDetails>
+    <swbProductType>Single Currency Basis Swap</swbProductType>
+    
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+    
+      <trade>       
+        <tradeHeader>
+		  <partyTradeIdentifier>
+			<partyReference href="partyA"/>
+			  <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+		  </partyTradeIdentifier>
+		  <partyTradeIdentifier>
+			<partyReference href="partyB"/>
+			  <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+			</partyTradeIdentifier>
+			<tradeDate>2007-11-08</tradeDate>
+        </tradeHeader>
+
+                
+        
+        
+        <swap>
+          <swapStream id="floatingLeg">
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="partyA"/>
+          <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-08-24</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2012-11-09</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>AUSY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+                <rollConvention>9</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates><paymentDates>
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+              <periodMultiplier>0</periodMultiplier>
+              <period>D</period>
+              <businessDayConvention>PRECEDING</businessDayConvention>
+              <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+               </businessCenters>
+               <dateRelativeTo href="floatingLegResetDates"/>
+               </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+<calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>651000000</initialValue>
+                    <currency>AUD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>AUD-BBR-BBSW</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                  <averagingMethod>Weighted</averagingMethod>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            </swapStream>
+            
+            
+          <swapStream id="floatingLeg2">
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="partyB"/>
+          <calculationPeriodDates id="floatingLeg2CalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-08-24</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2012-11-09</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>AUSY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+                <rollConvention>9</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates><paymentDates>
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLeg2ResetDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+              <periodMultiplier>0</periodMultiplier>
+              <period>D</period>
+              <businessDayConvention>PRECEDING</businessDayConvention>
+              <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+               </businessCenters>
+               <dateRelativeTo href="floatingLeg2ResetDates"/>
+               </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>AUSY</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+<calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>100000000.0</initialValue>
+                    <currency>AUD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>AUD-BBR-BBSW</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>6</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            </swapStream>
+          
+        </swap>
+
+        
+        
+          <otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>AUD</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+        
+          <otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>AUD</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+        
+        
+        
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+        </documentation>
+        
+      </trade>
+      
+        <party id="partyA">
+					<partyId>_recip1_pid_</partyId>
+					<partyName>_recip1_pname_</partyName>
+				</party>
+      
+        <party id="partyB">
+					<partyId>_recip2_pid_</partyId>
+					<partyName>_recip2_pname_</partyName>
+				</party>
+      
+        <party id="broker">
+					<partyId>BROKL2GL</partyId>
+					<partyName>Best Brokerage Inc London</partyName>
+				</party>
+      
+    </FpML>
+
+    
+    <swbExtendedTradeDetails>
+      <swbProductTerm>
+				<periodMultiplier>5</periodMultiplier>
+				<period>Y</period>
+			</swbProductTerm>
+      <swbMessageText>brid: _broker_tradeid_, File: BASIS_AUD_BBR_VANILLA_PAY_SWBML_3</swbMessageText>
+      
+      
+      
+      
+    </swbExtendedTradeDetails>
+
+  </swbStructuredTradeDetails>
+
+</SWBML>
+

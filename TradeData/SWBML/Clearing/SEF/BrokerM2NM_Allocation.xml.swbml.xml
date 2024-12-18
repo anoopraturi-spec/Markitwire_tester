@@ -1,0 +1,299 @@
+<SWBML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>FAX20180103CGUS00250000000004$P</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+	<swbAllocations>
+		<swbAllocation>
+			<swbStreamReference href="fixedLeg"/>
+			<payerPartyReference href="partyB_alloc1"/>
+			<receiverPartyReference href="partyA"/>
+			<allocatedNotional>
+				<currency>USD</currency>
+				<amount>16600000</amount>
+			</allocatedNotional>
+			<swbBrokerTradeId>FAX20180103CGUS00250000000004.1</swbBrokerTradeId>
+			<swbPartyClearingBroker>
+				<partyReference href="partyB"/>
+				<swbClearingBroker>
+					<partyId>CHASUS33FCM</partyId>
+					<partyName>party_clearing_broker</partyName>
+				</swbClearingBroker>
+			</swbPartyClearingBroker>
+			<swbPartyCreditAcceptanceToken>
+				<partyReference href="partyB_alloc1"/>
+				<swbCreditIssuer>Bloomberg</swbCreditIssuer>
+				<swbToken>JPM_14822677</swbToken>
+			</swbPartyCreditAcceptanceToken>
+			<swbAllocationReportingDetails>
+				<swbReportingRegimeInformation>
+                    <swbJurisdiction>ESMA</swbJurisdiction>
+                    <!--swbUniqueTransactionId>
+                        <swbIssuer>ROEJDDAXM6</swbIssuer>
+                        <swbTradeId>BBG0000000000A5A4C8754C070000B</swbTradeId>
+                    </swbUniqueTransactionId-->
+                </swbReportingRegimeInformation>
+				<swbReportingRegimeInformation>
+					<swbJurisdiction>MIFID</swbJurisdiction>
+					<swbObligatoryReporting>true</swbObligatoryReporting>
+					<swbReportingCounterpartyReference href="broker"/>
+					<swbRegulatoryReportable>true</swbRegulatoryReportable>
+					<swbTransparencyReportable>true</swbTransparencyReportable>
+					<!--swbMIFIDTransactionIdentifier>ROEJDDAXM6BBG0000000000A5A4C8754C070000B</swbMIFIDTransactionIdentifier-->
+				</swbReportingRegimeInformation>
+			</swbAllocationReportingDetails>
+		</swbAllocation>
+	</swbAllocations>
+	<swbStructuredTradeDetails>
+		<swbProductType>SingleCurrencyInterestRateSwap</swbProductType>
+		<FpML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:type="DataDocument">
+			<trade>
+				<tradeHeader>
+					<partyTradeIdentifier>
+						<partyReference href="partyA"/>
+						<tradeId
+                            tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">FAX20180103CGUS00250000000004$P</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeIdentifier>
+						<partyReference href="partyB"/>
+						<tradeId
+                            tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">FAX20180103CGUS00250000000004$P</tradeId>
+					</partyTradeIdentifier>
+					<tradeDate>2018-01-03</tradeDate>
+				</tradeHeader>
+				<swap>
+					<swapStream id="floatingLeg">
+						<payerPartyReference href="partyA"/>
+						<receiverPartyReference href="partyB"/>
+						<calculationPeriodDates id="floatingCalcPeriodDates">
+							<effectiveDate>
+								<unadjustedDate>2018-01-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>NONE</businessDayConvention>
+								</dateAdjustments>
+							</effectiveDate>
+							<terminationDate>
+								<unadjustedDate>2028-01-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>USNY</businessCenter>
+										<businessCenter>GBLO</businessCenter>
+									</businessCenters>
+								</dateAdjustments>
+							</terminationDate>
+							<calculationPeriodDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</calculationPeriodDatesAdjustments>
+							<calculationPeriodFrequency>
+								<periodMultiplier>3</periodMultiplier>
+								<period>M</period>
+								<rollConvention>5</rollConvention>
+							</calculationPeriodFrequency>
+						</calculationPeriodDates>
+						<paymentDates id="floatingLegPaymentDates">
+							<calculationPeriodDatesReference
+                                href="floatingCalcPeriodDates"/>
+							<paymentFrequency>
+								<periodMultiplier>3</periodMultiplier>
+								<period>M</period>
+							</paymentFrequency>
+							<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+							<paymentDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</paymentDatesAdjustments>
+						</paymentDates>
+						<resetDates id="ResetDate">
+							<calculationPeriodDatesReference
+                                href="floatingCalcPeriodDates"/>
+							<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+							<fixingDates>
+								<periodMultiplier>-2</periodMultiplier>
+								<period>D</period>
+								<dayType>Business</dayType>
+								<businessDayConvention>NONE</businessDayConvention>
+								<businessCenters>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+								<dateRelativeTo href="ResetDate"/>
+							</fixingDates>
+							<resetFrequency>
+								<periodMultiplier>3</periodMultiplier>
+								<period>M</period>
+							</resetFrequency>
+							<resetDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</resetDatesAdjustments>
+						</resetDates>
+						<calculationPeriodAmount>
+							<calculation>
+								<notionalSchedule>
+									<notionalStepSchedule>
+										<initialValue>16600000</initialValue>
+										<currency>USD</currency>
+									</notionalStepSchedule>
+								</notionalSchedule>
+								<floatingRateCalculation>
+									<floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+									<indexTenor>
+										<periodMultiplier>3</periodMultiplier>
+										<period>M</period>
+									</indexTenor>
+								</floatingRateCalculation>
+								<dayCountFraction>ACT/360</dayCountFraction>
+							</calculation>
+						</calculationPeriodAmount>
+					</swapStream>
+					<swapStream id="fixedLeg">
+						<payerPartyReference href="partyB"/>
+						<receiverPartyReference href="partyA"/>
+						<calculationPeriodDates id="fixedCalcPeriodDates">
+							<effectiveDate>
+								<unadjustedDate>2018-01-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>NONE</businessDayConvention>
+								</dateAdjustments>
+							</effectiveDate>
+							<terminationDate>
+								<unadjustedDate>2028-01-05</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>USNY</businessCenter>
+										<businessCenter>GBLO</businessCenter>
+									</businessCenters>
+								</dateAdjustments>
+							</terminationDate>
+							<calculationPeriodDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</calculationPeriodDatesAdjustments>
+							<calculationPeriodFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+								<rollConvention>5</rollConvention>
+							</calculationPeriodFrequency>
+						</calculationPeriodDates>
+						<paymentDates id="fixedLegPaymentDates">
+							<calculationPeriodDatesReference
+                                href="fixedCalcPeriodDates"/>
+							<paymentFrequency>
+								<periodMultiplier>1</periodMultiplier>
+								<period>Y</period>
+							</paymentFrequency>
+							<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+							<paymentDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</paymentDatesAdjustments>
+						</paymentDates>
+						<calculationPeriodAmount>
+							<calculation>
+								<notionalSchedule>
+									<notionalStepSchedule>
+										<initialValue>16600000</initialValue>
+										<currency>USD</currency>
+									</notionalStepSchedule>
+								</notionalSchedule>
+								<fixedRateSchedule>
+									<initialValue>0.024255</initialValue>
+								</fixedRateSchedule>
+								<dayCountFraction>ACT/360</dayCountFraction>
+							</calculation>
+						</calculationPeriodAmount>
+					</swapStream>
+				</swap>
+				<otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>0</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>0</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<documentation>
+					<masterAgreement>
+						<masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+					</masterAgreement>
+				<contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>				
+			</trade>
+			<party id="partyB_alloc1">
+				<partyId>CLR001EULEA1</partyId>
+				<partyName>party_1</partyName>
+			</party>
+			<party id="broker">
+				<partyId>BLBG</partyId>
+				<partyName>Bloomberg LP</partyName>
+			</party>
+			<party id="partyA">
+				<partyId>SBILGB2L</partyId>
+				<partyName>CITI</partyName>
+			</party>
+			<party id="partyB">
+				<partyId>OCBCSGSG</partyId>
+				<partyName>OCBC</partyName>
+			</party>
+		</FpML>
+		<swbExtendedTradeDetails>
+			<swbTradeHeader>
+				<swbAutoProcessing>true</swbAutoProcessing>
+				<swbAutoSendForClearing>true</swbAutoSendForClearing>
+				<swbClientClearing>true</swbClientClearing>
+				<swbClearingHouse>
+					<partyId>TBICEUREX</partyId>
+				</swbClearingHouse>
+				<swbPartyExecutionMethod>
+					<partyReference href="partyA"/>
+					<swbExecutionMethod>Electronic</swbExecutionMethod>
+				</swbPartyExecutionMethod>
+				<swbPartyExecutionMethod>
+					<partyReference href="partyB"/>
+					<swbExecutionMethod>Electronic</swbExecutionMethod>
+				</swbPartyExecutionMethod>
+			</swbTradeHeader>
+			<swbProductTerm>
+				<periodMultiplier>10</periodMultiplier>
+				<period>Y</period>
+			</swbProductTerm>
+			<swbMessageText>Curve</swbMessageText>
+		</swbExtendedTradeDetails>
+	</swbStructuredTradeDetails>
+</SWBML>

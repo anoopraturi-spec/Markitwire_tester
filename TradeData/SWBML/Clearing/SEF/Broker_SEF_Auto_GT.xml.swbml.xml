@@ -1,0 +1,212 @@
+<SWBML version="5-3" xmlns="http://www.markitserv.com/swml" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.markitserv.com/swml file:///C:/p4_1666_UKMSERV068/dev/api/files/swbml-generic-main-5-3.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>b676767226673</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		 <swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+  <swStructuredTradeDetails>
+    <swProductType>Generic Product</swProductType>
+       <dataDocument xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" fpmlVersion="5-3" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3517299</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3517299</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-08-17</tradeDate>
+        </tradeHeader>
+        <sw:swGenericProduct xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:sw="http://www.markitserv.com/swml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <primaryAssetClass>Credit</primaryAssetClass>
+	            <secondaryAssetClass>Commodity</secondaryAssetClass>
+	            <secondaryAssetClass>Equity</secondaryAssetClass>
+	            <secondaryAssetClass>ForeignExchange</secondaryAssetClass>
+	            <productType>Generic Product</productType>
+	  <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Credit:Index:MBX:MBX</productId>
+	            <embeddedOptionType>CancellableProvision</embeddedOptionType>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <effectiveDate>
+            <unadjustedDate>2015-08-30</unadjustedDate>
+          </effectiveDate>
+          <terminationDate>
+            <unadjustedDate>2015-08-30</unadjustedDate>
+          </terminationDate>
+          <underlyer id="UnderlierID_1">
+            <bond>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-CUSIP">3</instrumentId>
+              <description>345345345</description>
+              <currency/>
+            </bond>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+          </underlyer>
+          <underlyer id="UnderlierID_2">
+            <referenceEntity>
+              <entityName>345345345</entityName>
+              <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED">3</entityId>
+            </referenceEntity>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+          </underlyer>
+          <!--underlyer id="UnderlierID_3">
+            <fixedRate>
+              <initialValue>0</initialValue>
+            </fixedRate>
+          </underlyer-->
+          <notional id="NotionalID_1">
+            <currency>CUC</currency>
+            <amount>45000000</amount>
+          </notional>
+          <settlementCurrency id="SettlCurID_1">CUC</settlementCurrency>
+          <sw:swOptionStrike>
+            <sw:swStrikeRate>55.000000</sw:swStrikeRate>
+            <sw:swStrikeUnits/>
+          </sw:swOptionStrike>
+          <sw:swOptionStyle>American</sw:swOptionStyle>
+          <sw:swDayCountFraction>
+            <sw:dayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction">30E/360</sw:dayCountFraction>
+            <sw:underlyerReference href="UnderlierID_1"/>
+          </sw:swDayCountFraction>
+          <sw:swDayCountFraction>
+            <sw:dayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction">30/360</sw:dayCountFraction>
+            <sw:underlyerReference href="UnderlierID_2"/>
+          </sw:swDayCountFraction>
+        </sw:swGenericProduct>
+        <otherPartyPayment>
+			<payerPartyReference href="partyA"/>
+			<receiverPartyReference href="broker"/>
+			<paymentAmount>
+				<currency>USD</currency>
+				<amount>10000.0</amount>
+			</paymentAmount>
+		</otherPartyPayment>
+		<otherPartyPayment>
+			<payerPartyReference href="partyB"/>
+			<receiverPartyReference href="broker"/>
+			<paymentAmount>
+				<currency>USD</currency>
+				<amount>9000.0</amount>
+			</paymentAmount>
+		</otherPartyPayment>
+		<brokerPartyReference href="broker"/>
+
+      </trade>
+           <party id="partyA">
+              <partyId>RVC043BKLEA1</partyId> 
+                 <partyName>RVC043bklegalentityA1</partyName> 
+              </party>
+             <party id="partyB">
+              <partyId>RVC043BKLEB1</partyId> 
+                <partyName>RVC043bklegalentityB1</partyName> 
+                 </party>
+                <party id="broker">
+                  <partyId>BrokerCode1</partyId> 
+                 <partyName>RVC043brlegalentityA1</partyName> 
+                 </party>
+     </dataDocument>
+    <swExtendedTradeDetails>	
+	
+	        <swTradeHeader>
+	            <swbAutoProcessing>true</swbAutoProcessing>
+				<swbClearingHouse>
+		  <partyId>LCHLGB22XXX</partyId> 
+		  <partyName>London Clearing House</partyName> 
+	  </swbClearingHouse>	  
+	  
+	  <swbAnonymousTrade>true</swbAnonymousTrade>
+				
+	  <swbOTVConfirmation>true</swbOTVConfirmation>
+	  
+
+			</swTradeHeader>
+						
+               <!--swbProductTerm>
+      				<fpml:periodMultiplier>2</fpml:periodMultiplier>
+      				<fpml:period>W</fpml:period>
+      		    </swbProductTerm-->
+			     <!--swbMessageText>Thanks for using MS</swbMessageText-->
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swbTradeEventReportingDetails>
+  	      <swbReportingRegimeInformation>
+  	        <swbJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swbJurisdiction>
+  	        <swbSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>
+  		      <!--swbUniqueTransactionId>
+  		        <swbIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101BRKTEST</swbIssuer>
+  		        <swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">660</swbTradeId>
+  		      </swbUniqueTransactionId-->
+  		      <swbObligatoryReporting>true</swbObligatoryReporting>
+  		      <swbReportingCounterpartyReference href="partyB"/>
+        <swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+         
+  	       	      </swbReportingRegimeInformation>
+  	       <swbPriceNotation id="PriceID_1">
+  	       <swbAmount>-9999999999.999998</swbAmount>
+  	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Price</swbUnit>
+  	       </swbPriceNotation>
+  	       
+  	      
+  	      
+  	       <swbAdditionalPriceNotation id="AdditionalPriceID_1">
+  	       <swbAmount>-9999999999.999998</swbAmount>
+  	       <swbUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Price</swbUnit>
+  	       </swbAdditionalPriceNotation>
+  	       
+  
+  
+      </swbTradeEventReportingDetails>
+   <swbPrivatePartyTradeEventReportingDetails>
+        <swbPartyReference href="broker" /> 
+        <swbPriceFormingEvent>true</swbPriceFormingEvent>
+       <swbPartyTradeInformation>
+       <!--swbTimestamps>
+             <swbConfirmed>2013-01-16T00:00:00Z</swbConfirmed> 
+        </swbTimestamps-->
+        <swbExecutionDateTime>2001-12-17T09:30:42Z</swbExecutionDateTime> 
+       
+        <swbNonStandardTerms>true</swbNonStandardTerms> 
+        <swbCollateralizationType>Fully</swbCollateralizationType> 
+        <swbExecutionVenueType>SEF</swbExecutionVenueType> 
+        <swbVerificationMethod>Electronic</swbVerificationMethod> 
+        <!--swbConfirmationMethod>Electronic</swbConfirmationMethod--> 
+        </swbPartyTradeInformation>
+      <swbPartyReportingRegimeInformation>
+       <swbJurisdiction>DoddFrank</swbJurisdiction> 
+        <swbSupervisoryBodyCategory>CFTC</swbSupervisoryBodyCategory> 
+     <swbEventId>
+        <swbBulkProcessingEventId>1234</swbBulkProcessingEventId> 
+        </swbEventId>
+       <!--swbRelatedTradeId>
+        <swbIssuer>1234567890</swbIssuer> 
+        <swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">123456789012345678901234567890WE</swbTradeId> 
+        <swbRelationshipType>BlockUSI</swbRelationshipType> 
+        </swbRelatedTradeId-->
+        <swbEndUserException>false</swbEndUserException> 
+       <!--swbReportingSpecification>
+        <swbReportingPurpose>RT</swbReportingPurpose> 
+        <swbReportingInstruction>Yes</swbReportingInstruction> 
+        </swbReportingSpecification-->
+       <!--swbReportingSpecification>
+        <swbReportingPurpose>PET</swbReportingPurpose> 
+        <swbReportingInstruction>Yes</swbReportingInstruction> 
+       
+        </swbReportingSpecification-->
+     <!--swbLargeSizeTrade>No</swbLargeSizeTrade-->
+        </swbPartyReportingRegimeInformation>
+ <!--swReportableProduct>
+        <swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">Credit</swPrimaryAssetClass>
+        <swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy"/>
+      </swReportableProduct-->
+      </swbPrivatePartyTradeEventReportingDetails>
+  
+</SWBML>

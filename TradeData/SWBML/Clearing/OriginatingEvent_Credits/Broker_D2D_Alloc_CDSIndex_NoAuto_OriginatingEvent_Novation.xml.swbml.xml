@@ -1,0 +1,351 @@
+<?xml version="1.0" ?> 
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-cd-main-4-6.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>SEF</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<!--swbTradeSource>SEF - Pre-accepted</swbTradeSource-->
+		<swbRecipient id="one">
+			<partyReference href="partyA" />
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB" />
+		</swbRecipient>
+	</swbHeader>
+	<swbAllocations>
+      <swbAllocation>
+        
+        <buyerPartyReference href="partyB"/>
+        <sellerPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>USD</currency>
+          <amount>500000</amount>
+        </allocatedNotional>
+        <swbBrokerTradeId>123</swbBrokerTradeId>
+		<!--swbPartyClearingBroker>
+				<PartyReference href="partyB"/>
+				<swbClearingBroker>
+					
+					<partyId>CLR001BKLED3</partyId>					
+				</swbClearingBroker>
+			</swbPartyClearingBroker-->	
+<!--swbPartyCreditAcceptanceToken>
+			<partyReference href="partyA"/>
+			<swbCreditIssuer>Bloomberg</swbCreditIssuer>
+			<swbToken>TokenBBG123</swbToken>
+</swbPartyCreditAcceptanceToken-->
+<!--swbPartyCreditAcceptanceToken>
+			<partyReference href="partyB"/>
+			<swbCreditIssuer>CREDIT_CENTRE</swbCreditIssuer>
+			<swbToken>jdshfkuhsd</swbToken>
+</swbPartyCreditAcceptanceToken-->
+      </swbAllocation>
+      <swbAllocation>
+        
+        <buyerPartyReference href="partyB"/>
+        <sellerPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>USD</currency>
+          <amount>500000</amount>
+        </allocatedNotional>
+        <swbBrokerTradeId>123</swbBrokerTradeId>
+		<!--swbPartyClearingBroker>
+				<PartyReference href="partyB"/>
+				<swbClearingBroker>
+					
+					<partyId>CLR001BKLED3</partyId>					
+				</swbClearingBroker>
+			</swbPartyClearingBroker-->	
+<!--swbPartyCreditAcceptanceToken>
+			<partyReference href="partyA"/>
+			<swbCreditIssuer>Bloomberg</swbCreditIssuer>
+			<swbToken>TokenBBG123</swbToken>
+</swbPartyCreditAcceptanceToken-->
+<!--swbPartyCreditAcceptanceToken>
+			<partyReference href="partyB"/>
+			<swbCreditIssuer>Bloomberg</swbCreditIssuer>
+			<swbToken>TokenBBG123</swbToken>
+</swbPartyCreditAcceptanceToken-->
+       </swbAllocation>
+</swbAllocations>
+	<swbStructuredTradeDetails>
+	  <swbProductType>CDS Index</swbProductType> 
+		 <FpML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 fpml-main-4-6.xsd" xsi:type="DataDocument">
+		 <trade>
+		 <tradeHeader>
+		 <partyTradeIdentifier>
+		  <partyReference href="partyA" /> 
+		  <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3106549</tradeId> 
+		  </partyTradeIdentifier>
+		 <partyTradeIdentifier>
+		  <partyReference href="partyB" /> 
+		  <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3106549</tradeId> 
+		  </partyTradeIdentifier>
+		  <tradeDate>2014-06-12</tradeDate> 
+		  </tradeHeader>
+		 	<creditDefaultSwap>
+			  <generalTerms>
+				<effectiveDate>
+				  <unadjustedDate>2008-09-21</unadjustedDate>
+				</effectiveDate>
+				<scheduledTerminationDate>
+				  <adjustableDate>
+					<unadjustedDate>2018-12-20</unadjustedDate>
+				  </adjustableDate>
+				</scheduledTerminationDate>
+				<sellerPartyReference href="partyA"/>
+				<buyerPartyReference href="partyB"/>
+				<indexReferenceInformation>
+				  <indexName>CDX.EM.10</indexName>
+				  <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BZAJ1</indexId>
+				  <indexAnnexDate>2008-10-02</indexAnnexDate>
+				</indexReferenceInformation>
+			  </generalTerms>
+			  <feeLeg>
+				<initialPayment>
+				  <payerPartyReference href="partyB"/>
+				  <receiverPartyReference href="partyA"/>
+				  <paymentAmount>
+					<currency>USD</currency>
+					<amount>1891314</amount>
+				  </paymentAmount>
+				</initialPayment>
+				<periodicPayment>
+				  <fixedAmountCalculation>
+					<fixedRate>0.036</fixedRate>
+				  </fixedAmountCalculation>
+				</periodicPayment>
+			  </feeLeg>
+			  <protectionTerms>
+				<calculationAmount>
+				  <currency>USD</currency>
+				  <amount>1000000</amount>
+				</calculationAmount>
+			  </protectionTerms>
+			</creditDefaultSwap>
+			<otherPartyPayment>
+			  <payerPartyReference href="partyA"/>
+			  <receiverPartyReference href="broker"/>
+			  <paymentAmount>
+				<currency>USD</currency>
+				<amount>10000</amount>
+			  </paymentAmount>
+			</otherPartyPayment>
+			<otherPartyPayment>
+			  <payerPartyReference href="partyB"/>
+			  <receiverPartyReference href="broker"/>
+			  <paymentAmount>
+				<currency>USD</currency>
+				<amount>9000</amount>
+			  </paymentAmount>
+			</otherPartyPayment>
+			<brokerPartyReference href="broker"/>
+			<documentation>
+			  <brokerConfirmation>
+				<brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">CDX.EM</brokerConfirmationType>
+			  </brokerConfirmation>
+			</documentation>
+		</trade>
+			
+			
+	  
+			<party id="partyA">
+				<partyId>RVC043EULEA1</partyId>
+			</party>
+			<party id="partyB">
+				<partyId>RVC043EULEB1</partyId>
+				<!--partyId>VPC186EULEA1</partyId-->
+			</party>
+			<party id="broker">
+				<partyId>BrokerCode1</partyId>
+				<partyName>RVC043BRA</partyName>
+			</party>			
+			
+			
+		</FpML>
+				
+		
+		<swbExtendedTradeDetails>
+			<swbTradeHeader>
+				<!--swbAutoProcessing>true</swbAutoProcessing-->
+							
+               <swbAutoSendForClearing>true</swbAutoSendForClearing>
+			   <swbClientClearing>true</swbClientClearing>
+              
+                 <swbClearingHouse>
+					<partyId>XCMEUS4FXXX</partyId>
+					<partyName>CMEClearingHouseLegalEntity1</partyName>
+				</swbClearingHouse>				
+        <swbExecutingBroker href="partyA"/>
+        <swbClearingClient href="partyB"/>
+		
+                   <swbOriginatingEvent>Novation</swbOriginatingEvent>   
+				<!--swbClearingHouse>
+					<partyId>XCMEUS4FXXX</partyId>
+					<partyName>Chicago Mercantile Exchange</partyName>
+				</swbClearingHouse-->
+						<!--swbClearingHouse>
+					<partyId>LCHLGB22XXX</partyId>
+					<partyName>London Clearing House</partyName>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>JSCCXXX</partyId>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>OCCLECH</partyId>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>BACPFRPPE</partyId>
+					<partyName>LCH.SA</partyName>
+				</swbClearingHouse-->
+								
+
+				<!--swbClearingHouse>
+					<partyId>EUXCDEFFXXX</partyId>
+				</swbClearingHouse-->
+				
+	
+				<!--swbPartyClearingBroker>
+					<partyReference href="partyA"/>
+					<swbClearingBroker>
+						<partyId>VPC186BKLEE1</partyId>
+						<partyName>VPC186bankE</partyName>
+					</swbClearingBroker>
+				</swbPartyClearingBroker-->
+				
+				<!--swbPartyClearingBroker>
+					<partyReference href="partyB"/>
+					<swbClearingBroker>
+						<partyId>VPC186BKLEB1</partyId>
+						<partyName>VPC186bankB</partyName>
+					</swbClearingBroker>
+				</swbPartyClearingBroker-->
+				
+
+				<!--swbExecutingBroker href="partyA" /> 
+				<swbClearingClient href="partyB" />
+
+				<swbClientFund>
+				    <partyId>VPC186BKLEC1</partyId> 
+				    <partyName>FundC1</partyName> 
+				 </swbClientFund--> 				
+				
+				
+				<!--swbDisplayPartyLegalEntity>
+					<partyReference href="partyA"/>
+					<swbDisplayLE>
+						<partyId>VPC186BKAANON</partyId>
+						<partyName>AnonymousA</partyName>
+					</swbDisplayLE>
+				</swbDisplayPartyLegalEntity-->
+				
+				<!--swbDisplayPartyLegalEntity>
+					<partyReference href="partyB"/>
+					<swbDisplayLE>
+						<partyId>VPC186ANONYM</partyId>
+						<partyId>VPC186EUAANON</partyId>
+						<partyName>JF</partyName>
+					</swbDisplayLE>
+				</swbDisplayPartyLegalEntity-->
+
+			
+				<!--swbMandatoryClearing>
+					<swbJurisdiction>DoddFrank</swbJurisdiction>
+					<swbSupervisoryBodyCategory swbSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>	
+					<swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+					<swbPartyExemption>
+						<partyReference href="partyA"/>
+						<swbExemption>false</swbExemption>
+					</swbPartyExemption>
+					<swbPartyExemption>
+						<partyReference href="partyB"/>
+						<swbExemption>true</swbExemption>
+					</swbPartyExemption>
+				</swbMandatoryClearing-->		
+				
+				<!--swbMandatoryClearing>
+					<swbJurisdiction>JFSA</swbJurisdiction>
+					<swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+				</swbMandatoryClearing-->
+					
+				<!--swbAnonymousTrade>true</swbAnonymousTrade-->
+				
+			</swbTradeHeader>
+			<!--swbProductTerm>
+				<periodMultiplier>4</periodMultiplier>
+				<period>Y</period>
+			</swbProductTerm-->
+			
+			<!--swbAssociatedBonds>
+				<swbExchangeBonds>true</swbExchangeBonds>
+				<swbNegotiatedSpreadRate>0</swbNegotiatedSpreadRate>
+				<swbBondDetails>
+					<swbBondId>USD.OTR.5Y</swbBondId>
+					<swbBondName>5Y</swbBondName>
+					<swbBondFaceAmount>61000000</swbBondFaceAmount>
+					<swbPriceType>F128</swbPriceType>
+					<swbBondPrice>99-12</swbBondPrice>
+				</swbBondDetails>
+			</swbAssociatedBonds-->
+		</swbExtendedTradeDetails>
+		
+		
+	</swbStructuredTradeDetails>	
+	
+	<swbTradeEventReportingDetails>
+        <swbReportingRegimeInformation>
+           <swbJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swbJurisdiction>
+           <swbSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>
+           <!--swbUniqueTransactionId>
+				<swbIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101TESTDLR</swbIssuer>
+				<swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">SDSDSFSDFWE</swbTradeId>
+           </swbUniqueTransactionId-->
+          <swbObligatoryReporting>true</swbObligatoryReporting>
+          <swbReportingCounterpartyReference href="partyA"/>
+        <swbMandatoryClearingIndicator>true</swbMandatoryClearingIndicator>
+        </swbReportingRegimeInformation>
+     </swbTradeEventReportingDetails>
+	 
+	
+	<swbPrivatePartyTradeEventReportingDetails>
+		<swbPriceFormingEvent>true</swbPriceFormingEvent>
+		<swbPartyTradeInformation>
+			<!--swbTimestamps>
+				<swbConfirmed>2001-12-17T09:30:42Z</swbConfirmed>
+			</swbTimestamps-->
+			<swbExecutionDateTime>2014-05-12T09:30:42Z</swbExecutionDateTime>
+			<swbNonStandardTerms>false</swbNonStandardTerms>
+			<swbCollateralizationType>Fully</swbCollateralizationType>
+  <swbExecutionVenueType>SEF</swbExecutionVenueType> 
+			<swbVerificationMethod>Electronic</swbVerificationMethod>
+			<swbConfirmationMethod>Electronic</swbConfirmationMethod>
+		</swbPartyTradeInformation> 
+
+
+		<!--swbPartyReportingRegimeInformation>
+			<swbJurisdiction>DoddFrank</swbJurisdiction>
+			<swbSupervisoryBodyCategory>CFTC</swbSupervisoryBodyCategory>
+			<swbEventId>
+				<swbBulkProcessingEventId>1234</swbBulkProcessingEventId>
+			</swbEventId>
+			<swbEndUserException>false</swbEndUserException>
+			<swbReportingSpecification>
+				<swbReportingPurpose>RT</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+			<swbReportingSpecification>
+				<swbReportingPurpose>PET</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+			<swbReportingSpecification>
+				<swbReportingPurpose>CONF</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+		</swbPartyReportingRegimeInformation-->		
+	</swbPrivatePartyTradeEventReportingDetails>
+	
+	
+</SWBML>

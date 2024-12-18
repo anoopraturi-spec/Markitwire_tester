@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>trad199976767337777</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<!--swbTradeSource>SEF - Pre-accepted</swbTradeSource-->
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+	<swbStructuredTradeDetails>
+		<swbProductType>CapFloor</swbProductType>
+		<FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+			<trade>
+				<tradeHeader>
+					<partyTradeIdentifier>
+						<partyReference href="partyA"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+					</partyTradeIdentifier>
+					<partyTradeIdentifier>
+						<partyReference href="partyB"/>
+						<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_broker_tradeid_</tradeId>
+					</partyTradeIdentifier>
+					<tradeDate>2004-09-09</tradeDate>
+				</tradeHeader>
+				<capFloor>
+					<capFloorStream>
+						<payerPartyReference href="partyA"/>
+						<receiverPartyReference href="partyB"/>
+						<calculationPeriodDates id="floatingCalcPeriodDates">
+							<effectiveDate>
+								<unadjustedDate>2004-09-13</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>NONE</businessDayConvention>
+								</dateAdjustments>
+							</effectiveDate>
+							<terminationDate>
+								<unadjustedDate>2005-09-13</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>USNY</businessCenter>
+										<businessCenter>GBLO</businessCenter>
+									</businessCenters>
+								</dateAdjustments>
+							</terminationDate>
+							<calculationPeriodDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</calculationPeriodDatesAdjustments>
+							<calculationPeriodFrequency>
+								<periodMultiplier>3</periodMultiplier>
+								<period>M</period>
+								<rollConvention>13</rollConvention>
+							</calculationPeriodFrequency>
+						</calculationPeriodDates>
+						<paymentDates>
+							<calculationPeriodDatesReference href="floatingCalcPeriodDates"/>
+							<paymentFrequency>
+								<periodMultiplier>3</periodMultiplier>
+								<period>M</period>
+							</paymentFrequency>
+							<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+							<paymentDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</paymentDatesAdjustments>
+						</paymentDates>
+						<resetDates id="resetDates">
+							<calculationPeriodDatesReference href="floatingCalcPeriodDates"/>
+							<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+							<fixingDates>
+								<periodMultiplier>-2</periodMultiplier>
+								<period>D</period>
+								<dayType>Business</dayType>
+								<businessDayConvention>NONE</businessDayConvention>
+								<businessCenters>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+								<dateRelativeTo href="resetDates"/>
+							</fixingDates>
+							<resetFrequency>
+								<periodMultiplier>3</periodMultiplier>
+								<period>M</period>
+							</resetFrequency>
+							<resetDatesAdjustments>
+								<businessDayConvention>MODFOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</resetDatesAdjustments>
+						</resetDates>
+						<calculationPeriodAmount>
+							<calculation>
+								<notionalSchedule>
+									<notionalStepSchedule>
+										<initialValue>1000000.</initialValue>
+										<currency>USD</currency>
+									</notionalStepSchedule>
+								</notionalSchedule>
+								<floatingRateCalculation>
+									<floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+									<indexTenor>
+										<periodMultiplier>3</periodMultiplier>
+										<period>M</period>
+									</indexTenor>
+									<capRateSchedule>
+										<initialValue>0.0456</initialValue>
+										<buyer>Receiver</buyer>
+										<seller>Payer</seller>
+									</capRateSchedule>
+								</floatingRateCalculation>
+								<dayCountFraction>ACT/360</dayCountFraction>
+							</calculation>
+						</calculationPeriodAmount>
+					</capFloorStream>
+					<premium>
+						<payerPartyReference href="partyB"/>
+						<receiverPartyReference href="partyA"/>
+						<paymentAmount>
+							<currency>USD</currency>
+							<amount>100.</amount>
+						</paymentAmount>
+						<paymentDate>
+							<unadjustedDate>2004-09-11</unadjustedDate>
+							<dateAdjustments>
+								<businessDayConvention>FOLLOWING</businessDayConvention>
+								<businessCenters>
+									<businessCenter>USNY</businessCenter>
+									<businessCenter>GBLO</businessCenter>
+								</businessCenters>
+							</dateAdjustments>
+						</paymentDate>
+					</premium>
+				</capFloor>
+				<otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>USD</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+				<documentation>
+					<masterAgreement>
+						<masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+					</masterAgreement>
+					<contractualDefinitions>ISDA2006</contractualDefinitions>
+				</documentation>
+			</trade>
+			<party id="partyA">
+				<partyId>RVC043BKLEA1</partyId>
+				<partyName>RVC043bklegalentityA1</partyName>
+			</party>
+			<party id="partyB">
+				<partyId>RVC043BKLEB1</partyId>
+				<partyName>RVC043bklegalentityB1</partyName>
+			</party>
+			<party id="broker">
+				<partyId>BrokerCode1</partyId>
+				<partyName>RVC043brlegalentityA1</partyName>
+			</party>
+		</FpML>
+		
+		
+		<swbExtendedTradeDetails>
+			<swbTradeHeader>
+			
+				<swbAutoProcessing>true</swbAutoProcessing>
+
+				<!--swbAutoSendForClearing>true</swbAutoSendForClearing>
+				<swbClientClearing>true</swbClientClearing-->								
+
+				<!--swbClearingHouse>
+					<partyId>XCMEUS4FXXX</partyId>
+					<partyName>Chicago Mercantile Exchange</partyName>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>LCHLGB22XXX</partyId>
+					<partyName>London Clearing House</partyName>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>JSCCXXX</partyId>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>OCCLECH</partyId>
+				</swbClearingHouse-->
+				
+				<!--swbClearingHouse>
+					<partyId>BACPFRPPE</partyId>
+					<partyName>LCH.SA</partyName>
+				</swbClearingHouse-->
+								
+
+				<!--swbClearingHouse>
+					<partyId>EUXCDEFFXXX</partyId>
+				</swbClearingHouse-->
+				
+	
+				<!--swbPartyClearingBroker>
+					<partyReference href="partyA"/>
+					<swbClearingBroker>
+						<partyId>VPC186BKLEE1</partyId>
+						<partyName>VPC186bankE</partyName>
+					</swbClearingBroker>
+				</swbPartyClearingBroker-->
+				
+				<!--swbPartyClearingBroker>
+					<partyReference href="partyB"/>
+					<swbClearingBroker>
+						<partyId>VPC186BKLEB1</partyId>
+						<partyName>VPC186bankB</partyName>
+					</swbClearingBroker>
+				</swbPartyClearingBroker-->
+				
+
+				<!--swbExecutingBroker href="partyA" /> 
+				<swbClearingClient href="partyB" /-->
+
+				<!--swbClientFund>
+				    <partyId>VPC186BKLEC2</partyId> 
+				    <partyName>FundC1</partyName> 
+				 </swbClientFund--> 				
+				
+				
+				<!--swbDisplayPartyLegalEntity>
+					<partyReference href="partyA"/>
+					<swbDisplayLE>
+						<partyId>VPC186BKAANON</partyId>
+						<partyName>AnonymousA</partyName>
+					</swbDisplayLE>
+				</swbDisplayPartyLegalEntity-->
+				
+				<!--swbDisplayPartyLegalEntity>
+					<partyReference href="partyB"/>
+					<swbDisplayLE>
+						<partyId>VPC186ANONYM</partyId>
+						<partyId>VPC186EUAANON</partyId>
+						<partyName>JF</partyName>
+					</swbDisplayLE>
+				</swbDisplayPartyLegalEntity-->
+
+			
+			
+				<!--swbMandatoryClearing>
+					<swbJurisdiction>DoddFrank</swbJurisdiction>
+					<swbSupervisoryBodyCategory>BroadBased</swbSupervisoryBodyCategory>
+					<swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+				</swbMandatoryClearing-->					
+				
+				<!--swbMandatoryClearing>
+					<swbJurisdiction>DoddFrank</swbJurisdiction>
+					<swbSupervisoryBodyCategory swbSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>	
+					<swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+					<swbPartyExemption>
+						<partyReference href="partyA"/>
+						<swbExemption>false</swbExemption>
+					</swbPartyExemption>
+					<swbPartyExemption>
+						<partyReference href="partyB"/>
+						<swbExemption>true</swbExemption>
+					</swbPartyExemption>
+				</swbMandatoryClearing-->				
+				
+				<!--swbMandatoryClearing>
+					<swbJurisdiction>JFSA</swbJurisdiction>
+					<swbMandatoryClearingIndicator>false</swbMandatoryClearingIndicator>
+				</swbMandatoryClearing-->
+				
+				<!--swbAnonymousTrade>true</swbAnonymousTrade-->
+				
+				<swbOTVConfirmation>true</swbOTVConfirmation>
+				
+				
+				<!--swbPartyCreditAcceptanceToken>
+					<partyReference href="partyA"/>
+					<swbCreditIssuer>BLOOMBERG</swbCreditIssuer>
+					<swbToken>fged4tgfd</swbToken>
+				</swbPartyCreditAcceptanceToken>				
+				<swbPartyCreditAcceptanceToken>
+					<partyReference href="partyB"/>
+					<swbCreditIssuer>CREDIT CENTRE</swbCreditIssuer>
+					<swbToken>TokenBBG123</swbToken>
+				</swbPartyCreditAcceptanceToken-->
+
+				
+			</swbTradeHeader>
+			<swbProductTerm>
+				<periodMultiplier>4</periodMultiplier>
+				<period>Y</period>
+			</swbProductTerm>
+			
+			<!--swbAssociatedBonds>
+				<swbExchangeBonds>true</swbExchangeBonds>
+				<swbNegotiatedSpreadRate>0</swbNegotiatedSpreadRate>
+				<swbBondDetails>
+					<swbBondId>USD.OTR.5Y</swbBondId>
+					<swbBondName>5Y</swbBondName>
+					<swbBondFaceAmount>61000000</swbBondFaceAmount>
+					<swbPriceType>F128</swbPriceType>
+					<swbBondPrice>99-12</swbBondPrice>
+				</swbBondDetails>
+			</swbAssociatedBonds-->
+		</swbExtendedTradeDetails>
+		
+		
+	</swbStructuredTradeDetails>	
+	
+	<swbTradeEventReportingDetails>
+        <swbReportingRegimeInformation>
+           <swbJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swbJurisdiction>
+           <swbSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>
+           <!--swbUniqueTransactionId>
+				<swbIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101TESTDLR</swbIssuer>
+				<swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">J_USI1146255888</swbTradeId>
+           </swbUniqueTransactionId-->
+          <swbObligatoryReporting>true</swbObligatoryReporting>
+          <swbReportingCounterpartyReference href="partyA"/>
+        <swbMandatoryClearingIndicator>true</swbMandatoryClearingIndicator>
+        </swbReportingRegimeInformation>
+
+	 
+	 
+
+		<!--swbReportingRegimeInformation>
+			<swbJurisdiction>ESMA</swbJurisdiction>
+				<swbUniqueTransactionId>
+					<swbIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101ALPHUTI</swbIssuer>
+					<swbTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000004035490</swbTradeId>
+				</swbUniqueTransactionId>
+				<swbObligatoryReporting>true</swbObligatoryReporting>	
+		</swbReportingRegimeInformation-->
+	</swbTradeEventReportingDetails>
+	
+	
+	<swbPrivatePartyTradeEventReportingDetails>
+		<swbPriceFormingEvent>true</swbPriceFormingEvent>
+		<swbPartyTradeInformation>
+			<swbTimestamps>
+				<swbConfirmed>2001-12-17T09:30:42Z</swbConfirmed>
+			</swbTimestamps>
+			<swbExecutionDateTime>2001-12-17T09:30:42Z</swbExecutionDateTime>
+			<swbNonStandardTerms>false</swbNonStandardTerms>
+			<swbCollateralizationType>Fully</swbCollateralizationType>
+			<swbExecutionVenueType>SEF</swbExecutionVenueType>
+			<swbVerificationMethod>Electronic</swbVerificationMethod>
+			<swbConfirmationMethod>Electronic</swbConfirmationMethod>
+		</swbPartyTradeInformation> 
+
+
+		<swbPartyReportingRegimeInformation>
+			<swbJurisdiction>DoddFrank</swbJurisdiction>
+			<swbSupervisoryBodyCategory>BroadBased</swbSupervisoryBodyCategory>
+		    <!--swbSupervisoryBodyCategory>CFTC</swbSupervisoryBodyCategory-->
+			<swbEventId>
+				<swbBulkProcessingEventId>1234</swbBulkProcessingEventId>
+			</swbEventId>			
+			<swbEndUserException>false</swbEndUserException>
+				<!--swbRelatedTradeId>
+					<swbIssuer>1011234567</swbIssuer>
+					<swbTradeId>JHJHJHJHJHJHJHJHJHJHJHJH</swbTradeId>
+					<swbRelationshipType>PriorUSI</swbRelationshipType>
+				</swbRelatedTradeId-->
+			<swbReportingSpecification>
+				<swbReportingPurpose>RT</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+				<!--swbReportingInstruction>Do Not Report</swbReportingInstruction-->
+			</swbReportingSpecification>
+			<swbReportingSpecification>
+				<swbReportingPurpose>PET</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+			<swbReportingSpecification>
+				<swbReportingPurpose>CONF</swbReportingPurpose>
+				<swbReportingInstruction>Yes</swbReportingInstruction>
+			</swbReportingSpecification>
+		</swbPartyReportingRegimeInformation>	
+			<!--swbPartyReportingRegimeInformation>
+				<swbJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swbJurisdiction>
+				<swbSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swbSupervisoryBodyCategory>
+				<swbRelatedTradeId>
+					<swbIssuer>1011234567</swbIssuer>
+					<swbTradeId>JHJHJHJHJHJHJHJHJHJHJHJH</swbTradeId>
+					<swbRelationshipType>PriorUTI</swbRelationshipType>
+				</swbRelatedTradeId>
+								<swbRelatedTradeId>
+					<swbIssuer>1011234567</swbIssuer>
+					<swbTradeId>JHJHJHJHJHJHJHJHJHJHJHJH</swbTradeId>
+					<swbRelationshipType>BlockUTI</swbRelationshipType>
+				</swbRelatedTradeId>
+			</swbPartyReportingRegimeInformation-->		
+	</swbPrivatePartyTradeEventReportingDetails>
+	
+	
+</SWBML>

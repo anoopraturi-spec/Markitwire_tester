@@ -1,0 +1,200 @@
+<?xml version="1.0"?>
+<!-- pyapi: submit_only="true" -->
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-com-main-4-6.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>abc</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="JAron">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="UBS">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Commodity Spread</swbProductType>
+    <FpML version="4-6" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166128</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166128</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-03-16</tradeDate>
+        </tradeHeader>
+        <commoditySwap>
+          <effectiveDate>
+            <adjustableDate>
+              <unadjustedDate>2009-03-16</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </effectiveDate>
+          <terminationDate>
+            <adjustableDate>
+              <unadjustedDate>2009-12-31</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </terminationDate>
+          <settlementCurrency>ZAR</settlementCurrency>
+          <floatingLeg id="floatingLeg1">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodsSchedule id="floatingLeg1CalculationPeriods">
+              <periodMultiplier>12</periodMultiplier>
+              <period>M</period>
+              <balanceOfFirstPeriod>true</balanceOfFirstPeriod>
+            </calculationPeriodsSchedule>
+            <commodity>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/commodity-reference-price">NATURAL GAS-OCM</instrumentId>
+              <specifiedPrice>MeanOfHighAndLow</specifiedPrice>
+            </commodity>
+            <notionalQuantity>
+              <quantityUnit>Therm</quantityUnit>
+              <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+              <quantity>1000000000.000</quantity>
+            </notionalQuantity>
+            <totalNotionalQuantity>1000000000.000</totalNotionalQuantity>
+            <calculation>
+              <pricingDates>
+                <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+<lag>
+              <lagDuration>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </lagDuration>
+              <firstObservationDateOffset>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </firstObservationDateOffset>
+            </lag>
+                <dayType>CommodityBusiness</dayType>
+                <dayDistribution>All</dayDistribution>
+              </pricingDates>
+            </calculation>
+            <relativePaymentDates>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+              <paymentDaysOffset>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <dayType>Calendar</dayType>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              </paymentDaysOffset>
+              <businessCenters>
+                <businessCenter>USNY</businessCenter>
+
+              </businessCenters>
+            </relativePaymentDates>
+          </floatingLeg>
+          <floatingLeg id="floatingLeg2">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodsSchedule id="floatingLeg2CalculationPeriods">
+              <periodMultiplier>1</periodMultiplier>
+              <period>M</period>
+              <balanceOfFirstPeriod>true</balanceOfFirstPeriod>
+            </calculationPeriodsSchedule>
+            <commodity>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/commodity-reference-price">COAL-NEWCASTLE-GLOBALCOAL</instrumentId>
+              <specifiedPrice>Afternoon</specifiedPrice>
+            </commodity>
+            <notionalQuantity>
+              <quantityUnit>MT</quantityUnit>
+              <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+              <quantity>0.001</quantity>
+            </notionalQuantity>
+            <totalNotionalQuantity>0.01</totalNotionalQuantity>
+            <calculation>
+              <pricingDates>
+                <calculationPeriodsScheduleReference href="floatingLeg2CalculationPeriods"/>
+<lag>
+              <lagDuration>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </lagDuration>
+              <firstObservationDateOffset>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </firstObservationDateOffset>
+            </lag>
+                <dayType>CommodityBusiness</dayType>
+                <dayDistribution>All</dayDistribution>
+              </pricingDates>
+              <spread>
+                <currency>AUD</currency>
+                <amount>1.1234567</amount>
+              </spread>
+            </calculation>
+            <relativePaymentDates>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <calculationPeriodsScheduleReference href="floatingLeg2CalculationPeriods"/>
+              <paymentDaysOffset>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <dayType>Calendar</dayType>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              </paymentDaysOffset>
+              <businessCenters>
+                <businessCenter>USNY</businessCenter>
+
+              </businessCenters>
+            </relativePaymentDates>
+          </floatingLeg>
+        </commoditySwap>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>CAD</currency>
+            <amount>0.01</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>CHF</currency>
+            <amount>0.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+<collateral>
+          <independentAmount>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>AUD</currency>
+                <amount>999999999999.99</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+      </trade>
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>SWAP_LN</partyId>
+        <partyName>Markit Wire Broker</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>OK_TC 460 - Valid - SPREAD - GAS-COAL - BoP with pricing lag</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

@@ -1,0 +1,152 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 SWBML-main-4-9.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>_broker_tradeid_</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_recip1_bid_">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_recip2_bid_">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>CDS Index Swaption</swbProductType>
+    <FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-05-12</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwapOption>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Put</optionType>
+          <premium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>12000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <adjustableDate>
+                <unadjustedDate>2014-05-15</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </paymentDate>
+          </premium>
+          <europeanExercise>
+            <expirationDate>
+              <adjustableDate>
+                <unadjustedDate>2015-11-22</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </expirationDate>
+            <earliestExerciseTime>
+              <hourMinuteTime>00:00:00</hourMinuteTime>
+              <businessCenter>NONE</businessCenter>
+            </earliestExerciseTime>
+            <expirationTime>
+              <hourMinuteTime>24:00:00</hourMinuteTime>
+              <businessCenter>NONE</businessCenter>
+            </expirationTime>
+          </europeanExercise>
+          <exerciseProcedure>
+            <manualExercise/>
+            <followUpConfirmation>true</followUpConfirmation>
+          </exerciseProcedure>
+          <settlementType>Physical</settlementType>
+          <strike>
+            <price>900</price>
+          </strike>
+          <creditDefaultSwap>
+            <generalTerms>
+              <effectiveDate>
+                <unadjustedDate>2006-03-28</unadjustedDate>
+              </effectiveDate>
+              <scheduledTerminationDate>
+                <adjustableDate>
+                  <unadjustedDate>2016-06-20</unadjustedDate>
+                </adjustableDate>
+              </scheduledTerminationDate>
+              <sellerPartyReference href="partyA"/>
+              <buyerPartyReference href="partyB"/>
+              <indexReferenceInformation>
+                <indexName>Dow Jones CDX.NA.HY.6-V16</indexName>
+                <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BRHA1</indexId>
+                <indexAnnexDate>2009-07-06</indexAnnexDate>
+              </indexReferenceInformation>
+            </generalTerms>
+            <feeLeg>
+              <periodicPayment>
+                <fixedAmountCalculation>
+                  <fixedRate>3.45000</fixedRate>
+                </fixedAmountCalculation>
+              </periodicPayment>
+            </feeLeg>
+            <protectionTerms>
+              <calculationAmount>
+                <currency>USD</currency>
+                <amount>12000000</amount>
+              </calculationAmount>
+            </protectionTerms>
+          </creditDefaultSwap>
+        </creditDefaultSwapOption>
+        <otherPartyPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="broker"/>
+            <paymentAmount>
+                <currency>USD</currency>
+                <amount>1790.00</amount>
+            </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="broker"/>
+            <paymentAmount>
+                <currency>USD</currency>
+                <amount>2300.00</amount>
+            </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+        <documentation>
+          <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">CDXSwaption</brokerConfirmationType>
+          </brokerConfirmation>
+	  <contractualDefinitions>ISDA2003Credit</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>BROKL2GL</partyId>
+        <partyName>Best Brokerage Inc London</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbTradeHeader>
+        <swbPredeterminedClearerForUnderlyingSwap CCPIdScheme="http://www.markitwire.com/spec/2014/coding-scheme/predetermined-clearing-organization">LCH.SA</swbPredeterminedClearerForUnderlyingSwap>
+      </swbTradeHeader>
+      <swbMessageText>No message</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

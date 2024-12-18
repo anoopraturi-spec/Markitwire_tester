@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
+<!-- pyapi: submit_only="true"-->
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-com-main-4-6.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>abc</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="JAron">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="UBS">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Commodity Spread</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2009/FpML-4-6" version="4-6" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166128</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166128</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2008-12-16</tradeDate>
+        </tradeHeader>
+        <commoditySwap>
+          <effectiveDate>
+            <adjustableDate>
+              <unadjustedDate>2010-01-01</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </effectiveDate>
+          <terminationDate>
+            <adjustableDate>
+              <unadjustedDate>2010-12-31</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </terminationDate>
+          <settlementCurrency>USD</settlementCurrency>
+          <floatingLeg id="floatingLeg1">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodsSchedule id="floatingLeg1CalculationPeriods">
+              <periodMultiplier>3</periodMultiplier>
+              <period>M</period>
+              <balanceOfFirstPeriod>false</balanceOfFirstPeriod>
+            </calculationPeriodsSchedule>
+            <commodity>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/commodity-reference-price">OIL-BRENT-IPE</instrumentId>
+              <specifiedPrice>Settlement</specifiedPrice>
+              <deliveryDates>FirstNearby</deliveryDates>
+              <deliveryDateRollConvention>
+                <periodMultiplier>1</periodMultiplier>
+                <period>D</period>
+                <dayType>ScheduledTradingDay</dayType>
+              </deliveryDateRollConvention>
+            </commodity>
+            <notionalQuantitySchedule>
+              <notionalStep>
+                <quantityUnit>MT</quantityUnit>
+                <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+                <quantity>8000</quantity>
+              </notionalStep>
+              <notionalStep>
+                <quantityUnit>MT</quantityUnit>
+                <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+                <quantity>9000</quantity>
+              </notionalStep>
+              <notionalStep>
+                <quantityUnit>MT</quantityUnit>
+                <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+                <quantity>10000</quantity>
+              </notionalStep>
+              <notionalStep>
+                <quantityUnit>MT</quantityUnit>
+                <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+                <quantity>11000</quantity>
+              </notionalStep>
+              <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+            </notionalQuantitySchedule>
+            <totalNotionalQuantity>38000</totalNotionalQuantity>
+            <calculation>
+              <pricingDates>
+                <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+                <dayType>CommodityBusiness</dayType>
+                <dayDistribution>All</dayDistribution>
+              </pricingDates>
+            </calculation>
+            <relativePaymentDates>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+              <paymentDaysOffset>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+              </paymentDaysOffset>
+              <businessCenters>
+                <businessCenter>USNY</businessCenter>
+              </businessCenters>
+            </relativePaymentDates>
+          </floatingLeg>
+          <floatingLeg id="floatingLeg2">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodsSchedule id="floatingLeg2CalculationPeriods">
+              <periodMultiplier>6</periodMultiplier>
+              <period>M</period>
+              <balanceOfFirstPeriod>false</balanceOfFirstPeriod>
+            </calculationPeriodsSchedule>
+            <commodity>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/commodity-reference-price">FUEL OIL-1 PERCENT-CARGOES FOB NWE-PLATTS EUROPEAN</instrumentId>
+              <specifiedPrice>MeanOfHighAndLow</specifiedPrice>
+            </commodity>
+            <notionalQuantitySchedule>
+              <notionalStep>
+                <quantityUnit>MT</quantityUnit>
+                <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+                <quantity>8000</quantity>
+              </notionalStep>
+              <notionalStep>
+                <quantityUnit>MT</quantityUnit>
+                <quantityFrequency>PerCalculationPeriod</quantityFrequency>
+                <quantity>8000</quantity>
+              </notionalStep>
+              <calculationPeriodsScheduleReference href="floatingLeg2CalculationPeriods"/>
+            </notionalQuantitySchedule>
+            <totalNotionalQuantity>16000.0</totalNotionalQuantity>
+            <calculation>
+              <pricingDates>
+                <calculationPeriodsScheduleReference href="floatingLeg2CalculationPeriods"/>
+                <dayType>CommodityBusiness</dayType>
+                <dayDistribution>All</dayDistribution>
+              </pricingDates>
+              <spreadSchedule>
+                <spreadStep>
+                  <currency>USD</currency>
+                  <amount>10.0</amount>
+                </spreadStep>
+                <spreadStep>
+                  <currency>USD</currency>
+                  <amount>15.0</amount>
+                </spreadStep>
+                <calculationPeriodsScheduleReference href="floatingLeg2CalculationPeriods"/>
+              </spreadSchedule>
+            </calculation>
+            <relativePaymentDates>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <calculationPeriodsScheduleReference href="floatingLeg2CalculationPeriods"/>
+              <paymentDaysOffset>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+              </paymentDaysOffset>
+              <businessCenters>
+                <businessCenter>USNY</businessCenter>
+              </businessCenters>
+            </relativePaymentDates>
+          </floatingLeg>
+        </commoditySwap>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>350.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>375.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+      </trade>
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>SWAP_LN</partyId>
+        <partyName>Markit Wire Broker</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>OK_TC 299 - Valid - SPREAD - OIL - Cal 10 Crude-FO Shaped Spread different period lengths</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

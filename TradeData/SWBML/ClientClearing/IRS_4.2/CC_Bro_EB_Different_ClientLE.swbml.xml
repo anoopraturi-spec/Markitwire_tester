@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWBML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swbml-ird-main-4-2.xsd">
+<swbHeader>
+<swbBrokerTradeId>11238-10-26-10-01</swbBrokerTradeId>
+<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+<swbTradeSource>Voice</swbTradeSource>
+<swbRecipient id="one">
+<partyReference href="partyA"/>
+</swbRecipient>
+<swbRecipient id="two">
+<partyReference href="partyB"/>
+</swbRecipient>
+<swbRecipient id="three">
+<partyReference href="partyC"/>
+</swbRecipient>
+
+</swbHeader>
+<swbGiveUp>
+<swbCustomerTransaction>
+<swbCustomer href="partyB"/>
+<swbPrimeBroker href="partyC"/>
+</swbCustomerTransaction>
+<swbInterDealerTransaction>
+
+<swbExecutingDealer href="partyA"/>
+<swbPrimeBroker href="partyC"/>
+</swbInterDealerTransaction>
+
+
+<swbExecutingDealerCustomerTransaction>
+<swbExecutingDealer href="partyD"/>
+</swbExecutingDealerCustomerTransaction>
+
+
+
+</swbGiveUp>
+
+<!-- <swbAllocations>
+<swbAllocation>
+<swbStreamReference href="fixedLeg"/>
+<payerPartyReference href="partyB"/>
+<receiverPartyReference href="partyC"/>
+<allocatedNotional>
+<currency>USD</currency>
+<amount>25000000</amount>
+</allocatedNotional>
+<swbBrokerTradeId>11238-10-26-10-01.1</swbBrokerTradeId>
+</swbAllocation>
+</swbAllocations> -->
+
+<swbStructuredTradeDetails>
+<swbProductType>SingleCurrencyInterestRateSwap</swbProductType>
+<FpML version="4-2" xsi:type="DataDocument">
+<trade>
+<tradeHeader>
+<partyTradeIdentifier>
+<partyReference href="partyA"/>
+<tradeId tradeIdScheme="http://www.tradeweb.com/swaps/trade-id">11238-10-26-10-01</tradeId>
+</partyTradeIdentifier>
+<partyTradeIdentifier>
+<partyReference href="partyB"/>
+<tradeId tradeIdScheme="http://www.tradeweb.com/swaps/trade-id">11238-10-26-10-01</tradeId>
+</partyTradeIdentifier>
+<tradeDate>2010-08-20</tradeDate>
+</tradeHeader>
+<swap>
+<swapStream id="floatingLeg">
+<payerPartyReference href="partyA"/>
+<receiverPartyReference href="partyB"/>
+<calculationPeriodDates id="floatingCalcPeriodDates">
+<effectiveDate>
+<unadjustedDate>2010-08-24</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>NONE</businessDayConvention>
+</dateAdjustments>
+</effectiveDate>
+<terminationDate>
+<unadjustedDate>2015-08-24</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</dateAdjustments>
+</terminationDate>
+<calculationPeriodDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</calculationPeriodDatesAdjustments>
+<calculationPeriodFrequency>
+<periodMultiplier>3</periodMultiplier>
+<period>M</period>
+<rollConvention>24</rollConvention>
+</calculationPeriodFrequency>
+</calculationPeriodDates>
+<paymentDates>
+<calculationPeriodDatesReference href="floatingCalcPeriodDates"/>
+<paymentFrequency>
+<periodMultiplier>3</periodMultiplier>
+<period>M</period>
+</paymentFrequency>
+<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+<paymentDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</paymentDatesAdjustments>
+</paymentDates>
+<resetDates id="resetDates">
+<calculationPeriodDatesReference href="floatingCalcPeriodDates"/>
+<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+<fixingDates>
+<periodMultiplier>-2</periodMultiplier>
+<period>D</period>
+<dayType>Business</dayType>
+<businessDayConvention>NONE</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+</businessCenters>
+<dateRelativeTo href="resetDates"/>
+</fixingDates>
+<resetFrequency>
+<periodMultiplier>3</periodMultiplier>
+<period>M</period>
+</resetFrequency>
+<resetDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</resetDatesAdjustments>
+</resetDates>
+<calculationPeriodAmount>
+<calculation>
+<notionalSchedule>
+<notionalStepSchedule>
+<initialValue>25000000</initialValue>
+<currency>USD</currency>
+</notionalStepSchedule>
+</notionalSchedule>
+<floatingRateCalculation>
+<floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+<indexTenor>
+<periodMultiplier>3</periodMultiplier>
+<period>M</period>
+</indexTenor>
+</floatingRateCalculation>
+<dayCountFraction>ACT/360</dayCountFraction>
+</calculation></calculationPeriodAmount>
+</swapStream>
+<swapStream id="fixedLeg">
+<payerPartyReference href="partyB"/>
+<receiverPartyReference href="partyA"/>
+<calculationPeriodDates id="fixedCalcPeriodDates">
+<effectiveDate>
+<unadjustedDate>2010-08-24</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>NONE</businessDayConvention>
+</dateAdjustments></effectiveDate><terminationDate>
+<unadjustedDate>2015-08-24</unadjustedDate><dateAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</dateAdjustments>
+</terminationDate>
+<calculationPeriodDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</calculationPeriodDatesAdjustments>
+<calculationPeriodFrequency>
+<periodMultiplier>6</periodMultiplier>
+<period>M</period>
+<rollConvention>24</rollConvention>
+</calculationPeriodFrequency>
+</calculationPeriodDates>
+<paymentDates>
+<calculationPeriodDatesReference href="fixedCalcPeriodDates"/>
+<paymentFrequency>
+<periodMultiplier>6</periodMultiplier>
+<period>M</period>
+</paymentFrequency>
+<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+<paymentDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>GBLO</businessCenter>
+<businessCenter>USNY</businessCenter>
+</businessCenters>
+</paymentDatesAdjustments>
+</paymentDates>
+<calculationPeriodAmount>
+<calculation>
+<notionalSchedule id="notional">
+<notionalStepSchedule>
+<initialValue>25000000</initialValue>
+<currency>USD</currency>
+</notionalStepSchedule>
+</notionalSchedule>
+<fixedRateSchedule>
+<initialValue>0.03572</initialValue>
+</fixedRateSchedule>
+<dayCountFraction>30/360</dayCountFraction>
+</calculation>
+</calculationPeriodAmount>
+</swapStream>
+</swap>
+<otherPartyPayment>
+<payerPartyReference href="partyA"/>
+<receiverPartyReference href="broker"/>
+<paymentAmount>
+<currency>USD</currency>
+<amount>0</amount>
+</paymentAmount>
+</otherPartyPayment>
+<otherPartyPayment>
+<payerPartyReference href="partyB"/>
+<receiverPartyReference href="broker"/>
+<paymentAmount>
+<currency>USD</currency>
+<amount>0</amount>
+</paymentAmount>
+</otherPartyPayment>
+</trade>
+<party id="partyB">
+<partyId>DWS015BKLEB1</partyId> 
+  <partyName>SWDWS015bklegalentityB1</partyName> 
+</party><party id="broker">
+<partyId>BrokerCode1</partyId> 
+  <partyName>SWDWS015brlegalentityA1</partyName> 
+  </party><party id="partyA">
+<partyId>DWS015BKLEA1</partyId> 
+  <partyName>SWDWS015bklegalentityA1</partyName> 
+</party><party id="partyC">
+<partyId>DWS015BKLEC1</partyId> 
+  <partyName>SWDWS015bklegalentityC1</partyName> 
+  </party>
+
+<party id="partyD">
+<partyId>BICD</partyId> 
+  <partyName>ID_D</partyName> 
+  </party>
+
+
+</FpML>
+<swbExtendedTradeDetails>
+<swbTradeHeader>
+<swbAutoSendForClearing>true</swbAutoSendForClearing>
+<swbClientClearing>true</swbClientClearing><swbClearingHouse>
+<partyId>LCH</partyId>
+<partyName>LCH CLEARING HOUSE</partyName>
+</swbClearingHouse>
+</swbTradeHeader>
+<swbProductTerm>
+<periodMultiplier>60</periodMultiplier>
+<period>M</period>
+</swbProductTerm>
+<swbMessageText>CCP; LCH - GS LCH</swbMessageText>
+<swbEarlyTerminationProvision>
+<swbOptionalEarlyTermination>
+<swbOptionalEarlyTerminationDate>
+<periodMultiplier>2</periodMultiplier>
+<period>Y</period>
+</swbOptionalEarlyTerminationDate>
+<swbOptionalEarlyTerminationFrequency>
+<periodMultiplier>3</periodMultiplier>
+<period>Y</period>
+</swbOptionalEarlyTerminationFrequency>
+</swbOptionalEarlyTermination>
+</swbEarlyTerminationProvision>
+</swbExtendedTradeDetails>
+</swbStructuredTradeDetails>
+</SWBML>
+

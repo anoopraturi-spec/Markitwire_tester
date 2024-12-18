@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWBML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-cd-main-4-6.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>_broker_tradeid_</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+      <swbRecipient id="_recip1_bid_">
+        <partyReference href="partyA"/>
+      </swbRecipient>
+      <swbRecipient id="_recip2_bid_">
+        <partyReference href="partyB"/>
+      </swbRecipient>
+  </swbHeader>
+
+  <swbStructuredTradeDetails>
+    <swbProductType>CDS Matrix</swbProductType>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+     <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">266791</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">266791</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2006-07-10</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+         <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2009-08-14</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2014-09-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>Nokia Oyj</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">XD79FA</entityId>
+              </referenceEntity>
+              
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">XS0411735482</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">XD79FAAA9</instrumentId>
+                </bond>
+              </referenceObligation>
+
+            </referenceInformation>
+          </generalTerms>
+          
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPaymentDate>2009-09-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.033</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          
+          <protectionTerms>
+            <calculationAmount>
+              <currency>EUR</currency>
+              <amount>12000000.0</amount>
+            </calculationAmount>
+          </protectionTerms>
+          
+        </creditDefaultSwap>
+				<otherPartyPayment>
+					<payerPartyReference href="partyA"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>EUR</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment><otherPartyPayment>
+					<payerPartyReference href="partyB"/>
+					<receiverPartyReference href="broker"/>
+					<paymentAmount>
+						<currency>EUR</currency>
+						<amount>10000</amount>
+					</paymentAmount>
+				</otherPartyPayment>
+	
+	<brokerPartyReference href="broker"/>
+
+        <documentation>
+         <brokerConfirmation>
+           <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">EuropeanCorporate</brokerConfirmationType >
+         </brokerConfirmation>	  
+        </documentation>
+      </trade>
+      
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>BROKL2GL</partyId>
+        <partyName>Best Brokerage Inc London</partyName>
+      </party>			
+    </FpML>
+    
+    <swbExtendedTradeDetails>
+      <swbProductTerm>
+        <periodMultiplier>5</periodMultiplier>
+        <period>Y</period>
+      </swbProductTerm>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+
+</SWBML>
+

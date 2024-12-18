@@ -1,0 +1,163 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swbml-eqd-main-4-9.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>4.9-EIO-2</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="_1">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="_2">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Equity Index Option</swbProductType>
+    <FpML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">479346</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">479346</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-12-13</tradeDate>
+        </tradeHeader>
+         <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <index>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.SPX</instrumentId>
+                <!--description>S&amp;P 500 INDEX</description>
+                <currency>USD</currency>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">WCB</exchangeId-->
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+              </index>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2012-12-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-03-15</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <latestExerciseTimeType>AsSpecifiedInMasterConfirmation</latestExerciseTimeType>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityAmericanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation id="valuationDate">
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>USD</settlementCurrency>
+            <settlementType>Cash</settlementType>
+          </equityExercise>
+            <feature>
+              <asian>
+                <averagingInOut>Out</averagingInOut>
+                <averagingPeriodOut>
+                  <averagingDateTimes>
+                    <dateTime>2012-12-13T00:00:00</dateTime>
+                    <dateTime>2013-01-14T00:00:00</dateTime>
+                    <dateTime>2013-02-12T00:00:00</dateTime>
+                  </averagingDateTimes>
+                  <marketDisruption marketDisruptionScheme="http://www.fpml.org/coding-scheme/market-disruption-1-0">Modified Postponement</marketDisruption>
+                </averagingPeriodOut>
+              </asian>
+            </feature>		  
+          <strike>
+            <strikePrice>1000</strikePrice>
+          </strike>
+          <numberOfOptions>125</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>1570375</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2012-12-17</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>USD</currency>
+              <amount>12563</amount>
+            </pricePerOption>
+          </equityPremium>
+          <multiplier>1</multiplier>
+        </equityOptionTransactionSupplement>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>10000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>9000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+        <documentation>
+          <brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2009EquityAmericas</brokerConfirmationType>
+          </brokerConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyB">
+<partyId>MWTESTBKLEA</partyId> 
+  <partyName>MWTESTbklegalentityA1</partyName> 
+</party><party id="broker">
+<partyId>BrokerCode1</partyId> 
+  <partyName>Test Broker</partyName> 
+</party><party id="partyA">
+<partyId>MWTESTBKLEB</partyId> 
+  <partyName>MWTESTbklegalentityB1</partyName>
+</party>
+    </FpML>
+    <swbExtendedTradeDetails>
+		<swbMessageText>No message</swbMessageText>
+		<swbEquityOptionDetails>
+			<swbAveragingDates>
+				<swbAveragingFrequency>Custom</swbAveragingFrequency>          
+				<swbAveragingStart>2012-12-13</swbAveragingStart>
+				<swbAveragingEnd>2013-03-15</swbAveragingEnd>
+			</swbAveragingDates>
+        </swbEquityOptionDetails>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

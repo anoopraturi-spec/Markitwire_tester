@@ -1,0 +1,169 @@
+<?xml version="1.0"?>
+<!-- pyapi: submit_only="true"-->
+<SWBML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swbml-com-main-4-6.xsd">
+  <swbHeader>
+    <swbBrokerTradeId>abc</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="JAron">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="UBS">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <swbStructuredTradeDetails>
+    <swbProductType>Commodity Spread</swbProductType>
+    <FpML version="4-6" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166128</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166128</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-06-04</tradeDate>
+        </tradeHeader>
+        <commoditySwap>
+          <effectiveDate>
+            <adjustableDate>
+              <unadjustedDate>2011-01-01</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </effectiveDate>
+          <terminationDate>
+            <adjustableDate>
+              <unadjustedDate>2011-12-31</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </adjustableDate>
+          </terminationDate>
+          <settlementCurrency>USD</settlementCurrency>
+          <floatingLeg id="floatingLeg1">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodsSchedule id="floatingLeg1CalculationPeriods">
+              <periodMultiplier>1</periodMultiplier>
+              <period>M</period>
+              <balanceOfFirstPeriod>false</balanceOfFirstPeriod>
+            </calculationPeriodsSchedule>
+            <commodity>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/commodity-reference-price">NATURAL GAS-NYMEX</instrumentId>
+              <specifiedPrice>Settlement</specifiedPrice>
+              <deliveryDates>FirstNearby</deliveryDates>
+              <deliveryDateRollConvention>
+                <periodMultiplier>1</periodMultiplier>
+                <period>D</period>
+                <dayType>ScheduledTradingDay</dayType>
+              </deliveryDateRollConvention>
+            </commodity>
+            <notionalQuantity>
+              <quantityUnit>MMBTU</quantityUnit>
+              <quantityFrequency>PerCalendarDay</quantityFrequency>
+              <quantity>1000.0</quantity>
+            </notionalQuantity>
+            <totalNotionalQuantity>365000.0</totalNotionalQuantity>
+            <calculation>
+              <pricingDates>
+                <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+                <dayType>CommodityBusiness</dayType>
+                <dayDistribution>Last</dayDistribution>
+                <dayCount>5</dayCount>
+              </pricingDates>
+            </calculation>
+            <relativePaymentDates>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+              <paymentDaysOffset>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+              </paymentDaysOffset>
+              <businessCenters>
+                <businessCenter>USNY</businessCenter>
+              </businessCenters>
+            </relativePaymentDates>
+          </floatingLeg>
+          <floatingLeg id="floatingLeg2">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+            <commodity>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/commodity-reference-price">NATURAL GAS-TRANSCO ZONE 1-GAS DAILY</instrumentId>
+              <specifiedPrice>MeanOfHighAndLow</specifiedPrice>
+            </commodity>
+            <notionalQuantity>
+              <quantityUnit>MMBTU</quantityUnit>
+              <quantityFrequency>PerCalendarDay</quantityFrequency>
+              <quantity>1000.0</quantity>
+            </notionalQuantity>
+            <totalNotionalQuantity>365000.0</totalNotionalQuantity>
+            <calculation>
+              <pricingDates>
+                <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+                <dayType>CommodityBusiness</dayType>
+                <dayDistribution>All</dayDistribution>
+              </pricingDates>
+              <spread>
+                <currency>USD</currency>
+                <amount>2.0</amount>
+              </spread>
+            </calculation>
+            <relativePaymentDates>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <calculationPeriodsScheduleReference href="floatingLeg1CalculationPeriods"/>
+              <paymentDaysOffset>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+              </paymentDaysOffset>
+              <businessCenters>
+                <businessCenter>USNY</businessCenter>
+              </businessCenters>
+            </relativePaymentDates>
+          </floatingLeg>
+        </commoditySwap>
+        <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>350.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>375.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+      </trade>
+      <party id="partyA">
+        <partyId>_recip1_pid_</partyId>
+        <partyName>_recip1_pname_</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>_recip2_pid_</partyId>
+        <partyName>_recip2_pname_</partyName>
+      </party>
+      <party id="broker">
+        <partyId>SWAP_LN</partyId>
+        <partyName>Markit Wire Broker</partyName>
+      </party>
+    </FpML>
+    <swbExtendedTradeDetails>
+      <swbMessageText>OK_TC 456 - Valid - SPREAD - GAS - Cal 11 Nymex-Gas Daily - Pricing Range</swbMessageText>
+    </swbExtendedTradeDetails>
+  </swbStructuredTradeDetails>
+</SWBML>

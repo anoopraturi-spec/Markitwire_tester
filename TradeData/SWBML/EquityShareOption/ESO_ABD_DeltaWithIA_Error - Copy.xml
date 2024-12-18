@@ -1,0 +1,188 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swbml-eqd-main-4-9.xsd">
+	<swbHeader>
+		<swbBrokerTradeId>_broker_tradeid_ESOEMEAALLOC2</swbBrokerTradeId>
+		<swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+		<swbTradeSource>Voice</swbTradeSource>
+		<swbRecipient id="one">
+			<partyReference href="partyA"/>
+		</swbRecipient>
+		<swbRecipient id="two">
+			<partyReference href="partyB"/>
+		</swbRecipient>
+	</swbHeader>
+	<swbAllocations>
+		<swbAllocation>
+			<buyerPartyReference href="partyA"/>
+			<sellerPartyReference href="partyB"/>
+           <swbAllocatedNumberOfOptions>500</swbAllocatedNumberOfOptions> 
+			<swbBrokerTradeId>20120207.Options.123.1</swbBrokerTradeId>
+		</swbAllocation>
+	<swbAllocation>
+			<buyerPartyReference href="partyA"/>
+			<sellerPartyReference href="partyB"/>
+           <swbAllocatedNumberOfOptions>500</swbAllocatedNumberOfOptions> 
+			<swbBrokerTradeId>20120207.Options.123.1</swbBrokerTradeId>
+		</swbAllocation>
+	</swbAllocations>
+	<swbStructuredTradeDetails>
+		<swbProductType>Equity Share Option</swbProductType>
+		<FpML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:type="DataDocument">
+     <trade>
+       <tradeHeader>
+         <partyTradeIdentifier>
+           <partyReference href="partyA"/>
+           <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3180810</tradeId>
+         </partyTradeIdentifier>
+         <partyTradeIdentifier>
+           <partyReference href="partyB"/>
+           <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3180810</tradeId>
+         </partyTradeIdentifier>
+         <tradeDate>2012-02-07</tradeDate>
+       </tradeHeader>
+       <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <equity>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">ABKP.WA</instrumentId>
+                <!--<instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">AEA001001014</instrumentId>-->
+               <!-- <description>ABU DHABI AVIATION ORD</description>-->
+                <currency>PLN</currency>
+              <!--  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">ABD</exchangeId>-->
+              </equity>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-02-08</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityEuropeanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation id="valuationDate"/>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>ZAR</settlementCurrency>
+            <settlementType>Cash</settlementType>
+          </equityExercise>
+          <strike>
+            <strikePrice>10</strikePrice>
+            <currency>ZAR</currency>
+          </strike>
+          <numberOfOptions>1000</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>ZAR</currency>
+              <amount>100000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2012-02-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>ZAR</currency>
+              <amount>100</amount>
+            </pricePerOption>
+          </equityPremium>
+          <exchangeLookAlike>false</exchangeLookAlike>
+          <optionEntitlement>1</optionEntitlement>
+          <extraordinaryEvents>
+            <additionalDisruptionEvents>
+              <hedgingDisruption>true</hedgingDisruption>
+              <lossOfStockBorrow>true</lossOfStockBorrow>
+              <maximumStockLoanRate>0.1</maximumStockLoanRate>
+              <increasedCostOfStockBorrow>true</increasedCostOfStockBorrow>
+              <initialStockLoanRate>0.12</initialStockLoanRate>
+              <increasedCostOfHedging>true</increasedCostOfHedging>
+              <foreignOwnershipEvent>true</foreignOwnershipEvent>
+            </additionalDisruptionEvents>
+          </extraordinaryEvents>
+        </equityOptionTransactionSupplement>
+  <otherPartyPayment>
+         <payerPartyReference href="partyA"/>
+         <receiverPartyReference href="broker"/>
+         <paymentAmount>
+           <currency>EUR</currency>
+           <amount>200</amount>
+         </paymentAmount>
+       </otherPartyPayment>
+       <otherPartyPayment>
+         <payerPartyReference href="partyB"/>
+         <receiverPartyReference href="broker"/>
+         <paymentAmount>
+           <currency>EUR</currency>
+           <amount>200</amount>
+         </paymentAmount>
+       </otherPartyPayment>
+       <brokerPartyReference href="broker"/>
+ <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>ZAR</currency>
+                <amount>50</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+       <documentation>
+         <brokerConfirmation>
+           <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">ISDA2010EquityEMEAInterdealer</brokerConfirmationType>
+         </brokerConfirmation>
+       </documentation>
+     </trade>
+			<party id="partyB">
+<partyId>VPC271EULEA1</partyId> 
+  <partyName>VPC271eulegalentityA1</partyName> 
+</party><party id="broker">
+<partyId>BrokerCode1</partyId> 
+  <partyName>VPC271brlegalentityA1</partyName> 
+</party><party id="partyA">
+<partyId>VPC271BKLEA1</partyId> 
+  <partyName>VPC271bklegalentityA1</partyName>
+</party>
+		</FpML>
+		<swbExtendedTradeDetails>
+		<swbMessageText>swbml_4_6_testOptions</swbMessageText>
+        <swbDeltaCross>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <equity>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">ABKP.WA</instrumentId>
+          <!--  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">AEA001001014</instrumentId>-->
+           <!-- <description>ABU DHABI AVIATION ORD</description>
+            <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">ABD</exchangeId>-->
+          </equity>
+          <swbPrice>
+            <currency>PLN</currency>
+            <amount>12</amount>
+          </swbPrice>
+          <swbQuantity>1000</swbQuantity>
+          <swbDelta>0.01</swbDelta>
+        </swbDeltaCross>
+        <!--<swbFxDeterminationMethod>AsSpecifiedInMasterConfirmation</swbFxDeterminationMethod>-->
+      		</swbExtendedTradeDetails>
+	</swbStructuredTradeDetails>
+</SWBML>
