@@ -1,0 +1,13 @@
+<fxwebfpml:requestTradeService xmlns:fxwebfpml="http://www.markitserv.com/fxweb/documents/fpml-extensions" xmlns="http://www.fpml.org/FpML-5/confirmation">
+	<header>
+		<fxwebfpml:uniqueTradeId>UNIT_TEST_002</fxwebfpml:uniqueTradeId>
+	</header>
+
+<fxwebfpml:tradeServiceStatus xmlns:fxwebfpml="http://www.markitserv.com/fxweb/documents/fpml-extensions" xmlns="http://www.fpml.org/FpML-5/confirmation">
+	<header>
+		<fxwebfpml:uniqueTradeId>UNIT_TEST_002</fxwebfpml:uniqueTradeId>
+		<fxwebfpml:side>Party1</fxwebfpml:side>
+		<messageId messageIdScheme="FxWebMessageId">1234567890</messageId>
+	</header>
+</fxwebfpml:tradeServiceStatus>
+</fxwebfpml:requestTradeService>
