@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:mtc="OTC_Matching_FX_1-1"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation=" 
+	OTC_Matching_FX_1-1							/xmls/OTC/OTC_Matching_FX_1-1.xsd
+	http://schemas.xmlsoap.org/soap/envelope/ 	/xmls/OTC/soap-envelope.xsd
+	http://www.fpml.org/FpML-5/confirmation 			/xmls/OTC/fpml-main-5-4.xsd">
+	
+	<!-- CONFIDENTIAL AND PROPRIETARY
+		All rights reserved Copyright 2011 MarkitSERV
+		By receipt and review of these materials, the recipient acknowledges and agrees that these materials are and shall remain, 
+		and be treated and maintained by any recipient, as confidential and as such may not be disclosed. 
+	-->
+	
+	<env:Body>
+		<!--  Start of Body  -->
+		<OTC_Matching xmlns="OTC_Matching_FX_1-1">
+			<clearingStatus xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-4">
+				<header>
+					<messageId messageIdScheme="MarkitSERV"/>
+					<inReplyTo messageIdScheme="MessageID">FXMSG123</inReplyTo>
+					<sentBy messageAddressScheme="MarkitSERV">MarkitSERV</sentBy>
+					<sendTo messageAddressScheme="ClearingBrokerID">MSERV_2100</sendTo>
+					<copyTo messageAddressScheme="ClearingPartyID">CME</copyTo>
+					<creationTimestamp>2011-02-02T18:08:40.335-05:00</creationTimestamp>
+				</header>
+				<correlationId correlationIdScheme="MarkitSERV"/>
+				<clearingStatusItem>
+					<tradeReferenceInformation>
+						<partyTradeIdentifier>
+							<partyReference href="MSERV_BIC00001111"/>
+							<tradeId tradeIdScheme="TradeRefNbr">MSERV234FX1231</tradeId>
+							<tradeId tradeIdScheme="BlockRefNbr">TW9236</tradeId>
+							<tradeId tradeIdScheme="TradeMatchID">MSERV234FX1231</tradeId>
+							<tradeId tradeIdScheme="BlockMatchID">MSERV234FX123</tradeId>
+							<tradeId tradeIdScheme="ClearerID">GHJKL7896</tradeId>
+						</partyTradeIdentifier>
+						<partyTradeIdentifier>
+							<issuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">1011234567</issuer>
+							<tradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">12345678901234567890123456789013</tradeId>
+						</partyTradeIdentifier>
+					</tradeReferenceInformation>
+					<clearingStatusValue clearingStatusScheme="MarkitSERV">Received</clearingStatusValue>
+				</clearingStatusItem>
+				<!--Dealer Details-->
+				<party id="MSERV_BIC00001111">
+					<partyId partyIdScheme="MarkitSERV">MSERV_BIC00001111</partyId>
+					<partyName>DealerCorp</partyName>
+				</party>
+				<!-- Dealer CB -->
+				<party id="MSERV_2100">
+					<partyId partyIdScheme="MarkitSERV">MSERV_2100</partyId>
+					<partyName>DealerCB</partyName>
+				</party>
+			</clearingStatus>			
+		</OTC_Matching>
+		<!--  End of Body  -->
+	</env:Body>
+</env:Envelope>

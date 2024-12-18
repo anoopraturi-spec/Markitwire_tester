@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:mtc="OTC_Matching_FX_1-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="OTC_Matching_FX_1-2 OTC_Matching_FX_1-2.xsd http://schemas.xmlsoap.org/soap/envelope/ soap-envelope.xsd http://www.fpml.org/FpML-5/confirmation fpml-main-5-7.xsd">
+	<env:Body>
+		<OTC_Matching xmlns="OTC_Matching_FX_1-2">
+			<confirmationStatus xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-7">
+				<header>
+					<messageId messageIdScheme="MarkitSERV"/>
+					<inReplyTo messageIdScheme="MessageID">WEBTQAFR-Jaime Fabregat</inReplyTo>
+					<sentBy messageAddressScheme="MarkitSERV">MarkitSERV</sentBy>
+					<sendTo messageAddressScheme="OriginatorID">MSERV_FXOQA2C</sendTo>
+					<copyTo messageAddressScheme="ClearingPartyID">None</copyTo>
+					<creationTimestamp>2015-03-10T10:15:05.000-04:00</creationTimestamp>
+				</header>
+				<correlationId correlationIdScheme="MarkitSERV"/>
+				<sequenceNumber>1</sequenceNumber>
+				<status>Unconfirmed</status>
+				<assertedEvent>
+					<optionExercise>
+						<tradeIdentifier>
+							<partyReference href="MSERV_FXOQA2DR1"/>
+							<tradeId tradeIdScheme="TradeRefNbr">JF_10032015_1009</tradeId>
+							<tradeId tradeIdScheme="MatchID">MSERV20150310.0000325064</tradeId>
+							<tradeId tradeIdScheme="TradeRefNbrSupplement">JF_10032015_1S09</tradeId>
+						</tradeIdentifier>
+						<exerciseDate>2015-03-10</exerciseDate>
+						<exerciseTime>14:01:00</exerciseTime>
+						<fullExercise>true</fullExercise>
+					</optionExercise>
+				</assertedEvent>
+				<party id="MSERV_FXOQA2DR1">
+					<partyId partyIdScheme="MarkitSERV">MSERV_FXOQA2DR1</partyId>
+					<partyName>MARKITSERV - TEST</partyName>
+				</party>
+				<party id="MSERV_FXOQA2BS1">
+					<partyId partyIdScheme="MarkitSERV">MSERV_FXOQA2BS1</partyId>
+					<partyName>MARKITSERV - TEST</partyName>
+				</party>
+				<party id="MSERV_FXOQA2C">
+					<partyId partyIdScheme="MarkitSERV">MSERV_FXOQA2C</partyId>
+					<partyName>MARKITSERV - TEST</partyName>
+				</party>
+			</confirmationStatus>
+		</OTC_Matching>
+	</env:Body>
+</env:Envelope>
