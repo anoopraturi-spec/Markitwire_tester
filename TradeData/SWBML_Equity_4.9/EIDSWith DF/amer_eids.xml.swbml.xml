@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<SWBML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swbml-eqd-main-4-9.xsd">
+
+   <swbHeader>
+    <swbBrokerTradeId>EIDSre</swbBrokerTradeId>
+    <swbBrokerTradeVersionId>1</swbBrokerTradeVersionId>
+    <swbTradeSource>Voice</swbTradeSource>
+    <swbRecipient id="one">
+      <partyReference href="partyA"/>
+    </swbRecipient>
+    <swbRecipient id="two">
+      <partyReference href="partyB"/>
+    </swbRecipient>
+  </swbHeader>
+  <!--swbAllocations>
+    <swbAllocation>
+      <swStreamReference href="dividendLeg"/>
+      <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swbAllocatedUnits>2000</swbAllocatedUnits>
+      <swbBrokerTradeId>123456ESDS</swbBrokerTradeId>
+    </swbAllocation>
+    <swbAllocation>
+      <swStreamReference href="dividendLeg"/>
+     <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swbAllocatedUnits>2000</swbAllocatedUnits>
+      <swbBrokerTradeId>123456ESDS</swbBrokerTradeId>
+    </swbAllocation>
+    <swbAllocation>
+      <swbStreamReference href="dividendLeg"/>
+     <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swbAllocatedUnits>2000</swbAllocatedUnits>
+      <swbBrokerTradeId>123456ESDS</swbBrokerTradeId>
+    </swbAllocation>
+    <swbAllocation>
+      <swbStreamReference href="dividendLeg"/>
+    <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swbAllocatedUnits>2000</swbAllocatedUnits>
+      <swbBrokerTradeId>123456ESDS</swbBrokerTradeId>
+    </swbAllocation>
+    <swbAllocation>
+      <swbStreamReference href="dividendLeg"/>
+    <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swbAllocatedUnits>2000</swbAllocatedUnits>
+      <swbBrokerTradeId>123456ESDS</swbBrokerTradeId>
+    </swbAllocation>
+  </swbAllocations-->
+
+  <swbStructuredTradeDetails>
+    <swbProductType>Index Dividend Swap</swbProductType>
+    <!--swTemplateName>European Master DIV SH SW</swTemplateName-->
+    <FpML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">2680663</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">2680663</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-10-29</tradeDate>
+        </tradeHeader>
+        <dividendSwapTransactionSupplement>
+          <dividendLeg id="dividendLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.SML</instrumentId>
+                  <description>S&amp;P 600 SMALL CAP INDEX</description>
+                  <currency>USD</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">WCB</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">NAS</relatedExchangeId>
+                </index>
+                <openUnits>345</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementCurrency>JPY</settlementCurrency>
+            <declaredCashDividendPercentage>1</declaredCashDividendPercentage>
+            <declaredCashEquivalentDividendPercentage>1</declaredCashEquivalentDividendPercentage>
+            <dividendPeriod id="d1">
+              <unadjustedStartDate>2011-12-16</unadjustedStartDate>
+              <unadjustedEndDate id="e1">2012-12-21</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>345.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e1"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+          </dividendLeg>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>JPY</currency>
+                <amount>119025</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="v1"/>
+              </paymentDate>
+            </fixedPayment>
+          </fixedLeg>
+        </dividendSwapTransactionSupplement>
+       <otherPartyPayment>
+          <payerPartyReference href="partyA"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>10000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <otherPartyPayment>
+          <payerPartyReference href="partyB"/>
+          <receiverPartyReference href="broker"/>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>9000.0</amount>
+          </paymentAmount>
+        </otherPartyPayment>
+        <brokerPartyReference href="broker"/>
+<collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>CHF</currency>
+                <amount>4324</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+       	<brokerConfirmation>
+            <brokerConfirmationType brokerConfirmationTypeScheme="http://www.swapswire.com/spec/2004/broker-confirmation-type-1-0">DividendSwapAmericasPrivate</brokerConfirmationType>
+         </brokerConfirmation>       
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>EQDF02BKLEA1</partyId>
+        <partyName>EQDF02bklegalentityA1</partyName>
+      </party>
+<party id="broker">
+<partyId>BrokerCode1</partyId> 
+  <partyName>EQDF02brlegalentityA1</partyName> 
+</party>
+<party id="partyB">
+        <partyId>EQDF02BKLEB1</partyId>
+        <partyName>EQDF02bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <!--swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDividendSwapDetails>
+        <numberOfShares>10000</numberOfShares>
+        <swStartDate>2010-12-17</swStartDate>
+        <swLastDate>2011-12-16</swLastDate>
+      </swDividendSwapDetails>
+    </swExtendedTradeDetails-->
+  </swbStructuredTradeDetails>
+
+  <!--swNegotiation>
+    <swDialog>
+      <swDialogId>5D93000CE34D11DF74B400505692017A</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2010-10-29T11:12:06Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>ESDS AmericanPriv</swMessageText>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+
+  <swPrivateData>
+    <partyReference href="broker"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>123456ESDS</swPrivateTradeId>
+    <swTradingBookId/>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>123456ESDS</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>EUR</currency>
+      <amount>100</amount>
+    </swBrokerageAmount>
+    <swBrokerageAmount2>
+      <currency>EUR</currency>
+      <amount>100</amount>
+    </swBrokerageAmount2>
+  </swPrivateData-->
+</SWBML>
