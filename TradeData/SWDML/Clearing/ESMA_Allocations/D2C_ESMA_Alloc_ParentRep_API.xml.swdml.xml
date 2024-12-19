@@ -1,0 +1,284 @@
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+	<swAllocations>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyC"/>
+		<receiverPartyReference href="partyD"/>
+        <allocatedNotional>
+          <currency>EUR</currency>
+          <amount>6000000</amount>
+        </allocatedNotional>
+		<swClearingBroker>
+          <partyId>CLR001BKLEC3</partyId>
+          <partyName>CLR001bklegalentityC3</partyName>
+        </swClearingBroker>
+       <!--swAllocationReportingDetails>
+          <swObligatoryReporting>true</swObligatoryReporting>
+          <swReportingCounterpartyReference href="partyC"/>
+        </swAllocationReportingDetails-->
+
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyC"/>
+		<receiverPartyReference href="partyD"/>
+        <allocatedNotional>
+          <currency>EUR</currency>
+          <amount>6000000</amount>
+        </allocatedNotional>
+		<swClearingBroker>
+          <partyId>CLR001BKLEC3</partyId>
+          <partyName>CLR001bklegalentityC3</partyName>
+        </swClearingBroker>
+        <!--swAllocationReportingDetails>
+          <swObligatoryReporting>true</swObligatoryReporting>
+          <swReportingCounterpartyReference href="partyC"/>
+        </swAllocationReportingDetails-->
+
+      </swAllocation>
+    </swAllocations>
+    <swStructuredTradeDetails>
+      <swProductType>SingleCurrencyInterestRateSwap</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3346276</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3346276</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2014-08-27</tradeDate>
+          </tradeHeader>
+          <swap>
+<swapStream id="floatingLeg">
+<payerPartyReference href="partyB"/>
+<receiverPartyReference href="partyA"/>
+<calculationPeriodDates id="floatingLegCalcPeriodDates">
+<effectiveDate>
+<unadjustedDate>2024-06-07</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>NONE</businessDayConvention>
+</dateAdjustments>
+</effectiveDate>
+<terminationDate>
+<unadjustedDate>2026-06-07</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</dateAdjustments>
+</terminationDate>
+<calculationPeriodDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</calculationPeriodDatesAdjustments>
+<calculationPeriodFrequency>
+<periodMultiplier>6</periodMultiplier>
+<period>M</period>
+<rollConvention>7</rollConvention>
+</calculationPeriodFrequency>
+</calculationPeriodDates>
+<paymentDates id="floatingLegPaymentDates">
+<calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+<paymentFrequency>
+<periodMultiplier>6</periodMultiplier>
+<period>M</period>
+</paymentFrequency>
+<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+<paymentDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</paymentDatesAdjustments>
+</paymentDates>
+<resetDates id="floatingLegResetDates">
+<calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+<fixingDates>
+<periodMultiplier>-2</periodMultiplier>
+<period>D</period>
+<dayType>Business</dayType>
+<businessDayConvention>NONE</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+<dateRelativeTo href="floatingLegResetDates"/>
+</fixingDates>
+<resetFrequency>
+<periodMultiplier>6</periodMultiplier>
+<period>M</period>
+</resetFrequency>
+<resetDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</resetDatesAdjustments>
+</resetDates>
+<calculationPeriodAmount>
+<calculation>
+<notionalSchedule>
+<notionalStepSchedule>
+<initialValue>12000000</initialValue>
+<currency>EUR</currency>
+</notionalStepSchedule>
+</notionalSchedule>
+<floatingRateCalculation>
+<floatingRateIndex>EUR-EURIBOR</floatingRateIndex>
+<indexTenor>
+<periodMultiplier>6</periodMultiplier>
+<period>M</period>
+</indexTenor>
+</floatingRateCalculation>
+<dayCountFraction>ACT/360</dayCountFraction>
+</calculation>
+</calculationPeriodAmount>
+</swapStream>
+<swapStream id="fixedLeg">
+<payerPartyReference href="partyA"/>
+<receiverPartyReference href="partyB"/>
+<calculationPeriodDates id="fixedLegCalcPeriodDates">
+<effectiveDate>
+<unadjustedDate>2024-06-07</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>NONE</businessDayConvention>
+</dateAdjustments>
+</effectiveDate>
+<terminationDate>
+<unadjustedDate>2026-06-07</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</dateAdjustments>
+</terminationDate>
+<calculationPeriodDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</calculationPeriodDatesAdjustments>
+<calculationPeriodFrequency>
+<periodMultiplier>1</periodMultiplier>
+<period>Y</period>
+<rollConvention>7</rollConvention>
+</calculationPeriodFrequency>
+</calculationPeriodDates>
+<paymentDates id="fixedLegPaymentDates">
+<calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+<paymentFrequency>
+<periodMultiplier>1</periodMultiplier>
+<period>Y</period>
+</paymentFrequency>
+<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+<paymentDatesAdjustments>
+<businessDayConvention>MODFOLLOWING</businessDayConvention>
+<businessCenters>
+<businessCenter>EUTA</businessCenter>
+</businessCenters>
+</paymentDatesAdjustments>
+</paymentDates>
+<calculationPeriodAmount>
+<calculation>
+<notionalSchedule>
+<notionalStepSchedule>
+<initialValue>12000000</initialValue>
+<currency>EUR</currency>
+</notionalStepSchedule>
+</notionalSchedule>
+<fixedRateSchedule>
+<initialValue>0.03</initialValue>
+</fixedRateSchedule>
+<dayCountFraction>30/360</dayCountFraction>
+</calculation>
+</calculationPeriodAmount>
+</swapStream>
+</swap>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions>ISDA2021</contractualDefinitions>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>CLR001BKLEA3</partyId>
+          <partyName>CLR001bklegalentityA2</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>CLR001BKLEB2</partyId>
+          <partyName>CLR001bklegalentityB3</partyName>
+        </party>
+		<party id="partyC">
+          <partyId>CLR001BKLEA1</partyId>
+          <partyName>CLR001bklegalentityA1</partyName>
+        </party>
+		<party id="partyD">
+          <partyId>CLR001BKLEB1</partyId>
+          <partyName>CLR001bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+          <swAutoSendForClearing>true</swAutoSendForClearing>
+          <swMandatoryClearing>
+            <swJurisdiction>DoddFrank</swJurisdiction>
+            <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+            <swPartyExemption>
+              <swPartyReference href="partyA"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+            <swPartyExemption>
+              <swPartyReference href="partyB"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+          </swMandatoryClearing>
+          <swMandatoryClearing>
+            <swJurisdiction>JFSA</swJurisdiction>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          </swMandatoryClearing>
+          <swClientClearing>true</swClientClearing>
+          <swClearingHouse>
+            <partyId>LCHLGB22XXX</partyId>
+            <partyName>LCH.Clearnet Limited</partyName>
+          </swClearingHouse>
+        </swTradeHeader>
+        <swEarlyTerminationProvision>
+          <swBreakFirstDate>
+            <periodMultiplier>10</periodMultiplier>
+            <period>Y</period>
+          </swBreakFirstDate>
+          <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+        </swEarlyTerminationProvision>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+  <swTradeEventReportingDetails>
+    <swReportingRegimeInformation>
+      <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction>
+      <swObligatoryReporting>false</swObligatoryReporting>
+      <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+    </swReportingRegimeInformation>
+    <swReportingRegimeInformation>
+      <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swJurisdiction>
+      <!--swUniqueTransactionId>
+        <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/dtcc/issuer-identifier">0000452A</swIssuer>
+        <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE3346276</swTradeId>
+      </swUniqueTransactionId-->
+    </swReportingRegimeInformation>
+  </swTradeEventReportingDetails>
+</SWDML> 
