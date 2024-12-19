@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-4" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4 swdml-eqd-main-4-4.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Index Dividend Swap</swProductType>
+      <FpML version="4-4" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1051338</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1051338</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2008-12-02</tradeDate>
+          </tradeHeader>
+          <dividendSwapTransactionSupplement>
+            <dividendLeg id="dividendLeg">
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <underlyer>
+                <singleUnderlyer>
+                  <index>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.TOPXC</instrumentId>
+                  </index>
+                  <openUnits>33</openUnits>
+                </singleUnderlyer>
+              </underlyer>
+              <settlementType>Cash</settlementType>
+              <settlementCurrency>JPY</settlementCurrency>
+              <dividendPeriod id="d1">
+                <unadjustedStartDate>2009-01-01</unadjustedStartDate>
+                <unadjustedEndDate>2009-12-31</unadjustedEndDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+                <fixedStrike>44.00</fixedStrike>
+                <paymentDate id="p1">
+                  <relativeDate>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <dateRelativeTo href="v1"/>
+                  </relativeDate>
+                </paymentDate>
+                <valuationDate id="v1">
+                  <adjustableDate>
+                    <unadjustedDate>2010-03-31</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>TYO</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </valuationDate>
+              </dividendPeriod>
+              <specialDividends>true</specialDividends>
+              <materialDividend>true</materialDividend>
+            </dividendLeg>
+            <fixedLeg id="fixedLeg">
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <fixedPayment>
+                <paymentAmount>
+                  <currency>JPY</currency>
+                  <amount>1452.0</amount>
+                </paymentAmount>
+                <paymentDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="v1"/>
+                </paymentDate>
+              </fixedPayment>
+            </fixedLeg>
+          </dividendSwapTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2008DividendSwapJapan</masterConfirmationType>
+              <masterConfirmationDate>2004-12-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>SWROBOT56BKLEA1</partyId>
+          <partyName>SWROBOT56bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>SWROBOT56BKLEB1</partyId>
+          <partyName>SWROBOT56bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swDividendSwapDetails/>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>

@@ -1,0 +1,35 @@
+<?xml version="1.0" ?> 
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fpml="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+<swShortFormTrade>
+<swOriginatorPartyReference href="partyA" /> 
+<swIrsParameters>
+<swProductSubType>ZeroCouponFloat</swProductSubType> 
+<tradeDate>2003-06-23</tradeDate> 
+<swSwapTermTenor>
+<periodMultiplier>10</periodMultiplier> 
+<period>Y</period> 
+</swSwapTermTenor>
+<adjustedEffectiveDate>2003-06-25</adjustedEffectiveDate> 
+<rollConvention>25</rollConvention> 
+<swRollFrequency>
+<periodMultiplier>3</periodMultiplier> 
+<period>M</period> 
+</swRollFrequency>
+<swFixedAmounts>
+<payerPartyReference href="partyA" /> 
+<receiverPartyReference href="partyB" /> 
+</swFixedAmounts>
+<notional>
+<currency>EUR</currency> 
+<amount>100000000</amount> 
+</notional>
+<fixedRate>0.04</fixedRate> 
+			<party id="partyA">
+				<partyId>SWROBOT56BKLEA1</partyId>
+			</party>
+			<party id="partyB">
+				<partyId>SWROBOT56BKLEB1</partyId>
+			</party>
+</swIrsParameters>
+</swShortFormTrade>
+</SWDML>
