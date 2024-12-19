@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NettingInstruction xmlns="http://www.fpml.org/2005/FpML-4-2"
+                    xmlns:dsig="http://www.w3.org/2000/09/xmldsig#"
+                    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                    xmlns:fpml="http://www.fpml.org/2005/FpML-4-2"
+					version="1-0" 
+                    xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 NettingInstruction-4-2.xsd">
+  <swHeader>
+    <swNettingBatchId>25</swNettingBatchId>
+    <swSize>1</swSize>
+    <swOriginatingEvent swOriginatingEventScheme="http://www.markitwire.com/spec/2013/coding-scheme/originating-event">Netting</swOriginatingEvent>
+    <swClearingHouse>
+      <partyId>JSCCJPJ1</partyId>
+    </swClearingHouse>
+    <swGTRBulkEventProcessingID>43534T454</swGTRBulkEventProcessingID>
+    <swSentBy>LCH</swSentBy>
+  </swHeader>
+  <swTermination>
+    <swLegalEntity>
+      <partyId>METRO123</partyId>
+    </swLegalEntity>
+    <swClearingHouseTradeId>1684848</swClearingHouseTradeId>
+    <swMarkitWireTradeId>3746965</swMarkitWireTradeId>
+    <swEffectiveDate>2016-02-11</swEffectiveDate>
+    <swTradeDate>2016-02-11</swTradeDate>
+  </swTermination>
+</NettingInstruction>
