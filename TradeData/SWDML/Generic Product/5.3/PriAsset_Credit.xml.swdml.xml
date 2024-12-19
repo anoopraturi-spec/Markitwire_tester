@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.markitserv.com/swml" xmlns:swml="http://www.markitserv.com/swml" version="5-3" xsi:schemaLocation="http://www.markitserv.com/swml swdml-generic-main-5-3.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Generic Product</swProductType><swTemplateName>Generic Product</swTemplateName><dataDocument xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-3" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3415434</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3415434</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2014-02-20</tradeDate>
+        </tradeHeader>
+        <sw:swGenericProduct xmlns:sw="http://www.markitserv.com/swml">
+          <primaryAssetClass>Credit</primaryAssetClass>
+          <productType>Generic Product</productType>
+          <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Credit:Exotic:StructuredCDS:IndexContingentCDS</productId>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <effectiveDate>
+            <unadjustedDate>2014-02-28</unadjustedDate>
+          </effectiveDate>
+          <terminationDate>
+            <unadjustedDate>2022-02-21</unadjustedDate>
+          </terminationDate>
+          <underlyer id="UnderlierID_1">
+            <referenceEntity>
+              <entityName>RE</entityName>
+              <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED">ID_Code15</entityId>
+            </referenceEntity>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+          </underlyer>
+          <underlyer id="UnderlierID_2">
+            <bond>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN">23456</instrumentId>
+              <description>James</description>
+              <currency/>
+            </bond>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+          </underlyer>
+          <underlyer id="UnderlierID_3">
+            <fixedRate>
+              <initialValue>0</initialValue>
+            </fixedRate>
+          </underlyer>
+          <notional id="NotionalID_1">
+            <currency>BRL</currency>
+            <amount>4321000</amount>
+          </notional>
+          <settlementCurrency id="SettlCurID_1">CHF</settlementCurrency>
+          <sw:swPaymentFrequency id="PaymentFreqID_1">
+            <periodMultiplier>4</periodMultiplier>
+            <period>M</period>
+            <sw:underlyerReference href="UnderlierID_1"/>
+          </sw:swPaymentFrequency>
+          <sw:swPaymentFrequency id="PaymentFreqID_2">
+            <periodMultiplier>4</periodMultiplier>
+            <period>M</period>
+            <sw:underlyerReference href="UnderlierID_2"/>
+          </sw:swPaymentFrequency>
+          <sw:swPaymentFrequency id="PaymentFreqID_3">
+            <periodMultiplier>1</periodMultiplier>
+            <period>M</period>
+            <sw:underlyerReference href="UnderlierID_3"/>
+          </sw:swPaymentFrequency>
+          <sw:swResetFrequency id="ResetFreqID_1">
+            <periodMultiplier>6</periodMultiplier>
+            <period>M</period>
+            <sw:underlyerReference href="UnderlierID_1"/>
+          </sw:swResetFrequency>
+          <sw:swResetFrequency id="ResetFreqID_2">
+            <periodMultiplier>6</periodMultiplier>
+            <period>M</period>
+            <sw:underlyerReference href="UnderlierID_2"/>
+          </sw:swResetFrequency>
+          <sw:swResetFrequency id="ResetFreqID_3">
+            <periodMultiplier>1</periodMultiplier>
+            <period>M</period>
+            <sw:underlyerReference href="UnderlierID_3"/>
+          </sw:swResetFrequency>
+          <sw:swDayCountFraction>
+            <sw:dayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction">30/360</sw:dayCountFraction>
+            <sw:underlyerReference href="UnderlierID_1"/>
+          </sw:swDayCountFraction>
+          <sw:swDayCountFraction>
+            <sw:dayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction">ACT/360</sw:dayCountFraction>
+            <sw:underlyerReference href="UnderlierID_2"/>
+          </sw:swDayCountFraction>
+          <sw:swDayCountFraction>
+            <sw:dayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction">1/1</sw:dayCountFraction>
+            <sw:underlyerReference href="UnderlierID_3"/>
+          </sw:swDayCountFraction>
+          <sw:swSettlementDate>2020-02-21</sw:swSettlementDate>
+        </sw:swGenericProduct>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementVersion>ISDA 1998</masterAgreementVersion>
+            <masterAgreementDate>2005-03-22</masterAgreementDate>
+          </masterAgreement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SRTBKLEA1</partyId>
+        <partyName>SRTbklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SRTBKLEB1</partyId>
+        <partyName>SRTbklegalentityB1</partyName>
+      </party>
+    </dataDocument><swExtendedTradeDetails><swTradeHeader><swManualConfirmationRequired>true</swManualConfirmationRequired><swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing><swMandatoryClearing>
+          <swJurisdiction>JFSA</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        </swMandatoryClearing></swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

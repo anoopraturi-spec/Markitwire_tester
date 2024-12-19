@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.markitserv.com/swml" xmlns:swml="http://www.markitserv.com/swml" version="5-3" xsi:schemaLocation="http://www.markitserv.com/swml swdml-generic-main-5-3.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Generic Product</swProductType><swTemplateName>Generic Product</swTemplateName><dataDocument xmlns="http://www.fpml.org/FpML-5/confirmation" fpmlVersion="5-3" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3352601</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3352601</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-01-16</tradeDate>
+        </tradeHeader>
+        <sw:swGenericProduct xmlns:sw="http://www.markitserv.com/swml">
+          <primaryAssetClass>Equity</primaryAssetClass>
+          <secondaryAssetClass>Credit</secondaryAssetClass>
+          <secondaryAssetClass>ForeignExchange</secondaryAssetClass>
+          <productType>Generic Product</productType>
+          <productId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Equity:Swap:ParameterReturnVariance:Basket</productId>
+          <embeddedOptionType>ExtendableProvision</embeddedOptionType>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <premium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AED</currency>
+              <amount>250.25</amount>
+            </paymentAmount>
+            <paymentDate>
+              <adjustableDate>
+                <unadjustedDate>9999-01-01</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </paymentDate>
+          </premium>
+          <effectiveDate>
+            <unadjustedDate>2013-01-17</unadjustedDate>
+          </effectiveDate>
+          <expirationDate>
+            <unadjustedDate>2022-03-17</unadjustedDate>
+          </expirationDate>
+          <terminationDate>
+            <unadjustedDate>2022-03-17</unadjustedDate>
+          </terminationDate>
+          <underlyer id="UnderlierID_1">
+            <fixedRate>
+              <initialValue>0.22</initialValue>
+            </fixedRate>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+          </underlyer>
+          <underlyer id="UnderlierID_2">
+            <future>
+              <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-"/>
+              <description>abcjb</description>
+              <currency/>
+            </future>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+          </underlyer>
+          <notional id="NotionalID_1">
+            <currency>CHF</currency>
+            <amount>1000.26</amount>
+          </notional>
+          <optionType>Put</optionType>
+          <settlementCurrency id="SettlCurID_1">CHE</settlementCurrency>
+          <sw:swOptionStrike>
+            <sw:swStrikePrice>250.250000</sw:swStrikePrice>
+          </sw:swOptionStrike>
+          <sw:swOptionStyle>Asian</sw:swOptionStyle>
+          <sw:swOptionFirstExerciseDate>2013-01-17</sw:swOptionFirstExerciseDate>
+          <sw:swPaymentFrequency id="PaymentFreqID_1">
+            <periodMultiplier>4</periodMultiplier>
+            <period>W</period>
+          </sw:swPaymentFrequency>
+          <sw:swResetFrequency id="ResetFreqID_1">
+            <periodMultiplier>4</periodMultiplier>
+            <period>W</period>
+          </sw:swResetFrequency>
+          <sw:swDayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction/FLOAT">ACT/365.FIXED</sw:swDayCountFraction>
+          <sw:swDayCountFraction dayCountFractionScheme="http://www.markitserv.com/day-count-fraction/FIX">ACT/ACT.ISDA</sw:swDayCountFraction>
+          <sw:swAdditionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>NPR</currency>
+              <amount>100.25</amount>
+            </paymentAmount>
+            <paymentDate>
+              <adjustedDate>2013-01-23</adjustedDate>
+            </paymentDate>
+            <paymentType>AmendmentFee</paymentType>
+          </sw:swAdditionalPayment>
+        </sw:swGenericProduct>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>CHF</currency>
+                <amount>120.03</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+      </trade>
+      <party id="partyA">
+        <partyId>TST066BKLEA1R</partyId>
+        <partyName>TST066bklegalentityA1_REP</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST066BKLEB1R</partyId>
+        <partyName>TST066bklegalentityB1_REP</partyName>
+      </party>
+    </dataDocument><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
