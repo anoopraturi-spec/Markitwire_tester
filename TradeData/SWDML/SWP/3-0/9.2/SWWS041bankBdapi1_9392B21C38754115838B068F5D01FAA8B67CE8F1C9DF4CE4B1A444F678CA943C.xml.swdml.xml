@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML version="3-0"><swLongFormTrade><swOriginatorPartyReference href="#partyA"/><swStructuredTradeDetails><swProductType>Swaption</swProductType><FpML businessCenterSchemeDefault="http://www.fpml.org/spec/2000/business-center-1-0" businessDayConventionSchemeDefault="http://www.swapswire.com/spec/2001/business-day-convention-1-0" calculationAgentPartySchemeDefault="http://www.swapswire.com/spec/2001/calculation-agent-party-1-0" compoundingMethodSchemeDefault="http://www.fpml.org/spec/2000/compounding-method-1-0" currencySchemeDefault="http://www.fpml.org/ext/iso4217" dateRelativeToSchemeDefault="http://www.fpml.org/spec/2001/date-relative-to-1-0" dayCountFractionSchemeDefault="http://www.fpml.org/spec/2000/day-count-fraction-1-0" dayTypeSchemeDefault="http://www.fpml.org/spec/2000/day-type-1-0" floatingRateIndexSchemeDefault="http://www.swapswire.com/spec/2001/floating-rate-index-1-0" informationProviderSchemeDefault="http://www.swapswire.com/spec/2001/information-provider-1-0" linkIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" partyIdSchemeDefault="http://www.fpml.org/ext/iso9362" payRelativeToSchemeDefault="http://www.swapswire.com/spec/2001/pay-relative-to-1-0" payerReceiverSchemeDefault="http://www.fpml.org/spec/2001/payer-receiver-1-0" paymentTypeSchemeDefault="http://www.swapswire.com/spec/2001/payment-type-1-0" periodSchemeDefault="http://www.fpml.org/spec/2000/period-1-0" quotationRateTypeSchemeDefault="http://www.fpml.org/spec/2001/quotation-rate-type-1-0" rateSourcePageSchemeDefault="http://www.swapswire.com/spec/2001/rate-source-page-1-0" referenceBankIdSchemeDefault="http://www.swapswire.com/spec/2001/reference-bank-id-1-0" resetRelativeToSchemeDefault="http://www.fpml.org/spec/2000/reset-relative-to-1-0" rollConventionSchemeDefault="http://www.swapswire.com/spec/2001/roll-convention-1-0" tradeIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" version="2-0">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="#partyA"/>
+            <tradeId>3309262</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="#partyB"/>
+            <tradeId>3309262</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-14</tradeDate>
+        </tradeHeader>
+        <swaption>
+          <buyerPartyReference href="#partyB"/>
+          <sellerPartyReference href="#partyA"/>
+          <europeanExercise id="exercisePeriod">
+            <expirationDate>
+              <adjustableDate>
+                <unadjustedDate>2010-10-14</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </expirationDate>
+            <earliestExerciseTime>
+              <hourMinuteTime>10:00:00</hourMinuteTime>
+              <businessCenter>TRAN</businessCenter>
+            </earliestExerciseTime>
+            <expirationTime>
+              <hourMinuteTime>11:30:00</hourMinuteTime>
+              <businessCenter>TRAN</businessCenter>
+            </expirationTime>
+          </europeanExercise>
+          <exerciseProcedure>
+            <manualExercise>
+              <fallbackExercise>true</fallbackExercise>
+            </manualExercise>
+            <followUpConfirmation>false</followUpConfirmation>
+          </exerciseProcedure>
+          <calculationAgentPartyReference href="#partyA"/>
+          <cashSettlement>
+            <cashSettlementValuationTime>
+              <hourMinuteTime>11:00:00</hourMinuteTime>
+              <businessCenter>TRAN</businessCenter>
+            </cashSettlementValuationTime>
+            <cashSettlementValuationDate>
+              <periodMultiplier>0</periodMultiplier>
+              <period>D</period>
+              <businessDayConvention>NONE</businessDayConvention>
+              <dateRelativeTo href="#exercisePeriod">ExerciseDate</dateRelativeTo>
+            </cashSettlementValuationDate>
+            <cashSettlementPaymentDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="#exercisePeriod">ExerciseDate</dateRelativeTo>
+              </relativeDate>
+            </cashSettlementPaymentDate>
+            <parYieldCurveUnadjustedMethod>
+              <quotationRateType>Mid</quotationRateType>
+            </parYieldCurveUnadjustedMethod>
+          </cashSettlement>
+          <swaptionStraddle>false</swaptionStraddle>
+          <swap>
+            <swapStream id="floatingLeg">
+              <payerPartyReference href="#partyB"/>
+              <receiverPartyReference href="#partyA"/>
+              <calculationPeriodDates id="floatingCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2010-10-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2011-10-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>TRAN</businessCenter>
+                      <businessCenter>DKCO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>18</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="floatingPaymentDates">
+                <calculationPeriodDatesReference href="#floatingCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <resetDates id="resetDates">
+                <calculationPeriodDatesReference href="#floatingCalcPeriodDates"/>
+                <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                <fixingDates>
+                  <periodMultiplier>0</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="#resetDates">ResetDate</dateRelativeTo>
+                </fixingDates>
+                <resetFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+                <resetDatesAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                </resetDatesAdjustments>
+              </resetDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>0.01</initialValue>
+                      <currency>DKK</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <floatingRateCalculation>
+                    <floatingRateIndex>DKK-CIBOR2-DKNA13</floatingRateIndex>
+                    <indexTenor>
+                      <periodMultiplier>1</periodMultiplier>
+                      <period>M</period>
+                    </indexTenor>
+                    <spreadSchedule>
+                      <initialValue>-0.0999999</initialValue>
+                    </spreadSchedule>
+                  </floatingRateCalculation>
+                  <dayCountFraction>ACT/360</dayCountFraction>
+                  <compoundingMethod>Straight</compoundingMethod>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="fixedLeg">
+              <payerPartyReference href="#partyA"/>
+              <receiverPartyReference href="#partyB"/>
+              <calculationPeriodDates id="fixedCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2010-10-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2011-10-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>TRAN</businessCenter>
+                      <businessCenter>DKCO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>18</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="fixedPaymentDates">
+                <calculationPeriodDatesReference href="#fixedCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TRAN</businessCenter>
+                    <businessCenter>DKCO</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>0.01</initialValue>
+                      <currency>DKK</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <fixedRateSchedule>
+                    <initialValue>0.01</initialValue>
+                  </fixedRateSchedule>
+                  <dayCountFraction>30/360</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <earlyTerminationProvision>
+              <optionalEarlyTermination>
+                <singlePartyOption>
+                  <buyerPartyReference href="#partyA"/>
+                  <sellerPartyReference href="#partyB"/>
+                </singlePartyOption>
+                <bermudaExercise>
+                  <bermudaExerciseDates>
+                    <relativeDates>
+                      <periodMultiplier>-1</periodMultiplier>
+                      <period>D</period>
+                      <dayType>Business</dayType>
+                      <businessDayConvention>NONE</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>TRAN</businessCenter>
+                        <businessCenter>DKCO</businessCenter>
+                      </businessCenters>
+                      <dateRelativeTo href="#cashSettlement">CashSettlementPaymentDate</dateRelativeTo>
+                    </relativeDates>
+                  </bermudaExerciseDates>
+                  <earliestExerciseTime>
+                    <hourMinuteTime>09:00:00</hourMinuteTime>
+                    <businessCenter>TRAN</businessCenter>
+                  </earliestExerciseTime>
+                  <latestExerciseTime>
+                    <hourMinuteTime>13:00:00</hourMinuteTime>
+                    <businessCenter>TRAN</businessCenter>
+                  </latestExerciseTime>
+                  <expirationTime>
+                    <hourMinuteTime>13:00:00</hourMinuteTime>
+                    <businessCenter>TRAN</businessCenter>
+                  </expirationTime>
+                </bermudaExercise>
+                <calculationAgent>
+                  <calculationAgentPartyReference href="#partyA"/>
+                  <calculationAgentPartyReference href="#partyB"/>
+                </calculationAgent>
+                <cashSettlement id="cashSettlement">
+                  <cashSettlementValuationTime>
+                    <hourMinuteTime>14:00:00</hourMinuteTime>
+                    <businessCenter>TRAN</businessCenter>
+                  </cashSettlementValuationTime>
+                  <cashSettlementValuationDate>
+                    <periodMultiplier>-1</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>TRAN</businessCenter>
+                      <businessCenter>DKCO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="#cashSettlement">CashSettlementPaymentDate</dateRelativeTo>
+                  </cashSettlementValuationDate>
+                  <cashSettlementPaymentDate>
+                    <adjustableDates>
+                      <unadjustedDate>2009-10-15</unadjustedDate>
+                      <unadjustedDate>2009-11-15</unadjustedDate>
+                      <unadjustedDate>2009-12-15</unadjustedDate>
+                      <unadjustedDate>2010-01-15</unadjustedDate>
+                      <unadjustedDate>2010-02-15</unadjustedDate>
+                      <unadjustedDate>2010-03-15</unadjustedDate>
+                      <unadjustedDate>2010-04-15</unadjustedDate>
+                      <unadjustedDate>2010-05-15</unadjustedDate>
+                      <unadjustedDate>2010-06-15</unadjustedDate>
+                      <unadjustedDate>2010-07-15</unadjustedDate>
+                      <unadjustedDate>2010-08-15</unadjustedDate>
+                      <unadjustedDate>2010-09-15</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>TRAN</businessCenter>
+                          <businessCenter>DKCO</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDates>
+                  </cashSettlementPaymentDate>
+                  <cashPriceMethod>
+                    <cashSettlementReferenceBanks>
+                      <referenceBank>
+                        <referenceBankId>ABN Amro - London</referenceBankId>
+                      </referenceBank>
+                      <referenceBank>
+                        <referenceBankId>Bank of America - Chicago</referenceBankId>
+                      </referenceBank>
+                      <referenceBank>
+                        <referenceBankId>Bank of America - London</referenceBankId>
+                      </referenceBank>
+                      <referenceBank>
+                        <referenceBankId>Bank of Tokyo-Mitsubishi - Tokyo</referenceBankId>
+                      </referenceBank>
+                      <referenceBank>
+                        <referenceBankId>Barclays Bank - London</referenceBankId>
+                      </referenceBank>
+                    </cashSettlementReferenceBanks>
+                    <cashSettlementCurrency>DKK</cashSettlementCurrency>
+                    <quotationRateType>Bid</quotationRateType>
+                  </cashPriceMethod>
+                </cashSettlement>
+              </optionalEarlyTermination>
+            </earlyTerminationProvision>
+          </swap>
+        </swaption>
+        <party id="partyA">
+          <partyId>WS041BKLEA1</partyId>
+          <partyName>SWWS041bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>WS041BKLEB1</partyId>
+          <partyName>SWWS041bklegalentityB1</partyName>
+        </party>
+      </trade>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swMasterAgreementType>ISDA</swMasterAgreementType>
+        <swContractualDefinitions>ISDA2006</swContractualDefinitions>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader><swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>1</periodMultiplier>
+          <period>D</period>
+        </swBreakFirstDate>
+        <swBreakFrequency>
+          <periodMultiplier>1</periodMultiplier>
+          <period>M</period>
+        </swBreakFrequency>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision><additionalPayment>
+        <payerPartyReference href="#partyB"/>
+        <receiverPartyReference href="#partyA"/>
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>0.01</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-14</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>FOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>TRAN</businessCenter>
+              <businessCenter>DKCO</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment><additionalPayment>
+        <payerPartyReference href="#partyB"/>
+        <receiverPartyReference href="#partyA"/>
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>0.01</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-14</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>FOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>TRAN</businessCenter>
+              <businessCenter>DKCO</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment><additionalPayment>
+        <payerPartyReference href="#partyB"/>
+        <receiverPartyReference href="#partyA"/>
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>0.01</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-14</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>FOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>TRAN</businessCenter>
+              <businessCenter>DKCO</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment><additionalPayment>
+        <payerPartyReference href="#partyB"/>
+        <receiverPartyReference href="#partyA"/>
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>0.01</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-14</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>FOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>TRAN</businessCenter>
+              <businessCenter>DKCO</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment><additionalPayment>
+        <payerPartyReference href="#partyB"/>
+        <receiverPartyReference href="#partyA"/>
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>0.01</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-14</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>FOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>TRAN</businessCenter>
+              <businessCenter>DKCO</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment><additionalPayment>
+        <payerPartyReference href="#partyB"/>
+        <receiverPartyReference href="#partyA"/>
+        <paymentAmount>
+          <currency>CAD</currency>
+          <amount>0.01</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-14</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>FOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>TRAN</businessCenter>
+              <businessCenter>DKCO</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
