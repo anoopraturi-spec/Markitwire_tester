@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swAllocations>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>HKD</currency>
+          <amount>6250000.0</amount>
+        </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>HKD</currency>
+          <amount>3750000.0</amount>
+        </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>HKD</currency>
+          <amount>3750000.0</amount>
+        </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>HKD</currency>
+          <amount>3750000.0</amount>
+        </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>HKD</currency>
+          <amount>3750000.0</amount>
+        </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <allocatedNotional>
+          <currency>HKD</currency>
+          <amount>3750000.0</amount>
+        </allocatedNotional>
+      </swAllocation>
+    </swAllocations>
+    <swStructuredTradeDetails>
+      <swProductType>OIS</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">826752</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">826752</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2008-06-26</tradeDate>
+          </tradeHeader>
+          <swap>
+            <swapStream id="floatingLeg">
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2008-06-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2009-06-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>Y</period>
+                  <rollConvention>26</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="floatingLegPaymentDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>Y</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDaysOffset>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                </paymentDaysOffset>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <resetDates id="floatingLegResetDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+                <fixingDates>
+                  <periodMultiplier>0</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="floatingLegResetDates"/>
+                </fixingDates>
+                <resetFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>Y</period>
+                </resetFrequency>
+                <resetDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                </resetDatesAdjustments>
+              </resetDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>25000000.0</initialValue>
+                      <currency>HKD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <floatingRateCalculation>
+                    <floatingRateIndex>HKD-HONIX-OIS-COMPOUND</floatingRateIndex>
+                  </floatingRateCalculation>
+                  <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="fixedLeg">
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2008-06-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2009-06-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>Y</period>
+                  <rollConvention>26</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="fixedLegPaymentDates">
+                <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>Y</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDaysOffset>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                </paymentDaysOffset>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>25000000.0</initialValue>
+                      <currency>HKD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <fixedRateSchedule>
+                    <initialValue>0.1</initialValue>
+                  </fixedRateSchedule>
+                  <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+          </swap>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions>ISDA2006</contractualDefinitions>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>SWDWS087bkLEA1</partyId>
+          <partyName>SWDWS087bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>SWDWS087bkLEB1</partyId>
+          <partyName>SWDWS087bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        </swTradeHeader>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
