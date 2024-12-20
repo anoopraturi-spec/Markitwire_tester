@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Share Variance Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3342355</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3342355</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-09-06</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><varianceLeg><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">AISS.KL</instrumentId></equity></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2015-12-14</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>USD</currency>
+              </paymentCurrency>
+              <variance>
+                <initialLevel>234</initialLevel>
+                <varianceAmount>
+                  <currency>MYR</currency>
+                  <amount>9470588.24</amount>
+                </varianceAmount>
+                <varianceStrikePrice>26.01</varianceStrikePrice>
+                <expectedN>806</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>3.6</unadjustedVarianceCap>
+                <vegaNotionalAmount>96600000</vegaNotionalAmount>
+                <fxFeature>
+                  <referenceCurrency>MYR</referenceCurrency>
+                  <crossCurrency>
+                    <fxSpotRateSource>
+                      <primaryRateSource>
+                        <rateSource>Reuters</rateSource>
+                        <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">MYR=</rateSourcePage>
+                      </primaryRateSource>
+                      <fixingTime>
+                        <hourMinuteTime>17:00:00</hourMinuteTime>
+                        <businessCenter>MYKL</businessCenter>
+                      </fixingTime>
+                    </fxSpotRateSource>
+                  </crossCurrency>
+                </fxFeature>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2012-09-06</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+              <allDividends>true</allDividends>
+            </equityAmount></varianceLeg><localJurisdiction countryScheme="http://www.fpml.org/spec/2006/local-jurisdiction-1-0">Malaysia</localJurisdiction></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007VarianceSwapAsiaExcludingJapan</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>TST074BKLEA1</partyId>
+        <partyName>TST074bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>TST074BKLEB1</partyId>
+        <partyName>TST074bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>5.1</volatilityStrikePrice><swTotalVarianceCap>337.0896</swTotalVarianceCap><swTotalVolatilityCap>18.36</swTotalVolatilityCap><swExpectedNOverride>false</swExpectedNOverride><swSettlementCurrencyVegaNotionalAmount>21000000</swSettlementCurrencyVegaNotionalAmount><swVegaFxSpotRate>4.6</swVegaFxSpotRate><swVarianceSwapHolidayDate>2012-09-17</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-10-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-11-13</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-11-15</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-01-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-01-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-02-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-02-11</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-02-12</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-05-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-08-08</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-08-09</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-09-16</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-10-15</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-11-05</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-14</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-02-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-02-13</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-05-13</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-07-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-07-29</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-09-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-09-16</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-10-06</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-10-22</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-02-02</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-02-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-02-19</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-02-20</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-05-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-07-17</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-08-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-09-16</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-09-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-10-14</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-11-10</swVarianceSwapHolidayDate><swFxDeterminationMethod>SpecifiedSource</swFxDeterminationMethod></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

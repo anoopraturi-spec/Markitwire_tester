@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Share Variance Swap</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3418704</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3418704</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2007-07-03</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><varianceLeg><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">TLS.AX</instrumentId></equity></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2008-12-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>AUD</currency>
+              </paymentCurrency>
+              <variance>
+                <initialLevel>45</initialLevel>
+                <varianceAmount>
+                  <currency>AUD</currency>
+                  <amount>9090.91</amount>
+                </varianceAmount>
+                <varianceStrikePrice>484</varianceStrikePrice>
+                <expectedN>362</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                <vegaNotionalAmount>400000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2007-07-19</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+              <allDividends>true</allDividends>
+            </equityAmount></varianceLeg><localJurisdiction countryScheme="http://www.fpml.org/spec/2006/local-jurisdiction-1-0">Not Applicable</localJurisdiction></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007VarianceSwapAsiaExcludingJapan</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>ROBOT50BKLEA1</partyId>
+        <partyName>SWROBOT50bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>ROBOT50BKLEB1</partyId>
+        <partyName>SWROBOT50bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>22</volatilityStrikePrice><swTotalVarianceCap>3025</swTotalVarianceCap><swTotalVolatilityCap>55</swTotalVolatilityCap><swExpectedNOverride>false</swExpectedNOverride><swVarianceSwapHolidayDate>2007-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2007-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-01-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-03-21</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-03-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-04-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-06-09</swVarianceSwapHolidayDate></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

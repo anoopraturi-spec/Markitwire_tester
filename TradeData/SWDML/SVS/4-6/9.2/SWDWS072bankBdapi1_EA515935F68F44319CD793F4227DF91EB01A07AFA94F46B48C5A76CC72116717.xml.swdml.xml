@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Share Variance Swap</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3345012</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3345012</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2007-08-15</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><varianceLeg><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BMWG.DE</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">EUX</relatedExchangeId></equity></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2007-12-21</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>EUR</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>315.79</amount>
+                </varianceAmount>
+                <varianceStrikePrice>361</varianceStrikePrice>
+                <expectedN>92</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                <vegaNotionalAmount>12000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2007-08-15</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+              <allDividends>true</allDividends>
+            </equityAmount></varianceLeg></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>DWS072BKLEA1</partyId>
+        <partyName>SWDWS072bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>DWS072BKLEB1</partyId>
+        <partyName>SWDWS072bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>19</volatilityStrikePrice><swTotalVarianceCap>2256.25</swTotalVarianceCap><swTotalVolatilityCap>47.5</swTotalVolatilityCap><swExpectedNOverride>false</swExpectedNOverride></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
