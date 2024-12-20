@@ -1,0 +1,240 @@
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>SingleCurrencyInterestRateSwap</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3571542</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3571542</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2015-01-12</tradeDate>
+          </tradeHeader>
+          <swap>
+            <swapStream id="floatingLeg">
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2015-01-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2020-01-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>13</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="floatingLegPaymentDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>AUSY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <resetDates id="floatingLegResetDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                <fixingDates>
+                  <periodMultiplier>0</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>AUSY</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="floatingLegResetDates"/>
+                </fixingDates>
+                <resetFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+                <resetDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                  </businessCenters>
+                </resetDatesAdjustments>
+              </resetDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>1000000</initialValue>
+                      <currency>AUD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <floatingRateCalculation>
+                    <floatingRateIndex>AUD-BBR-BBSW</floatingRateIndex>
+                    <indexTenor>
+                      <periodMultiplier>6</periodMultiplier>
+                      <period>M</period>
+                    </indexTenor>
+                  </floatingRateCalculation>
+                  <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="fixedLeg">
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2015-01-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2020-01-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>13</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="fixedLegPaymentDates">
+                <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>AUSY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>1000000</initialValue>
+                      <currency>AUD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <fixedRateSchedule>
+                    <initialValue>0.06</initialValue>
+                  </fixedRateSchedule>
+                  <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+          </swap>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions>ISDA2006</contractualDefinitions>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>LNT008BKLEA1R</partyId>
+          <partyName>LNT008bklegalentityA1_REP</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>LNT008BKLEB1R</partyId>
+          <partyName>LNT008bklegalentityB1_REP</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+          <swMandatoryClearing>
+            <swJurisdiction>DoddFrank</swJurisdiction>
+            <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>			
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+            <swPartyExemption>
+              <swPartyReference href="partyA"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+            <swPartyExemption>
+              <swPartyReference href="partyB"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+          </swMandatoryClearing>
+          <swMandatoryClearing>
+            <swJurisdiction>JFSA</swJurisdiction>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          </swMandatoryClearing>
+        </swTradeHeader>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+   <swTradeEventReportingDetails>
+    <swReportingRegimeInformation>
+      <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction>
+      <swObligatoryReporting>false</swObligatoryReporting>
+      <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+    </swReportingRegimeInformation>
+    <swReportingRegimeInformation>
+      <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">CAN</swJurisdiction>
+	  <swReportableLocations>
+		<swPartyReference href="partyA"/>
+		<swReportableLocation swReportableLocationScheme="http://www.fpml.org/coding-scheme/supervisory-body">CA.MB.MSC</swReportableLocation>
+	  </swReportableLocations>
+	  <swReportableLocations>
+		<swPartyReference href="partyB"/>
+		<swReportableLocation swReportableLocationScheme="http://www.fpml.org/coding-scheme/supervisory-body">CA.QC.AMF</swReportableLocation>
+	  </swReportableLocations>
+      <!--swUniqueTransactionId>
+        <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/dtcc/issuer-identifier">0000452A</swIssuer>
+        <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE3571542</swTradeId>
+      </swUniqueTransactionId-->
+      <swObligatoryReporting>true</swObligatoryReporting>
+      <swReportingCounterpartyReference href="partyA"/>
+    </swReportingRegimeInformation>
+		<swReportableProduct>
+      <swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">InterestRate</swPrimaryAssetClass>
+      <swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:IRSwap:FixedFloat</swProductId>
+      <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/product-classification/iso10962">SRCCSP</swProductId>
+      <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZZ06N0Z21B3</swProductId>
+    </swReportableProduct>
+  </swTradeEventReportingDetails>
+</SWDML> 

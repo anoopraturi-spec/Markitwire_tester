@@ -1,0 +1,285 @@
+<SWDML xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd" version="4-2" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.fpml.org/2005/FpML-4-2">
+	<swLongFormTrade>
+		<swOriginatorPartyReference href="partyA"/>
+		<swGiveUp>
+			<swCustomerTransaction>
+				<swCustomer href="partyB"/>
+				<swPrimeBroker href="partyC"/>
+				<!--
+				<swMandatoryClearing>
+					<swJurisdiction>DoddFrank</swJurisdiction>
+					<swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+					<swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+					<swPartyExemption>
+						<swPartyReference href="partyA"/>
+						<swExemption>false</swExemption>
+					</swPartyExemption>
+					<swPartyExemption>
+						<swPartyReference href="partyB"/>
+						<swExemption>false</swExemption>
+					</swPartyExemption>
+				</swMandatoryClearing>
+-->
+
+     <!-- ******************************* -->
+
+				<swMandatoryClearing>
+					<swJurisdiction>JFSA</swJurisdiction>
+					<swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+				</swMandatoryClearing>
+				
+				
+			</swCustomerTransaction>
+			<swInterDealerTransaction>
+				<swExecutingDealer href="partyA"/>
+				<swPrimeBroker href="partyC"/>
+				<!--swMandatoryClearing>
+            <swJurisdiction>DoddFrank</swJurisdiction>
+            <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+            <swPartyExemption>
+              <swPartyReference href="partyA"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+            <swPartyExemption>
+              <swPartyReference href="partyB"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+         </swMandatoryClearing-->
+         
+         <!-- ******************************* -->
+      
+				<swMandatoryClearing>
+		    <swJurisdiction>JFSA</swJurisdiction>
+				<swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+	    </swMandatoryClearing>
+
+	    
+	    
+			</swInterDealerTransaction>
+		</swGiveUp>
+		<swStructuredTradeDetails>
+			<swProductType>SingleCurrencyInterestRateSwap</swProductType>
+			<FpML version="4-2" xsi:type="DataDocument">
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="partyA"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3358981</tradeId>
+						</partyTradeIdentifier>
+						<partyTradeIdentifier>
+							<partyReference href="partyB"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3358981</tradeId>
+						</partyTradeIdentifier>
+						<tradeDate>2013-03-20</tradeDate>
+					</tradeHeader>
+					<swap>
+						<swapStream id="floatingLeg">
+							<payerPartyReference href="partyB"/>
+							<receiverPartyReference href="partyA"/>
+							<calculationPeriodDates id="floatingLegCalcPeriodDates">
+								<effectiveDate>
+									<unadjustedDate>2013-03-22</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NONE</businessDayConvention>
+									</dateAdjustments>
+								</effectiveDate>
+								<terminationDate>
+									<unadjustedDate>2014-03-22</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>MODFOLLOWING</businessDayConvention>
+										<businessCenters>
+											<businessCenter>JPTO</businessCenter>
+											<businessCenter>USNY</businessCenter>
+										</businessCenters>
+									</dateAdjustments>
+								</terminationDate>
+								<calculationPeriodDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>JPTO</businessCenter>
+										<businessCenter>USNY</businessCenter>
+									</businessCenters>
+								</calculationPeriodDatesAdjustments>
+								<calculationPeriodFrequency>
+									<periodMultiplier>3</periodMultiplier>
+									<period>M</period>
+									<rollConvention>22</rollConvention>
+								</calculationPeriodFrequency>
+							</calculationPeriodDates>
+							<paymentDates id="floatingLegPaymentDates">
+								<calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+								<paymentFrequency>
+									<periodMultiplier>3</periodMultiplier>
+									<period>M</period>
+								</paymentFrequency>
+								<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+								<paymentDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>JPTO</businessCenter>
+										<businessCenter>USNY</businessCenter>
+									</businessCenters>
+								</paymentDatesAdjustments>
+							</paymentDates>
+							<resetDates id="floatingLegResetDates">
+								<calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+								<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+								<fixingDates>
+									<periodMultiplier>-2</periodMultiplier>
+									<period>D</period>
+									<dayType>Business</dayType>
+									<businessDayConvention>NONE</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+									</businessCenters>
+									<dateRelativeTo href="floatingLegResetDates"/>
+								</fixingDates>
+								<resetFrequency>
+									<periodMultiplier>3</periodMultiplier>
+									<period>M</period>
+								</resetFrequency>
+								<resetDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>JPTO</businessCenter>
+										<businessCenter>USNY</businessCenter>
+									</businessCenters>
+								</resetDatesAdjustments>
+							</resetDates>
+							<calculationPeriodAmount>
+								<calculation>
+									<notionalSchedule>
+										<notionalStepSchedule>
+											<initialValue>200000000</initialValue>
+											<currency>JPY</currency>
+										</notionalStepSchedule>
+									</notionalSchedule>
+									<floatingRateCalculation>
+										<floatingRateIndex>JPY-LIBOR-BBA</floatingRateIndex>
+										<indexTenor>
+											<periodMultiplier>3</periodMultiplier>
+											<period>M</period>
+										</indexTenor>
+									</floatingRateCalculation>
+									<dayCountFraction>ACT/360</dayCountFraction>
+								</calculation>
+							</calculationPeriodAmount>
+						</swapStream>
+						<swapStream id="fixedLeg">
+							<payerPartyReference href="partyA"/>
+							<receiverPartyReference href="partyB"/>
+							<calculationPeriodDates id="fixedLegCalcPeriodDates">
+								<effectiveDate>
+									<unadjustedDate>2013-03-22</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NONE</businessDayConvention>
+									</dateAdjustments>
+								</effectiveDate>
+								<terminationDate>
+									<unadjustedDate>2014-03-22</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>MODFOLLOWING</businessDayConvention>
+										<businessCenters>
+											<businessCenter>JPTO</businessCenter>
+											<businessCenter>USNY</businessCenter>
+										</businessCenters>
+									</dateAdjustments>
+								</terminationDate>
+								<calculationPeriodDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>JPTO</businessCenter>
+										<businessCenter>USNY</businessCenter>
+									</businessCenters>
+								</calculationPeriodDatesAdjustments>
+								<calculationPeriodFrequency>
+									<periodMultiplier>1</periodMultiplier>
+									<period>Y</period>
+									<rollConvention>22</rollConvention>
+								</calculationPeriodFrequency>
+							</calculationPeriodDates>
+							<paymentDates id="fixedLegPaymentDates">
+								<calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+								<paymentFrequency>
+									<periodMultiplier>1</periodMultiplier>
+									<period>Y</period>
+								</paymentFrequency>
+								<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+								<paymentDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>JPTO</businessCenter>
+										<businessCenter>USNY</businessCenter>
+									</businessCenters>
+								</paymentDatesAdjustments>
+							</paymentDates>
+							<calculationPeriodAmount>
+								<calculation>
+									<notionalSchedule>
+										<notionalStepSchedule>
+											<initialValue>200000000</initialValue>
+											<currency>JPY</currency>
+										</notionalStepSchedule>
+									</notionalSchedule>
+									<fixedRateSchedule>
+										<initialValue>0.02</initialValue>
+									</fixedRateSchedule>
+									<dayCountFraction>ACT/360</dayCountFraction>
+								</calculation>
+							</calculationPeriodAmount>
+						</swapStream>
+					</swap>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+						</masterAgreement>
+						<contractualDefinitions>ISDA2006</contractualDefinitions>
+					</documentation>
+				</trade>
+				<party id="partyA">
+					<partyId>MNDCLRBKLEA1</partyId>
+					<partyName>MNDCLRbklegalentityA1</partyName>
+				</party>
+				<party id="partyB">
+					<partyId>MNDCLRBKLEB1</partyId>
+					<partyName>MNDCLRbklegalentityB1</partyName>
+				</party>
+				<party id="partyC">
+					<partyId>MNDCLRBKLEC1</partyId>
+					<partyName>MNDCLRbklegalentityC1</partyName>
+				</party>
+			</FpML>
+			<swExtendedTradeDetails>
+				<swTradeHeader>
+					<swManualConfirmationRequired>false</swManualConfirmationRequired>
+					<swClearingNotRequired>false</swClearingNotRequired>
+					<swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+					<!--swMandatoryClearing>
+            <swJurisdiction>DoddFrank</swJurisdiction>
+            <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+            <swPartyExemption>
+              <swPartyReference href="partyA"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+            <swPartyExemption>
+              <swPartyReference href="partyB"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+         </swMandatoryClearing-->
+         
+         
+              <!-- ******************************* -->
+       
+					<swMandatoryClearing>
+						<swJurisdiction>JFSA</swJurisdiction>
+						<swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+					</swMandatoryClearing>
+	
+					
+				</swTradeHeader>
+			</swExtendedTradeDetails>
+		</swStructuredTradeDetails>
+	</swLongFormTrade>
+</SWDML>
