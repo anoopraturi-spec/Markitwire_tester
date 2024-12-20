@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-cd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><novation><eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3345341</eventId><transferor href="partyA"/><transferee href="partyB"/><remainingParty href="partyC"/><novationDate>2010-04-02</novationDate><novationTradeDate>2010-04-01</novationTradeDate><novatedAmount>
+      <currency>USD</currency>
+      <amount>25000003615</amount>
+    </novatedAmount><payment>
+      <payerPartyReference href="partyA"/>
+      <receiverPartyReference href="partyB"/>
+      <paymentAmount>
+        <currency>USD</currency>
+        <amount>560000</amount>
+      </paymentAmount>
+      <paymentDate>
+        <unadjustedDate>2010-11-05</unadjustedDate>
+        <dateAdjustments>
+          <businessDayConvention>NotApplicable</businessDayConvention>
+        </dateAdjustments>
+      </paymentDate>
+    </payment></novation><swStructuredTradeDetails><swProductType>Offline Trade Credit Summary</swProductType><FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3345341</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3345341</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2008-05-02</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2010-04-02</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2040-03-21</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyB"/>
+            <buyerPartyReference href="partyC"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>RED ENTITY NAME TEXT</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">11AAA1</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US11111AAA11</instrumentId>
+                </bond>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>25000003615</amount>
+            </calculationAmount>
+            <creditEvents>
+              <restructuring/>
+            </creditEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ICEClearEurope</masterAgreementType>
+            <masterAgreementDate>2012-06-03</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions/>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">ISDA2003DeliveryRestrictions</type>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">ISDA2010FixedRecovery</type>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">ISDA2003CreditMonolineInsurers2005</type>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">ISDA2011MarchRecoveryLock</type>
+          </contractualTermsSupplement>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <publicationDate>2012-05-20</publicationDate>
+            <matrixTerm>StandardWesternEuropeanSovereign</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST059BKLEA1</partyId>
+        <partyName>TST059bklegalentityA1</partyName>
+        <account id="DTCC0000ACT1">
+          <accountId>DTCC0000ACT1</accountId>
+          <accountName>OR NewYork Legal Entity</accountName>
+        </account>
+        <account id="DTCC0000ACT2">
+          <accountId>DTCC0000ACT2</accountId>
+          <accountName>OR London Legal Entity</accountName>
+        </account>
+        <account id="DTCC0000ACT3">
+          <accountId>DTCC0000ACT3</accountId>
+          <accountName>OR India Legal Entity</accountName>
+        </account>
+      </party>
+      <party id="partyB">
+        <partyId>TST059BKLEB1</partyId>
+        <partyName>TST059bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>TST059BKLEC1</partyId>
+        <partyName>TST059bklegalentityC1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader><swCreditProductType>CDS Single Name</swCreditProductType><swInternalTradeDetails><swNovationBlockId>BLOCK12345</swNovationBlockId><swSummaryLinkId>BLOCK12345</swSummaryLinkId><swIndividualTradeSummary><partyTradeIdentifier><partyReference href="DTCC0000ACT1"/><tradeId tradeIdScheme="NovationConsentId">NMC20101005.0102030401</tradeId></partyTradeIdentifier><partyTradeIdentifier><partyReference href="DTCC0000ACT1"/><tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">111111</tradeId></partyTradeIdentifier><calculationAmount>
+          <currency>USD</currency>
+          <amount>2000000.00</amount>
+        </calculationAmount><paymentAmount>
+          <currency>USD</currency>
+          <amount>20000.00</amount>
+        </paymentAmount><status>OK</status></swIndividualTradeSummary><swIndividualTradeSummary><partyTradeIdentifier><partyReference href="DTCC0000ACT2"/><tradeId tradeIdScheme="NovationConsentId">NMC20101005.0102030402</tradeId></partyTradeIdentifier><partyTradeIdentifier><partyReference href="DTCC0000ACT2"/><tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">222222</tradeId></partyTradeIdentifier><calculationAmount>
+          <currency>USD</currency>
+          <amount>2500000.00</amount>
+        </calculationAmount><paymentAmount>
+          <currency>USD</currency>
+          <amount>25000.00</amount>
+        </paymentAmount><status/></swIndividualTradeSummary><swIndividualTradeSummary><partyTradeIdentifier><partyReference href="DTCC0000ACT3"/><tradeId tradeIdScheme="NovationConsentId">NMC20101005.0102030403</tradeId></partyTradeIdentifier><partyTradeIdentifier><partyReference href="DTCC0000ACT3"/><tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">333333</tradeId></partyTradeIdentifier><calculationAmount>
+          <currency>USD</currency>
+          <amount>3700000.00</amount>
+        </calculationAmount><paymentAmount>
+          <currency>USD</currency>
+          <amount>37000.00</amount>
+        </paymentAmount><status/></swIndividualTradeSummary></swInternalTradeDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
