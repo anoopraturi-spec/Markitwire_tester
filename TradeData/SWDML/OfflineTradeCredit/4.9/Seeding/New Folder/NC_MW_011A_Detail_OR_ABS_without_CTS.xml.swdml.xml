@@ -1,0 +1,162 @@
+<?xml version="1.0"?>
+<SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-nc-cd-main-4-9.xsd">
+	<swLongFormTrade>
+		<swOriginatorPartyReference href="partyA"/>
+		<novation>
+			<eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+			<transferor href="partyA"/>
+			<transferee href="partyB"/>
+			<remainingParty href="partyC"/>
+			<novationDate>2010-05-11</novationDate>
+			<novationTradeDate>2010-05-11</novationTradeDate>
+			<novatedAmount>
+				<currency>USD</currency>
+				<amount>12000000</amount>
+			</novatedAmount>
+			<fullFirstCalculationPeriod>true</fullFirstCalculationPeriod>
+			<firstPeriodStartDate href="partyB">2010-03-20</firstPeriodStartDate>
+			<nonReliance/>
+			<payment>
+				<payerPartyReference href="partyA"/>
+				<receiverPartyReference href="partyB"/>
+				<paymentAmount>
+					<currency>USD</currency>
+					<amount>19999</amount>
+				</paymentAmount>
+				<adjustedPaymentDate>2010-05-13</adjustedPaymentDate>
+				<paymentType>Novation</paymentType>
+			</payment>
+		</novation>
+		<swStructuredTradeDetails>
+			<swProductType>Offline Trade Credit</swProductType>
+			<FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 fpml-main-4-9.xsd" xsi:type="DataDocument">
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="partyB"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+						</partyTradeIdentifier>
+						<partyTradeIdentifier>
+							<partyReference href="partyC"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+						</partyTradeIdentifier>
+						<tradeDate>2010-05-11</tradeDate>
+					</tradeHeader>
+					<creditDefaultSwap>
+						<generalTerms>
+							<effectiveDate>
+								<unadjustedDate>2009-03-20</unadjustedDate>
+							</effectiveDate>
+							<scheduledTerminationDate>
+								<adjustableDate>
+									<unadjustedDate>2016-06-20</unadjustedDate>
+								</adjustableDate>
+							</scheduledTerminationDate>
+							<sellerPartyReference href="partyB"/>
+							<buyerPartyReference href="partyC"/>
+							<dateAdjustments>
+								<businessDayConvention>NotApplicable</businessDayConvention>
+								<businessCenters>
+									<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">GBLO</businessCenter>
+									<businessCenter businessCenterScheme="http://www.fpml.org/coding-scheme/business-center">USNY</businessCenter>
+								</businessCenters>
+							</dateAdjustments>
+							<referenceInformation>
+								<!-- for CDS only -->
+								<referenceEntity>
+									<entityName entityNameScheme="http://www.fpml.org/spec/2003/entity-name-RED-1-0">RED Entity Name Text</entityName>
+									<entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">RED6ID</entityId>
+								</referenceEntity>
+								<referenceObligation>
+									<mortgage>
+										<!-- For mortgage type (not bond or loan) -->
+										<instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-CUSIP-1-0">2222BBB2</instrumentId>
+										<instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-Bloomberg-1-0">BLMBERGID</instrumentId>
+										<insurer>
+											<entityName>Applicable</entityName>
+										</insurer>
+										<maturity>2040-09-21</maturity>
+										<paymentFrequency>
+											<periodMultiplier>3</periodMultiplier>
+											<period>M</period>
+										</paymentFrequency>
+										<originalPrincipalAmount>22000000</originalPrincipalAmount>
+										<pool>
+											<initialFactor>1.00</initialFactor>
+										</pool>
+										<sector mortgageSectorScheme="http://www.fpml.org/coding-scheme/mortgage-sector">CMBS</sector>
+									</mortgage>
+								</referenceObligation>
+								<referencePrice>1.00</referencePrice>
+								<referencePolicy/>
+								<securedList>false</securedList>
+							</referenceInformation>
+							<additionalTerm additionalTermScheme="http://derivserv.dtcc.com/coding-scheme/additional-term">OptionalEarlyTermination</additionalTerm>
+						</generalTerms>
+						<feeLeg>
+							<periodicPayment>
+								<paymentFrequency>
+									<periodMultiplier>3</periodMultiplier>
+									<period>M</period>
+								</paymentFrequency>
+								<fixedAmountCalculation>
+									<fixedRate>0.050</fixedRate>
+								</fixedAmountCalculation>
+							</periodicPayment>
+						</feeLeg>
+						<protectionTerms>
+							<calculationAmount id="calculationAmount">
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+								<!-- Block Notional Currency -->
+								<amount>15000000</amount>
+								<!-- Aggregated Block Notional -->
+							</calculationAmount>
+							<floatingAmountEvents>
+								<!-- for mortgages -->
+								<interestShortfall>
+									<interestShortfallCap>Fixed</interestShortfallCap>
+									<compounding>false</compounding>
+									<rateSource floatingRateIndexScheme="http://www.fpml.org/coding-scheme/floating-rate-index">USD-LIBOR-BBA</rateSource>
+								</interestShortfall>
+								<floatingAmountProvisions>
+									<WACCapInterestProvision/>
+									<stepUpProvision/>
+								</floatingAmountProvisions>
+							</floatingAmountEvents>
+						</protectionTerms>
+					</creditDefaultSwap>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+							<masterAgreementDate>2006-01-01</masterAgreementDate>
+						</masterAgreement>
+					</documentation>
+				</trade>
+				<party id="partyA">
+					<partyId>AAA12345</partyId>
+					<partyName>AAA Bank</partyName>
+				</party>
+				<party id="partyB">
+					<partyId>BIC1</partyId>
+					<partyName>SwapsWire Ltd (LE)</partyName>
+				</party>
+				<party id="partyC">
+					<partyId>METRO123</partyId>
+					<partyName>Metro Bank Ltd</partyName>
+				</party>
+			</FpML>
+			<swExtendedTradeDetails>
+				<swTradeHeader>
+					<swManualConfirmationRequired>true</swManualConfirmationRequired>
+				</swTradeHeader>
+				<swCreditProductType>ABS</swCreditProductType>
+				<swInternalTradeDetails>
+					<swNovationBlockId>BLOCK_ID_ABS1234</swNovationBlockId>
+					<swSummaryLinkId>LINK_ID_ABS1234</swSummaryLinkId>
+					<swConsentConfirmationEligible>false</swConsentConfirmationEligible>
+					<tradeId tradeIdScheme="NovationConsentId">NCMABS.1234</tradeId>
+				</swInternalTradeDetails>
+			</swExtendedTradeDetails>
+		</swStructuredTradeDetails>
+	</swLongFormTrade>
+</SWDML>

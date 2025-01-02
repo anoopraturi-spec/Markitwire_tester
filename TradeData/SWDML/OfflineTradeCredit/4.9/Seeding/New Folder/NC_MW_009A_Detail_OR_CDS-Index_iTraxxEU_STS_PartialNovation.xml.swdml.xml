@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- pyapi: 4way_novate="true" -->
+<SWDML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-nc-cd-main-4-9.xsd">
+	<swLongFormTrade>
+		<swOriginatorPartyReference href="partyA"/>
+		<novation>
+			<eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+			<oldTransactionReference>
+				<partyTradeIdentifier>
+					<partyReference href="partyC"/>
+					<tradeId tradeIdScheme="TradeRefNbr">123456</tradeId>
+				</partyTradeIdentifier>
+			</oldTransactionReference>
+			<transferor href="partyA"/>
+			<transferee href="partyB"/>
+			<remainingParty href="partyC"/>
+			<otherRemainingParty href="partyD"/>
+			<novationDate>2010-05-11</novationDate>
+			<novationTradeDate>2010-05-11</novationTradeDate>
+			<novatedAmount>
+				<currency>EUR</currency>
+				<amount>15000000</amount>
+			</novatedAmount>
+			<fullFirstCalculationPeriod>true</fullFirstCalculationPeriod>
+			<firstPeriodStartDate href="partyB">2010-03-20</firstPeriodStartDate>
+			<nonReliance/>
+			<swPartialNovationIndicator>true</swPartialNovationIndicator>
+			<payment>
+				<payerPartyReference href="partyA"/>
+				<receiverPartyReference href="partyB"/>
+				<paymentAmount>
+					<currency>EUR</currency>
+					<amount>5900</amount>
+				</paymentAmount>
+				<adjustedPaymentDate>2010-05-13</adjustedPaymentDate>
+				<paymentType>Novation</paymentType>
+			</payment>
+		</novation>
+		<swStructuredTradeDetails>
+			<swProductType>Offline Trade Credit</swProductType>
+			<FpML version="4-9" xsi:type="DataDocument">
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="partyB"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+						</partyTradeIdentifier>
+						<tradeDate>2010-05-11</tradeDate>
+					</tradeHeader>
+					<creditDefaultSwap>
+						<generalTerms>
+							<effectiveDate>
+								<unadjustedDate>2009-03-20</unadjustedDate>
+							</effectiveDate>
+							<scheduledTerminationDate>
+								<adjustableDate>
+									<unadjustedDate>2016-06-20</unadjustedDate>
+								</adjustableDate>
+							</scheduledTerminationDate>
+							<sellerPartyReference href="partyB"/>
+							<buyerPartyReference href="partyC"/>
+							<!-- for CDS Index / Tranche only -->
+							<indexReferenceInformation>
+								<indexName>iTraxx Europe Autos Series 3 Version 1</indexName>
+								<indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I666WAC7</indexId>
+							</indexReferenceInformation>
+						</generalTerms>
+						<feeLeg>
+							<periodicPayment>
+								<paymentFrequency>
+									<periodMultiplier>3</periodMultiplier>
+									<period>M</period>
+								</paymentFrequency>
+								<fixedAmountCalculation>
+									<fixedRate>0.055</fixedRate>
+								</fixedAmountCalculation>
+							</periodicPayment>
+						</feeLeg>
+						<protectionTerms>
+							<calculationAmount id="calculationAmount">
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217">EUR</currency>
+								<amount>22000000</amount>
+							</calculationAmount>
+						</protectionTerms>
+					</creditDefaultSwap>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+							<masterAgreementDate>2009-01-12</masterAgreementDate>
+						</masterAgreement>
+						<contractualTermsSupplement>
+							<type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">CDX</type>
+							<publicationDate>2008-03-20</publicationDate>
+						</contractualTermsSupplement>
+					</documentation>
+				</trade>
+				<party id="partyA">
+					<partyId partyIdScheme="DTCC">AAA12345</partyId>
+					<!--partyName>The OR Legal Entity Name</partyName-->
+				</party>
+				<party id="partyB">
+					<partyId partyIdScheme="DTCC">BIC1</partyId>
+					<!--partyName>The EE Legal Entity Name</partyName-->
+				</party>
+				<party id="partyC">
+					<partyId partyIdScheme="DTCC">METRO124</partyId>
+					<!--partyName>The RP Legal Entity Name</partyName-->
+				</party>
+				<party id="partyD">
+					<partyId partyIdScheme="DTCC">METRO123</partyId>
+					<partyName>Metro Bank Ltd</partyName>
+				</party>
+			</FpML>
+			<swExtendedTradeDetails>
+				<swTradeHeader>
+					<swManualConfirmationRequired>true</swManualConfirmationRequired>
+				</swTradeHeader>
+				<swCreditProductType>CDS Index</swCreditProductType>
+				<swInternalTradeDetails>
+					<swNovationBlockId>BLOCK_ID1234</swNovationBlockId>
+					<swSummaryLinkId>LINK_ID1234</swSummaryLinkId>
+					<swConsentConfirmationEligible>true</swConsentConfirmationEligible>
+					<tradeId tradeIdScheme="NovationConsentId">NCM.12345</tradeId>
+				</swInternalTradeDetails>
+			</swExtendedTradeDetails>
+		</swStructuredTradeDetails>
+	</swLongFormTrade>
+</SWDML>

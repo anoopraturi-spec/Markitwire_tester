@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- pyapi: 4way_novate="true" -->
+<SWDML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-nc-cd-main-4-9.xsd">
+	<swLongFormTrade>
+		<swOriginatorPartyReference href="partyA"/>
+		<novation>
+			<eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+			<oldTransactionReference>
+				<partyTradeIdentifier>
+					<partyReference href="partyC"></partyReference>
+					<tradeId tradeIdScheme="TradeRefNbr">123456</tradeId>
+				</partyTradeIdentifier>
+			</oldTransactionReference>			
+			<transferor href="partyA"/>
+			<transferee href="partyB"/>
+			<remainingParty href="partyC"/>
+			<otherRemainingParty href="partyD"/>
+			<novationDate>2010-10-02</novationDate>
+			<novationTradeDate>2010-10-01</novationTradeDate>
+			<novatedAmount>
+				<currency>USD</currency>
+				<amount>15000000</amount>
+			</novatedAmount>
+			<fullFirstCalculationPeriod>true</fullFirstCalculationPeriod>
+			<firstPeriodStartDate href="partyB">2010-09-15</firstPeriodStartDate>
+			<payment>
+				<payerPartyReference href="partyA"></payerPartyReference>
+				<receiverPartyReference href="partyB"></receiverPartyReference>
+				<paymentAmount>
+					<currency>USD</currency>
+					<amount>200000</amount>
+				</paymentAmount>
+			</payment>			
+		</novation>
+		<swStructuredTradeDetails>
+			<swProductType>Offline Trade Credit</swProductType>
+			<FpML version="4-9" xsi:type="DataDocument">
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="partyB"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+						</partyTradeIdentifier>
+						<partyTradeIdentifier>
+							<partyReference href="partyC"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+						</partyTradeIdentifier>
+						<tradeDate>2010-09-01</tradeDate>
+					</tradeHeader>
+					<creditDefaultSwap>
+						<generalTerms>
+							<effectiveDate>
+								<unadjustedDate>2010-09-02</unadjustedDate>
+							</effectiveDate>
+							<scheduledTerminationDate>
+								<adjustableDate>
+									<unadjustedDate>2015-09-02</unadjustedDate>
+								</adjustableDate>
+							</scheduledTerminationDate>
+							<sellerPartyReference href="partyC"/>
+							<buyerPartyReference href="partyB"/>
+							<referenceInformation>
+								<referenceEntity>
+									<entityName entityNameScheme="http://www.fpml.org/spec/2003/entity-name-RED-1-0">FORD MOTOR CREDIT COMPANY LLC</entityName>
+									<entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">3H994QAC4</entityId>
+								</referenceEntity>		
+								<referenceObligation>
+									<bond>
+										<instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US345397TY90</instrumentId>
+										<instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">3H994QAC4</instrumentId>
+										<!-- value is optional -->
+									</bond>
+								</referenceObligation>
+							</referenceInformation>
+						</generalTerms>						
+						<feeLeg>
+							<periodicPayment>
+								<paymentFrequency>
+								  <periodMultiplier>3</periodMultiplier> 
+								  <period>M</period> 
+								</paymentFrequency>
+								<fixedAmountCalculation>
+								  <fixedRate>0.050</fixedRate> 
+								</fixedAmountCalculation>
+							</periodicPayment>
+						 </feeLeg>
+						<protectionTerms>
+							<calculationAmount id="calculationAmount">
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+								<!-- Block Notional Currency -->
+								<amount>15000000</amount>
+								<!-- Aggregated Block Notional -->
+							</calculationAmount>
+							<creditEvents>
+								<restructuring/>
+							</creditEvents>
+						</protectionTerms>
+					</creditDefaultSwap>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+							<masterAgreementDate>2006-01-01</masterAgreementDate>
+						</masterAgreement>
+						<contractualMatrix>
+							<!-- for Matrix type only -->
+							<matrixType matrixTypeScheme="http://www.fpml.org/coding-scheme/matrix-type-1-0">CreditDerivativesPhysicalSettlementMatrix</matrixType>
+							<matrixTerm matrixTermScheme="http://www.fpml.org/coding-scheme/credit-matrix-transaction-type-1-0">StandardNorthAmericanCorporate</matrixTerm>
+						</contractualMatrix>
+					</documentation>
+				</trade>
+				<party id="partyA">
+					<partyId partyIdScheme="DTCC">AAA12345</partyId>
+					<partyName>AAA Bank</partyName>
+					<account id="OR_00006441">
+						<accountId>OR_00006441</accountId>
+						<accountName>TEST6441</accountName>
+					</account>
+				</party>
+				<party id="partyB">
+					<partyId partyIdScheme="DTCC">BIC1</partyId>
+					<partyName>SwapsWire Ltd (LE)</partyName>
+				</party>
+				<party id="partyC">
+					<partyId partyIdScheme="DTCC">METRO124</partyId>
+					<partyName>Metro Bank Limited</partyName>
+				</party>
+				<party id="partyD">
+					<partyId partyIdScheme="DTCC">METRO123</partyId>
+					<partyName>Metro Bank Ltd</partyName>
+				</party>
+			</FpML>
+			<swExtendedTradeDetails>
+				<swTradeHeader>
+					<swManualConfirmationRequired>true</swManualConfirmationRequired>
+				</swTradeHeader>
+				<swCreditProductType>CDS Single Name</swCreditProductType>
+				<swInternalTradeDetails>
+					<swNovationBlockId>BLOCK1234</swNovationBlockId>
+					<swSummaryLinkId>LINK_ID1234</swSummaryLinkId>
+					<swConsentConfirmationEligible>true</swConsentConfirmationEligible>
+					<tradeId tradeIdScheme="NovationConsentId">NCM.1234</tradeId>
+				</swInternalTradeDetails>
+			</swExtendedTradeDetails>
+		</swStructuredTradeDetails>
+	</swLongFormTrade>
+</SWDML>

@@ -1,0 +1,137 @@
+<?xml version="1.0"?>
+<!-- pyapi: 4way_novate="true" -->
+<SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-nc-cd-main-4-9.xsd">
+	<swLongFormTrade>
+		<swOriginatorPartyReference href="partyA"/>
+		
+		<novation>
+			<eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+
+			<transferor href="partyA"/>
+			<transferee href="partyB"/>
+			<remainingParty href="partyC"/>
+			<novationDate>2010-05-11</novationDate>
+			<novationTradeDate>2010-05-11</novationTradeDate>
+			
+			<novatedAmount>
+				<currency>USD</currency>
+				<amount>45000000</amount>
+			</novatedAmount>
+			
+			<fullFirstCalculationPeriod>true</fullFirstCalculationPeriod>
+			<firstPeriodStartDate href="partyB">2010-03-20</firstPeriodStartDate>
+			<nonReliance/>
+			
+			<swPartialNovationIndicator>true</swPartialNovationIndicator>
+			
+			<payment>
+				<payerPartyReference href="partyA"/>
+				<receiverPartyReference href="partyB"/>
+				<paymentAmount>
+					<currency>USD</currency>
+					<amount>19999</amount>
+				</paymentAmount>
+				<adjustedPaymentDate>2010-05-13</adjustedPaymentDate>	
+			</payment>
+		</novation>
+		
+		<swStructuredTradeDetails>
+			<swProductType>Offline Trade Credit</swProductType>
+			<FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 fpml-main-4-9.xsd" xsi:type="DataDocument">
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="partyB"/>
+							<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0"/>
+						</partyTradeIdentifier>
+						<tradeDate>2010-05-11</tradeDate>
+					</tradeHeader>
+					
+					<creditDefaultSwap>
+						<generalTerms>
+							<effectiveDate>
+								<unadjustedDate>2009-09-21</unadjustedDate>
+							</effectiveDate>
+							<scheduledTerminationDate>
+								<adjustableDate>
+									<unadjustedDate>2014-12-20</unadjustedDate>
+								</adjustableDate>
+							</scheduledTerminationDate>
+							
+							<sellerPartyReference href="partyC"/>
+							<buyerPartyReference href="partyB"/>
+							
+							<indexReferenceInformation>
+							<!-- for CDS Index / Tranche only -->
+								  <indexName>CDX.NA.IG.13</indexName>
+								  <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BRHI4</indexId>
+								  <tranche>
+									<attachmentPoint>0.03</attachmentPoint>
+									<exhaustionPoint>0.07</exhaustionPoint>
+								  </tranche>
+								</indexReferenceInformation>
+						</generalTerms>
+						
+						<feeLeg>
+							
+							<periodicPayment>
+								<paymentFrequency>
+									<periodMultiplier>3</periodMultiplier>
+									<period>M</period>
+								</paymentFrequency>
+								
+								<fixedAmountCalculation>
+									<fixedRate>0.05</fixedRate>
+								</fixedAmountCalculation>
+							</periodicPayment>
+						</feeLeg>
+						
+						<protectionTerms>
+							<calculationAmount id="calculationAmount">
+								<currency currencyScheme="http://www.fpml.org/ext/iso4217">USD</currency>
+								<amount>99000000</amount>
+							</calculationAmount>
+						</protectionTerms>
+					</creditDefaultSwap>
+					
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+							<masterAgreementDate>2006-01-01</masterAgreementDate>
+						</masterAgreement>
+					    <contractualTermsSupplement>
+							<type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">StandardCDXTranche</type>
+							<publicationDate>2008-03-20</publicationDate>
+					    </contractualTermsSupplement>
+					</documentation>
+				</trade>
+				
+				<party id="partyA">
+					<partyId partyIdScheme="DTCC">BIC1</partyId>
+					<!-- partyName>The OR Legal Entity Name</partyName -->
+				</party>
+				<party id="partyB">
+					<partyId partyIdScheme="DTCC">BIC6</partyId>
+					<!-- partyName>The EE Legal Entity Name</partyName -->
+				</party>
+				<party id="partyC">
+					<partyId partyIdScheme="DTCC">BIC3</partyId>
+					<!-- partyName>The RP Legal Entity Name</partyName -->
+				</party>
+			</FpML>
+			
+			<swExtendedTradeDetails>
+				<swTradeHeader>
+					<swManualConfirmationRequired>true</swManualConfirmationRequired>
+				</swTradeHeader>
+				<swCreditProductType>CDS Index</swCreditProductType>
+				<swInternalTradeDetails>
+					<swNovationBlockId>BLOCK_ID1234</swNovationBlockId>
+					<swSummaryLinkId>LINK_ID1234</swSummaryLinkId>
+					<swConsentConfirmationEligible>false</swConsentConfirmationEligible>
+					<tradeId tradeIdScheme="NovationConsentId">NCM.1234</tradeId>
+				</swInternalTradeDetails>
+			</swExtendedTradeDetails>
+		</swStructuredTradeDetails>
+	</swLongFormTrade>
+</SWDML>
