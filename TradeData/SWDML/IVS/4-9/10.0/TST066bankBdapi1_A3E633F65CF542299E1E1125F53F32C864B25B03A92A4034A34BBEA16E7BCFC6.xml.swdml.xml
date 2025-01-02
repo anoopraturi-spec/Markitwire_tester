@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>true</swBackLoadingFlag><swMigrationReference href="partyA">
+    <swMigrationID>bnkj lnghbi</swMigrationID>
+  </swMigrationReference><swMigrationReference href="partyB">
+    <swMigrationID>bhvbhjvdbjh vbjk</swMigrationID>
+  </swMigrationReference><swStructuredTradeDetails><swProductType>Index Variance Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3325759</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3325759</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-03-13</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyB"/><sellerPartyReference href="partyA"/><varianceLeg><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.BSESN</instrumentId><currency>INR</currency></index></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2016-04-28</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>USD</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>INR</currency>
+                  <amount>87.28</amount>
+                </varianceAmount>
+                <varianceStrikePrice>2045.7529</varianceStrikePrice>
+                <expectedN>8</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>9.99</unadjustedVarianceCap>
+                <vegaNotionalAmount>7895.24</vegaNotionalAmount>
+                <fxFeature>
+                  <referenceCurrency>INR</referenceCurrency>
+                  <crossCurrency>
+                    <fxSpotRateSource>
+                      <primaryRateSource>
+                        <rateSource>Reuters</rateSource>
+                        <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">INR=</rateSourcePage>
+                      </primaryRateSource>
+                      <fixingTime>
+                        <hourMinuteTime>15:15:00</hourMinuteTime>
+                        <businessCenter>INMU</businessCenter>
+                      </fixingTime>
+                    </fxSpotRateSource>
+                  </crossCurrency>
+                </fxFeature>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>28</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-03-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount></varianceLeg><multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback></equitySwapTransactionSupplement><collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>5689</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007VarianceSwapAsiaExcludingJapan</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>TST066BKLEA1R</partyId>
+        <partyName>TST066bklegalentityA1_REP</partyName>
+      </party><party id="partyB">
+        <partyId>TST066BKLEB1R</partyId>
+        <partyName>TST066bklegalentityB1_REP</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>45.23</volatilityStrikePrice><swTotalVarianceCap>204166.344</swTotalVarianceCap><swTotalVolatilityCap>451.8477</swTotalVolatilityCap><swExpectedNOverride>true</swExpectedNOverride><swFxDeterminationMethod>SpecifiedSource</swFxDeterminationMethod></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Index Variance Swap</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3308047</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3308047</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2008-11-17</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><varianceLeg><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTSE</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId></index></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-05-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>GBP</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>GBP</currency>
+                  <amount>2083.33</amount>
+                </varianceAmount>
+                <varianceStrikePrice>144</varianceStrikePrice>
+                <expectedN>383</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                <vegaNotionalAmount>50000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2008-11-17</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount></varianceLeg><multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>WS041BKLEA1</partyId>
+        <partyName>SWWS041bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>WS041BKLEB1</partyId>
+        <partyName>SWWS041bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>12</volatilityStrikePrice><swTotalVarianceCap>900</swTotalVarianceCap><swTotalVolatilityCap>30</swTotalVolatilityCap><swExpectedNOverride>false</swExpectedNOverride><swVarianceSwapHolidayDate>2008-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2008-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-04-10</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-04-13</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-05-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-05-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-08-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2009-12-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2010-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2010-04-02</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2010-04-05</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2010-05-03</swVarianceSwapHolidayDate></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

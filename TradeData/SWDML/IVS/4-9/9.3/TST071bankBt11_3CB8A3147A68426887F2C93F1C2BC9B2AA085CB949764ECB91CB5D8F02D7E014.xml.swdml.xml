@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Index Variance Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3325622</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3325622</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-09-10</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><varianceLeg><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.SX3E</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">EUX</relatedExchangeId></index></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2016-02-19</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>EUR</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>129870.13</amount>
+                </varianceAmount>
+                <varianceStrikePrice>14.8225</varianceStrikePrice>
+                <expectedN>870</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.6</unadjustedVarianceCap>
+                <vegaNotionalAmount>1000000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2012-09-10</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount></varianceLeg><multipleExchangeIndexAnnexFallback>true</multipleExchangeIndexAnnexFallback></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>TST071BKLEA1</partyId>
+        <partyName>TST071bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>TST071BKLEB1</partyId>
+        <partyName>TST071bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>3.85</volatilityStrikePrice><swTotalVarianceCap>100.2001</swTotalVarianceCap><swTotalVolatilityCap>10.01</swTotalVolatilityCap><swExpectedNOverride>false</swExpectedNOverride><swVarianceSwapHolidayDate>2012-12-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-12-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-03-29</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-04-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-04-18</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-04-21</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-04-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-04-06</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-05-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-12-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-12-31</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-01-01</swVarianceSwapHolidayDate></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

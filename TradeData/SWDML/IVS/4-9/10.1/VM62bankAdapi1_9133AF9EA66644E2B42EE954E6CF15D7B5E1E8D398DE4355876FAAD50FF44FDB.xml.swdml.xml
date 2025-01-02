@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Index Variance Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3342942</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3342942</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-03-12</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><varianceLeg><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.AEX</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">AEX</relatedExchangeId></index></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2018-03-26</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>false</futuresPriceValuation>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>EUR</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>88235.29</amount>
+                </varianceAmount>
+                <varianceStrikePrice>7225</varianceStrikePrice>
+                <expectedN>1288</expectedN>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>15000000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-03-12</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount></varianceLeg><multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>VM62BKLEA1R</partyId>
+        <partyName>VM62bklegalentityA1_REP</partyName>
+      </party><party id="partyB">
+        <partyId>VM62BKLEB1R</partyId>
+        <partyName>VM62bklegalentityB1_REP</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>85</volatilityStrikePrice><swExpectedNOverride>false</swExpectedNOverride><swVarianceSwapHolidayDate>2013-03-29</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-04-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-04-18</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-04-21</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-04-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-04-06</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-03-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-03-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-04-14</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-04-17</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-05-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-01-01</swVarianceSwapHolidayDate></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade><swTradeEventReportingDetails><swReportingRegimeInformation><swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction><swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory><swUniqueTransactionId>
+          <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">101TESTNFT</swIssuer>
+          <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">NONAUTO1862013125830</swTradeId>
+        </swUniqueTransactionId><swObligatoryReporting>true</swObligatoryReporting><swReportingCounterpartyReference href="partyA"/><swMandatoryClearingIndicator>false</swMandatoryClearingIndicator></swReportingRegimeInformation><swReportableProduct/></swTradeEventReportingDetails></SWDML>
