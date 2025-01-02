@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-cd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>CDS Matrix</swProductType><FpML version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3331073</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3331073</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-12-08</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2010-12-09</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2035-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>Amkor Technology, Inc.</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">0D47B7</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US031652AW08</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">0D47B7AC9</instrumentId>
+                  <seniority>SeniorUnSec</seniority>
+                  <couponRate>0.0925</couponRate>
+                  <maturity>2016-06-01</maturity>
+                </bond>
+                <primaryObligorReference href="referenceEntity"/>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPeriodStartDate>2010-09-20</firstPeriodStartDate>
+              <firstPaymentDate>2010-12-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.01</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>CHF</currency>
+              <amount>28800000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <calculationAgentBusinessCenter>USNY</calculationAgentBusinessCenter>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>CHF</currency>
+                <amount>3000</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2001-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2003Credit</contractualDefinitions>
+          <contractualSupplement>ISDA2003CreditMay2003</contractualSupplement>
+          <contractualSupplement>ISDA2003Credit2005MatrixSupplement</contractualSupplement>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <matrixTerm>StandardNorthAmericanCorporate</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT06BKLEA1</partyId>
+        <partyName>SWROBOT06bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT06BKLEB1</partyId>
+        <partyName>SWROBOT06bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
