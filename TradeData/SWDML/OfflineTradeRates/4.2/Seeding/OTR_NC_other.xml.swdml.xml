@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><novation><eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">2306703</eventId><transferor href="partyA"/><transferee href="partyC"/><remainingParty href="partyB"/><novationDate>2010-06-16</novationDate><novationTradeDate>2010-06-16</novationTradeDate><novatedAmount>
+      <currency>USD</currency>
+      <amount>3000000</amount>
+    </novatedAmount><swNovatedAmount>
+      <currency>ZAR</currency>
+      <amount>3000000</amount>
+    </swNovatedAmount>
+    <payment>
+      <payerPartyReference href="partyC"/>
+      <receiverPartyReference href="partyA"/>
+      <paymentAmount>
+        <currency>NOK</currency>
+        <amount>453</amount>
+      </paymentAmount>
+      <paymentDate>
+        <unadjustedDate>2010-06-18</unadjustedDate>
+        <dateAdjustments>
+          <businessDayConvention>PRECEDING</businessDayConvention>
+          <businessCenters>
+            <businessCenter>NOOS</businessCenter>
+          </businessCenters>
+        </dateAdjustments>
+      </paymentDate>
+      <paymentType>NovationConsent</paymentType>
+    </payment></novation><swStructuredTradeDetails><swProductType>Offline Trade Rates</swProductType><swOfflineTrade>
+      <swOfflineProductType>Other</swOfflineProductType>
+      <swTradeDate>2010-06-16</swTradeDate>
+      <swLegDetails id="fixedLeg">
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <notional>
+          <currency>USD</currency>
+          <amount>3000000</amount>
+        </notional>
+        <fixedRate>0.34</fixedRate>
+        <paymentFrequency>
+          <periodMultiplier>1</periodMultiplier>
+          <period>Y</period>
+        </paymentFrequency>
+      </swLegDetails>
+      <swLegDetails id="floatingLeg">
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <notional>
+          <currency>ZAR</currency>
+          <amount>3000000</amount>
+        </notional>
+        <floatingRateIndex>NOK-NIBOR-NIBR</floatingRateIndex>
+        <indexTenor>
+          <periodMultiplier>5</periodMultiplier>
+          <period>M</period>
+        </indexTenor>
+        <paymentFrequency>
+          <periodMultiplier>1</periodMultiplier>
+          <period>Y</period>
+        </paymentFrequency>
+      </swLegDetails>
+      <effectiveDate>2010-06-16</effectiveDate>
+      <terminationDate>2010-06-30</terminationDate>
+      <swAdditionalDetails>Trade Inform1287913801</swAdditionalDetails>
+      <swOriginalTradeReferences>
+        <swOriginalTradeReference>
+          <partyReference href="partyB"/>
+          <swTradeReference>6bd</swTradeReference>
+          <swTradeDesk>453gdf</swTradeDesk>
+        </swOriginalTradeReference>
+        <swOriginalTradeReference>
+          <partyReference href="partyA"/>
+          <swTradeReference>564</swTradeReference>
+          <swTradeDesk>34vgf</swTradeDesk>
+        </swOriginalTradeReference>
+      </swOriginalTradeReferences>
+      <party id="partyA">
+        <partyId>DWS056BKLEA1</partyId>
+        <partyName>SWDWS056bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>DWS056BKLEB1</partyId>
+        <partyName>SWDWS056bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>DWS056BKLEC1</partyId>
+        <partyName>SWDWS056bklegalentityC1</partyName>
+      </party>
+    </swOfflineTrade><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>true</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

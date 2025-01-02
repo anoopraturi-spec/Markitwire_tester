@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+<!-- pyapi: 4way_novate="true" -->
+<swLongFormTrade><swOriginatorPartyReference href="partyA"/><novation><eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">2300454</eventId><transferor href="partyA"/><transferee href="partyC"/><remainingParty href="partyB"/><novationDate>2010-06-15</novationDate><novationTradeDate>2010-06-15</novationTradeDate><novatedAmount>
+      <currency>JPY</currency>
+      <amount>20000000</amount>
+    </novatedAmount><swNovatedAmount>
+      <currency>NZD</currency>
+      <amount>2000000</amount>
+    </swNovatedAmount>
+               <swPartialNovationIndicator>true</swPartialNovationIndicator>
+    <payment>
+      <payerPartyReference href="partyC"/>
+      <receiverPartyReference href="partyA"/>
+      <paymentAmount>
+        <currency>JPY</currency>
+        <amount>799</amount>
+     </paymentAmount>
+      <paymentDate>
+        <unadjustedDate>2010-06-17</unadjustedDate>
+        <dateAdjustments>
+          <businessDayConvention>MODFOLLOWING</businessDayConvention>
+          <businessCenters>
+            <businessCenter>JPTO</businessCenter>
+          </businessCenters>
+        </dateAdjustments>
+      </paymentDate>
+      <paymentType>NovationConsent</paymentType>
+    </payment></novation><swStructuredTradeDetails><swProductType>Offline Trade Rates</swProductType><swOfflineTrade>
+      <swOfflineProductType>OIS</swOfflineProductType>
+      <swTradeDate>2010-06-15</swTradeDate>
+      <swLegDetails id="fixedLeg">
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <notional>
+          <currency>JPY</currency>
+          <amount>22000000</amount>
+        </notional>
+        <fixedRate>0.34</fixedRate>
+        <paymentFrequency>
+          <periodMultiplier>1</periodMultiplier>
+          <period>M</period>
+        </paymentFrequency>
+      </swLegDetails>
+      <swLegDetails id="fixedLeg2">
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <notional>
+          <currency>NZD</currency>
+          <amount>3000000</amount>
+        </notional>
+        <fixedRate>0.24</fixedRate>
+        <paymentFrequency>
+          <periodMultiplier>6</periodMultiplier>
+          <period>M</period>
+        </paymentFrequency>
+      </swLegDetails>
+      <effectiveDate>2010-06-15</effectiveDate>
+      <terminationDate>2010-06-24</terminationDate>
+      <swAdditionalDetails>ADD DeTAILs</swAdditionalDetails>
+      <swOriginalTradeReferences>
+        <swOriginalTradeReference>
+          <partyReference href="partyB"/>
+        </swOriginalTradeReference>
+        <swOriginalTradeReference>
+          <partyReference href="partyA"/>
+          <swTradeReference>9nf</swTradeReference>
+        </swOriginalTradeReference>
+      </swOriginalTradeReferences>
+      <party id="partyA">
+        <partyId>DWS056BKLEA1</partyId>
+        <partyName>SWDWS056bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>DWS056BKLEB1</partyId>
+        <partyName>SWDWS056bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>DWS056BKLEC1</partyId>
+        <partyName>SWDWS056bklegalentityC1</partyName>
+      </party>
+    </swOfflineTrade><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>true</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

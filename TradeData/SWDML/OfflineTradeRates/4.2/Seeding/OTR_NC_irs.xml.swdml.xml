@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <novation>
+      <eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">414359</eventId>
+      <transferor href="partyA"/>
+      <transferee href="partyB"/>
+      <remainingParty href="partyC"/>
+      <novationDate>2009-11-26</novationDate>
+      <novationTradeDate>2009-11-26</novationTradeDate>
+      <novatedAmount>
+        <currency>EUR</currency>
+        <amount>10000000</amount>
+      </novatedAmount>
+      <swNovatedAmount>
+        <currency>USD</currency>
+        <amount>10000000</amount>
+      </swNovatedAmount>
+      <payment>
+	      <payerPartyReference href="partyB"/>
+	      <receiverPartyReference href="partyA"/>
+	      <paymentAmount>
+	        <currency>USD</currency>
+	        <amount>10</amount>
+	      </paymentAmount>
+	      <paymentDate>
+	        <unadjustedDate>2009-12-03</unadjustedDate>
+	        <dateAdjustments>
+	          <businessDayConvention>MODFOLLOWING</businessDayConvention>
+	          <businessCenters>
+	            <businessCenter>GBLO</businessCenter>
+	          </businessCenters>
+	        </dateAdjustments>
+	      </paymentDate>
+	      <paymentType>NovationConsent</paymentType>
+    	</payment>
+    </novation>
+    <swStructuredTradeDetails>
+    <swProductType>Offline Trade Rates</swProductType>
+      <swOfflineTrade>
+      	<swOfflineProductType>IRS</swOfflineProductType>
+        <swTradeDate>2009-10-16</swTradeDate>
+        <swLegDetails id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyC"/>
+            <notional>
+                <currency>EUR</currency>
+                <amount>10000000</amount>
+            </notional>
+						<fixedRate>0.0225</fixedRate>
+            <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+            </paymentFrequency>
+        </swLegDetails>
+        <swLegDetails id="floatingLeg">
+            <payerPartyReference href="partyC"/>
+            <receiverPartyReference href="partyA"/>
+            <notional>
+                <currency>USD</currency>
+                <amount>10000000</amount>
+            </notional>
+            <floatingRateIndex>USD-CMS-Reuters</floatingRateIndex>
+            <indexTenor>
+                <periodMultiplier>5</periodMultiplier>
+                <period>M</period>
+            </indexTenor>
+            <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+            </paymentFrequency>
+        </swLegDetails>
+        <effectiveDate>2009-10-20</effectiveDate>
+        <terminationDate>2017-10-20</terminationDate>
+        <swAdditionalDetails>FREE FORM TEXT FIELD</swAdditionalDetails>
+        <swOriginalTradeReferences>
+	        <swOriginalTradeReference>
+	        	        <partyReference href="partyA"/>
+	        	        <swTradeReference>Party A's original trade reference</swTradeReference>
+	        	        <swTradeDesk>London Desk</swTradeDesk>
+	        </swOriginalTradeReference>
+	        <swOriginalTradeReference>
+	        	        <partyReference href="partyC"/>
+	        	        <swTradeReference>Party C's original trade reference</swTradeReference>
+	        	        <swTradeDesk>New York Desk</swTradeDesk>
+	        </swOriginalTradeReference>
+         </swOriginalTradeReferences>
+      <party id="partyA">
+        <partyId>BIC6</partyId>
+        <partyName>Rusty</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>BIC1</partyId>
+        <partyName>SwapsWire Ltd (LE)</partyName>
+      </party>
+        <party id="partyB">
+          <partyId>METRO123</partyId>
+          <partyName>Metro Bank Ltd</partyName>
+        </party>
+    </swOfflineTrade>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>true</swManualConfirmationRequired>
+          <swClearingNotRequired>true</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        </swTradeHeader>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
