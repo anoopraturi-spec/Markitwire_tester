@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-cd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><novation><eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3341716</eventId><transferor href="partyA"/><transferee href="partyC"/><remainingParty href="partyB"/><novationDate>2012-01-11</novationDate><novationTradeDate>2012-01-11</novationTradeDate><novatedAmount>
+      <currency>ILS</currency>
+      <amount>12000000</amount>
+    </novatedAmount><fullFirstCalculationPeriod>false</fullFirstCalculationPeriod></novation><swStructuredTradeDetails><swProductType>Offline Trade Credit</swProductType><FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3341712</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3341712</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-01-11</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2012-01-21</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2012-01-29</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyB"/>
+            <buyerPartyReference href="partyA"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>RED ENTITY NAME TEXT</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">RED6ID</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <mortgage/>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+            <paymentDelay>false</paymentDelay>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>ILS</currency>
+              <amount>12000000</amount>
+            </calculationAmount>
+            <floatingAmountEvents>
+              <floatingAmountProvisions/>
+            </floatingAmountEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type"/>
+          </masterAgreement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT15BKLEA1</partyId>
+        <partyName>SWROBOT15bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT15BKLEC1</partyId>
+        <partyName>SWROBOT15bklegalentityC1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>ROBOT15BKLEB1</partyId>
+        <partyName>SWROBOT15bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader><swCreditProductType>ABS</swCreditProductType><swInternalTradeDetails><swSummaryLinkId/><swConsentConfirmationEligible>false</swConsentConfirmationEligible></swInternalTradeDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
