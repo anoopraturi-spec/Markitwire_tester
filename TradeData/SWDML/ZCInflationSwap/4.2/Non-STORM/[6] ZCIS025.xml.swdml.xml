@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT:  [6] ZCIS025--><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>ZC Inflation Swap</swProductType><FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1624731</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1624731</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-13</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-10-15</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2059-10-15</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>NONE</businessDayConvention>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>50</periodMultiplier>
+                <period>Y</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>50</periodMultiplier>
+                <period>Y</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>245000000000</initialValue>
+                    <currency>EUR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <inflationRateCalculation>
+                  <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/inflation-index-description-1-0">EUR-AI-CPI</floatingRateIndex>
+                  <inflationLag>
+                    <periodMultiplier>12</periodMultiplier>
+                    <period>M</period>
+                  </inflationLag>
+                  <indexSource rateSourcePageScheme="http://www.fpml.org/coding-scheme/inflation-index-source">CPTFIEU</indexSource>
+                  <interpolationMethod>None</interpolationMethod>
+                  <initialIndexLevel>3.5</initialIndexLevel>
+                </inflationRateCalculation>
+                <dayCountFraction>1/1</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="fixedLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-10-15</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2059-10-15</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>NONE</businessDayConvention>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>Y</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="fixedLegPaymentDates">
+              <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>50</periodMultiplier>
+                <period>Y</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>245000000000</initialValue>
+                    <currency>EUR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.04222222</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>1/1</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            <cashflows>
+              <cashflowsMatchParameters>true</cashflowsMatchParameters>
+              <paymentCalculationPeriod>
+                <unadjustedPaymentDate>2059-10-15</unadjustedPaymentDate>
+                <fixedPaymentAmount>1692235794946.68</fixedPaymentAmount>
+              </paymentCalculationPeriod>
+            </cashflows>
+          </swapStream>
+          <earlyTerminationProvision>
+            <optionalEarlyTermination>
+              <bermudaExercise>
+                <bermudaExerciseDates>
+                  <relativeDates>
+                    <periodMultiplier>-5</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDates>
+                </bermudaExerciseDates>
+                <earliestExerciseTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>BEBR</businessCenter>
+                </earliestExerciseTime>
+                <latestExerciseTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>BEBR</businessCenter>
+                </latestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>BEBR</businessCenter>
+                </expirationTime>
+              </bermudaExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+              <calculationAgent>
+                <calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+              </calculationAgent>
+              <cashSettlement>
+                <cashSettlementValuationTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>BEBR</businessCenter>
+                </cashSettlementValuationTime>
+                <cashSettlementValuationDate>
+                  <periodMultiplier>-2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="cashSettlementPaymentDate"/>
+                </cashSettlementValuationDate>
+                <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                  <adjustableDates>
+                    <unadjustedDate>2019-10-13</unadjustedDate>
+                    <unadjustedDate>2024-10-13</unadjustedDate>
+                    <unadjustedDate>2029-10-13</unadjustedDate>
+                    <unadjustedDate>2034-10-13</unadjustedDate>
+                    <unadjustedDate>2039-10-13</unadjustedDate>
+                    <unadjustedDate>2044-10-13</unadjustedDate>
+                    <unadjustedDate>2049-10-13</unadjustedDate>
+                    <unadjustedDate>2054-10-13</unadjustedDate>
+                    <unadjustedDate>2059-10-13</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>EUTA</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </cashSettlementPaymentDate>
+                <cashPriceMethod>
+                  <cashSettlementCurrency>EUR</cashSettlementCurrency>
+                  <quotationRateType>Mid</quotationRateType>
+                </cashPriceMethod>
+              </cashSettlement>
+            </optionalEarlyTermination>
+          </earlyTerminationProvision>
+        </swap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2000</contractualDefinitions>
+          <contractualDefinitions>ISDA2008Inflation</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM69BKLEA1</partyId>
+        <partyName>VM69bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM69BKLEB1</partyId>
+        <partyName>VM69bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swInteroperable>false</swInteroperable>
+      </swTradeHeader><swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>10</periodMultiplier>
+          <period>Y</period>
+        </swBreakFirstDate>
+        <swBreakFrequency>
+          <periodMultiplier>5</periodMultiplier>
+          <period>Y</period>
+        </swBreakFrequency>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision><swInflationSwapDetails>
+        <swIndexFinal>2058-10</swIndexFinal>
+      </swInflationSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

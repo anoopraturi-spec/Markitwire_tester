@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT: STORM_ZCIS_DKK_031--><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>ZC Inflation Swap</swProductType><FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1749915</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1749915</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-12-08</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>DKCO</businessCenter>
+                    <businessCenter>ITRO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2032-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>DKCO</businessCenter>
+                    <businessCenter>ITRO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>NONE</businessDayConvention>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>23</periodMultiplier>
+                <period>Y</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>23</periodMultiplier>
+                <period>Y</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>3999999999999.99</initialValue>
+                    <currency>DKK</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <inflationRateCalculation>
+                  <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/inflation-index-description-1-0">DEK-CPI</floatingRateIndex>
+                  <inflationLag>
+                    <periodMultiplier>5</periodMultiplier>
+                    <period>M</period>
+                  </inflationLag>
+                  <indexSource rateSourcePageScheme="http://www.fpml.org/coding-scheme/inflation-index-source">DNCPINEW</indexSource>
+                  <interpolationMethod>None</interpolationMethod>
+                  <initialIndexLevel>0</initialIndexLevel>
+                </inflationRateCalculation>
+                <dayCountFraction>1/1</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="fixedLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>DKCO</businessCenter>
+                    <businessCenter>ITRO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2032-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>DKCO</businessCenter>
+                    <businessCenter>ITRO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>NONE</businessDayConvention>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>Y</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="fixedLegPaymentDates">
+              <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>23</periodMultiplier>
+                <period>Y</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>3999999999999.99</initialValue>
+                    <currency>DKK</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>-0.99999999</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>1/1</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            <cashflows>
+              <cashflowsMatchParameters>true</cashflowsMatchParameters>
+              <paymentCalculationPeriod>
+                <unadjustedPaymentDate>2032-12-08</unadjustedPaymentDate>
+                <fixedPaymentAmount>-3999999999999.99</fixedPaymentAmount>
+              </paymentCalculationPeriod>
+            </cashflows>
+          </swapStream>
+          <earlyTerminationProvision>
+            <optionalEarlyTermination>
+              <bermudaExercise>
+                <bermudaExerciseDates>
+                  <relativeDates>
+                    <periodMultiplier>-99</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>DKCO</businessCenter>
+                      <businessCenter>ITRO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDates>
+                </bermudaExerciseDates>
+                <earliestExerciseTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>ITRO</businessCenter>
+                </earliestExerciseTime>
+                <latestExerciseTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>ITRO</businessCenter>
+                </latestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>ITRO</businessCenter>
+                </expirationTime>
+              </bermudaExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+              <calculationAgent>
+                <calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+              </calculationAgent>
+              <cashSettlement>
+                <cashSettlementValuationTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>ITRO</businessCenter>
+                </cashSettlementValuationTime>
+                <cashSettlementValuationDate>
+                  <periodMultiplier>-99</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>DKCO</businessCenter>
+                    <businessCenter>ITRO</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="cashSettlementPaymentDate"/>
+                </cashSettlementValuationDate>
+                <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                  <adjustableDates>
+                    <unadjustedDate>2009-12-09</unadjustedDate>
+                    <unadjustedDate>2014-12-09</unadjustedDate>
+                    <unadjustedDate>2019-12-09</unadjustedDate>
+                    <unadjustedDate>2024-12-09</unadjustedDate>
+                    <unadjustedDate>2029-12-09</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>DKCO</businessCenter>
+                        <businessCenter>ITRO</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </cashSettlementPaymentDate>
+                <cashPriceMethod>
+                  <cashSettlementCurrency>DKK</cashSettlementCurrency>
+                  <quotationRateType>Mid</quotationRateType>
+                </cashPriceMethod>
+              </cashSettlement>
+            </optionalEarlyTermination>
+          </earlyTerminationProvision>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>1000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>1000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>1000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>1000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>1000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>1000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>DKCO</businessCenter>
+                  <businessCenter>ITRO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalTerms>
+            <bondReference>
+              <bond>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">A£$s,1.+</instrumentId>
+              </bond>
+              <conditionPrecedentBond>false</conditionPrecedentBond>
+            </bondReference>
+          </additionalTerms>
+        </swap>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentDetail>
+              <adjustablePaymentDate>
+                <unadjustedDate>2009-12-09</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>DKCO</businessCenter>
+                    <businessCenter>ITRO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustablePaymentDate>
+              <paymentAmount>
+                <currency>GBP</currency>
+                <amount>100</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+          <contractualDefinitions>ISDA2008Inflation</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM58BKLEA1</partyId>
+        <partyName>VM58bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM58BKLEB1</partyId>
+        <partyName>VM58bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader><swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>1</periodMultiplier>
+          <period>D</period>
+        </swBreakFirstDate>
+        <swBreakFrequency>
+          <periodMultiplier>5</periodMultiplier>
+          <period>Y</period>
+        </swBreakFrequency>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision><swInflationSwapDetails>
+        <swIndexFinal>2032-07</swIndexFinal>
+      </swInflationSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

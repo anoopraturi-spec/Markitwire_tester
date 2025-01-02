@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT:  [1] STORM_ZCIS_EUR_001--><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>ZC Inflation Swap</swProductType><FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1597663</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1597663</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-08</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NLAM</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2010-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NLAM</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>NONE</businessDayConvention>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>Y</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>Y</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>39999999.99</initialValue>
+                    <currency>EUR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <inflationRateCalculation>
+                  <floatingRateIndex floatingRateIndexScheme="http://www.fpml.org/coding-scheme/inflation-index-description-1-0">EUR-EXT-CPI</floatingRateIndex>
+                  <inflationLag>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </inflationLag>
+                  <indexSource rateSourcePageScheme="http://www.fpml.org/coding-scheme/inflation-index-source">CPTFEMU</indexSource>
+                  <interpolationMethod>None</interpolationMethod>
+                  <initialIndexLevel>1</initialIndexLevel>
+                </inflationRateCalculation>
+                <dayCountFraction>1/1</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="fixedLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NLAM</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2010-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NLAM</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>NONE</businessDayConvention>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>Y</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="fixedLegPaymentDates">
+              <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>Y</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>39999999.99</initialValue>
+                    <currency>EUR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.99999</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>1/1</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            <cashflows>
+              <cashflowsMatchParameters>true</cashflowsMatchParameters>
+              <paymentCalculationPeriod>
+                <unadjustedPaymentDate>2010-10-08</unadjustedPaymentDate>
+                <fixedPaymentAmount>39999599.99</fixedPaymentAmount>
+              </paymentCalculationPeriod>
+            </cashflows>
+          </swapStream>
+          <earlyTerminationProvision>
+            <optionalEarlyTermination>
+              <americanExercise>
+                <commencementDate>
+                  <relativeDate>
+                    <periodMultiplier>0</periodMultiplier>
+                    <period>D</period>
+                    <businessDayConvention>PRECEDING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>NLAM</businessCenter>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDate>
+                </commencementDate>
+                <expirationDate>
+                  <relativeDate>
+                    <periodMultiplier>0</periodMultiplier>
+                    <period>D</period>
+                    <businessDayConvention>PRECEDING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>NLAM</businessCenter>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDate>
+                </expirationDate>
+                <earliestExerciseTime>
+                  <hourMinuteTime>01:00:00</hourMinuteTime>
+                  <businessCenter>GBLO</businessCenter>
+                </earliestExerciseTime>
+                <latestExerciseTime>
+                  <hourMinuteTime>08:00:00</hourMinuteTime>
+                  <businessCenter>GBLO</businessCenter>
+                </latestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>08:00:00</hourMinuteTime>
+                  <businessCenter>GBLO</businessCenter>
+                </expirationTime>
+              </americanExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+              <calculationAgent>
+                <calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+              </calculationAgent>
+              <cashSettlement>
+                <cashSettlementValuationTime>
+                  <hourMinuteTime>00:00:00</hourMinuteTime>
+                  <businessCenter>GBLO</businessCenter>
+                </cashSettlementValuationTime>
+                <cashSettlementValuationDate>
+                  <periodMultiplier>0</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NLAM</businessCenter>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="cashSettlementPaymentDate"/>
+                </cashSettlementValuationDate>
+                <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                  <businessDateRange>
+                    <unadjustedFirstDate>2009-10-09</unadjustedFirstDate>
+                    <unadjustedLastDate>2010-10-08</unadjustedLastDate>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>NLAM</businessCenter>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </businessDateRange>
+                </cashSettlementPaymentDate>
+                <cashPriceMethod>
+                  <cashSettlementCurrency>EUR</cashSettlementCurrency>
+                  <quotationRateType>Mid</quotationRateType>
+                </cashPriceMethod>
+              </cashSettlement>
+            </optionalEarlyTermination>
+          </earlyTerminationProvision>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AUD</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-10-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AUD</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-10-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AUD</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-10-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AUD</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-10-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AUD</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-10-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>AUD</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-10-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>NLAM</businessCenter>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+          </additionalPayment>
+          <additionalTerms>
+            <bondReference>
+              <bond>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">123adcff3</instrumentId>
+              </bond>
+              <conditionPrecedentBond>false</conditionPrecedentBond>
+            </bondReference>
+          </additionalTerms>
+        </swap>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentDetail>
+              <adjustablePaymentDate>
+                <unadjustedDate>2009-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NLAM</businessCenter>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustablePaymentDate>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>480000</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+          <contractualDefinitions>ISDA2008Inflation</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM53BKLEA1</partyId>
+        <partyName>VM53bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM53BKLEB1</partyId>
+        <partyName>VM53bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader><swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>1</periodMultiplier>
+          <period>D</period>
+        </swBreakFirstDate>
+        <swBreakFrequency>
+          <periodMultiplier>1</periodMultiplier>
+          <period>D</period>
+        </swBreakFrequency>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision><swInflationSwapDetails>
+        <swIndexFinal>2010-09</swIndexFinal>
+      </swInflationSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
