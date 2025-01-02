@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT: EQShare017--><SWDML xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-4" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4 swdml-eqd-main-4-4.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Equity Share Option</swProductType><FpML version="4-4" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1791983</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1791983</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-01-28</tradeDate>
+        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Put</optionType><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">2815.T</instrumentId></equity></singleUnderlyer></underlyer><equityExercise><equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-12-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityEuropeanExercise><automaticExercise>true</automaticExercise><equityValuation/><settlementCurrency>JPY</settlementCurrency><settlementType>Physical</settlementType></equityExercise><strike>
+            <strikePrice>1</strikePrice>
+            <currency>JPY</currency>
+          </strike><numberOfOptions>50000</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>JPY</currency>
+              <amount>25000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2010-02-02</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>JPY</currency>
+              <amount>0.5</amount>
+            </pricePerOption>
+          </equityPremium><optionEntitlement>1</optionEntitlement></equityOptionTransactionSupplement><collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>2000</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2005EquityJapaneseInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>WS041BKLEA1</partyId>
+        <partyName>SWWS041bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>WS041BKLEB1</partyId>
+        <partyName>SWWS041bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquityOptionDetails><numberOfShares>50000</numberOfShares><swDeltaCross>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <equity>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">2815.T</instrumentId>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">JP3125800007</instrumentId>
+            <description>ARIAKE JAPAN ORD</description>
+            <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TYO</exchangeId>
+          </equity>
+          <swPrice>
+            <currency>JPY</currency>
+            <amount>17</amount>
+          </swPrice>
+          <swQuantity>8500</swQuantity>
+          <swDelta>0.17</swDelta>
+        </swDeltaCross><swEquityOptionPercentInput>
+          <swHedgeLevel>5</swHedgeLevel>
+          <swPremiumPercentage>0.1</swPremiumPercentage>
+          <swStrikePercentage>0.2</swStrikePercentage>
+        </swEquityOptionPercentInput></swEquityOptionDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
