@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2009/FpML-4-7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-7" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-7 swdml-eqd-main-4-7.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Equity Index Option</swProductType>
+      <FpML xmlns="http://www.fpml.org/2009/FpML-4-7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-7" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">82315</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">82315</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2007-05-16</tradeDate>
+          </tradeHeader>
+          <equityOptionTransactionSupplement>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <optionType>Call</optionType>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.AXJO</instrumentId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityExercise>
+              <equityAmericanExercise>
+                <commencementDate>
+                  <adjustableDate>
+                    <unadjustedDate>2007-05-16</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </commencementDate>
+                <expirationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2008-12-18</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </expirationDate>
+                <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+                <equityMultipleExercise>
+                  <integralMultipleExercise>1</integralMultipleExercise>
+                  <minimumNumberOfOptions>10</minimumNumberOfOptions>
+                  <maximumNumberOfOptions>125000</maximumNumberOfOptions>
+                </equityMultipleExercise>
+              </equityAmericanExercise>
+              <automaticExercise>true</automaticExercise>
+              <equityValuation id="valuationDate">
+                <futuresPriceValuation>true</futuresPriceValuation>
+              </equityValuation>
+              <settlementDate>
+                <relativeDate>
+                  <periodMultiplier>5</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </settlementDate>
+              <settlementCurrency>USD</settlementCurrency>
+              <settlementType>Cash</settlementType>
+            </equityExercise>
+            <fxFeature>
+              <referenceCurrency>AUD</referenceCurrency>
+              <composite>
+                <fxSpotRateSource>
+                  <primaryRateSource>
+                    <rateSource>Reuters</rateSource>
+                    <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">HSRA</rateSourcePage>
+                  </primaryRateSource>
+                  <fixingTime>
+                    <hourMinuteTime>14:10:00</hourMinuteTime>
+                    <businessCenter>AUSY</businessCenter>
+                  </fixingTime>
+                </fxSpotRateSource>
+              </composite>
+            </fxFeature>
+            <strike>
+              <strikePrice>45.0</strikePrice>
+            </strike>
+            <numberOfOptions>125000</numberOfOptions>
+            <equityPremium>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>1500000.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <unadjustedDate>2007-05-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </paymentDate>
+              <pricePerOption>
+                <currency>USD</currency>
+                <amount>12.0</amount>
+              </pricePerOption>
+            </equityPremium>
+            <multiplier>1</multiplier>
+          </equityOptionTransactionSupplement>
+          <collateral>
+            <independentAmount>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <paymentDetail>
+                <paymentAmount>
+                  <currency>AUD</currency>
+                  <amount>12000.0</amount>
+                </paymentAmount>
+              </paymentDetail>
+            </independentAmount>
+          </collateral>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2005EquityAsiaExcludingJapanInterdealer</masterConfirmationType>
+              <masterConfirmationDate>9999-01-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>BIC1</partyId>
+          <partyName>SwapsWire Ltd (LE)</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>SWEULE</partyId>
+          <partyName>SwapsWire End User LE</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swEquityOptionDetails>
+          <swDeltaCross>
+            <buyerPartyReference href="partyB"/>
+            <sellerPartyReference href="partyA"/>
+            <future>
+              <instrumentId instrumentIdScheme="http://www.swapswire.com/spec/2005/future-id-1-0">S&amp;P AUST INDEX ASX 200 INDEX Future</instrumentId>
+              <maturity>2008-12-18</maturity>
+            </future>
+            <swPrice>
+              <currency>AUD</currency>
+              <amount>12.0</amount>
+            </swPrice>
+            <swQuantity>2500</swQuantity>
+            <swDelta>0.5</swDelta>
+          </swDeltaCross>
+        </swEquityOptionDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
