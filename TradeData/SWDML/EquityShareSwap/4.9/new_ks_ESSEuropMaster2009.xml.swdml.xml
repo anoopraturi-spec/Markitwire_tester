@@ -1,0 +1,214 @@
+<SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swBackLoadingFlag>false</swBackLoadingFlag>
+    <swStructuredTradeDetails>
+      <swProductType>Equity Share Swap</swProductType>
+      <FpML version="4-9" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3450539</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3450539</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2016-06-27</tradeDate>
+          </tradeHeader>
+          <equitySwapTransactionSupplement>
+            <interestLeg legIdentifier="interestLeg">
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <interestLegCalculationPeriodDates id="interestCalcPeriodDates">
+                <effectiveDate id="interestEffectiveDate">
+                  <adjustableDate>
+                    <unadjustedDate>2016-06-30</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NONE</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </effectiveDate>
+                <terminationDate id="interestTerminationDate">
+                  <adjustableDate>
+                    <unadjustedDate>2016-07-21</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NONE</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </terminationDate>
+                <interestLegResetDates>
+                  <calculationPeriodDatesReference href="interestCalcPeriodDates"/>
+                  <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                </interestLegResetDates>
+                <interestLegPaymentDates id="interestLegPaymentDates">
+                  <adjustableDates>
+                    <unadjustedDate>2016-07-21</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>USNY</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </interestLegPaymentDates>
+              </interestLegCalculationPeriodDates>
+              <notional>
+                <amountRelativeTo href="equityNotionalAmount"/>
+              </notional>
+              <interestAmount>
+                <paymentCurrency href="equityPaymentCurrency"/>
+                <referenceAmount>StandardISDA</referenceAmount>
+              </interestAmount>
+              <interestCalculation>
+                <floatingRateCalculation id="interestLegFloatingRateCalculation">
+                  <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                  <spreadSchedule>
+                    <initialValue>0</initialValue>
+                  </spreadSchedule>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </interestCalculation>
+            </interestLeg>
+            <returnLeg legIdentifier="returnLeg">
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <effectiveDate id="equityEffectiveDate">
+                <adjustableDate>
+                  <unadjustedDate>2016-06-27</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </effectiveDate>
+              <terminationDate>
+                <adjustableDate>
+                  <unadjustedDate>2016-07-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </terminationDate>
+              <underlyer>
+                <singleUnderlyer>
+                  <equity>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">ETF.W</instrumentId>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US00301T1025</instrumentId>
+                    <description>ABERDEEN EMER MKT TEL INFRASTRUCT CF</description>
+                    <currency id="equityReferenceCurrency">USD</currency>
+                    <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">WCB</exchangeId>
+                    <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                  </equity>
+                  <openUnits>88</openUnits>
+                  <dividendPayout>
+                    <dividendPayoutRatio>1</dividendPayoutRatio>
+                  </dividendPayout>
+                </singleUnderlyer>
+              </underlyer>
+              <rateOfReturn>
+                <initialPrice>
+                  <netPrice>
+                    <currency>USD</currency>
+                    <amount>67788</amount>
+                    <priceExpression>AbsoluteTerms</priceExpression>
+                  </netPrice>
+                </initialPrice>
+                <notionalReset>false</notionalReset>
+                <valuationPriceInterim>
+                  <determinationMethod>PriceAtValuationTime</determinationMethod>
+                  <valuationRules>
+                    <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                  </valuationRules>
+                </valuationPriceInterim>
+                <valuationPriceFinal>
+                  <determinationMethod>AsSpecifiedInMasterConfirmation</determinationMethod>
+                  <valuationRules>
+                    <valuationDate id="finalValuationDate">
+                      <adjustableDate>
+                        <unadjustedDate>2016-07-18</unadjustedDate>
+                        <dateAdjustments>
+                          <businessDayConvention>NONE</businessDayConvention>
+                        </dateAdjustments>
+                      </adjustableDate>
+                    </valuationDate>
+                    <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                  </valuationRules>
+                </valuationPriceFinal>
+                <paymentDates>
+                  <paymentDateFinal>
+                    <adjustableDate>
+                      <unadjustedDate>2016-07-21</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>NONE</businessDayConvention>
+                      </dateAdjustments>
+                    </adjustableDate>
+                  </paymentDateFinal>
+                </paymentDates>
+              </rateOfReturn>
+              <notional id="equityNotionalAmount">
+                <notionalAmount>
+                  <currency>USD</currency>
+                  <amount>5965344</amount>
+                </notionalAmount>
+              </notional>
+              <amount>
+                <paymentCurrency id="equityPaymentCurrency">
+                  <currency>USD</currency>
+                </paymentCurrency>
+                <referenceAmount>StandardISDA</referenceAmount>
+                <cashSettlement>true</cashSettlement>
+              </amount>
+              <return>
+                <returnType>Total</returnType>
+                <dividendConditions>
+                  <dividendPaymentDate>
+                    <dividendDateReference>CashSettlementPaymentDate</dividendDateReference>
+                  </dividendPaymentDate>
+                  <dividendPeriod>SecondPeriod</dividendPeriod>
+                </dividendConditions>
+              </return>
+              <notionalAdjustments>Standard</notionalAdjustments>
+            </returnLeg>
+            <optionalEarlyTermination>true</optionalEarlyTermination>
+            <breakFundingRecovery>false</breakFundingRecovery>
+          </equitySwapTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2004EquityAmericasInterdealer</masterConfirmationType>
+              <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>VPC110BKLEA1</partyId>
+          <partyName>VPC110bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>VPC110BKLEB1</partyId>
+          <partyName>VPC110bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swESMAClearingExemption>false</swESMAClearingExemption>
+        </swTradeHeader>
+        <swEquitySwapDetails>
+          <initialUnits>88</initialUnits>
+          <swBulletIndicator>false</swBulletIndicator>
+          <swInterestLegDriven>false</swInterestLegDriven>
+          <swSchedulingMethod>ListDateEntry</swSchedulingMethod>
+          <swEarlyFinalValuationDateElection>NotSpecified</swEarlyFinalValuationDateElection>
+          <swEarlyTerminationElectingParty href="partyA"/>
+          <swEarlyTerminationElectingParty href="partyB"/>
+          <swOverrideNotionalCalculation>false</swOverrideNotionalCalculation>
+        </swEquitySwapDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML> 

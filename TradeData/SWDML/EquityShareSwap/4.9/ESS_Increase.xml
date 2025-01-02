@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+	<PositionChange xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 PositionChange-eqd-4-9.xsd">
+	<tradeDate>2015-09-16</tradeDate> 
+	<positionChangeType>Increase</positionChangeType>
+	<!--pcEntry>1</pcEntry-->
+	<equity>
+	<equitySwap>
+	<effectiveDate>2015-10-16</effectiveDate> 
+	<numberOfUnits>23.5689</numberOfUnits> 
+	<newNumberOfUnits>473.5689</newNumberOfUnits> 
+	<price>
+	<currency>EUR</currency> 
+	<amount>23</amount> 
+	</price>
+	<currentNotional>10892.08</currentNotional>
+	<positionChangeFee>
+	<payerPartyReference href="partyA">POLSRPBKLEA1</payerPartyReference> 
+	<receiverPartyReference href="partyB">POLSRPBKLEB1</receiverPartyReference> 
+	<paymentAmount>
+	<currency>EUR</currency> 
+	<amount>100</amount> 
+	</paymentAmount>
+	<paymentDate>2015-10-16</paymentDate> 
+	</positionChangeFee>
+	</equitySwap>
+	</equity>
+	</PositionChange>
