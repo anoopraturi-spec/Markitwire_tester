@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Equity Index Option Strategy</swProductType>
+      <FpML version="4-6" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166434</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">166434</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2009-01-05</tradeDate>
+          </tradeHeader>
+          <equityOptionTransactionSupplement>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <optionType>Put</optionType>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.KS200</instrumentId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityExercise>
+              <equityAmericanExercise>
+                <commencementDate>
+                  <adjustableDate>
+                    <unadjustedDate>2009-01-05</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </commencementDate>
+                <expirationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2009-01-30</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </expirationDate>
+                <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+                <equityMultipleExercise>
+                  <integralMultipleExercise>14</integralMultipleExercise>
+                  <minimumNumberOfOptions>156</minimumNumberOfOptions>
+                  <maximumNumberOfOptions>34</maximumNumberOfOptions>
+                </equityMultipleExercise>
+              </equityAmericanExercise>
+              <automaticExercise>true</automaticExercise>
+              <equityValuation id="valuationDate">
+                <futuresPriceValuation>true</futuresPriceValuation>
+              </equityValuation>
+              <settlementDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </settlementDate>
+              <settlementCurrency>USD</settlementCurrency>
+              <settlementType>Cash</settlementType>
+            </equityExercise>
+            <fxFeature>
+              <referenceCurrency>KRW</referenceCurrency>
+              <quanto/>
+            </fxFeature>
+            <strike>
+              <strikePrice>78</strikePrice>
+            </strike>
+            <numberOfOptions>34</numberOfOptions>
+            <equityPremium>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>170</amount>
+              </paymentAmount>
+              <paymentDate>
+                <unadjustedDate>2009-01-07</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </paymentDate>
+              <pricePerOption>
+                <currency>USD</currency>
+                <amount>5</amount>
+              </pricePerOption>
+            </equityPremium>
+            <multiplier>1</multiplier>
+          </equityOptionTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2005EquityAsiaExcludingJapanInterdealer</masterConfirmationType>
+              <masterConfirmationDate>9999-01-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>BIC1</partyId>
+          <partyName>SwapsWire Ltd (LE)</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>BIC6</partyId>
+          <partyName>Rusty</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swEquityOptionDetails>
+          <swEquityOptionStrategy>
+            <swStrategy>
+              <swStrategyType>Calendar Spread</swStrategyType>
+            </swStrategy>
+            <swEquityOptionStrategyDetails id="1">
+              <buyerPartyReference href="partyB"/>
+              <sellerPartyReference href="partyA"/>
+              <numberOfOptions>34</numberOfOptions>
+              <optionType>Put</optionType>
+              <strike>
+                <strikePrice>78</strikePrice>
+              </strike>
+              <pricePerOption>
+                <currency>USD</currency>
+                <amount>7</amount>
+              </pricePerOption>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-08-28</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>238</amount>
+              </paymentAmount>
+            </swEquityOptionStrategyDetails>
+          </swEquityOptionStrategy>
+        </swEquityOptionDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
