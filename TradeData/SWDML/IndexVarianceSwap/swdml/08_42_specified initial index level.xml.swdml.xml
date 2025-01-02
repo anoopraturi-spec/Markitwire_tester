@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-eqd-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Index Variance Swap</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">568403</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">568403</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2007-08-24</tradeDate>
+          </tradeHeader>
+          <equitySwapTransactionSupplement>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <varianceLeg>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <underlyer>
+                <singleUnderlyer>
+                  <index>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.NDX</instrumentId>
+                  </index>
+                </singleUnderlyer>
+              </underlyer>
+              <equityValuation id="valuationDate">
+                <valuationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2008-02-25</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </valuationDate>
+                <futuresPriceValuation>true</futuresPriceValuation>
+              </equityValuation>
+              <equityAmount>
+                <paymentCurrency>
+                  <currency>USD</currency>
+                </paymentCurrency>
+                <variance>
+                  <initialLevel>45000000.0</initialLevel>
+                  <varianceAmount>
+                    <currency>USD</currency>
+                    <amount>622222.22</amount>
+                  </varianceAmount>
+                  <varianceStrikePrice>2025.0</varianceStrikePrice>
+                  <expectedN>41</expectedN>
+                  <varianceCap>false</varianceCap>
+                  <vegaNotionalAmount>56000000.0</vegaNotionalAmount>
+                </variance>
+                <cashSettlement>true</cashSettlement>
+                <cashSettlementPaymentDate>
+                  <relativeDate>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                    <dateRelativeTo href="valuationDate"/>
+                  </relativeDate>
+                </cashSettlementPaymentDate>
+                <observationStartDate>
+                  <adjustableDate>
+                    <unadjustedDate>2007-12-24</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </observationStartDate>
+              </equityAmount>
+            </varianceLeg>
+          </equitySwapTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>Variance Swap (Americas)</masterConfirmationType>
+<masterConfirmationDate>9999-01-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>SWWS045bkLEB1</partyId>
+          <partyName>SWWS045bklegalentityB1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>SWWS045bkLEA1</partyId>
+          <partyName>SWWS045bklegalentityA1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swVarianceSwapDetails>
+          <volatilityStrikePrice>45.0</volatilityStrikePrice>
+          <swExpectedNOverride>false</swExpectedNOverride>
+          <swVarianceSwapHolidayDate>2007-12-25</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2008-01-01</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2008-01-21</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2008-02-18</swVarianceSwapHolidayDate>
+        </swVarianceSwapDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>

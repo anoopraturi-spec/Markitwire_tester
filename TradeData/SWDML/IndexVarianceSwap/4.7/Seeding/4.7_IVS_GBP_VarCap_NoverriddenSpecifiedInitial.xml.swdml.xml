@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2009/FpML-4-7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-7" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-7 swdml-eqd-main-4-7.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Index Variance Swap</swProductType>
+      <FpML version="4-7" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">165301</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">165301</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2008-11-07</tradeDate>
+          </tradeHeader>
+          <equitySwapTransactionSupplement>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <varianceLeg>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <underlyer>
+                <singleUnderlyer>
+                  <index>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTEPRA</instrumentId>
+                    <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">Not Applicable</relatedExchangeId>
+                  </index>
+                </singleUnderlyer>
+              </underlyer>
+              <equityValuation id="valuationDate">
+                <valuationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2008-11-27</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </valuationDate>
+                <futuresPriceValuation>true</futuresPriceValuation>
+              </equityValuation>
+              <equityAmount>
+                <paymentCurrency>
+                  <currency>SGD</currency>
+                </paymentCurrency>
+                <variance>
+                  <initialLevel>5454.0</initialLevel>
+                  <varianceAmount>
+                    <currency>EUR</currency>
+                    <amount>3571.43</amount>
+                  </varianceAmount>
+                  <varianceStrikePrice>441.0</varianceStrikePrice>
+                  <expectedN>84</expectedN>
+                  <varianceCap>true</varianceCap>
+                  <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                  <vegaNotionalAmount>150000.0</vegaNotionalAmount>
+                </variance>
+                <cashSettlement>true</cashSettlement>
+                <cashSettlementPaymentDate>
+                  <relativeDate>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                    <dateRelativeTo href="valuationDate"/>
+                  </relativeDate>
+                </cashSettlementPaymentDate>
+                <observationStartDate>
+                  <adjustableDate>
+                    <unadjustedDate>2008-11-07</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </observationStartDate>
+              </equityAmount>
+            </varianceLeg>
+            <multipleExchangeIndexAnnexFallback>true</multipleExchangeIndexAnnexFallback>
+          </equitySwapTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+              <masterConfirmationDate>9999-01-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>BIC6</partyId>
+          <partyName>Rusty</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>BIC1</partyId>
+          <partyName>SwapsWire Ltd (LE)</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swVarianceSwapDetails>
+          <volatilityStrikePrice>21.0</volatilityStrikePrice>
+          <swTotalVarianceCap>2756.25</swTotalVarianceCap>
+          <swTotalVolatilityCap>52.5</swTotalVolatilityCap>
+          <swExpectedNOverride>true</swExpectedNOverride>
+        </swVarianceSwapDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
