@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Index Dividend Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3334154</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3334154</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-11-04</tradeDate>
+        </tradeHeader><dividendSwapTransactionSupplement><dividendLeg id="dividendLeg"><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTSE</instrumentId><currency>GBP</currency><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId></index><openUnits>100</openUnits></singleUnderlyer></underlyer><settlementType>Cash</settlementType><settlementCurrency>GBP</settlementCurrency><declaredCashDividendPercentage>0.85</declaredCashDividendPercentage><declaredCashEquivalentDividendPercentage>0.9</declaredCashEquivalentDividendPercentage><dividendPeriod id="d1">
+              <unadjustedStartDate>2012-12-21</unadjustedStartDate>
+              <unadjustedEndDate id="e1">2013-12-20</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>2.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>4</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e1"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod></dividendLeg><fixedLeg id="fixedLeg"><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><fixedPayment>
+              <paymentAmount>
+                <currency>GBP</currency>
+                <amount>200</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p1"/>
+              </paymentDate>
+            </fixedPayment></fixedLeg></dividendSwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2006DividendSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>TST005BKLEA1</partyId>
+        <partyName>TST005bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>TST005BKLEB1</partyId>
+        <partyName>TST005bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swDividendSwapDetails/></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

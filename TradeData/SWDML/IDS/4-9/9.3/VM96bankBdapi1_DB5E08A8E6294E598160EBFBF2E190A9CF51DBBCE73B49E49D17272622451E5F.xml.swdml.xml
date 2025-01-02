@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Index Dividend Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3301612</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3301612</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-03-16</tradeDate>
+        </tradeHeader><dividendSwapTransactionSupplement><dividendLeg id="dividendLeg"><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.N225</instrumentId><currency>JPY</currency></index><openUnits>5000</openUnits></singleUnderlyer></underlyer><settlementType>Cash</settlementType><settlementCurrency>JPY</settlementCurrency><dividendPeriod id="d1">
+              <unadjustedStartDate>2011-01-01</unadjustedStartDate>
+              <unadjustedEndDate>2011-12-30</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>45.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="v1"/>
+                </relativeDate>
+              </paymentDate>
+              <valuationDate id="v1">
+                <adjustableDate>
+                  <unadjustedDate>2012-03-30</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>TYO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </dividendPeriod><specialDividends>true</specialDividends><materialDividend>true</materialDividend></dividendLeg><fixedLeg id="fixedLeg"><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><fixedPayment>
+              <paymentAmount>
+                <currency>JPY</currency>
+                <amount>225000</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>3</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="v1"/>
+              </paymentDate>
+            </fixedPayment></fixedLeg></dividendSwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2008DividendSwapJapan</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>VM96BKLEA1</partyId>
+        <partyName>VM96bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>VM96BKLEB1</partyId>
+        <partyName>VM96bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swDividendSwapDetails/></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
