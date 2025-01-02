@@ -1,0 +1,98 @@
+<SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-cd-main-4-6.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>CDS Index</swProductType>
+      <FpML version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3393428</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3393428</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2013-07-18</tradeDate>
+          </tradeHeader>
+          <creditDefaultSwap>
+            <generalTerms>
+              <effectiveDate>
+                <unadjustedDate>2008-03-21</unadjustedDate>
+              </effectiveDate>
+              <scheduledTerminationDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-06-20</unadjustedDate>
+                </adjustableDate>
+              </scheduledTerminationDate>
+              <sellerPartyReference href="partyA"/>
+              <buyerPartyReference href="partyB"/>
+              <indexReferenceInformation>
+                <indexName>CDX.NA.IG.HVOL.10-V1</indexName>
+                <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65B3AO1</indexId>
+                <indexAnnexDate>2008-03-25</indexAnnexDate>
+              </indexReferenceInformation>
+            </generalTerms>
+            <feeLeg>
+              <initialPayment>
+                <payerPartyReference href="partyA"/>
+                <receiverPartyReference href="partyB"/>
+                <adjustablePaymentDate>2013-07-23</adjustablePaymentDate>
+                <adjustedPaymentDate>2013-07-23</adjustedPaymentDate>
+                <paymentAmount>
+                  <currency>USD</currency>
+                  <amount>3</amount>
+                </paymentAmount>
+              </initialPayment>
+              <periodicPayment>
+                <fixedAmountCalculation>
+                  <fixedRate>0.035</fixedRate>
+                </fixedAmountCalculation>
+              </periodicPayment>
+            </feeLeg>
+            <protectionTerms>
+              <calculationAmount>
+                <currency>USD</currency>
+                <amount>23000000</amount>
+              </calculationAmount>
+            </protectionTerms>
+          </creditDefaultSwap>
+          <calculationAgent>
+            <calculationAgentPartyReference href="partyA"/>
+          </calculationAgent>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+              <masterAgreementDate>2011-09-01</masterAgreementDate>
+            </masterAgreement>
+            <contractualTermsSupplement>
+              <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">CDX</type>
+              <publicationDate>2008-03-01</publicationDate>
+            </contractualTermsSupplement>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>VPC038BKLEA5</partyId>
+          <partyName>VPC038-A5-ClearAndPublish</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>VPC038BKLEB5</partyId>
+          <partyName>VPC038-B5-ClearAndPublish</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>true</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+          <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+          <swClearingHouse>
+            <partyId>ICED2DUS</partyId>
+            <partyName>test_ICE Trust US (D2D) / TBICD2DUS</partyName>
+          </swClearingHouse>
+        </swTradeHeader>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
