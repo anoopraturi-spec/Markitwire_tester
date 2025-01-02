@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Share Option Strategy</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3309480</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3309480</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2005-01-18</tradeDate>
+        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyB"/><sellerPartyReference href="partyA"/><optionType>Call</optionType><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BMWG.DE</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">EUX</relatedExchangeId></equity></singleUnderlyer></underlyer><equityExercise><equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2005-01-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-01-02</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+              <equityMultipleExercise>
+                <integralMultipleExercise>1</integralMultipleExercise>
+                <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                <maximumNumberOfOptions>1000</maximumNumberOfOptions>
+              </equityMultipleExercise>
+            </equityAmericanExercise><automaticExercise>true</automaticExercise><equityValuation id="valuationDate"/><settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>EUR</settlementCurrency><settlementType>Cash</settlementType></equityExercise><strike>
+            <strikePrice>42</strikePrice>
+            <currency>EUR</currency>
+          </strike><numberOfOptions>1000</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>EUR</currency>
+              <amount>10000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-01-20</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>EUR</currency>
+              <amount>10</amount>
+            </pricePerOption>
+          </equityPremium><exchangeLookAlike>true</exchangeLookAlike><methodOfAdjustment>OptionsExchange</methodOfAdjustment><optionEntitlement>1</optionEntitlement></equityOptionTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007EquityEuropean</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>WS033BKLEA1</partyId>
+        <partyName>SWWS033bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>WS033BKLEB1</partyId>
+        <partyName>SWWS033bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquityOptionDetails><numberOfShares>1000</numberOfShares><swDeltaCross>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <equity>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BMWG.DE</instrumentId>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">DE0005190003</instrumentId>
+            <description>BMW ORD</description>
+            <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">GER</exchangeId>
+          </equity>
+          <swPrice>
+            <currency>EUR</currency>
+            <amount>17</amount>
+          </swPrice>
+          <swQuantity>68</swQuantity>
+          <swDelta>0.0068</swDelta>
+          <swDeltaStrategyLeg>1</swDeltaStrategyLeg>
+          <swDeltaStrategyQuantity>10000</swDeltaStrategyQuantity>
+        </swDeltaCross><swEquityOptionStrategy><swStrategy><swStrategyType>Custom</swStrategyType></swStrategy><swEquityOptionStrategyDetails id="1">
+            <buyerPartyReference href="partyB"/>
+            <sellerPartyReference href="partyA"/>
+            <numberOfOptions>1000</numberOfOptions>
+            <optionType>Put</optionType>
+            <strike>
+              <strikePrice>42</strikePrice>
+              <currency>EUR</currency>
+            </strike>
+            <pricePerOption>
+              <currency>EUR</currency>
+              <amount>10</amount>
+            </pricePerOption>
+            <expirationDate>
+              <adjustableDate>
+                <unadjustedDate>2009-01-02</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </expirationDate>
+            <paymentAmount>
+              <currency>EUR</currency>
+              <amount>10000</amount>
+            </paymentAmount>
+          </swEquityOptionStrategyDetails><swEquityOptionStrategyDetails id="2">
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <numberOfOptions>1000</numberOfOptions>
+            <optionType>Put</optionType>
+            <strike>
+              <strikePrice>42</strikePrice>
+              <currency>EUR</currency>
+            </strike>
+            <pricePerOption>
+              <currency>EUR</currency>
+              <amount>126</amount>
+            </pricePerOption>
+            <expirationDate>
+              <adjustableDate>
+                <unadjustedDate>2009-01-02</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </expirationDate>
+            <paymentAmount>
+              <currency>EUR</currency>
+              <amount>126000</amount>
+            </paymentAmount>
+          </swEquityOptionStrategyDetails></swEquityOptionStrategy></swEquityOptionDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
