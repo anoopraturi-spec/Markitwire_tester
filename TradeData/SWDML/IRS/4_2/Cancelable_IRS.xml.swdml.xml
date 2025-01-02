@@ -1,0 +1,392 @@
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>SingleCurrencyInterestRateSwap</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3450095</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3450095</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2015-12-29</tradeDate>
+          </tradeHeader>
+          <swap>
+            <swapStream id="floatingLeg">
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2015-12-31</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2025-12-31</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>EOM</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="floatingLegPaymentDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <resetDates id="floatingLegResetDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                <fixingDates>
+                  <periodMultiplier>-2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="floatingLegResetDates"/>
+                </fixingDates>
+                <resetFrequency>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+                <resetDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </resetDatesAdjustments>
+              </resetDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>120000000</initialValue>
+                      <currency>USD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <floatingRateCalculation>
+                    <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+                    <indexTenor>
+                      <periodMultiplier>3</periodMultiplier>
+                      <period>M</period>
+                    </indexTenor>
+                  </floatingRateCalculation>
+                  <dayCountFraction>ACT/360</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <swapStream id="fixedLeg">
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2015-12-31</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2025-12-31</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>EOM</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="fixedLegPaymentDates">
+                <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>120000000</initialValue>
+                      <currency>USD</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <fixedRateSchedule>
+                    <initialValue>0.04</initialValue>
+                  </fixedRateSchedule>
+                  <dayCountFraction>30/360</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+            </swapStream>
+            <earlyTerminationProvision>
+              <optionalEarlyTermination>
+                <bermudaExercise>
+                  <bermudaExerciseDates>
+                    <relativeDates>
+                      <periodMultiplier>-5</periodMultiplier>
+                      <period>D</period>
+                      <dayType>Business</dayType>
+                      <businessDayConvention>NONE</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>GBLO</businessCenter>
+                        <businessCenter>USNY</businessCenter>
+                      </businessCenters>
+                      <dateRelativeTo href="cashSettlementPaymentDate"/>
+                    </relativeDates>
+                  </bermudaExerciseDates>
+                  <earliestExerciseTime>
+                    <hourMinuteTime>09:00:00</hourMinuteTime>
+                    <businessCenter>USNY</businessCenter>
+                  </earliestExerciseTime>
+                  <latestExerciseTime>
+                    <hourMinuteTime>11:00:00</hourMinuteTime>
+                    <businessCenter>USNY</businessCenter>
+                  </latestExerciseTime>
+                  <expirationTime>
+                    <hourMinuteTime>11:00:00</hourMinuteTime>
+                    <businessCenter>USNY</businessCenter>
+                  </expirationTime>
+                </bermudaExercise>
+                <followUpConfirmation>false</followUpConfirmation>
+                <calculationAgent>
+                  <calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+                </calculationAgent>
+                <cashSettlement>
+                  <cashSettlementValuationTime>
+                    <hourMinuteTime>11:00:00</hourMinuteTime>
+                    <businessCenter>USNY</businessCenter>
+                  </cashSettlementValuationTime>
+                  <cashSettlementValuationDate>
+                    <periodMultiplier>-2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </cashSettlementValuationDate>
+                  <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                    <adjustableDates>
+                      <unadjustedDate>2018-12-29</unadjustedDate>
+                      <unadjustedDate>2019-03-29</unadjustedDate>
+                      <unadjustedDate>2019-06-29</unadjustedDate>
+                      <unadjustedDate>2019-09-29</unadjustedDate>
+                      <unadjustedDate>2019-12-29</unadjustedDate>
+                      <unadjustedDate>2020-03-29</unadjustedDate>
+                      <unadjustedDate>2020-06-29</unadjustedDate>
+                      <unadjustedDate>2020-09-29</unadjustedDate>
+                      <unadjustedDate>2020-12-29</unadjustedDate>
+                      <unadjustedDate>2021-03-29</unadjustedDate>
+                      <unadjustedDate>2021-06-29</unadjustedDate>
+                      <unadjustedDate>2021-09-29</unadjustedDate>
+                      <unadjustedDate>2021-12-29</unadjustedDate>
+                      <unadjustedDate>2022-03-29</unadjustedDate>
+                      <unadjustedDate>2022-06-29</unadjustedDate>
+                      <unadjustedDate>2022-09-29</unadjustedDate>
+                      <unadjustedDate>2022-12-29</unadjustedDate>
+                      <unadjustedDate>2023-03-29</unadjustedDate>
+                      <unadjustedDate>2023-06-29</unadjustedDate>
+                      <unadjustedDate>2023-09-29</unadjustedDate>
+                      <unadjustedDate>2023-12-29</unadjustedDate>
+                      <unadjustedDate>2024-03-29</unadjustedDate>
+                      <unadjustedDate>2024-06-29</unadjustedDate>
+                      <unadjustedDate>2024-09-29</unadjustedDate>
+                      <unadjustedDate>2024-12-29</unadjustedDate>
+                      <unadjustedDate>2025-03-29</unadjustedDate>
+                      <unadjustedDate>2025-06-29</unadjustedDate>
+                      <unadjustedDate>2025-09-29</unadjustedDate>
+                      <unadjustedDate>2025-12-29</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>GBLO</businessCenter>
+                          <businessCenter>USNY</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDates>
+                  </cashSettlementPaymentDate>
+                  <cashPriceMethod>
+                    <cashSettlementCurrency>USD</cashSettlementCurrency>
+                    <quotationRateType>Mid</quotationRateType>
+                  </cashPriceMethod>
+                </cashSettlement>
+              </optionalEarlyTermination>
+            </earlyTerminationProvision>
+            <cancelableProvision>
+              <buyerPartyReference href="partyA"/>
+              <sellerPartyReference href="partyB"/>
+              <bermudaExercise>
+                <bermudaExerciseDates id="CancelableExerciseDate">
+                  <relativeDates>
+                    <periodMultiplier>-5</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="CNCTerminationDates"/>
+                  </relativeDates>
+                </bermudaExerciseDates>
+                <relevantUnderlyingDate id="CNCTerminationDates">
+                  <relativeDates>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="CNCTerminationDates"/>
+                    <scheduleBounds>
+                      <unadjustedFirstDate>2016-06-30</unadjustedFirstDate>
+                      <unadjustedLastDate>2025-12-31</unadjustedLastDate>
+                    </scheduleBounds>
+                  </relativeDates>
+                </relevantUnderlyingDate>
+                <earliestExerciseTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>USNY</businessCenter>
+                </earliestExerciseTime>
+                <latestExerciseTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>USNY</businessCenter>
+                </latestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>USNY</businessCenter>
+                </expirationTime>
+              </bermudaExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+            </cancelableProvision>
+            <additionalPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>12</amount>
+              </paymentAmount>
+              <paymentDate>
+                <unadjustedDate>2015-12-31</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </paymentDate>
+              <paymentType>CancellablePremium</paymentType>
+            </additionalPayment>
+          </swap>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions>ISDA2006</contractualDefinitions>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>WS042BKLEA1</partyId>
+          <partyName>SWWS042bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>WS042BKLEB1</partyId>
+          <partyName>SWWS042bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+          <swMandatoryClearing>
+            <swJurisdiction>DoddFrank</swJurisdiction>
+            <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+            <swPartyExemption>
+              <swPartyReference href="partyA"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+            <swPartyExemption>
+              <swPartyReference href="partyB"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+          </swMandatoryClearing>
+          <swMandatoryClearing>
+            <swJurisdiction>JFSA</swJurisdiction>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          </swMandatoryClearing>
+        </swTradeHeader>
+        <swEarlyTerminationProvision>
+          <swBreakFirstDate>
+            <periodMultiplier>3</periodMultiplier>
+            <period>Y</period>
+          </swBreakFirstDate>
+          <swBreakFrequency>
+            <periodMultiplier>3</periodMultiplier>
+            <period>M</period>
+          </swBreakFrequency>
+          <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+        </swEarlyTerminationProvision>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML> 

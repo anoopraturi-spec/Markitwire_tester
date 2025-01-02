@@ -1,0 +1,365 @@
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swAllocations>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <allocatedNotional>
+          <currency>RUB</currency>
+          <amount>28000000</amount>
+        </allocatedNotional>
+        <swAllocatedContraNotional>
+          <currency>THB</currency>
+          <amount>17000000</amount>
+        </swAllocatedContraNotional>
+      </swAllocation>
+      <swAllocation>
+        <swStreamReference href="fixedLeg"/>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <allocatedNotional>
+          <currency>RUB</currency>
+          <amount>28000000</amount>
+        </allocatedNotional>
+        <swAllocatedContraNotional>
+          <currency>THB</currency>
+          <amount>17000000</amount>
+        </swAllocatedContraNotional>
+      </swAllocation>
+    </swAllocations>
+    <swStructuredTradeDetails>
+      <swProductType>Cross Currency IRS</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3523766</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3523766</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2016-02-16</tradeDate>
+          </tradeHeader>
+          <swap>
+            <swapStream id="fixedLeg">
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2016-02-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2028-02-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>THBA</businessCenter>
+                      <businessCenter>RUMO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>THBA</businessCenter>
+                    <businessCenter>RUMO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>18</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="fixedLegPaymentDates">
+                <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>THBA</businessCenter>
+                    <businessCenter>RUMO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>56000000</initialValue>
+                      <currency>RUB</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <fixedRateSchedule>
+                    <initialValue>0.12</initialValue>
+                  </fixedRateSchedule>
+                  <dayCountFraction>ACT/ACT.ISDA</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+              <principalExchanges>
+                <initialExchange>true</initialExchange>
+                <finalExchange>true</finalExchange>
+                <intermediateExchange>false</intermediateExchange>
+              </principalExchanges>
+            </swapStream>
+            <swapStream id="floatingLeg">
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                <effectiveDate>
+                  <unadjustedDate>2016-02-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NONE</businessDayConvention>
+                  </dateAdjustments>
+                </effectiveDate>
+                <terminationDate>
+                  <unadjustedDate>2028-02-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>THBA</businessCenter>
+                      <businessCenter>RUMO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </terminationDate>
+                <calculationPeriodDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>THBA</businessCenter>
+                    <businessCenter>RUMO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </calculationPeriodDatesAdjustments>
+                <calculationPeriodFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                  <rollConvention>18</rollConvention>
+                </calculationPeriodFrequency>
+              </calculationPeriodDates>
+              <paymentDates id="floatingLegPaymentDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <paymentFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                <paymentDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>THBA</businessCenter>
+                    <businessCenter>RUMO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </paymentDatesAdjustments>
+              </paymentDates>
+              <resetDates id="floatingLegResetDates">
+                <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                <fixingDates>
+                  <periodMultiplier>-2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>THBA</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="floatingLegResetDates"/>
+                </fixingDates>
+                <resetFrequency>
+                  <periodMultiplier>6</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+                <resetDatesAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>THBA</businessCenter>
+                    <businessCenter>RUMO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </resetDatesAdjustments>
+              </resetDates>
+              <calculationPeriodAmount>
+                <calculation>
+                  <notionalSchedule>
+                    <notionalStepSchedule>
+                      <initialValue>34000000</initialValue>
+                      <currency>THB</currency>
+                    </notionalStepSchedule>
+                  </notionalSchedule>
+                  <floatingRateCalculation>
+                    <floatingRateIndex>THB-THBFIX-Reuters</floatingRateIndex>
+                    <indexTenor>
+                      <periodMultiplier>6</periodMultiplier>
+                      <period>M</period>
+                    </indexTenor>
+                  </floatingRateCalculation>
+                  <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                </calculation>
+              </calculationPeriodAmount>
+              <principalExchanges>
+                <initialExchange>true</initialExchange>
+                <finalExchange>true</finalExchange>
+                <intermediateExchange>false</intermediateExchange>
+              </principalExchanges>
+              <settlementProvision>
+                <settlementCurrency>USD</settlementCurrency>
+                <nonDeliverableSettlement>
+                  <referenceCurrency>THB</referenceCurrency>
+                  <fxFixingDate>
+                    <periodMultiplier>-2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>THBA</businessCenter>
+                      <businessCenter>SGSI</businessCenter>
+                    </businessCenters>
+                    <dateRelativeToPaymentDates>
+                      <paymentDatesReference href="fixedLegPaymentDates"/>
+                      <paymentDatesReference href="floatingLegPaymentDates"/>
+                    </dateRelativeToPaymentDates>
+                  </fxFixingDate>
+                  <settlementRateOption settlementRateOptionScheme="http://www.fpml.org/coding-scheme/settlement-rate-option-1-0">THB.VWAP/THB01</settlementRateOption>
+                </nonDeliverableSettlement>
+              </settlementProvision>
+            </swapStream>
+            <earlyTerminationProvision>
+              <optionalEarlyTermination>
+                <europeanExercise>
+                  <expirationDate>
+                    <relativeDate>
+                      <periodMultiplier>-5</periodMultiplier>
+                      <period>D</period>
+                      <dayType>Business</dayType>
+                      <businessDayConvention>NONE</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>THBA</businessCenter>
+                        <businessCenter>GBLO</businessCenter>
+                        <businessCenter>RUMO</businessCenter>
+                      </businessCenters>
+                      <dateRelativeTo href="cashSettlementPaymentDate"/>
+                    </relativeDate>
+                  </expirationDate>
+                  <earliestExerciseTime>
+                    <hourMinuteTime>09:00:00</hourMinuteTime>
+                    <businessCenter>RUMO</businessCenter>
+                  </earliestExerciseTime>
+                  <expirationTime>
+                    <hourMinuteTime>12:30:00</hourMinuteTime>
+                    <businessCenter>RUMO</businessCenter>
+                  </expirationTime>
+                </europeanExercise>
+                <followUpConfirmation>false</followUpConfirmation>
+                <calculationAgent>
+                  <calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+                </calculationAgent>
+                <cashSettlement>
+                  <cashSettlementValuationTime>
+                    <hourMinuteTime>12:30:00</hourMinuteTime>
+                    <businessCenter>RUMO</businessCenter>
+                  </cashSettlementValuationTime>
+                  <cashSettlementValuationDate>
+                    <periodMultiplier>-1</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>THBA</businessCenter>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>RUMO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </cashSettlementValuationDate>
+                  <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                    <adjustableDates>
+                      <unadjustedDate>2026-02-16</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>THBA</businessCenter>
+                          <businessCenter>RUMO</businessCenter>
+                          <businessCenter>USNY</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDates>
+                  </cashSettlementPaymentDate>
+                </cashSettlement>
+              </optionalEarlyTermination>
+            </earlyTerminationProvision>
+          </swap>
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+            <contractualDefinitions>ISDA2006</contractualDefinitions>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>POLSSRBKLEA1</partyId>
+          <partyName>POLSSRbklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>POLSSRBKLEB1</partyId>
+          <partyName>POLSSRbklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+          <swMandatoryClearing>
+            <swJurisdiction>DoddFrank</swJurisdiction>
+            <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+            <swPartyExemption>
+              <swPartyReference href="partyA"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+            <swPartyExemption>
+              <swPartyReference href="partyB"/>
+              <swExemption>false</swExemption>
+            </swPartyExemption>
+          </swMandatoryClearing>
+          <swMandatoryClearing>
+            <swJurisdiction>JFSA</swJurisdiction>
+            <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          </swMandatoryClearing>
+        </swTradeHeader>
+        <swEarlyTerminationProvision>
+          <swBreakFirstDate>
+            <periodMultiplier>10</periodMultiplier>
+            <period>Y</period>
+          </swBreakFirstDate>
+          <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+        </swEarlyTerminationProvision>
+        <swCrossCurrencyMethod>
+          <cashSettlementCurrency>RUB</cashSettlementCurrency>
+          <quotationRateType>Mid</quotationRateType>
+        </swCrossCurrencyMethod>
+      </swExtendedTradeDetails>
+      <swBusinessConductDetails>
+        <swMidMarketPrice>
+          <swAmount>565657.876870</swAmount>
+          <swCurrency>BWP</swCurrency>
+          <swUnit>Price</swUnit>
+        </swMidMarketPrice>
+      </swBusinessConductDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML> 
