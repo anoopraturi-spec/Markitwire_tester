@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-eqd-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>Share Variance Swap</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">602585</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">602585</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2007-10-01</tradeDate>
+          </tradeHeader>
+          <equitySwapTransactionSupplement>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <varianceLeg>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <underlyer>
+                <singleUnderlyer>
+                  <equity>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">0135.HK</instrumentId>
+                  </equity>
+                </singleUnderlyer>
+              </underlyer>
+              <equityValuation id="valuationDate">
+                <valuationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2008-02-29</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </valuationDate>
+              </equityValuation>
+              <equityAmount>
+                <paymentCurrency>
+                  <currency>USD</currency>
+                </paymentCurrency>
+                <variance>
+                  <closingLevel>true</closingLevel>
+                  <varianceAmount>
+                    <currency>HKD</currency>
+                    <amount>2944000.0</amount>
+                  </varianceAmount>
+                  <varianceStrikePrice>4489.0</varianceStrikePrice>
+                  <expectedN>108</expectedN>
+                  <varianceCap>true</varianceCap>
+                  <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                  <vegaNotionalAmount>394496000.0</vegaNotionalAmount>
+                  <fxFeature>
+                    <referenceCurrency>HKD</referenceCurrency>
+                    <crossCurrency>
+                      <fxSpotRateSource>
+                        <primaryRateSource>
+                          <rateSource>Reuters</rateSource>
+                          <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">HKD=</rateSourcePage>
+                        </primaryRateSource>
+                        <fixingTime>
+                          <hourMinuteTime>16:30:00</hourMinuteTime>
+                          <businessCenter>HKHK</businessCenter>
+                        </fixingTime>
+                      </fxSpotRateSource>
+                    </crossCurrency>
+                  </fxFeature>
+                </variance>
+                <cashSettlement>true</cashSettlement>
+                <cashSettlementPaymentDate>
+                  <relativeDate>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                    <dateRelativeTo href="valuationDate"/>
+                  </relativeDate>
+                </cashSettlementPaymentDate>
+                <observationStartDate>
+                  <adjustableDate>
+                    <unadjustedDate>2007-10-01</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </observationStartDate>
+                <allDividends>true</allDividends>
+              </equityAmount>
+            </varianceLeg>
+            <localJurisdiction countryScheme="http://www.fpml.org/spec/2006/local-jurisdiction-1-0">Not Applicable</localJurisdiction>
+          </equitySwapTransactionSupplement>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>ISDA2007VarianceSwapAsiaExcludingJapan</masterConfirmationType>
+              <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>SWWS045bkLEA1</partyId>
+          <partyName>SWWS045bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>SWWS045bkLEB1</partyId>
+          <partyName>SWWS045bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swVarianceSwapDetails>
+          <volatilityStrikePrice>67.0</volatilityStrikePrice>
+          <swTotalVarianceCap>28056.25</swTotalVarianceCap>
+          <swTotalVolatilityCap>167.5</swTotalVolatilityCap>
+          <swExpectedNOverride>true</swExpectedNOverride>
+          <swSettlementCurrencyVegaNotionalAmount>67000000.0</swSettlementCurrencyVegaNotionalAmount>
+          <swVegaFxSpotRate>5.888</swVegaFxSpotRate>
+        </swVarianceSwapDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>

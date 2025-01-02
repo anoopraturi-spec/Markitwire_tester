@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-eqd-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA" />
+    <swStructuredTradeDetails>
+      <swProductType>Share Variance Swap</swProductType>
+      <swTemplateName>AEJ Master VAR SH</swTemplateName>
+      <FpML version="4-2" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA" />
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">82298</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB" />
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">82298</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2007-07-03</tradeDate>
+          </tradeHeader>
+          <equitySwapTransactionSupplement>
+            <buyerPartyReference href="partyA" />
+            <sellerPartyReference href="partyB" />
+            <varianceLeg>
+              <payerPartyReference href="partyA" />
+              <receiverPartyReference href="partyB" />
+              <underlyer>
+                <singleUnderlyer>
+                  <equity>
+                    <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">HLL.BO</instrumentId>
+                  </equity>
+                </singleUnderlyer>
+              </underlyer>
+              <equityValuation id="valuationDate">
+                <valuationDate>
+                  <adjustableDate>
+                    <unadjustedDate>2007-07-31</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </valuationDate>
+              </equityValuation>
+              <equityAmount>
+                <paymentCurrency>
+                  <currency currencyScheme="http://www.fpml.org/ext/iso4217-2001-08-15">USD</currency>
+                </paymentCurrency>
+                <variance>
+                  <initialLevel>45.15</initialLevel>
+                  <varianceAmount>
+                    <currency currencyScheme="http://www.fpml.org/ext/iso4217-2001-08-15">INR</currency>
+                    <amount>101650.0</amount>
+                  </varianceAmount>
+                  <varianceStrikePrice>225.0</varianceStrikePrice>
+                  <expectedN>20</expectedN>
+                  <varianceCap>true</varianceCap>
+                  <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                  <vegaNotionalAmount>3049500.0</vegaNotionalAmount>
+                  <fxFeature>
+                    <referenceCurrency>INR</referenceCurrency>
+                    <crossCurrency>
+                      <fxSpotRateSource>
+                        <primaryRateSource>
+                          <rateSource>Reuters</rateSource>
+                          <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">INR=</rateSourcePage>
+                        </primaryRateSource>
+                        <fixingTime>
+                          <hourMinuteTime>15:15:00</hourMinuteTime>
+                          <businessCenter>INMU</businessCenter>
+                        </fixingTime>
+                      </fxSpotRateSource>
+                    </crossCurrency>
+                  </fxFeature>
+                </variance>
+                <cashSettlement>true</cashSettlement>
+                <cashSettlementPaymentDate>
+                  <relativeDate>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                    <dateRelativeTo href="valuationDate" />
+                  </relativeDate>
+                </cashSettlementPaymentDate>
+                <observationStartDate>
+                  <adjustableDate>
+                    <unadjustedDate>2007-07-03</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                    </dateAdjustments>
+                  </adjustableDate>
+                </observationStartDate>
+                <allDividends>true</allDividends>
+              </equityAmount>
+            </varianceLeg>
+            <localJurisdiction countryScheme="http://www.fpml.org/spec/2006/local-jurisdiction-1-0">India</localJurisdiction>
+          </equitySwapTransactionSupplement>
+          <collateral>
+            <independentAmount>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <paymentDetail>
+                <paymentAmount>
+                  <currency>USD</currency>
+                  <amount>12000.0</amount>
+                </paymentAmount>
+              </paymentDetail>
+            </independentAmount>
+          </collateral>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType>Variance Swap (AEJ)</masterConfirmationType>
+              <masterConfirmationDate>2001-01-01</masterConfirmationDate>
+            </masterConfirmation>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>BIC1</partyId>
+          <partyName>SwapsWire Ltd (LE)</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>BIC6</partyId>
+          <partyName>Rusty</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        </swTradeHeader>
+        <swVarianceSwapDetails>
+          <volatilityStrikePrice>15.0</volatilityStrikePrice>
+          <swTotalVarianceCap>1406.25</swTotalVarianceCap>
+          <swTotalVolatilityCap>37.5</swTotalVolatilityCap>
+          <swExpectedNOverride>false</swExpectedNOverride>
+          <swSettlementCurrencyVegaNotionalAmount>75000.0</swSettlementCurrencyVegaNotionalAmount>
+          <swVegaFxSpotRate>40.66</swVegaFxSpotRate>
+          <swVarianceSwapHolidayDate>2007-07-07</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-08</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-14</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-15</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-21</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-22</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-28</swVarianceSwapHolidayDate>
+          <swVarianceSwapHolidayDate>2007-07-29</swVarianceSwapHolidayDate>
+        </swVarianceSwapDetails>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
