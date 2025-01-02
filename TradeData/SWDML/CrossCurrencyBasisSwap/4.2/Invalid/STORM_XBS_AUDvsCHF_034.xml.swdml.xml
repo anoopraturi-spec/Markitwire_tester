@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT: STORM_XBS_AUDvsCHF_034--><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Cross Currency Basis Swap</swProductType><FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1746210</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1746210</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-12-05</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>ITMI</businessCenter>
+                    <businessCenter>AUSY</businessCenter>
+                    <businessCenter>CHZU</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2010-11-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>ITMI</businessCenter>
+                    <businessCenter>AUSY</businessCenter>
+                    <businessCenter>CHZU</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <firstRegularPeriodStartDate>2010-05-08</firstRegularPeriodStartDate>
+              <stubPeriodType>ShortInitial</stubPeriodType>
+              <calculationPeriodFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+                <rollConvention>8</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegShort">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPaymentDate>2010-05-08</firstPaymentDate>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>ITMI</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLegResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>1000000000</initialValue>
+                    <currency>AUD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>AUD-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>6</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                  <spreadSchedule>
+                    <initialValue>-0.09999999</initialValue>
+                  </spreadSchedule>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            <stubCalculationPeriodAmount>
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <initialStub>
+                <floatingRate>
+                  <floatingRateIndex>AUD-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>5</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRate>
+              </initialStub>
+            </stubCalculationPeriodAmount>
+            <principalExchanges>
+              <initialExchange>true</initialExchange>
+              <finalExchange>true</finalExchange>
+              <intermediateExchange>false</intermediateExchange>
+            </principalExchanges>
+          </swapStream>
+          <swapStream id="floatingLeg2">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="floatingLeg2CalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>ITMI</businessCenter>
+                    <businessCenter>AUSY</businessCenter>
+                    <businessCenter>CHZU</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2010-11-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>ITMI</businessCenter>
+                    <businessCenter>AUSY</businessCenter>
+                    <businessCenter>CHZU</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <firstRegularPeriodStartDate>2010-02-08</firstRegularPeriodStartDate>
+              <stubPeriodType>ShortInitial</stubPeriodType>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>8</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLeg2Short">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPaymentDate>2010-02-08</firstPaymentDate>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLeg2ResetDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>ITMI</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLeg2ResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>1000000000000</initialValue>
+                    <currency>CHF</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>CHF-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                  <spreadSchedule>
+                    <initialValue>-0.09999999</initialValue>
+                  </spreadSchedule>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+            <stubCalculationPeriodAmount>
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <initialStub>
+                <floatingRate>
+                  <floatingRateIndex>CHF-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRate>
+              </initialStub>
+            </stubCalculationPeriodAmount>
+            <principalExchanges>
+              <initialExchange>true</initialExchange>
+              <finalExchange>true</finalExchange>
+              <intermediateExchange>false</intermediateExchange>
+            </principalExchanges>
+          </swapStream>
+          <earlyTerminationProvision>
+            <optionalEarlyTermination>
+              <singlePartyOption>
+                <buyerPartyReference href="partyA"/>
+                <sellerPartyReference href="partyB"/>
+              </singlePartyOption>
+              <europeanExercise>
+                <expirationDate>
+                  <relativeDate>
+                    <periodMultiplier>-99</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>AUSY</businessCenter>
+                      <businessCenter>CHZU</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDate>
+                </expirationDate>
+                <earliestExerciseTime>
+                  <hourMinuteTime>10:00:00</hourMinuteTime>
+                  <businessCenter>ITMI</businessCenter>
+                </earliestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>10:00:00</hourMinuteTime>
+                  <businessCenter>ITMI</businessCenter>
+                </expirationTime>
+              </europeanExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+              <calculationAgent>
+                <calculationAgentPartyReference href="partyA"/>
+                <calculationAgentPartyReference href="partyB"/>
+              </calculationAgent>
+              <cashSettlement>
+                <cashSettlementValuationTime>
+                  <hourMinuteTime>10:00:00</hourMinuteTime>
+                  <businessCenter>ITMI</businessCenter>
+                </cashSettlementValuationTime>
+                <cashSettlementValuationDate>
+                  <periodMultiplier>0</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>AUSY</businessCenter>
+                    <businessCenter>CHZU</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="cashSettlementPaymentDate"/>
+                </cashSettlementValuationDate>
+                <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                  <adjustableDates>
+                    <unadjustedDate>2010-06-05</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>ITMI</businessCenter>
+                        <businessCenter>AUSY</businessCenter>
+                        <businessCenter>CHZU</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </cashSettlementPaymentDate>
+                <cashPriceAlternateMethod>
+                  <cashSettlementCurrency>AUD</cashSettlementCurrency>
+                  <quotationRateType>Bid</quotationRateType>
+                </cashPriceAlternateMethod>
+              </cashSettlement>
+            </optionalEarlyTermination>
+          </earlyTerminationProvision>
+          <additionalPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>IDR</currency>
+              <amount>50000000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>IDR</currency>
+              <amount>50000000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>IDR</currency>
+              <amount>50000000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>IDR</currency>
+              <amount>50000000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>IDR</currency>
+              <amount>50000000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>IDR</currency>
+              <amount>50000000000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-09</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>FOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>ITMI</businessCenter>
+                  <businessCenter>AUSY</businessCenter>
+                  <businessCenter>CHZU</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+        </swap>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <adjustablePaymentDate>
+                <unadjustedDate>2009-12-09</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>ITMI</businessCenter>
+                    <businessCenter>AUSY</businessCenter>
+                    <businessCenter>CHZU</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustablePaymentDate>
+              <paymentAmount>
+                <currency>IDR</currency>
+                <amount>2000</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM60BKLEA1</partyId>
+        <partyName>VM60bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM60BKLEB1</partyId>
+        <partyName>VM60bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swAutoSendForClearing>true</swAutoSendForClearing>
+        <swClientClearing>true</swClientClearing>
+      </swTradeHeader><swStub><swStubPosition>Start</swStubPosition><swStubLength href="floatingLeg">Short</swStubLength><swStubLength href="floatingLeg2">Short</swStubLength></swStub><swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>6</periodMultiplier>
+          <period>M</period>
+        </swBreakFirstDate>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
