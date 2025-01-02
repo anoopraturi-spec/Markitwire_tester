@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Share Option</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3348660</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3348660</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2008-11-17</tradeDate>
+        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Call</optionType><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">NAS.TO</instrumentId></equity></singleUnderlyer></underlyer><equityExercise><equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-06-24</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>Close</equityExpirationTimeType>
+            </equityEuropeanExercise><automaticExercise>true</automaticExercise><equityValuation id="valuationDate"/><settlementDate>
+              <relativeDate>
+                <periodMultiplier>3</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>CAD</settlementCurrency><settlementType>Cash</settlementType></equityExercise><strike>
+            <strikePrice>51</strikePrice>
+            <currency>CAD</currency>
+          </strike><numberOfOptions>50000</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>CAD</currency>
+              <amount>600000</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2008-11-20</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>CAD</currency>
+              <amount>12</amount>
+            </pricePerOption>
+          </equityPremium><optionEntitlement>1</optionEntitlement></equityOptionTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2004EquityAmericasInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+          <contractualSupplement>ISDAMarch2004EquityCanadianSupplement</contractualSupplement>
+        </documentation></trade><party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquityOptionDetails><numberOfShares>50000</numberOfShares></swEquityOptionDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

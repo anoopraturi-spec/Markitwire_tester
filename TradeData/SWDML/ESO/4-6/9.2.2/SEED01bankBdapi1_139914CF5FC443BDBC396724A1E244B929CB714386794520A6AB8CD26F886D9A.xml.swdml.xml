@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Share Option</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3311323</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3311323</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-02-12</tradeDate>
+        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Call</optionType><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">AMTI.BO</instrumentId></equity></singleUnderlyer></underlyer><equityExercise><equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-06-12</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityEuropeanExercise><automaticExercise>true</automaticExercise><equityValuation id="valuationDate"/><settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>USD</settlementCurrency><settlementType>Cash</settlementType></equityExercise><fxFeature>
+            <referenceCurrency>INR</referenceCurrency>
+            <crossCurrency>
+              <fxSpotRateSource>
+                <primaryRateSource>
+                  <rateSource>Reuters</rateSource>
+                  <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">INR=</rateSourcePage>
+                </primaryRateSource>
+                <fixingTime>
+                  <hourMinuteTime>15:15:00</hourMinuteTime>
+                  <businessCenter>INMU</businessCenter>
+                </fixingTime>
+              </fxSpotRateSource>
+            </crossCurrency>
+          </fxFeature><strike>
+            <strikePrice>1000</strikePrice>
+            <currency>INR</currency>
+          </strike><numberOfOptions>8500</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>91800</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-02-17</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>USD</currency>
+              <amount>10.8</amount>
+            </pricePerOption>
+          </equityPremium><localJurisdiction countryScheme="http://www.fpml.org/spec/2006/local-jurisdiction-1-0">India</localJurisdiction><optionEntitlement>1</optionEntitlement></equityOptionTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2005EquityAsiaExcludingJapanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2001-01-01</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquityOptionDetails><numberOfShares>8500</numberOfShares><swFxDeterminationMethod>SpecifiedSource</swFxDeterminationMethod><swReferenceFXRate>50</swReferenceFXRate><swEquityOptionPercentInput>
+          <swHedgeLevel>1000</swHedgeLevel>
+          <swPremiumPercentage>0.54</swPremiumPercentage>
+          <swStrikePercentage>1</swStrikePercentage>
+        </swEquityOptionPercentInput></swEquityOptionDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
