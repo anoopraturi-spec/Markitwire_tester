@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Share Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3324296</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3324296</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-12-13</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><interestLeg legIdentifier="interestLeg"><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><interestLegCalculationPeriodDates id="interestCalcPeriodDates">
+              <effectiveDate id="interestEffectiveDate">
+                <adjustableDate>
+                  <unadjustedDate>2012-12-18</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </effectiveDate>
+              <terminationDate id="interestTerminationDate">
+                <adjustableDate>
+                  <unadjustedDate>2015-12-17</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </terminationDate>
+              <interestLegResetDates>
+                <calculationPeriodDatesReference href="interestCalcPeriodDates"/>
+                <resetFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+              </interestLegResetDates>
+              <interestLegPaymentDates id="interestLegPaymentDates">
+                <periodicDates>
+                  <calculationStartDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestEffectiveDate"/>
+                    </relativeDate>
+                  </calculationStartDate>
+                  <calculationEndDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestTerminationDate"/>
+                    </relativeDate>
+                  </calculationEndDate>
+                  <calculationPeriodFrequency>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                    <rollConvention>13</rollConvention>
+                  </calculationPeriodFrequency>
+                  <calculationPeriodDatesAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                  </calculationPeriodDatesAdjustments>
+                </periodicDates>
+              </interestLegPaymentDates>
+            </interestLegCalculationPeriodDates><notional>
+              <amountRelativeTo href="equityNotionalAmount"/>
+            </notional><interestAmount>
+              <paymentCurrency href="equityPaymentCurrency"/>
+              <referenceAmount>StandardISDA</referenceAmount>
+            </interestAmount><interestCalculation>
+              <floatingRateCalculation id="interestLegFloatingRateCalculation">
+                <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+                <indexTenor>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </indexTenor>
+                <spreadSchedule>
+                  <initialValue>0.0005</initialValue>
+                </spreadSchedule>
+              </floatingRateCalculation>
+              <dayCountFraction>ACT/360</dayCountFraction>
+            </interestCalculation></interestLeg><returnLeg legIdentifier="returnLeg"><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><effectiveDate id="equityEffectiveDate">
+              <adjustableDate>
+                <unadjustedDate>2012-12-13</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NYSE</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </effectiveDate><terminationDate>
+              <adjustableDate>
+                <unadjustedDate>2015-12-13</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>NYSE</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </terminationDate><underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">ACC.N</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US0248351001</instrumentId>
+                  <description>AMERICAN CAMPUS COMMUNITIES REIT</description>
+                  <currency id="equityReferenceCurrency">USD</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">NYS</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                </equity>
+                <openUnits>45</openUnits>
+                <dividendPayout>
+                  <dividendPayoutRatio>1</dividendPayoutRatio>
+                </dividendPayout>
+              </singleUnderlyer>
+            </underlyer><rateOfReturn>
+              <initialPrice>
+                <netPrice>
+                  <currency>USD</currency>
+                  <amount>34</amount>
+                  <priceExpression>AbsoluteTerms</priceExpression>
+                </netPrice>
+              </initialPrice>
+              <notionalReset>true</notionalReset>
+              <valuationPriceInterim>
+                <determinationMethod>PriceAtValuationTime</determinationMethod>
+                <valuationRules>
+                  <valuationDates id="interimValuationDate">
+                    <periodicDates>
+                      <calculationStartDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="equityEffectiveDate"/>
+                        </relativeDate>
+                      </calculationStartDate>
+                      <calculationEndDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="finalValuationDate"/>
+                        </relativeDate>
+                      </calculationEndDate>
+                      <calculationPeriodFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>13</rollConvention>
+                      </calculationPeriodFrequency>
+                      <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>NYSE</businessCenter>
+                        </businessCenters>
+                      </calculationPeriodDatesAdjustments>
+                    </periodicDates>
+                  </valuationDates>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceInterim>
+              <valuationPriceFinal>
+                <determinationMethod>AsSpecifiedInMasterConfirmation</determinationMethod>
+                <valuationRules>
+                  <valuationDate id="finalValuationDate">
+                    <adjustableDate>
+                      <unadjustedDate>2015-12-13</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>NYSE</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDate>
+                  </valuationDate>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceFinal>
+              <paymentDates>
+                <paymentDatesInterim>
+                  <relativeDates>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="interimValuationDate"/>
+                  </relativeDates>
+                </paymentDatesInterim>
+                <paymentDateFinal>
+                  <relativeDate>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="finalValuationDate"/>
+                  </relativeDate>
+                </paymentDateFinal>
+              </paymentDates>
+            </rateOfReturn><notional id="equityNotionalAmount">
+              <notionalAmount>
+                <currency>USD</currency>
+                <amount>1530</amount>
+              </notionalAmount>
+            </notional><amount>
+              <paymentCurrency id="equityPaymentCurrency">
+                <currency>USD</currency>
+              </paymentCurrency>
+              <referenceAmount>StandardISDA</referenceAmount>
+              <cashSettlement>true</cashSettlement>
+            </amount><return>
+              <returnType>Total</returnType>
+              <dividendConditions>
+                <dividendPaymentDate>
+                  <dividendDateReference>CashSettlementPaymentDate</dividendDateReference>
+                </dividendPaymentDate>
+                <dividendPeriod>SecondPeriod</dividendPeriod>
+              </dividendConditions>
+            </return><notionalAdjustments>Standard</notionalAdjustments></returnLeg><optionalEarlyTermination>true</optionalEarlyTermination></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2004EquityAmericasInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>ROBOT08BKLEA1</partyId>
+        <partyName>SWROBOT08bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>ROBOT08EULEA1</partyId>
+        <partyName>SWROBOT08eulegalentityA1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquitySwapDetails><swBulletIndicator>false</swBulletIndicator><swInterestLegDriven>false</swInterestLegDriven><swSchedulingMethod>ParameterDriven</swSchedulingMethod><swEarlyFinalValuationDateElection>AsSpecifiedInMasterConfirmation</swEarlyFinalValuationDateElection></swEquitySwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

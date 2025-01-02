@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swIndependentAmountPercentage>0.450000</swIndependentAmountPercentage><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Share Swap</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3305351</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3305351</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-08</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><interestLeg legIdentifier="interestLeg"><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><interestLegCalculationPeriodDates id="interestCalcPeriodDates">
+              <effectiveDate id="interestEffectiveDate">
+                <adjustableDate>
+                  <unadjustedDate>2009-10-14</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>CATO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </effectiveDate>
+              <terminationDate id="interestTerminationDate">
+                <adjustableDate>
+                  <unadjustedDate>2013-10-11</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>CATO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </terminationDate>
+              <interestLegResetDates>
+                <calculationPeriodDatesReference href="interestCalcPeriodDates"/>
+                <resetFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+                <fixingDates>
+                  <relativeDate>
+                    <periodMultiplier>-2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>PRECEDING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="interestLegPaymentDates"/>
+                  </relativeDate>
+                </fixingDates>
+              </interestLegResetDates>
+              <interestLegPaymentDates id="interestLegPaymentDates">
+                <periodicDates>
+                  <calculationStartDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestEffectiveDate"/>
+                    </relativeDate>
+                  </calculationStartDate>
+                  <calculationEndDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestTerminationDate"/>
+                    </relativeDate>
+                  </calculationEndDate>
+                  <calculationPeriodFrequency>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                    <rollConvention>EOM</rollConvention>
+                  </calculationPeriodFrequency>
+                  <calculationPeriodDatesAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>CATO</businessCenter>
+                    </businessCenters>
+                  </calculationPeriodDatesAdjustments>
+                </periodicDates>
+              </interestLegPaymentDates>
+            </interestLegCalculationPeriodDates><notional>
+              <amountRelativeTo href="equityNotionalAmount"/>
+            </notional><interestAmount>
+              <paymentCurrency href="equityPaymentCurrency"/>
+              <referenceAmount>StandardISDA</referenceAmount>
+            </interestAmount><interestCalculation>
+              <floatingRateCalculation id="interestLegFloatingRateCalculation">
+                <floatingRateIndex>CAD-LIBOR-BBA</floatingRateIndex>
+                <indexTenor>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                </indexTenor>
+                <spreadSchedule>
+                  <initialValue>0.0006</initialValue>
+                </spreadSchedule>
+              </floatingRateCalculation>
+              <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              <interpolationMethod>LinearZeroYield</interpolationMethod>
+            </interestCalculation></interestLeg><returnLeg legIdentifier="returnLeg"><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><effectiveDate id="equityEffectiveDate">
+              <adjustableDate>
+                <unadjustedDate>2009-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TOR</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </effectiveDate><terminationDate>
+              <adjustableDate>
+                <unadjustedDate>2013-10-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>TOR</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </terminationDate><underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">TD_pn.TO</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">CA8911606991</instrumentId>
+                  <description>TORONTO DOMINION FRST SRS N CL A PRF</description>
+                  <currency>CAD</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TOR</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                </equity>
+                <openUnits>10000</openUnits>
+              </singleUnderlyer>
+            </underlyer><rateOfReturn>
+              <initialPrice>
+                <netPrice>
+                  <currency>CAD</currency>
+                  <amount>7.58</amount>
+                  <priceExpression>AbsoluteTerms</priceExpression>
+                </netPrice>
+              </initialPrice>
+              <notionalReset>true</notionalReset>
+              <valuationPriceInterim>
+                <determinationMethod>PriceAtValuationTime</determinationMethod>
+                <valuationRules>
+                  <valuationDates id="interimValuationDate">
+                    <periodicDates>
+                      <calculationStartDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="equityEffectiveDate"/>
+                        </relativeDate>
+                      </calculationStartDate>
+                      <calculationEndDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="finalValuationDate"/>
+                        </relativeDate>
+                      </calculationEndDate>
+                      <calculationPeriodFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>EOM</rollConvention>
+                      </calculationPeriodFrequency>
+                      <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>PRECEDING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>TOR</businessCenter>
+                        </businessCenters>
+                      </calculationPeriodDatesAdjustments>
+                    </periodicDates>
+                  </valuationDates>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceInterim>
+              <valuationPriceFinal>
+                <determinationMethod>VWAP</determinationMethod>
+                <valuationRules>
+                  <valuationDate id="finalValuationDate">
+                    <adjustableDate>
+                      <unadjustedDate>2013-10-08</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>PRECEDING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>TOR</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDate>
+                  </valuationDate>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceFinal>
+              <paymentDates>
+                <paymentDatesInterim>
+                  <relativeDates>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>CATO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="interimValuationDate"/>
+                  </relativeDates>
+                </paymentDatesInterim>
+                <paymentDateFinal>
+                  <relativeDate>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>CATO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="finalValuationDate"/>
+                  </relativeDate>
+                </paymentDateFinal>
+              </paymentDates>
+            </rateOfReturn><notional id="equityNotionalAmount">
+              <notionalAmount>
+                <currency>CAD</currency>
+                <amount>75800</amount>
+              </notionalAmount>
+            </notional><amount>
+              <paymentCurrency id="equityPaymentCurrency">
+                <currency>CAD</currency>
+              </paymentCurrency>
+              <referenceAmount>StandardISDA</referenceAmount>
+              <cashSettlement>true</cashSettlement>
+            </amount><return>
+              <returnType>Price</returnType>
+            </return><notionalAdjustments>Standard</notionalAdjustments></returnLeg></equitySwapTransactionSupplement><collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>CAD</currency>
+                <amount>34110</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2009EquitySwapAmericas</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquitySwapDetails><swBulletIndicator>false</swBulletIndicator><swPaymentDateOffset>3</swPaymentDateOffset><swInterestLegDriven>true</swInterestLegDriven><swSchedulingMethod>ParameterDriven</swSchedulingMethod><swStubControl>
+          <swEquityFrontStub>Short</swEquityFrontStub>
+          <swEquityEndStub>Short</swEquityEndStub>
+          <swInterestFrontStub>Short</swInterestFrontStub>
+          <swInterestEndStub>Short</swInterestEndStub>
+        </swStubControl><swAveragingDatesIndicator>false</swAveragingDatesIndicator><swADTVIndicator>false</swADTVIndicator><swStockLoanRateIndicator>true</swStockLoanRateIndicator><swStockLoanRate>
+          <maximumStockLoanRate>0.04</maximumStockLoanRate>
+          <initialStockLoanRate>0.23</initialStockLoanRate>
+        </swStockLoanRate></swEquitySwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
