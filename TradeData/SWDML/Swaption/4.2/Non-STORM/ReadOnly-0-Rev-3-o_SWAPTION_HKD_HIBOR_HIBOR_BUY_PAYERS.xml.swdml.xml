@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fpml="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/>
+  <swStructuredTradeDetails>
+    <swProductType xmlns="http://www.fpml.org/2005/FpML-4-2">Swaption</swProductType>
+    
+    
+    
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2006-08-21</tradeDate>
+          </tradeHeader>
+                
+        
+        
+        <swaption>
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <premium>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <paymentAmount>
+                <currency>HKD</currency>
+                <amount>50000.0</amount>
+              </paymentAmount>
+              <paymentDate>
+                <unadjustedDate>2006-08-21</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKHK</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </paymentDate>
+            </premium>
+            <europeanExercise id="exercisePeriod">
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2007-08-21</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <earliestExerciseTime>
+                <hourMinuteTime>09:00:00</hourMinuteTime>
+                <businessCenter>HKHK</businessCenter>
+              </earliestExerciseTime>
+              <expirationTime>
+                <hourMinuteTime>11:00:00</hourMinuteTime>
+                <businessCenter>HKHK</businessCenter>
+              </expirationTime>
+            </europeanExercise>
+            <exerciseProcedure>
+              <manualExercise>
+                <fallbackExercise>true</fallbackExercise>
+              </manualExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+            </exerciseProcedure>
+            <calculationAgent>
+              <calculationAgentPartyReference href="partyB"/>
+            </calculationAgent>
+            <cashSettlement>
+              <cashSettlementValuationTime>
+                <hourMinuteTime>11:00:00</hourMinuteTime>
+                <businessCenter>HKHK</businessCenter>
+              </cashSettlementValuationTime>
+              <cashSettlementValuationDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="exercisePeriod"/>
+              </cashSettlementValuationDate>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>0</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <dateRelativeTo href="exercisePeriod"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <cashPriceMethod>
+                <cashSettlementCurrency>HKD</cashSettlementCurrency>
+                <quotationRateType>Mid</quotationRateType>
+              </cashPriceMethod>
+            </cashSettlement>
+            <swaptionStraddle>false</swaptionStraddle>
+            <swap>
+              <swapStream id="floatingLeg">
+                <payerPartyReference href="partyB"/>
+                <receiverPartyReference href="partyA"/>
+                <calculationPeriodDates id="floatingLegCalcPeriodDates">
+                  <effectiveDate>
+                    <unadjustedDate>2007-08-21</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NONE</businessDayConvention>
+                    </dateAdjustments>
+                  </effectiveDate>
+                  <terminationDate>
+                    <unadjustedDate>2012-08-21</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>HKHK</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </terminationDate>
+                  <calculationPeriodDatesAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </calculationPeriodDatesAdjustments>
+                  <calculationPeriodFrequency>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                    <rollConvention>21</rollConvention>
+                  </calculationPeriodFrequency>
+                </calculationPeriodDates>
+                <paymentDates>
+                  <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                  <paymentFrequency>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </paymentFrequency>
+                  <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                  <paymentDatesAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </paymentDatesAdjustments>
+                </paymentDates>
+                <resetDates id="floatingLegResetDates">
+                  <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+                  <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+                  <fixingDates>
+                    <periodMultiplier>0</periodMultiplier>
+                    <period>D</period>
+                    <businessDayConvention>PRECEDING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="floatingLegResetDates"/>
+                  </fixingDates>
+                  <resetFrequency>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </resetFrequency>
+                  <resetDatesAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </resetDatesAdjustments>
+                </resetDates>
+                <calculationPeriodAmount>
+                  <calculation>
+                    <notionalSchedule>
+                      <notionalStepSchedule>
+                        <initialValue>100000000.0</initialValue>
+                        <currency>HKD</currency>
+                      </notionalStepSchedule>
+                    </notionalSchedule>
+                    <floatingRateCalculation>
+                      <floatingRateIndex>HKD-HIBOR-HIBOR=</floatingRateIndex>
+                      <indexTenor>
+                        <periodMultiplier>3</periodMultiplier>
+                        <period>M</period>
+                      </indexTenor>
+                    </floatingRateCalculation>
+                    <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                  </calculation>
+                </calculationPeriodAmount>
+              </swapStream>
+              <swapStream id="fixedLeg">
+                <payerPartyReference href="partyA"/>
+                <receiverPartyReference href="partyB"/>
+                <calculationPeriodDates id="fixedLegCalcPeriodDates">
+                  <effectiveDate>
+                    <unadjustedDate>2007-08-21</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>NONE</businessDayConvention>
+                    </dateAdjustments>
+                  </effectiveDate>
+                  <terminationDate>
+                    <unadjustedDate>2012-08-21</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>HKHK</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </terminationDate>
+                  <calculationPeriodDatesAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </calculationPeriodDatesAdjustments>
+                  <calculationPeriodFrequency>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                    <rollConvention>21</rollConvention>
+                  </calculationPeriodFrequency>
+                </calculationPeriodDates>
+                <paymentDates>
+                  <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+                  <paymentFrequency>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </paymentFrequency>
+                  <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+                  <paymentDatesAdjustments>
+                    <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                  </paymentDatesAdjustments>
+                </paymentDates>
+                <calculationPeriodAmount>
+                  <calculation>
+                    <notionalSchedule>
+                      <notionalStepSchedule>
+                        <initialValue>100000000.0</initialValue>
+                        <currency>HKD</currency>
+                      </notionalStepSchedule>
+                    </notionalSchedule>
+                    <fixedRateSchedule>
+                      <initialValue>0.05</initialValue>
+                    </fixedRateSchedule>
+                    <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                  </calculation>
+                </calculationPeriodAmount>
+              </swapStream>
+            </swap>
+          </swaption>
+        
+	
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+          </documentation>
+        
+      </trade>
+      
+        <party id="partyA">
+          <partyId>CITIUS33</partyId>
+          <partyName>Citibank N.A.</partyName>
+        </party>
+      
+        <party id="partyB">
+          <partyId>CHASUS33</partyId>
+          <partyName>Chase Manhattan Bank N.A..</partyName>
+        </party>
+      
+    </FpML>
+
+    
+    <swExtendedTradeDetails>
+      
+    <swTradeHeader>
+      <swManualConfirmationRequired xmlns="http://www.fpml.org/2005/FpML-4-2">false</swManualConfirmationRequired>
+      <swClearingNotRequired xmlns="http://www.fpml.org/2005/FpML-4-2">false</swClearingNotRequired>
+      <swStandardSettlementInstructions xmlns="http://www.fpml.org/2005/FpML-4-2">true</swStandardSettlementInstructions>
+      
+    </swTradeHeader>
+
+      
+      
+      
+      
+      
+      
+      
+      
+    </swExtendedTradeDetails>
+
+  </swStructuredTradeDetails>
+</swLongFormTrade></SWDML>
+
