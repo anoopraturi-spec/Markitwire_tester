@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Index Option</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3348478</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3348478</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-12-21</tradeDate>
+        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Put</optionType><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.N225</instrumentId><currency>JPY</currency><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">MNP</relatedExchangeId></index></singleUnderlyer></underlyer><equityExercise><equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-02-08</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityEuropeanExercise><automaticExercise>true</automaticExercise><equityValuation id="valuationDate"><futuresPriceValuation>true</futuresPriceValuation></equityValuation><settlementDate>
+              <relativeDate>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>JPY</settlementCurrency><settlementType>Cash</settlementType></equityExercise><feature>
+            <asian>
+              <averagingInOut>Out</averagingInOut>
+              <averagingPeriodOut>
+                <averagingDateTimes>
+                  <dateTime>2009-12-21T00:00:00</dateTime>
+                  <dateTime>2010-03-23T00:00:00</dateTime>
+                  <dateTime>2010-06-21T00:00:00</dateTime>
+                  <dateTime>2010-09-21T00:00:00</dateTime>
+                  <dateTime>2010-12-21T00:00:00</dateTime>
+                  <dateTime>2011-03-22T00:00:00</dateTime>
+                  <dateTime>2011-06-21T00:00:00</dateTime>
+                  <dateTime>2011-09-21T00:00:00</dateTime>
+                  <dateTime>2011-12-21T00:00:00</dateTime>
+                  <dateTime>2012-03-21T00:00:00</dateTime>
+                  <dateTime>2012-06-21T00:00:00</dateTime>
+                  <dateTime>2012-09-21T00:00:00</dateTime>
+                  <dateTime>2012-12-21T00:00:00</dateTime>
+                </averagingDateTimes>
+                <marketDisruption marketDisruptionScheme="http://www.fpml.org/coding-scheme/market-disruption-1-0">Modified Postponement</marketDisruption>
+              </averagingPeriodOut>
+            </asian>
+          </feature><strike>
+            <strikePrice>5</strikePrice>
+          </strike><numberOfOptions>56</numberOfOptions><equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>JPY</currency>
+              <amount>336</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-29</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>JPY</currency>
+              <amount>6</amount>
+            </pricePerOption>
+          </equityPremium><multiplier>1</multiplier></equityOptionTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2005EquityJapaneseInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquityOptionDetails><swEquityOptionPercentInput>
+          <swHedgeLevel>4545</swHedgeLevel>
+          <swBasis>45</swBasis>
+          <swImpliedLevel>4590</swImpliedLevel>
+          <swPremiumPercentage>0.0013072</swPremiumPercentage>
+          <swStrikePercentage>0.0010893</swStrikePercentage>
+        </swEquityOptionPercentInput><swAveragingDates>
+          <swAveragingFrequency>Custom</swAveragingFrequency>
+          <swAveragingStart>2009-12-21</swAveragingStart>
+          <swAveragingEnd>2013-02-08</swAveragingEnd>
+        </swAveragingDates></swEquityOptionDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
