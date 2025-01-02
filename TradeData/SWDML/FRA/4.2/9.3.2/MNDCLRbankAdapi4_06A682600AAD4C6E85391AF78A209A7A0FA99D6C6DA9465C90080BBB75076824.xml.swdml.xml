@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>FRA</swProductType><FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3349743</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3349743</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-03-05</tradeDate>
+        </tradeHeader>
+        <fra>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <adjustedEffectiveDate id="resetDate">2013-09-09</adjustedEffectiveDate>
+          <adjustedTerminationDate>2014-09-08</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2013-09-09</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>GBLO</businessCenter>
+                <businessCenter>USNY</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset>
+            <periodMultiplier>-2</periodMultiplier>
+            <period>D</period>
+            <dayType>Business</dayType>
+            <businessDayConvention>NONE</businessDayConvention>
+            <businessCenters>
+              <businessCenter>GBLO</businessCenter>
+            </businessCenters>
+            <dateRelativeTo href="resetDate"/>
+          </fixingDateOffset>
+          <dayCountFraction>ACT/360</dayCountFraction>
+          <calculationPeriodNumberOfDays>364</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>USD</currency>
+            <amount>2756346.11</amount>
+          </notional>
+          <fixedRate>0.12234522</fixedRate>
+          <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+          <indexTenor>
+            <periodMultiplier>12</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <fraDiscounting>ISDA</fraDiscounting>
+        </fra>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>MNDCLRBKLEA1</partyId>
+        <partyName>MNDCLRbklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>MNDCLRBKLEB1</partyId>
+        <partyName>MNDCLRbklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>true</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+      </swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

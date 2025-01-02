@@ -1,0 +1,168 @@
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swAllocations>
+      <swAllocation>
+        <buyerPartyReference href="partyA"/>
+        <sellerPartyReference href="partyC"/>
+        <allocatedNotional>
+        <currency>AUD</currency>
+        <amount>2600000</amount>
+      </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <buyerPartyReference href="partyA"/>
+        <sellerPartyReference href="partyD"/>
+        <allocatedNotional>
+        <currency>AUD</currency>
+        <amount>2600000</amount>
+      </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <buyerPartyReference href="partyA"/>
+        <sellerPartyReference href="partyE"/>
+        <allocatedNotional>
+        <currency>AUD</currency>
+        <amount>1300000</amount>
+      </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <buyerPartyReference href="partyA"/>
+        <sellerPartyReference href="partyF"/>
+        <allocatedNotional>
+        <currency>AUD</currency>
+        <amount>1300000</amount>
+      </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <buyerPartyReference href="partyA"/>
+        <sellerPartyReference href="partyG"/>
+        <allocatedNotional>
+        <currency>AUD</currency>
+        <amount>2600000</amount>
+      </allocatedNotional>
+      </swAllocation>
+      <swAllocation>
+        <buyerPartyReference href="partyA"/>
+        <sellerPartyReference href="partyB"/>
+        <allocatedNotional>
+        <currency>AUD</currency>
+        <amount>2600000</amount>
+      </allocatedNotional>
+      </swAllocation>
+    </swAllocations>
+    <swStructuredTradeDetails>
+      <swProductType>FRA</swProductType>
+      <FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3423536</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3423536</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-07-09</tradeDate>
+        </tradeHeader>
+        <fra>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <adjustedEffectiveDate id="resetDate">2014-05-01</adjustedEffectiveDate>
+          <adjustedTerminationDate>2014-05-30</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2014-05-01</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>AUSY</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset>
+            <periodMultiplier>0</periodMultiplier>
+            <period>D</period>
+            <businessDayConvention>PRECEDING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+            <dateRelativeTo href="resetDate"/>
+          </fixingDateOffset>
+          <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+          <calculationPeriodNumberOfDays>29</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>AUD</currency>
+            <amount>13000000</amount>
+          </notional>
+          <fixedRate>0.01</fixedRate>
+          <floatingRateIndex>AUD-BBR-BBSW</floatingRateIndex>
+          <indexTenor>
+            <periodMultiplier>1</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <fraDiscounting>ISDA</fraDiscounting>
+        </fra>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>GSAM001BKLEA1</partyId>
+        <partyName>GSAM001bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>GSAM001EULEA7_BLOCK_SSP</partyId>
+        <partyName>GSAM001EULEA7 - BLOCK TRADE (Single Sided)</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>GSAM001EULEA2</partyId>
+        <partyName>GSAM001eulegalentityA2</partyName>
+      </party>
+      <party id="partyD">
+        <partyId>GSAM001EULEA5</partyId>
+        <partyName>GSAM001EULEGALENTITYA5 (Single Sided)</partyName>
+      </party>
+      <party id="partyE">
+        <partyId>GSAM001EULEA1</partyId>
+        <partyName>GSAM001eulegalentityA1</partyName>
+      </party>
+      <party id="partyF">
+        <partyId>GSAM001EULEA3</partyId>
+        <partyName>GSAM001eulegalentityA3</partyName>
+      </party>
+      <party id="partyG">
+        <partyId>GSAM001EULEA4</partyId>
+        <partyName>GSAM001eulegalentityA4</partyName>
+      </party>
+    </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>true</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+          <swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+          <swMandatoryClearing>
+          <swJurisdiction>JFSA</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        </swMandatoryClearing>
+        </swTradeHeader>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>
