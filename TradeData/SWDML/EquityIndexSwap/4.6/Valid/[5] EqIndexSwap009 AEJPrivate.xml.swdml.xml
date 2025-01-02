@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT:  [5] EqIndexSwap009 AEJPrivate--><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-eqd-main-4-6.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Equity Index Swap</swProductType><FpML version="4-6" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1602848</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1602848</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-06</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><returnLeg legIdentifier="returnLeg"><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><effectiveDate id="equityEffectiveDate">
+              <adjustableDate>
+                <unadjustedDate>2009-10-06</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKG</businessCenter>
+                    <businessCenter>HKO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </effectiveDate><terminationDate>
+              <adjustableDate>
+                <unadjustedDate>2029-10-30</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>HKG</businessCenter>
+                    <businessCenter>HKO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </terminationDate><underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.HSCE</instrumentId>
+                  <description>HANG SENG CHINESE ENTRP INDEX</description>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">HKG</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                </index>
+                <openUnits>1000000</openUnits>
+                <dividendPayout>
+                  <dividendPayoutRatio>1</dividendPayoutRatio>
+                </dividendPayout>
+              </singleUnderlyer>
+            </underlyer><rateOfReturn>
+              <initialPrice>
+                <netPrice>
+                  <currency>HKD</currency>
+                  <amount>90</amount>
+                  <priceExpression>AbsoluteTerms</priceExpression>
+                </netPrice>
+              </initialPrice>
+              <notionalReset>false</notionalReset>
+              <valuationPriceFinal>
+                <determinationMethod>AsSpecifiedInMasterConfirmation</determinationMethod>
+                <valuationRules>
+                  <valuationDate id="finalValuationDate">
+                    <adjustableDate>
+                      <unadjustedDate>2029-10-30</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>HKG</businessCenter>
+                          <businessCenter>HKO</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDate>
+                  </valuationDate>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                  <futuresPriceValuation>true</futuresPriceValuation>
+                </valuationRules>
+              </valuationPriceFinal>
+              <paymentDates>
+                <paymentDateFinal>
+                  <relativeDate>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>HKHK</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="finalValuationDate"/>
+                  </relativeDate>
+                </paymentDateFinal>
+              </paymentDates>
+            </rateOfReturn><notional id="equityNotionalAmount">
+              <notionalAmount>
+                <currency>HKD</currency>
+                <amount>90000000</amount>
+              </notionalAmount>
+            </notional><amount>
+              <paymentCurrency id="equityPaymentCurrency">
+                <currency>HKD</currency>
+              </paymentCurrency>
+              <referenceAmount>StandardISDA</referenceAmount>
+              <cashSettlement>true</cashSettlement>
+            </amount><return>
+              <returnType>Total</returnType>
+              <dividendConditions>
+                <dividendPaymentDate>
+                  <dividendDateReference>CashSettlementPaymentDate</dividendDateReference>
+                </dividendPaymentDate>
+                <dividendPeriod>SecondPeriod</dividendPeriod>
+              </dividendConditions>
+            </return><notionalAdjustments>Standard</notionalAdjustments></returnLeg></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>EquitySwapAEJPrivate</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>WS041BKLEA1</partyId>
+        <partyName>SWWS041bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>WS041BKLEB1</partyId>
+        <partyName>SWWS041bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swEquitySwapDetails><swSpreadDetails>
+          <swSpreadIn>0.000034</swSpreadIn>
+          <swSpreadOut>0.000045</swSpreadOut>
+        </swSpreadDetails><swBulletIndicator>false</swBulletIndicator><swPaymentDateOffset>2</swPaymentDateOffset><swInterestLegDriven>false</swInterestLegDriven><swEarlyTerminationProvisionIndicator>true</swEarlyTerminationProvisionIndicator></swEquitySwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
