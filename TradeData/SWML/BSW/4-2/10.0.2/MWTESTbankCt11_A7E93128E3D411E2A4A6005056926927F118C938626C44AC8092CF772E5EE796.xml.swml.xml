@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swml-ird-main-4-2.xsd">
+  <swHeader>
+    <tradeId>9983160</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-03T11:31:29Z</swTradeVersionTimestamp>
+    <swTradeStatus>PrimeBrokered</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>MWTESTBKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>MWTESTbankAtrader13</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>MWTESTEUA</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserName>MWTESTenduserAeutrader3</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>MWTESTBKC</swParticipantId>
+        <partyReference href="partyC"/>
+        <swUserId>MWTESTbankCt11</swUserId>
+        <swUserName>MWTESTbankCtrader11</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swGiveUp>
+    <swCustomerTransaction>
+      <swCustomer href="partyB"/>
+      <swPrimeBroker href="partyC"/>
+      <swMandatoryClearing>
+        <swJurisdiction>DoddFrank</swJurisdiction>
+        <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+        <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        <swPartyExemption>
+          <swPartyReference href="partyA"/>
+          <swExemption>false</swExemption>
+        </swPartyExemption>
+        <swPartyExemption>
+          <swPartyReference href="partyB"/>
+          <swExemption>false</swExemption>
+        </swPartyExemption>
+      </swMandatoryClearing>
+      <swMandatoryClearing>
+        <swJurisdiction>JFSA</swJurisdiction>
+        <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+      </swMandatoryClearing>
+    </swCustomerTransaction>
+    <swInterDealerTransaction>
+      <swExecutingDealer href="partyA"/>
+      <swPrimeBroker href="partyC"/>
+      <swMandatoryClearing>
+        <swJurisdiction>DoddFrank</swJurisdiction>
+        <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+        <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        <swPartyExemption>
+          <swPartyReference href="partyA"/>
+          <swExemption>false</swExemption>
+        </swPartyExemption>
+        <swPartyExemption>
+          <swPartyReference href="partyB"/>
+          <swExemption>false</swExemption>
+        </swPartyExemption>
+      </swMandatoryClearing>
+      <swMandatoryClearing>
+        <swJurisdiction>JFSA</swJurisdiction>
+        <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+      </swMandatoryClearing>
+    </swInterDealerTransaction>
+  </swGiveUp>
+  <swStructuredTradeDetails>
+    <swProductType>Single Currency Basis Swap</swProductType>
+    <swTemplateName>Basis Swap EUR 1Y</swTemplateName>
+    <FpML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">9983160</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">9983160</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-12-21</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2012-12-27</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2013-12-27</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+                <rollConvention>27</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>-2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLegResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>2999999999</initialValue>
+                    <currency>EUR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>EUR-EURIBOR-Reuters</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="floatingLeg2">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLeg2CalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2012-12-27</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2013-12-27</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>27</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLeg2PaymentDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLeg2ResetDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>-2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLeg2ResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>2999999999</initialValue>
+                    <currency>EUR</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>EUR-EURIBOR-Reuters</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+        </swap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>MWTESTBKLEA1</partyId>
+        <partyName>MWTESTbklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>MWTESTEULEA1</partyId>
+        <partyName>MWTESTeulegalentityA1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>MWTESTBKLEC1</partyId>
+        <partyName>MWTESTbklegalentityC1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>JFSA</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        </swMandatoryClearing>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>63EF140F1E33434E84BE7226184313F1</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:31:29Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>Create New PB Deal</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:31:30Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:33:07Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:33:17Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:33:26Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Recall</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:34:08Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swMessageText>Awaiting change</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:34:17Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderC"/>
+        <swMessageText>Awaiting change</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:34:20Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>Making change now</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:34:37Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP Affirming Deal</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:34:38Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:35:14Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>PrimaryAgree</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:35:24Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:35:25Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderC"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T11:35:26Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderC"/>
+        <swReceiverReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyC"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Done</swPrivateProcessState>
+    <swPrivateBookingState>Done</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

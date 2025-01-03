@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swml-ird-main-4-2.xsd">
+  <swHeader>
+    <tradeId>3314646</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-01-18T02:29:14Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>BrokerLoad</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SEED01BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SEED01bankAdapi1</swUserId>
+        <swUserName>SEED01bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SEED01BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>SEED01BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>Single Currency Basis Swap</swProductType>
+    <swTemplateName>Basis Swap USD 10Y</swTemplateName>
+    <FpML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3314646</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3314646</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2007-11-08</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2008-01-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2018-01-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+                <rollConvention>18</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>-2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLegResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>50000000</initialValue>
+                    <currency>USD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>6</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="floatingLeg2">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLeg2CalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2008-01-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2018-01-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>18</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLeg2PaymentDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLeg2ResetDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>-2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLeg2ResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>GBLO</businessCenter>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>50000000</initialValue>
+                    <currency>USD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>USD-LIBOR-BBA</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>9</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <earlyTerminationProvision>
+            <optionalEarlyTermination>
+              <europeanExercise>
+                <expirationDate>
+                  <relativeDate>
+                    <periodMultiplier>-5</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>GBLO</businessCenter>
+                      <businessCenter>USNY</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDate>
+                </expirationDate>
+                <earliestExerciseTime>
+                  <hourMinuteTime>09:00:00</hourMinuteTime>
+                  <businessCenter>USNY</businessCenter>
+                </earliestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>USNY</businessCenter>
+                </expirationTime>
+              </europeanExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+              <calculationAgent>
+                <calculationAgentParty>AsSpecifiedInMasterAgreement</calculationAgentParty>
+              </calculationAgent>
+              <cashSettlement>
+                <cashSettlementValuationTime>
+                  <hourMinuteTime>11:00:00</hourMinuteTime>
+                  <businessCenter>USNY</businessCenter>
+                </cashSettlementValuationTime>
+                <cashSettlementValuationDate>
+                  <periodMultiplier>-2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GBLO</businessCenter>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="cashSettlementPaymentDate"/>
+                </cashSettlementValuationDate>
+                <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                  <adjustableDates>
+                    <unadjustedDate>2017-11-08</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>GBLO</businessCenter>
+                        <businessCenter>USNY</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </cashSettlementPaymentDate>
+                <cashPriceMethod>
+                  <cashSettlementCurrency>USD</cashSettlementCurrency>
+                  <quotationRateType>Mid</quotationRateType>
+                </cashPriceMethod>
+              </cashSettlement>
+            </optionalEarlyTermination>
+          </earlyTerminationProvision>
+        </swap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+      <swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>10</periodMultiplier>
+          <period>Y</period>
+        </swBreakFirstDate>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>D9773582611611E25E94005056AA00F1</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-18T02:29:14Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>brid: _broker_tradeid_, File: o_BASIS_USD_6_AND_9_BREAK_5_AND_5</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-18T02:29:22Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>_broker_tradeid_</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>USD</currency>
+      <amount>10000</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+
