@@ -1,0 +1,12 @@
+<PrivateData>
+<swPrivateTradeId>7861237861236</swPrivateTradeId>
+	<swTradingBookId>Book1</swTradingBookId>
+<swFloatingCurrentNotional>
+<swAmount>44.99</swAmount>
+<swCurrency>USD</swCurrency>
+</swFloatingCurrentNotional>
+<swFixedCurrentNotional>
+<swAmount>99</swAmount>
+<swCurrency>USD</swCurrency>
+</swFixedCurrentNotional>
+</PrivateData>

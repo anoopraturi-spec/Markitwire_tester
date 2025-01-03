@@ -1,0 +1,269 @@
+<SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd">
+	<swLongFormTrade>
+		<swOriginatorPartyReference href="partyA"/>
+		<swStructuredTradeDetails>
+			<swProductType>Cross Currency IRS</swProductType>
+			<FpML version="4-2" xsi:type="DataDocument">
+				<trade>
+					<tradeHeader>
+						<partyTradeIdentifier>
+							<partyReference href="partyA"/>
+							<tradeId tradeIdScheme="http://ibml.jpmorgan.com/coding-scheme/message-id/dart-emea">E95970520</tradeId>
+							<linkId id="ebc-id" linkIdScheme="http://ebc.jpmorgan.com/rfq-id">SONE-REG-1d0c6420b8aa4d98bcac63be9f20cf51-01</linkId>
+							<linkId linkIdScheme="http://ibml.jpmorgan.com/coding-scheme/link-id/dart-emea">http://dart.uk.jpmorgan.com/dart-spdm-emea/aqua/print/deal/95970520</linkId>
+						</partyTradeIdentifier>
+						<partyTradeIdentifier>
+							<partyReference href="partyB"/>
+							<tradeId tradeIdScheme="http://ibml.jpmorgan.com/coding-scheme/message-id/dart-emea">E95970520</tradeId>
+						</partyTradeIdentifier>
+						<partyTradeIdentifier>
+							<partyReference href="partyA"/>
+							<tradeId tradeIdScheme="DART-EMEA">E95970520</tradeId>
+						</partyTradeIdentifier>
+						<tradeDate>2014-07-28</tradeDate>
+					</tradeHeader>
+					<swap xmlns:ibml="http://ibml.jpmorgan.com/2005">
+						<swapStream id="fixedLeg">
+							<payerPartyReference href="partyB"/>
+							<receiverPartyReference href="partyA"/>
+							<calculationPeriodDates id="fixed_CalcPeriodDates_Stream02">
+								<effectiveDate>
+									<unadjustedDate>2014-07-26</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NONE</businessDayConvention>
+									</dateAdjustments>
+								</effectiveDate>
+								<terminationDate>
+									<unadjustedDate>2026-01-26</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NONE</businessDayConvention>
+									</dateAdjustments>
+								</terminationDate>
+								<calculationPeriodDatesAdjustments>
+									<businessDayConvention>NONE</businessDayConvention>
+								</calculationPeriodDatesAdjustments>
+								<firstPeriodStartDate>
+									<unadjustedDate>2014-07-26</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>FOLLOWING</businessDayConvention>
+										<businessCenters>
+											<businessCenter>GBLO</businessCenter>
+											<businessCenter>JPTO</businessCenter>
+										</businessCenters>
+									</dateAdjustments>
+								</firstPeriodStartDate>
+								<firstRegularPeriodStartDate>2015-01-26</firstRegularPeriodStartDate>
+								<calculationPeriodFrequency>
+									<periodMultiplier>6</periodMultiplier>
+									<period>M</period>
+									<rollConvention>26</rollConvention>
+								</calculationPeriodFrequency>
+							</calculationPeriodDates>
+							<paymentDates id="fixed_PaymentDates_Stream02">
+								<calculationPeriodDatesReference href="fixed_CalcPeriodDates_Stream02"/>
+								<paymentFrequency>
+									<periodMultiplier>6</periodMultiplier>
+									<period>M</period>
+								</paymentFrequency>
+								<firstPaymentDate>2015-01-26</firstPaymentDate>
+								<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+								<paymentDatesAdjustments>
+									<businessDayConvention>FOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+										<businessCenter>JPTO</businessCenter>
+									</businessCenters>
+								</paymentDatesAdjustments>
+							</paymentDates>
+							<calculationPeriodAmount>
+								<calculation>
+									<notionalSchedule id="fixed_Notional_Stream02">
+										<notionalStepSchedule>
+											<initialValue>2000000000.00</initialValue>
+											<currency>JPY</currency>
+										</notionalStepSchedule>
+									</notionalSchedule>
+									<fixedRateSchedule>
+										<initialValue>0.01900000</initialValue>
+									</fixedRateSchedule>
+									<dayCountFraction>30/360</dayCountFraction>
+								</calculation>
+							</calculationPeriodAmount>
+							<principalExchanges>
+								<initialExchange>true</initialExchange>
+								<finalExchange>true</finalExchange>
+								<intermediateExchange>false</intermediateExchange>
+							</principalExchanges>
+						</swapStream>
+						<swapStream id="floatingLeg">
+							<payerPartyReference href="partyA"/>
+							<receiverPartyReference href="partyB"/>
+							<calculationPeriodDates id="float_CalcPeriodDates_Stream01">
+								<effectiveDate>
+									<unadjustedDate>2014-07-31</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>NONE</businessDayConvention>
+									</dateAdjustments>
+								</effectiveDate>
+								<terminationDate>
+									<unadjustedDate>2026-01-26</unadjustedDate>
+									<dateAdjustments>
+										<businessDayConvention>MODFOLLOWING</businessDayConvention>
+										<businessCenters>
+											<businessCenter>GBLO</businessCenter>
+											<businessCenter>JPTO</businessCenter>
+										</businessCenters>
+									</dateAdjustments>
+								</terminationDate>
+								<calculationPeriodDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+										<businessCenter>JPTO</businessCenter>
+									</businessCenters>
+								</calculationPeriodDatesAdjustments>
+								<firstRegularPeriodStartDate>2015-01-26</firstRegularPeriodStartDate>
+								<calculationPeriodFrequency>
+									<periodMultiplier>6</periodMultiplier>
+									<period>M</period>
+									<rollConvention>26</rollConvention>
+								</calculationPeriodFrequency>
+							</calculationPeriodDates>
+							<paymentDates id="float_PaymentDates_Stream01">
+								<calculationPeriodDatesReference href="float_CalcPeriodDates_Stream01"/>
+								<paymentFrequency>
+									<periodMultiplier>6</periodMultiplier>
+									<period>M</period>
+								</paymentFrequency>
+								<firstPaymentDate>2015-01-26</firstPaymentDate>
+								<payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+								<paymentDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+										<businessCenter>JPTO</businessCenter>
+									</businessCenters>
+								</paymentDatesAdjustments>
+							</paymentDates>
+							<resetDates id="float_ResetDates_Stream01">
+								<calculationPeriodDatesReference href="float_CalcPeriodDates_Stream01"/>
+								<resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+								<fixingDates>
+									<periodMultiplier>0</periodMultiplier>
+									<period>D</period>
+									<businessDayConvention>PRECEDING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+									</businessCenters>
+									<dateRelativeTo href="float_ResetDates_Stream01"/>
+								</fixingDates>
+								<resetFrequency>
+									<periodMultiplier>6</periodMultiplier>
+									<period>M</period>
+								</resetFrequency>
+								<resetDatesAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+									</businessCenters>
+								</resetDatesAdjustments>
+							</resetDates>
+							<calculationPeriodAmount>
+								<calculation>
+									<notionalSchedule id="float_Notional_Stream01">
+										<notionalStepSchedule>
+											<initialValue>11564277.00</initialValue>
+											<currency>GBP</currency>
+										</notionalStepSchedule>
+									</notionalSchedule>
+									<floatingRateCalculation>
+										<floatingRateIndex>GBP-LIBOR-BBA</floatingRateIndex>
+										<indexTenor>
+											<periodMultiplier>6</periodMultiplier>
+											<period>M</period>
+										</indexTenor>
+										<spreadSchedule>
+											<initialValue>0.0042500</initialValue>
+										</spreadSchedule>
+									</floatingRateCalculation>
+									<dayCountFraction>ACT/365.FIXED</dayCountFraction>
+								</calculation>
+							</calculationPeriodAmount>
+							<stubCalculationPeriodAmount>
+								<calculationPeriodDatesReference href="float_CalcPeriodDates_Stream01"/>
+								<initialStub>
+									<floatingRate>
+										<floatingRateIndex>GBP-LIBOR-BBA</floatingRateIndex>
+										<indexTenor>
+											<periodMultiplier>3</periodMultiplier>
+											<period>M</period>
+										</indexTenor>
+									</floatingRate>
+									<floatingRate>
+										<floatingRateIndex>GBP-LIBOR-BBA</floatingRateIndex>
+										<indexTenor>
+											<periodMultiplier>6</periodMultiplier>
+											<period>M</period>
+										</indexTenor>
+									</floatingRate>
+								</initialStub>
+							</stubCalculationPeriodAmount>
+							<principalExchanges>
+								<initialExchange>true</initialExchange>
+								<finalExchange>true</finalExchange>
+								<intermediateExchange>false</intermediateExchange>
+							</principalExchanges>
+						</swapStream>
+						<additionalPayment>
+							<payerPartyReference href="partyA"/>
+							<receiverPartyReference href="partyB"/>
+							<paymentAmount>
+								<currency>JPY</currency>
+								<amount>269320548</amount>
+							</paymentAmount>
+							<paymentDate>
+								<unadjustedDate>2014-07-31</unadjustedDate>
+								<dateAdjustments>
+									<businessDayConvention>MODFOLLOWING</businessDayConvention>
+									<businessCenters>
+										<businessCenter>GBLO</businessCenter>
+										<businessCenter>JPTO</businessCenter>
+									</businessCenters>
+								</dateAdjustments>
+							</paymentDate>
+							<paymentType>UpfrontFee</paymentType>
+						</additionalPayment>
+					</swap>
+					<documentation>
+						<masterAgreement>
+							<masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+						</masterAgreement>
+					</documentation>
+				</trade>
+				<party id="partyA">
+        <partyId>VPC110BKLEA1</partyId>
+        <partyName>VPC110bklegalpartyAA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VPC110BKLEB1</partyId>
+        <partyName>VPC110bklegalpartyAB1</partyName>
+      </party>
+      
+			</FpML>
+			<swExtendedTradeDetails>
+				<swTradeHeader>
+					<swManualConfirmationRequired>false</swManualConfirmationRequired>
+					<swClearingNotRequired>true</swClearingNotRequired>
+					<swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+					
+				</swTradeHeader>
+				<swStub>
+					<swStubPosition>Start</swStubPosition>
+					<swStubLength href="fixedLeg">Short</swStubLength>
+					<swStubLength href="floatingLeg">Short</swStubLength>
+				</swStub>
+			</swExtendedTradeDetails>
+		</swStructuredTradeDetails>
+	</swLongFormTrade>
+	
+</SWDML>
