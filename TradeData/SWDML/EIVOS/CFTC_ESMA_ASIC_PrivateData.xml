@@ -1,0 +1,85 @@
+<PrivateData>
+	<swPrivateTradeId>PartyB</swPrivateTradeId>
+	<swTradingBookId>Book1</swTradingBookId>
+	 <swOriginatingEvent>PortfolioCompression</swOriginatingEvent>
+	<swPriceFormingEvent>true</swPriceFormingEvent>
+	<!--swExecutionDateTime>2012-07-17T07:56:08Z</swExecutionDateTime-->
+	<!--swExecutionVenueType>SEF</swExecutionVenueType-->
+	<swBrokerLocation>USA</swBrokerLocation>
+	<swDeskLocation>USA</swDeskLocation>
+	<swTraderLocation>USA</swTraderLocation>
+	<swSalesLocation>CAN</swSalesLocation>
+	<!--swOffPlatformVerificationType>NonElectronic</swOffPlatformVerificationType-->
+	<!--swOffPlatformConfirmationType>Electronic</swOffPlatformConfirmationType>
+	<swOffPlatformConfirmedTimestamp>2012-07-17T07:56:08Z</swOffPlatformConfirmedTimestamp-->
+	<swNonStandardTerms>true</swNonStandardTerms>
+	<swCollateralized>OneWay</swCollateralized>
+	<!--swEventIdentifier>MWMV2</swEventIdentifier-->
+	<swDFReporting>
+    <swEndUserException>false</swEndUserException>
+    <swReportRT>Yes if RCP</swReportRT>
+	<swReportPET>Yes if DF</swReportPET>
+    <!--swReportLIFECYCLE>Yes if DF</swReportLIFECYCLE-->
+    <swReportCONF>Yes if DF</swReportCONF>
+	<!--CONF>Do Not Report</swReportCONF-->
+              <!--swBlockUSI>44</swBlockUSI>
+        <swBlockUSINamespace>101TESTACT</swBlockUSINamespace-->
+     <swRegulatoryReportable>true</swRegulatoryReportable> 
+  </swDFReporting>
+	<swESMAReporting>
+			<swObligatoryReporting>true</swObligatoryReporting>
+			<swReportPTC>Yes if ESMA</swReportPTC>
+			<swReportCONF>Yes if ESMA</swReportCONF>
+			<!--swReportPTC>Do Not Report</swReportPTC>
+			<swReportCONF>Do Not Report</swReportCONF-->
+									<swReportingTRs>
+				<swRoute1Destination>DTCCETR</swRoute1Destination>
+				<swRoute1Intermediary>DTCCGTR</swRoute1Intermediary>
+			</swReportingTRs>
+	</swESMAReporting>
+	<!--swMASReporting>
+			<swObligatoryReporting>true</swObligatoryReporting>
+			<swReportPTC>Yes if MAS</swReportPTC>
+			<swReportCONF>Yes if MAS</swReportCONF>
+									<swReportingTRs>
+				<swRoute1Destination>DTCCAUTR</swRoute1Destination>
+				<swRoute1Intermediary>DTCCGTR</swRoute1Intermediary>
+			</swReportingTRs>
+	</swMASReporting-->
+	<swASICReporting>
+			<swObligatoryReporting>true</swObligatoryReporting>
+			<swReportPTC>Yes if ASIC</swReportPTC>
+			<swReportCONF>Yes if ASIC</swReportCONF>
+									<swReportingTRs>
+				<swRoute1Destination>DTCCAUTR</swRoute1Destination>
+				<swRoute1Intermediary>DTCCGTR</swRoute1Intermediary>
+			</swReportingTRs>
+	</swASICReporting>
+	   <!--swCANReporting-->
+ 
+					<!--swRegulatoryReportable>true</swRegulatoryReportable--> 
+					<!--swReportRT>Yes if RCP</swReportRT-->
+					<!--swReportPTC>Do Not Report</swReportPTC>
+		  		    <swReportCONF>Do Not Report</swReportCONF-->
+					<!--swReportingTRs>
+				<swRoute1Destination>DTCCCTR</swRoute1Destination>
+				<swRoute1Intermediary>DTCCGTR</swRoute1Intermediary>
+			</swReportingTRs-->
+					<!--swPriorUTI>44</swPriorUTI>
+		        <swPriorUTINamespace>101TESTACT</swPriorUTINamespace>
+					<swBlockUTI>44</swBlockUTI>
+		        <swBlockUTINamespace>101TESTACT</swBlockUTINamespace-->
+				 		     
+  <!--/swCANReporting-->
+	
+	<!--swJFSAReporting>
+		<swObligatoryReporting>true</swObligatoryReporting>
+		<swReportPTC>Yes if JFSA</swReportPTC>
+		<swReportCONF>Yes if JFSA</swReportCONF>
+		<swReportingTRs>
+			<swRoute1Destination>JTR</swRoute1Destination>
+			<swRoute1Intermediary>DTCCGTR</swRoute1Intermediary>
+		</swReportingTRs>
+	</swJFSAReporting-->
+	
+</PrivateData>
