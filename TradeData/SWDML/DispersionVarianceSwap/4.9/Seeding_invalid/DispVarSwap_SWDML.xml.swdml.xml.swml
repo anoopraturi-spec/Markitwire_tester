@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>12345</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2000-01-01T00:00:00Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SW</swParticipantId>
+        <partyReference href="partyA"/>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>METRO</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Dispersion Variance Swap</swProductType>
+    <swTemplateName>European Master VAR DISP</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">12345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">12345</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-03-22</tradeDate>
+        </tradeHeader>
+        <varianceSwapTransactionSupplement>
+          <varianceLeg>
+            <legIdentifier>
+              <legId legIdScheme="http://www.SwapsWire.com/spec/2009/leg-id">0</legId>
+              <version>1</version>
+            </legIdentifier>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.AEX</instrumentId>
+                  <description>Made up equity name</description>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">NYS</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">AEX</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>EUR</settlementCurrency>
+            <valuation>
+              <valuationDate id="valuationDate">
+                <adjustableDate>
+                  <unadjustedDate>2011-08-19</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </valuation>
+            <amount>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-03-22</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <expectedN>369</expectedN>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>1348.92</amount>
+                </varianceAmount>
+                <varianceStrikePrice>30.9136</varianceStrikePrice>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>15000</vegaNotionalAmount>
+              </variance>
+            </amount>
+          </varianceLeg>
+          <varianceLeg>
+            <legIdentifier>
+              <legId legIdScheme="http://www.SwapsWire.com/spec/2009/leg-id">1</legId>
+              <version>1</version>
+            </legIdentifier>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BMWG.S</instrumentId>
+                  <description>BMW ORD</description>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">SWX</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">EUX</relatedExchangeId>
+                </equity>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>EUR</settlementCurrency>
+            <valuation/>
+            <amount>
+              <allDividends>false</allDividends>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <expectedN>369</expectedN>
+                <varianceAmount>
+                  <currency>CHF</currency>
+                  <amount>748.5</amount>
+                </varianceAmount>
+                <varianceStrikePrice>44.6224</varianceStrikePrice>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>10000</vegaNotionalAmount>
+              </variance>
+            </amount>
+          </varianceLeg>
+          <multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback>
+        </varianceSwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007DispersionVarianceSwapEuropean</masterConfirmationType>
+            <masterConfirmationDate>9999-01-01</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>BIC1</partyId>
+        <partyName>SwapsWire Ltd (LE)</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>METRO123</partyId>
+        <partyName>Metro Bank Ltd</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDispersionVarianceSwapDetails>
+        <swLegComponentDetails id="0">
+          <volatilityStrikePrice>5.56</volatilityStrikePrice>
+          <swExpectedNOverride>false</swExpectedNOverride>
+        </swLegComponentDetails>
+        <swLegComponentDetails id="1">
+          <volatilityStrikePrice>6.68</volatilityStrikePrice>
+          <swExpectedNOverride>false</swExpectedNOverride>
+          <swComponentWeighting>100</swComponentWeighting>
+        </swLegComponentDetails>
+      </swDispersionVarianceSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>BookX</swTradingBookId>
+  </swPrivateData>
+</SWML>

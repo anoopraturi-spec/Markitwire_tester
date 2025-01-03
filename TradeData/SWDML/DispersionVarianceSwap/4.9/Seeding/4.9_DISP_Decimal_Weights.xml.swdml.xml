@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Dispersion Variance Swap</swProductType><FpML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1355345</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1355345</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-06-01</tradeDate>
+        </tradeHeader><varianceSwapTransactionSupplement><varianceLeg><legIdentifier>
+              <legId legIdScheme="http://www.SwapsWire.com/spec/2009/leg-id">0</legId>
+              <version>1</version>
+            </legIdentifier><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.AEX</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">AEX</relatedExchangeId></index></singleUnderlyer></underlyer><settlementType>Cash</settlementType><settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>EUR</settlementCurrency><valuation>
+              <valuationDate id="valuationDate">
+                <adjustableDate>
+                  <unadjustedDate>2009-07-03</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </valuation><amount>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-06-01</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <expectedN>24</expectedN>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>51331.42</amount>
+                </varianceAmount>
+                <varianceStrikePrice>3025</varianceStrikePrice>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.5</unadjustedVarianceCap>
+                <vegaNotionalAmount>5646456</vegaNotionalAmount>
+              </variance>
+            </amount></varianceLeg><varianceLeg><legIdentifier>
+              <legId legIdScheme="http://www.SwapsWire.com/spec/2009/leg-id">1</legId>
+              <version>1</version>
+            </legIdentifier><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">ADN.L</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId></equity></singleUnderlyer></underlyer><settlementType>Cash</settlementType><settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>EUR</settlementCurrency><valuation/><amount>
+              <allDividends>false</allDividends>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <expectedN>24</expectedN>
+                <varianceAmount>
+                  <currency>GBP</currency>
+                  <amount>513.24</amount>
+                </varianceAmount>
+                <varianceStrikePrice>3025</varianceStrikePrice>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>56456</vegaNotionalAmount>
+              </variance>
+            </amount></varianceLeg><varianceLeg><legIdentifier>
+              <legId legIdScheme="http://www.SwapsWire.com/spec/2009/leg-id">2</legId>
+              <version>1</version>
+            </legIdentifier><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><underlyer><singleUnderlyer><equity><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">S3157.MC</instrumentId><relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">MRV</relatedExchangeId></equity></singleUnderlyer></underlyer><settlementType>Cash</settlementType><settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate><settlementCurrency>EUR</settlementCurrency><valuation/><amount>
+              <allDividends>false</allDividends>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <expectedN>24</expectedN>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>103.73</amount>
+                </varianceAmount>
+                <varianceStrikePrice>484</varianceStrikePrice>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>4564</vegaNotionalAmount>
+              </variance>
+            </amount></varianceLeg><multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback></varianceSwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007DispersionVarianceSwapEuropean</masterConfirmationType>
+            <masterConfirmationDate>2009-05-21</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>DWS072BKLEB1</partyId>
+        <partyName>SWDWS072bklegalentityB1</partyName>
+      </party><party id="partyB">
+        <partyId>DWS072BKLEC1</partyId>
+        <partyName>SWDWS072bklegalentityC1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swDispersionVarianceSwapDetails><swLegComponentDetails id="0">
+          <volatilityStrikePrice>55</volatilityStrikePrice>
+          <swExpectedNOverride>false</swExpectedNOverride>
+        </swLegComponentDetails><swLegComponentDetails id="1">
+          <volatilityStrikePrice>55</volatilityStrikePrice>
+          <swExpectedNOverride>false</swExpectedNOverride>
+          <swComponentWeighting>51.50</swComponentWeighting>
+        </swLegComponentDetails><swLegComponentDetails id="2">
+          <volatilityStrikePrice>22</volatilityStrikePrice>
+          <swExpectedNOverride>false</swExpectedNOverride>
+          <swComponentWeighting>48.50</swComponentWeighting>
+        </swLegComponentDetails></swDispersionVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
