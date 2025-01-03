@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- ROBOT: STORM_BS_CAD_036--><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swStructuredTradeDetails><swProductType>Single Currency Basis Swap</swProductType><FpML version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1749041</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1749041</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-12-07</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-07</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2054-04-07</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <firstRegularPeriodStartDate>2010-01-07</firstRegularPeriodStartDate>
+              <stubPeriodType>ShortInitial</stubPeriodType>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>7</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegShort">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPaymentDate>2010-04-07</firstPaymentDate>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDaysOffset>
+                <periodMultiplier>-99</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>-99</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLegResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>123456789</initialValue>
+                    <currency>CAD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>CAD-BA-CDOR</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                  <spreadSchedule>
+                    <initialValue>-0.0001</initialValue>
+                  </spreadSchedule>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                <compoundingMethod>Flat</compoundingMethod>
+              </calculation>
+            </calculationPeriodAmount>
+            <stubCalculationPeriodAmount>
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <initialStub>
+                <floatingRate>
+                  <floatingRateIndex>CAD-BA-CDOR</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRate>
+              </initialStub>
+            </stubCalculationPeriodAmount>
+          </swapStream>
+          <swapStream id="floatingLeg2">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLeg2CalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-12-07</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2054-04-07</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <firstRegularPeriodStartDate>2010-01-07</firstRegularPeriodStartDate>
+              <stubPeriodType>ShortInitial</stubPeriodType>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>7</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLeg2Short">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>6</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPaymentDate>2010-04-07</firstPaymentDate>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDaysOffset>
+                <periodMultiplier>-99</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLeg2ResetDates">
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>-99</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+                <businessDayConvention>NONE</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLeg2ResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>123456789</initialValue>
+                    <currency>CAD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>CAD-BA-CDOR</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                  <spreadSchedule>
+                    <initialValue>-0.0001</initialValue>
+                  </spreadSchedule>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+                <compoundingMethod>Flat</compoundingMethod>
+              </calculation>
+            </calculationPeriodAmount>
+            <stubCalculationPeriodAmount>
+              <calculationPeriodDatesReference href="floatingLeg2CalcPeriodDates"/>
+              <initialStub>
+                <floatingRate>
+                  <floatingRateIndex>CAD-BA-CDOR</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRate>
+              </initialStub>
+            </stubCalculationPeriodAmount>
+          </swapStream>
+          <earlyTerminationProvision>
+            <optionalEarlyTermination>
+              <singlePartyOption>
+                <buyerPartyReference href="partyB"/>
+                <sellerPartyReference href="partyA"/>
+              </singlePartyOption>
+              <bermudaExercise>
+                <bermudaExerciseDates>
+                  <relativeDates>
+                    <periodMultiplier>-99</periodMultiplier>
+                    <period>D</period>
+                    <dayType>Business</dayType>
+                    <businessDayConvention>NONE</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                      <businessCenter>CATO</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="cashSettlementPaymentDate"/>
+                  </relativeDates>
+                </bermudaExerciseDates>
+                <earliestExerciseTime>
+                  <hourMinuteTime>14:00:00</hourMinuteTime>
+                  <businessCenter>EUTA</businessCenter>
+                </earliestExerciseTime>
+                <latestExerciseTime>
+                  <hourMinuteTime>14:00:00</hourMinuteTime>
+                  <businessCenter>EUTA</businessCenter>
+                </latestExerciseTime>
+                <expirationTime>
+                  <hourMinuteTime>14:00:00</hourMinuteTime>
+                  <businessCenter>EUTA</businessCenter>
+                </expirationTime>
+              </bermudaExercise>
+              <followUpConfirmation>false</followUpConfirmation>
+              <calculationAgent>
+                <calculationAgentParty>NonExercisingParty</calculationAgentParty>
+              </calculationAgent>
+              <cashSettlement>
+                <cashSettlementValuationTime>
+                  <hourMinuteTime>14:00:00</hourMinuteTime>
+                  <businessCenter>EUTA</businessCenter>
+                </cashSettlementValuationTime>
+                <cashSettlementValuationDate>
+                  <periodMultiplier>-99</periodMultiplier>
+                  <period>D</period>
+                  <dayType>Business</dayType>
+                  <businessDayConvention>NONE</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                  <dateRelativeTo href="cashSettlementPaymentDate"/>
+                </cashSettlementValuationDate>
+                <cashSettlementPaymentDate id="cashSettlementPaymentDate">
+                  <adjustableDates>
+                    <unadjustedDate>2009-12-08</unadjustedDate>
+                    <unadjustedDate>2014-12-08</unadjustedDate>
+                    <unadjustedDate>2019-12-08</unadjustedDate>
+                    <unadjustedDate>2024-12-08</unadjustedDate>
+                    <unadjustedDate>2029-12-08</unadjustedDate>
+                    <unadjustedDate>2034-12-08</unadjustedDate>
+                    <unadjustedDate>2039-12-08</unadjustedDate>
+                    <unadjustedDate>2044-12-08</unadjustedDate>
+                    <unadjustedDate>2049-12-08</unadjustedDate>
+                    <dateAdjustments>
+                      <businessDayConvention>FOLLOWING</businessDayConvention>
+                      <businessCenters>
+                        <businessCenter>EUTA</businessCenter>
+                        <businessCenter>CATO</businessCenter>
+                      </businessCenters>
+                    </dateAdjustments>
+                  </adjustableDates>
+                </cashSettlementPaymentDate>
+                <cashPriceMethod>
+                  <cashSettlementCurrency>CAD</cashSettlementCurrency>
+                  <quotationRateType>Ask</quotationRateType>
+                </cashPriceMethod>
+              </cashSettlement>
+            </optionalEarlyTermination>
+          </earlyTerminationProvision>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>KRW</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>KRW</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>KRW</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>KRW</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>KRW</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+          <additionalPayment>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>KRW</currency>
+              <amount>999999999999.99</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-12-08</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>EUTA</businessCenter>
+                  <businessCenter>CATO</businessCenter>
+                </businessCenters>
+              </dateAdjustments>
+            </paymentDate>
+            <paymentType>UnclassifiedFee</paymentType>
+          </additionalPayment>
+        </swap>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentDetail>
+              <adjustablePaymentDate>
+                <unadjustedDate>2009-12-08</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>PRECEDING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>EUTA</businessCenter>
+                    <businessCenter>CATO</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustablePaymentDate>
+              <paymentAmount>
+                <currency>KRW</currency>
+                <amount>100</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM55BKLEA1</partyId>
+        <partyName>VM55bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM55BKLEB1</partyId>
+        <partyName>VM55bklegalentityB1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader><swStub><swStubPosition>Start</swStubPosition><swStubLength href="floatingLeg">Short</swStubLength><swStubLength href="floatingLeg2">Short</swStubLength></swStub><swEarlyTerminationProvision>
+        <swBreakFirstDate>
+          <periodMultiplier>1</periodMultiplier>
+          <period>D</period>
+        </swBreakFirstDate>
+        <swBreakFrequency>
+          <periodMultiplier>5</periodMultiplier>
+          <period>Y</period>
+        </swBreakFrequency>
+        <swBreakCalculationMethod>ISDA Standard Method</swBreakCalculationMethod>
+      </swEarlyTerminationProvision></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

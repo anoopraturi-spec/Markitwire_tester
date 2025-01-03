@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?><SWDML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fpml="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swdml-ird-main-4-2.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/>
+  <swStructuredTradeDetails>
+    <swProductType xmlns="http://www.fpml.org/2005/FpML-4-2">SingleCurrencyInterestRateSwap</swProductType>
+    
+    
+    
+    <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" version="4-2" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2007-02-22</tradeDate>
+        </tradeHeader>
+                
+        
+        <swap>
+          <swapStream id="floatingLeg"><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2007-02-23</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2012-02-23</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>USNY</businessCenter>
+                    <businessCenter>KRSE</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                  <businessCenter>KRSE</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>23</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates><paymentDates>
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                  <businessCenter>KRSE</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
+              
+              <fixingDates><periodMultiplier>-1</periodMultiplier><period>D</period><dayType>Business</dayType><businessDayConvention>NONE</businessDayConvention><businessCenters>
+                  <businessCenter>KRSE</businessCenter>
+                </businessCenters><dateRelativeTo href="floatingLegResetDates"/></fixingDates>
+              
+              <resetFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                  <businessCenter>KRSE</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+<calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>100000000.0</initialValue>
+                    <currency>KRW</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>KRW-CD-KSDA-Bloomberg</floatingRateIndex>
+                  <indexTenor>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>M</period>
+                  </indexTenor>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount></swapStream><swapStream id="fixedLeg"><payerPartyReference href="partyA"/><receiverPartyReference href="partyB"/><calculationPeriodDates id="fixedLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2007-02-23</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2012-02-23</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>USNY</businessCenter>
+                    <businessCenter>KRSE</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                  <businessCenter>KRSE</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+                <rollConvention>23</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates><paymentDates>
+              <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                  <businessCenter>KRSE</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates><calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>100000000.0</initialValue>
+                    <currency>KRW</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.05</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount></swapStream>
+          
+          
+          
+        </swap>
+        
+        
+	
+          <documentation>
+            <masterAgreement>
+              <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+            </masterAgreement>
+          </documentation>
+        
+      </trade>
+      
+        <party id="partyA">
+					<partyId>_recip1_pid_</partyId>
+					<partyName>_recip1_pname_</partyName>
+				</party>
+				<party id="partyB">
+					<partyId>_recip2_pid_</partyId>
+					<partyName>_recip2_pname_</partyName>
+				</party>
+      
+    </FpML>
+
+    
+    <swExtendedTradeDetails>
+      
+    <swTradeHeader>
+      <swManualConfirmationRequired xmlns="http://www.fpml.org/2005/FpML-4-2">false</swManualConfirmationRequired>
+      <swClearingNotRequired xmlns="http://www.fpml.org/2005/FpML-4-2">false</swClearingNotRequired>
+      <swStandardSettlementInstructions xmlns="http://www.fpml.org/2005/FpML-4-2">true</swStandardSettlementInstructions>
+      
+    </swTradeHeader>
+
+      
+      
+      
+      
+      
+      
+      
+      
+    </swExtendedTradeDetails>
+
+  </swStructuredTradeDetails>
+</swLongFormTrade></SWDML>
