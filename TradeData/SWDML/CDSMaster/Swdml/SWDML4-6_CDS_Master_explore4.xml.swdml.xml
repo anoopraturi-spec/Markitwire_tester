@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-cd-main-4-6.xsd">
+  <swLongFormTrade>
+    <swOriginatorPartyReference href="partyA"/>
+    <swStructuredTradeDetails>
+      <swProductType>CDS Master</swProductType>
+      <FpML version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+        <trade>
+          <tradeHeader>
+            <partyTradeIdentifier>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1370926</tradeId>
+            </partyTradeIdentifier>
+            <partyTradeIdentifier>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">1370926</tradeId>
+            </partyTradeIdentifier>
+            <tradeDate>2009-06-08</tradeDate>
+          </tradeHeader>
+          <creditDefaultSwap>
+            <generalTerms>
+              <effectiveDate>
+                <unadjustedDate>2009-06-09</unadjustedDate>
+              </effectiveDate>
+              <scheduledTerminationDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-06-20</unadjustedDate>
+                </adjustableDate>
+              </scheduledTerminationDate>
+              <sellerPartyReference href="partyA"/>
+              <buyerPartyReference href="partyB"/>
+              <referenceInformation>
+                <referenceEntity id="referenceEntity">
+                  <entityName>Baker Hughes Incorporated</entityName>
+                  <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">05C946</entityId>
+                </referenceEntity>
+                <noReferenceObligation/>
+              </referenceInformation>
+            </generalTerms>
+            <feeLeg>
+              <initialPayment>
+                <payerPartyReference href="partyB"/>
+                <receiverPartyReference href="partyA"/>
+                <paymentAmount>
+                  <currency>EUR</currency>
+                  <amount>1000000</amount>
+                </paymentAmount>
+              </initialPayment>
+              <periodicPayment>
+                <paymentFrequency>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>M</period>
+                </paymentFrequency>
+                <firstPeriodStartDate>2009-03-20</firstPeriodStartDate>
+                <firstPaymentDate>2009-06-20</firstPaymentDate>
+                <rollConvention>20</rollConvention>
+                <fixedAmountCalculation>
+                  <fixedRate>0.01</fixedRate>
+                </fixedAmountCalculation>
+              </periodicPayment>
+              <marketFixedRate>0.000067</marketFixedRate>
+              <initialPoints>0.00006</initialPoints>
+              <quotationStyle>TradedSpread</quotationStyle>
+            </feeLeg>
+            <protectionTerms>
+              <calculationAmount>
+                <currency>EUR</currency>
+                <amount>3000000</amount>
+              </calculationAmount>
+              <creditEvents>
+                <restructuring/>
+              </creditEvents>
+            </protectionTerms>
+          </creditDefaultSwap>
+          <documentation>
+            <masterConfirmation>
+              <masterConfirmationType masterConfirmationTypeScheme="http://www.fpml.org/spec/2004/master-confirmation-type-3-0">ISDA2003StandardCreditNorthAmerican</masterConfirmationType>
+              <masterConfirmationDate>2011-01-01</masterConfirmationDate>
+            </masterConfirmation>
+            <contractualSupplement>ISDA2003CreditMonolineInsurers2005</contractualSupplement>
+          </documentation>
+        </trade>
+        <party id="partyA">
+          <partyId>WS045BKLEA1</partyId>
+          <partyName>SWWS045bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>WS045BKLEB1</partyId>
+          <partyName>SWWS045bklegalentityB1</partyName>
+        </party>
+      </FpML>
+      <swExtendedTradeDetails>
+        <swTradeHeader>
+          <swManualConfirmationRequired>true</swManualConfirmationRequired>
+          <swClearingNotRequired>false</swClearingNotRequired>
+          <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        </swTradeHeader>
+      </swExtendedTradeDetails>
+    </swStructuredTradeDetails>
+  </swLongFormTrade>
+</SWDML>

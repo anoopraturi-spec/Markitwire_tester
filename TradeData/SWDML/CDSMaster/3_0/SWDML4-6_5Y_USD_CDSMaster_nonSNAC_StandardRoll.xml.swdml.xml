@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?><SWDML xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fpml="http://www.fpml.org/2009/FpML-4-6" version="4-6" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swdml-cd-main-4-6.xsd">
+<swLongFormTrade>
+<swOriginatorPartyReference href="partyA"/>
+  <swStructuredTradeDetails>
+    <swProductType xmlns="http://www.fpml.org/2009/FpML-4-6">CDS Master</swProductType>
+       
+    
+    <FpML xmlns="http://www.fpml.org/2009/FpML-4-6" version="4-6" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">_dealer_tradeid_</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-04-21</tradeDate>
+        </tradeHeader>
+                
+        
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2009-04-22</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2014-06-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>PCCW-HKT TELEPHONE LIMITED</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">Y4E82R</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US69319CAA27</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">Y4E82RAA9</instrumentId>
+                  <couponRate>0.0775</couponRate>
+                  <maturity>2011-11-15</maturity>
+                </bond>
+                <primaryObligor>
+                  <entityName>(Prospectus) PCCW-HKT Capital Limited</entityName>
+                </primaryObligor>
+                <guarantorReference href="referenceEntity"/>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+					
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <adjustablePaymentDate>2009-04-21</adjustablePaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>8000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPeriodStartDate>2009-04-23</firstPeriodStartDate> <!-- optional for non snac trades, maps to accr. start date on fixed payments tab -->
+              <firstPaymentDate>2009-06-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>10000000</amount>
+            </calculationAmount>
+            <creditEvents>
+              <restructuring/>
+            </creditEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType masterConfirmationTypeScheme="http://www.fpml.org/spec/2004/master-confirmation-type-3-0">ISDA2003CreditAsia</masterConfirmationType>
+            <masterConfirmationDate>2009-04-03</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+        
+      </trade>
+      
+        <party id="partyA">
+            <partyId>BIC1</partyId>
+            <partyName>SwapsWire Ltd (LE)</partyName>
+          </party>
+      
+        <party id="partyB">
+            <partyId>BIC1</partyId>
+            <partyName>SwapsWire Ltd (LE)</partyName>
+          </party>
+      
+    </FpML>
+  </swStructuredTradeDetails>
+</swLongFormTrade>
+</SWDML>
