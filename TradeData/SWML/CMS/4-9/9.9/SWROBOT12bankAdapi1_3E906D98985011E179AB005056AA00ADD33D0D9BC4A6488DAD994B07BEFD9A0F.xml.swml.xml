@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3300237</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-05-07T14:23:15Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWROBOT12BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SWROBOT12bankAdapi1</swUserId>
+        <swUserName>SWROBOT12bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWROBOT12BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>SWROBOT12BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SWROBOT12bankAds1</swUserId>
+        <swUserName>SWROBOT12bankAdealsink1</swUserName>
+      </swTrader>
+      <swTrader id="traderD">
+        <swParticipantId>SWROBOT12BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Master</swProductType>
+    <swTemplateName>CDS Master</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3300237</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3300237</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-02-21</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2012-02-22</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2017-03-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>ABN AMRO Australia Pty Limited</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">QQ029O</entityId>
+              </referenceEntity>
+              <noReferenceObligation/>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <adjustablePaymentDate>2012-02-24</adjustablePaymentDate>
+              <adjustedPaymentDate>2012-02-24</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>1000000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPeriodStartDate>2011-12-20</firstPeriodStartDate>
+              <firstPaymentDate>2012-03-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.01</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>10000000</amount>
+            </calculationAmount>
+            <creditEvents>
+              <restructuring/>
+            </creditEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgentBusinessCenter>GBLO</calculationAgentBusinessCenter>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType masterConfirmationTypeScheme="http://www.fpml.org/spec/2004/master-confirmation-type-3-0">ISDA2003StandardCreditAustraliaNewZealand</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT12BKLEA1</partyId>
+        <partyName>SWROBOT12bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT12BKLEB1</partyId>
+        <partyName>SWROBOT12bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>B0F59D63BD4B47F585CBB9BD17941268</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-07T14:23:15Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-07T14:23:16Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-07T14:23:24Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-07T14:23:27Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Withdrawn</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Withdrawn</swPrivateProcessState>
+    <swPrivateBookingState>Withdrawn</swPrivateBookingState>
+    <swPrivateTradeId>Testb</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>499</swSalesCredit>
+  </swPrivateData>
+</SWML>
+
