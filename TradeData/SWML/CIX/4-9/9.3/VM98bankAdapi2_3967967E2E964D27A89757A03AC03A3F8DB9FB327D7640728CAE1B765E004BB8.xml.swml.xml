@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3359962</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-11-23T05:35:59Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM98BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>VM98bankAdapi2</swUserId>
+        <swUserName>VM98bankAdealerapi2</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM98BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>VM98BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>VM98bankAdapi1</swUserId>
+        <swUserName>VM98bankAdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>CDX</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3359962</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3359962</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2011-10-17</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2010-03-22</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2015-06-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <indexReferenceInformation>
+              <indexName>CDX.EM.13</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BZAM4</indexId>
+              <indexAnnexDate>2010-03-22</indexAnnexDate>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <adjustablePaymentDate>2011-10-20</adjustablePaymentDate>
+              <adjustedPaymentDate>2011-10-20</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>1010000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>1000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <calculationAgentBusinessCenter>USNY</calculationAgentBusinessCenter>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2005-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">CDXEmergingMarkets</type>
+            <publicationDate>2009-03-19</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM98BKLEA1</partyId>
+        <partyName>VM98bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM98BKLEB1</partyId>
+        <partyName>VM98bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>2271C070B01A46CC876C1E781AE9FB49</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-23T05:35:59Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderC"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-23T05:35:59Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-23T05:36:06Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Transfer</swMessageStatus>
+        <swSenderReference href="traderC"/>
+        <swMessageText>Please Pick Up. Transferred by STU (VM98bankAdealerapi1) to VM98bankAdealerapi2.</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-23T05:36:13Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-00538452224F433CBD0CCDAAE1B76F2B</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

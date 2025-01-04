@@ -1,0 +1,420 @@
+<SWML version="4-9"
+      xmlns="http://www.fpml.org/2010/FpML-4-9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3389356</tradeId>
+    <swTradeVersionId>2</swTradeVersionId>
+    <swTradeVersionTimestamp>2014-05-15T05:18:22Z</swTradeVersionTimestamp>
+    <swTradeStatus>Clearing</swTradeStatus>
+    <swOriginatorPartyReference href="partyA" />
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>REG001BKA</swParticipantId>
+        <partyReference href="partyA" />
+        <swUserId>REG001bankAt13</swUserId>
+        <swUserName>REG001bankAtrader13</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>LCHSA</swParticipantId>
+        <partyReference href="partyB" />
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>REG001EUA</swParticipantId>
+        <partyReference href="partyC" />
+        <swUserName>REG001enduserAeutrader1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+    <swClearingParties>
+      <swClearingHouseId>BACPFRPPE</swClearingHouseId>
+      <swClearingParty>
+        <partyReference href="partyA" />
+        <swClearingMember>true</swClearingMember>
+      </swClearingParty>
+      <swClearingParty>
+        <partyReference href="partyB" />
+        <swClearingMember>false</swClearingMember>
+      </swClearingParty>
+      <swClearingParty>
+        <partyReference href="partyC" />
+        <swClearingMember>false</swClearingMember>
+      </swClearingParty>
+    </swClearingParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>ITRAXX-European</swTemplateName>
+    <FpML version="4-9"
+          xmlns="http://www.fpml.org/2010/FpML-4-9"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd"
+          xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA" />
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3389356</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB" />
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3389356</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2014-05-15</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2007-09-20</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2017-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA" />
+            <buyerPartyReference href="partyB" />
+            <indexReferenceInformation>
+              <indexName>iTraxx Europe Crossover Series 28 Version 1</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I667KFM5</indexId>
+              <indexAnnexDate>2017-09-18</indexAnnexDate>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA" />
+              <receiverPartyReference href="partyB" />
+              <adjustablePaymentDate>2014-05-20</adjustablePaymentDate>
+              <adjustedPaymentDate>2014-05-20</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>22000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>EUR</currency>
+              <amount>25000007552</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA" />
+        </calculationAgent>
+        <calculationAgentBusinessCenter>GBLO</calculationAgentBusinessCenter>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyA" />
+            <receiverPartyReference href="partyB" />
+            <paymentDetail>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>2500000755.2</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2005-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions contractualDefinitionsScheme="http://www.fpml.org/coding-scheme/contractual-definitions">ISDA2014Credit</contractualDefinitions>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">iTraxxEurope</type>
+            <publicationDate>2005-09-01</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>REG001BKLEA3R</partyId>
+        <partyName>REG001bklegalentityA3_REP</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>BACPFRPPE</partyId>
+        <partyName>LCH.CLEARNET SA</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>REG001EULEA3R</partyId>
+        <partyName>REG001eulegalentityA3_REP</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+        <swAutoSendForClearing>true</swAutoSendForClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>ASIC</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+		 <swJurisdiction>CAN</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>true</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>ESMA</swJurisdiction>
+		  <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>FCA</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>HKMA</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB" />
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>MAS</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        </swMandatoryClearing>
+        <swClientClearing>true</swClientClearing>
+        <swClearingHouse>
+          <partyId>BACPFRPPE</partyId>
+          <partyName>LCH.CLEARNET SA</partyName>
+        </swClearingHouse>
+        <swOriginatingEvent swOriginatingEventScheme="http://www.markitwire.com/spec/2013/coding-scheme/originating-event">Trade</swOriginatingEvent>
+        <swOriginatingTradeId />
+        <swESMAClearingExemption>false</swESMAClearingExemption>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+    <swTradeEventReportingDetails>
+      <swReportingRegimeInformation>
+        <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction>
+        <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+        <swUniqueTransactionId>
+          <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">102K330514</swIssuer>
+          <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003389356</swTradeId>
+        </swUniqueTransactionId>
+        <swObligatoryReporting>true</swObligatoryReporting>
+        <swReportingCounterpartyReference href="partyA" />
+		<swReportTo>
+          <swPartyReference href="partyA" />
+          <swRoute>
+            <swDestination>DTCCSDR</swDestination>
+            <swIntermediary>DTCCGTR</swIntermediary>
+          </swRoute>
+        </swReportTo>
+        <swMandatoryClearingIndicator>true</swMandatoryClearingIndicator>
+      </swReportingRegimeInformation>
+      <swReportableProduct>
+        <swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">Credit</swPrimaryAssetClass>
+        <swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Credit:Index:iTraxx:iTraxxEurope</swProductId>
+		<swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/product-classification/iso10962">SCICCA</swProductId>
+      </swReportableProduct>
+	  <swBuyerPartyReference href="partyB" />
+      <swSellerPartyReference href="partyA" />
+      <swPriceNotation>
+        <swAmount>0.05</swAmount>
+        <swUnit unitScheme="http://www.markitwire.com/spec/2012/coding-scheme/price-quote-units">Percentage</swUnit>
+      </swPriceNotation>
+    </swTradeEventReportingDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>55C38B86DBF011E30D9E005056AA0045</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2014-05-15T05:18:22Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>ClearingInitiated</swMessageStatus>
+        <swSenderReference href="traderA" />
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2014-05-15T05:18:23Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>ClearingInitiated</swMessageStatus>
+        <swSenderReference href="traderC" />
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2014-05-15T05:19:15Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>ClearingRegistered</swMessageStatus>
+        <swSenderReference href="traderB" />
+        <swMessageText>Acceptpls</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2014-05-15T05:19:16Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderA" />
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA" />
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-D8EBAA9DF9B744628711AF9D1A</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>3000000</swSalesCredit>
+    <swClearing>
+      <swClearingTradeId>3389356_2_0</swClearingTradeId>
+    </swClearing>
+    <swClearingStatus>Acceptpls</swClearingStatus>
+    <swNettingString>DESK1</swNettingString>
+    <swPrivateTradeEventReportingDetails>
+      <swLifecycleEvent>Trade</swLifecycleEvent>
+      <swPriceFormingEvent>false</swPriceFormingEvent>
+      <swRegulatoryReportable>true</swRegulatoryReportable>
+      <swPartyTradeInformation>
+        <swRelatedBusinessUnit>
+          <swBusinessUnitReference href="branch" />
+          <swRole>Branch</swRole>
+        </swRelatedBusinessUnit>
+        <swTimestamps>
+          <swCleared>2014-05-15T05:19:15Z</swCleared>
+        </swTimestamps>
+        <swExecutionDateTime>2014-05-15T05:13:05Z</swExecutionDateTime>
+        <swNonStandardTerms>false</swNonStandardTerms>
+        <swCollateralizationType>Fully</swCollateralizationType>
+        <swExecutionVenueType executionVenueTypeScheme="http://www.fpml.org/coding-scheme/execution-venue-type">OffFacility</swExecutionVenueType>
+        <swConfirmationMethod confirmationMethodScheme="http://www.markitwire.com/spec/2012/coding-scheme/confirmation-method">Electronic</swConfirmationMethod>
+        <swCommercialActivity>false</swCommercialActivity>
+        <swTradingCapacity>Principal</swTradingCapacity>
+      </swPartyTradeInformation>
+      <swPartyReportingRegimeInformation>
+        <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction>
+        <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+        <swRelatedTradeId>
+          <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/cftc/issuer-identifier">102K330514</swIssuer>
+          <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE0000000000000003389356</swTradeId>
+          <swRelationshipType swRelatedTradeRelationshipTypeScheme="http://www.markitwire.com/spec/2012/coding-scheme/trade-relationship-type">PrivateUSI</swRelationshipType>
+        </swRelatedTradeId>
+        <swEndUserException>false</swEndUserException>
+        <swReportingSpecification>
+          <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">RT</swReportingPurpose>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
+        </swReportingSpecification>
+        <swReportingSpecification>
+          <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">PET</swReportingPurpose>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
+        </swReportingSpecification>
+      </swPartyReportingRegimeInformation>
+      <swClearedTradePrivateReportingDetails>
+        <swPartyTradeInformation>
+          <swTimestamps>
+            <swCleared>2014-05-15T05:19:15Z</swCleared>
+          </swTimestamps>
+          <swRelatedTradeId>
+            <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">0000452A</swIssuer>
+            <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE33893560000Z391</swTradeId>
+            <swRelationshipType swRelatedTradeRelationshipTypeScheme="http://www.markitwire.com/spec/2012/coding-scheme/trade-relationship-type">ClearedTradeUTI</swRelationshipType>
+          </swRelatedTradeId>
+        </swPartyTradeInformation>
+        <swPartyReportingRegimeInformation>
+          <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swJurisdiction>
+          <swObligatoryReporting>false</swObligatoryReporting>
+          <swReportingSpecification>
+            <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
+            <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          </swReportingSpecification>
+        </swPartyReportingRegimeInformation>
+        <swPartyReportingRegimeInformation>
+          <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">FCA</swJurisdiction>
+          <swObligatoryReporting>false</swObligatoryReporting>
+          <swReportingSpecification>
+            <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
+            <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          </swReportingSpecification>
+        </swPartyReportingRegimeInformation>
+        <swPartyReportingRegimeInformation>
+          <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">HKMA</swJurisdiction>
+          <swObligatoryReporting>false</swObligatoryReporting>
+          <swReportingSpecification>
+            <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
+            <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification" />
+          </swReportingSpecification>
+        </swPartyReportingRegimeInformation>
+        <swPartyReportingRegimeInformation>
+          <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">JFSA</swJurisdiction>
+          <swObligatoryReporting>false</swObligatoryReporting>
+          <swReportingSpecification>
+            <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
+            <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          </swReportingSpecification>
+        </swPartyReportingRegimeInformation>
+        <swPartyReportingRegimeInformation>
+          <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">MAS</swJurisdiction>
+          <swObligatoryReporting>false</swObligatoryReporting>
+          <swReportingSpecification>
+            <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
+            <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification" />
+          </swReportingSpecification>
+        </swPartyReportingRegimeInformation>
+        <swPartyReportingRegimeInformation>
+          <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ASIC</swJurisdiction>
+          <swObligatoryReporting>false</swObligatoryReporting>
+          <swReportingSpecification>
+            <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
+            <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification" />
+          </swReportingSpecification>
+        </swPartyReportingRegimeInformation>
+      </swClearedTradePrivateReportingDetails>
+      <swPartyExtension href="partyA">
+        <swBusinessUnit id="branch">
+          <swBusinessUnitId>Branch</swBusinessUnitId>
+          <swCountry countryScheme="http://www.fpml.org/ext/iso3166">GBR</swCountry>
+        </swBusinessUnit>
+      </swPartyExtension>
+    </swPrivateTradeEventReportingDetails>
+  </swPrivateData>
+</SWML>

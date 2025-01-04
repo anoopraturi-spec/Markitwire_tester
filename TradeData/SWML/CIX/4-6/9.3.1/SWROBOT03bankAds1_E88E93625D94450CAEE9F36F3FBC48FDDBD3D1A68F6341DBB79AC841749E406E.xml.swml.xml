@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-cd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3397702</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-02-12T10:16:25Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWROBOT03BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SWROBOT03bankAt11</swUserId>
+        <swUserName>SWROBOT03bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWROBOT03BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swAllocations>
+    <swAllocation>
+      <buyerPartyReference href="partyB"/>
+      <sellerPartyReference href="partyA"/>
+      <allocatedNotional>
+        <currency>USD</currency>
+        <amount>3120000</amount>
+      </allocatedNotional>
+      <independentAmount>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <paymentDetail>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>3000</amount>
+          </paymentAmount>
+        </paymentDetail>
+      </independentAmount>
+      <swPrivateTradeId>IntTradeID_CDSIndex010</swPrivateTradeId>
+      <swSalesCredit>19200</swSalesCredit>
+      <swUpfrontFee>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <swFeeAmount>
+          <currency>USD</currency>
+          <amount>13200</amount>
+        </swFeeAmount>
+      </swUpfrontFee>
+    </swAllocation>
+    <swAllocation>
+      <buyerPartyReference href="partyC"/>
+      <sellerPartyReference href="partyA"/>
+      <allocatedNotional>
+        <currency>USD</currency>
+        <amount>2080000</amount>
+      </allocatedNotional>
+      <independentAmount>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyC"/>
+        <paymentDetail>
+          <paymentAmount>
+            <currency>USD</currency>
+            <amount>3000</amount>
+          </paymentAmount>
+        </paymentDetail>
+      </independentAmount>
+      <swPrivateTradeId>IntTradeID_CDSIndex010</swPrivateTradeId>
+      <swSalesCredit>12800</swSalesCredit>
+      <swUpfrontFee>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyC"/>
+        <swFeeAmount>
+          <currency>USD</currency>
+          <amount>8800</amount>
+        </swFeeAmount>
+      </swUpfrontFee>
+    </swAllocation>
+  </swAllocations>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>CDX</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3397702</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3397702</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-12-10</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2005-04-14</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2010-06-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <indexReferenceInformation>
+              <indexName>Dow Jones CDX.NA.HY.4-V1</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BRAE0</indexId>
+              <indexAnnexDate>2005-04-08</indexAnnexDate>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <adjustablePaymentDate>2010-12-15</adjustablePaymentDate>
+              <adjustedPaymentDate>2010-12-15</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>22000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.036</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+            <marketFixedRate>0.0421</marketFixedRate>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>5200000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>6000</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2001-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">CDX</type>
+            <publicationDate>2008-03-01</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT03BKLEA1</partyId>
+        <partyName>SWROBOT03bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT03BKLEB1</partyId>
+        <partyName>SWROBOT03bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>ROBOT03BKLEB2</partyId>
+        <partyName>SWROBOT03bklegalentityB2</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>5CE423BED1B94A8A958A10ED7AAB98C5</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:16:25Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:16:26Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:17:50Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:18:07Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swMessageText>QTP Affirming Deal</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:18:08Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:21:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-02-12T10:21:11Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>IntTradeID_CDSIndex010</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>32000</swSalesCredit>
+    <swAdditionalField fieldName="Additional Field 1" sequence="1">CDSIndex - Sgl - Internal Field1</swAdditionalField>
+    <swAdditionalField fieldName="Additional Field 2" sequence="2">CDSIndex - Sgl - Internal Field2</swAdditionalField>
+    <swAdditionalField fieldName="Additional Field 3" sequence="3">CDSIndex - Sgl - Internal Field3</swAdditionalField>
+    <swAdditionalField fieldName="Additional Field 4" sequence="4">CDSIndex - Sgl - Internal Field4</swAdditionalField>
+    <swAdditionalField fieldName="Additional Field 5" sequence="5">CDSIndex - Sgl - Internal Field5</swAdditionalField>
+  </swPrivateData>
+</SWML>
+

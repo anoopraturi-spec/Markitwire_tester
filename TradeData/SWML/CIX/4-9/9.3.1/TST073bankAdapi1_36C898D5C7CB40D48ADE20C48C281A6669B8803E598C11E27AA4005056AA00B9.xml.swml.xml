@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3341622</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-01-08T12:10:38Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST073BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>TST073bankAdapi1</swUserId>
+        <swUserName>TST073bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST073BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>TST073BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>CDX</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3341622</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3341622</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2008-10-16</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2008-09-21</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2018-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <indexReferenceInformation>
+              <indexName>CDX.EM.10</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BZAJ1</indexId>
+              <indexAnnexDate>2008-10-02</indexAnnexDate>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <adjustablePaymentDate>2008-10-21</adjustablePaymentDate>
+              <adjustedPaymentDate>2008-10-21</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>1891314</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.036</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>10000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <calculationAgentBusinessCenter>USNY</calculationAgentBusinessCenter>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2006-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">CDXEmergingMarkets</type>
+            <publicationDate>2009-03-19</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST073BKLEA1</partyId>
+        <partyName>TST073bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST073BKLEB1</partyId>
+        <partyName>TST073bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>69C6E1D8598C11E27AA4005056AA00B9</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-08T12:10:38Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>brid: _broker_tradeid_, File: CDX_EM_SWBML_4_6</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-08T12:10:47Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-491918822BA54A9F9B13FBC94F214027</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>_broker_tradeid_</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>USD</currency>
+      <amount>10000</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+

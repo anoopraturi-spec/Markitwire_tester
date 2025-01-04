@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-4" xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4 swml-cd-main-4-4.xsd">
+  <swHeader>
+    <tradeId>3090707</tradeId>
+    <swTradeVersionId>2</swTradeVersionId>
+    <swTradeVersionTimestamp>2011-07-11T11:57:52Z</swTradeVersionTimestamp>
+    <swTradeStatus>Allocated</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VPC116BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>VPC116bankAdapi1</swUserId>
+        <swUserName>VPC116bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VPC116EUA</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserName>VPC116enduserAeutrader1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swAllocations>
+    <swAllocation>
+      <buyerPartyReference href="partyB"/>
+      <sellerPartyReference href="partyA"/>
+      <allocatedNotional>
+        <currency>USD</currency>
+        <amount>5000000</amount>
+      </allocatedNotional>
+      <swUpfrontFee>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <swFeeAmount>
+          <currency>USD</currency>
+          <amount>500</amount>
+        </swFeeAmount>
+      </swUpfrontFee>
+    </swAllocation>
+    <swAllocation>
+      <buyerPartyReference href="partyB"/>
+      <sellerPartyReference href="partyA"/>
+      <allocatedNotional>
+        <currency>USD</currency>
+        <amount>5000000</amount>
+      </allocatedNotional>
+      <swUpfrontFee>
+        <payerPartyReference href="partyA"/>
+        <receiverPartyReference href="partyB"/>
+        <swFeeAmount>
+          <currency>USD</currency>
+          <amount>500</amount>
+        </swFeeAmount>
+      </swUpfrontFee>
+    </swAllocation>
+  </swAllocations>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>CDX</swTemplateName>
+    <FpML version="4-4" xmlns="http://www.fpml.org/2007/FpML-4-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2007/FpML-4-4  fpml-main-4-4.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3090707</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3090707</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-01-16</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2006-09-28</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2009-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <indexReferenceInformation>
+              <indexName>Dow Jones CDX.NA.HY.7-V2</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65BRBG4</indexId>
+              <indexAnnexDate>2008-01-22</indexAnnexDate>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>1000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.0325</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+            <marketFixedRate>0.05</marketFixedRate>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>10000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType masterConfirmationTypeScheme="http://www.swapswire.com/spec/2004/master-confirmation-type-1-0">CDX.NA</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VPC116BKLEA1</partyId>
+        <partyName>VPC116bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VPC116EULEA1</partyId>
+        <partyName>VPC116eulegalentityA1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>013EC1DEABB511E021B2005056920178</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2011-07-11T11:57:52Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-07-11T11:57:55Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-07-11T11:57:55Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-07-11T11:57:56Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-07-11T11:57:57Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+  </swPrivateData>
+</SWML>
+

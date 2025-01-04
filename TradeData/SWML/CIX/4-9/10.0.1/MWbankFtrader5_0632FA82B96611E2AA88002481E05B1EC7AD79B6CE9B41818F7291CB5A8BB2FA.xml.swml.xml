@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>23110734</tradeId>
+    <swTradeVersionId>2</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-05-10T11:37:41Z</swTradeVersionTimestamp>
+    <swTradeStatus>Clearing</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>MWBANKF</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>MWbankFtrader5</swUserId>
+        <swUserName>MWbankFtrader5</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TESTICED2C</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>MWBANKE</swParticipantId>
+        <partyReference href="partyC"/>
+      </swTrader>
+    </swNegotiationParties>
+    <swClearingParties>
+      <swClearingHouseId>TBICD2CUS</swClearingHouseId>
+      <swClearingParty>
+        <partyReference href="partyA"/>
+        <swClearingMember>true</swClearingMember>
+      </swClearingParty>
+      <swClearingParty>
+        <partyReference href="partyB"/>
+        <swClearingMember>false</swClearingMember>
+      </swClearingParty>
+      <swClearingParty>
+        <partyReference href="partyC"/>
+        <swClearingMember>false</swClearingMember>
+      </swClearingParty>
+    </swClearingParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>CDX</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">23110734</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">23110734</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-05-11</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2008-03-21</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2013-06-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <indexReferenceInformation>
+              <indexName>CDX.NA.IG.HVOL.10-V1</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">2I65B3AO1</indexId>
+              <indexAnnexDate>2008-03-25</indexAnnexDate>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <adjustablePaymentDate>2013-05-15</adjustablePaymentDate>
+              <adjustedPaymentDate>2013-05-15</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>56</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.035</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>10000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2013-01-29</masterAgreementDate>
+          </masterAgreement>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">CDX</type>
+            <publicationDate>2011-01-31</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>MWBKLEF2</partyId>
+        <partyName>MWBKLegalentityF2</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TBICD2CUS</partyId>
+        <partyName>test_ICE Clear Credit (D2C)</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>MWBKLEE1</partyId>
+        <partyName>MWBKELegalentityE1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+        <swAutoSendForClearing>true</swAutoSendForClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swClientClearing>true</swClientClearing>
+        <swClearingHouse>
+          <partyId>TBICD2CUS</partyId>
+          <partyName>test_ICE Clear Credit (D2C)</partyName>
+        </swClearingHouse>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>06397CB8B96611E2AA88002481E05B1E</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-05-10T11:37:41Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>ClearingInitiated</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-5F0491767CC941EEACE8F739FD</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

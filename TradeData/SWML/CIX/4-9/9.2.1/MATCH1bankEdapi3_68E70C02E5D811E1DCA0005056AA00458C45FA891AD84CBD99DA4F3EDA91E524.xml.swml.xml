@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3508610</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-08-14T06:22:15Z</swTradeVersionTimestamp>
+    <swTradeStatus>New-Match</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swReplacedByTradeId>3508609</swReplacedByTradeId>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>MATCH1BKE</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>MATCH1bankEdapi3</swUserId>
+        <swUserName>MATCH1bankEdealerapi3</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>MATCH1BKD</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Index</swProductType>
+    <swTemplateName>ITRAXX-Asian (Tranche)</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3508610</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3508610</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-05-11</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2008-09-29</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2013-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyB"/>
+            <buyerPartyReference href="partyA"/>
+            <indexReferenceInformation>
+              <indexName>iTraxx Asia ex-Japan HY Series Number 10 Version 1</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">4ABCAGAC3</indexId>
+              <indexAnnexDate>2008-09-24</indexAnnexDate>
+              <tranche>
+                <attachmentPoint>0.04</attachmentPoint>
+                <exhaustionPoint>0.05</exhaustionPoint>
+              </tranche>
+              <settledEntityMatrix>
+                <matrixSource settledEntityMatrixSourceScheme="http://www.fpml.org/coding-scheme/settled-entity-matrix-source">NotApplicable</matrixSource>
+              </settledEntityMatrix>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
+              <adjustablePaymentDate>2012-05-16</adjustablePaymentDate>
+              <adjustedPaymentDate>2012-05-16</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>USD</currency>
+                <amount>1000000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.03</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>25000003628</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyB"/>
+        </calculationAgent>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2005-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">iTraxxAsiaExJapanTranche</type>
+            <publicationDate>2005-10-01</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>MATCH1BKLEE1</partyId>
+        <partyName>MATCH1bklegalentityE1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>MATCH1BKLED1</partyId>
+        <partyName>MATCH1bklegalentityD1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swReferenceInformationSource>RED Index</swReferenceInformationSource>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>434C0B963F0D4A7BB5BB28BCF8B2E465</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-14T06:22:15Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-14T06:22:23Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Withdrawn</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Withdrawn</swPrivateProcessState>
+    <swPrivateBookingState>Withdrawn</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-14D4EB1EC9FE4865B129CA274052007E</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+
