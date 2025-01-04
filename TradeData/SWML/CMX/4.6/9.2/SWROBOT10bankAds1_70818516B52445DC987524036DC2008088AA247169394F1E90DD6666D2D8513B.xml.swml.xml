@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-cd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3326666</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-05-20T17:20:27Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWROBOT10SSA</swParticipantId>
+        <partyReference href="partyA"/>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWROBOT10BKA</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SWROBOT10bankAt12</swUserId>
+        <swUserName>SWROBOT10bankAtrader12</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>SWROBOT10BKA</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SWROBOT10bankAt11</swUserId>
+        <swUserName>SWROBOT10bankAtrader11</swUserName>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>SWROBOT10BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Matrix</swProductType>
+    <swTemplateName>CDS Matrix Standard North American Corporate CHF</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3326666</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3326666</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-05-20</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2012-05-21</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2037-06-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>Amkor Technology, Inc.</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">0D47B7</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US031652AW08</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">0D47B7AC9</instrumentId>
+                  <seniority>SeniorUnSec</seniority>
+                  <couponRate>0.0925</couponRate>
+                  <maturity>2016-06-01</maturity>
+                </bond>
+                <primaryObligorReference href="referenceEntity"/>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPeriodStartDate>2012-03-20</firstPeriodStartDate>
+              <firstPaymentDate>2012-06-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.01</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>CHF</currency>
+              <amount>48000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <calculationAgentBusinessCenter>USNY</calculationAgentBusinessCenter>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2005-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2003Credit</contractualDefinitions>
+          <contractualSupplement>ISDA2003CreditMay2003</contractualSupplement>
+          <contractualSupplement>ISDA2003Credit2005MatrixSupplement</contractualSupplement>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <matrixTerm>StandardNorthAmericanCorporate</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT10SSLEA1</partyId>
+        <partyName>SWROBOT10sslegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT10BKLEA1</partyId>
+        <partyName>SWROBOT10bklegalentityA1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>17C4A4FEA2A011E1A0AD005056AA00A8</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:20:27Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:20:29Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:20:30Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:21:05Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:21:34Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Transfer</swMessageStatus>
+        <swSenderReference href="traderC"/>
+        <swMessageText>Please continue this trade. Transferred to SWROBOT10bankAtrader12.</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:22:37Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:22:57Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:22:59Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:22:59Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:23:40Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:23:40Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-20T17:24:00Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-B0B00B73204F475D80D38D9EEDCA7B2E</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>20/5/2012 18:18:53</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>CHF</currency>
+      <amount>18000000</amount>
+    </swBrokerageAmount>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+  </swPrivateData>
+</SWML>
+

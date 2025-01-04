@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3314735</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-01-18T04:43:15Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SEED01BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>SEED01bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SEED01BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SEED01bankBdapi1</swUserId>
+        <swUserName>SEED01bankBdealerapi1</swUserName>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>SEED01BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Matrix</swProductType>
+    <swTemplateName>CDS Matrix Standard European Corporate EUR</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3314735</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3314735</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-11-10</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2009-11-11</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2019-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>BRITISH AIRWAYS plc</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">1C145A</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">XS0133582147</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">1C145AAA4</instrumentId>
+                </bond>
+                <primaryObligorReference href="referenceEntity"/>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <initialPayment>
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
+              <adjustablePaymentDate>2009-11-13</adjustablePaymentDate>
+              <adjustedPaymentDate>2009-11-13</adjustedPaymentDate>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>156000</amount>
+              </paymentAmount>
+            </initialPayment>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPeriodStartDate>2009-09-20</firstPeriodStartDate>
+              <firstPaymentDate>2009-12-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+            <marketFixedRate>0.0125</marketFixedRate>
+            <initialPoints>0.02</initialPoints>
+            <quotationStyle>PointsUpFront</quotationStyle>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>EUR</currency>
+              <amount>3000000</amount>
+            </calculationAmount>
+            <creditEvents>
+              <restructuring/>
+            </creditEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <calculationAgentBusinessCenter>GBLO</calculationAgentBusinessCenter>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2001-01-01</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2003Credit</contractualDefinitions>
+          <contractualSupplement>ISDA2003CreditMay2003</contractualSupplement>
+          <contractualSupplement>ISDA2003Credit2005MatrixSupplement</contractualSupplement>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <matrixTerm>StandardEuropeanCorporate</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>92938180612911E239B7005056AA00E7</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-18T04:43:16Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>Matrix STEC 10Y PointsUpFront</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-18T04:43:23Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-18T04:43:28Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-01-18T04:43:34Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-90D64F2DF0B6436CBD24C0BC63D6A546</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>266791</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>EUR</currency>
+      <amount>10000</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+

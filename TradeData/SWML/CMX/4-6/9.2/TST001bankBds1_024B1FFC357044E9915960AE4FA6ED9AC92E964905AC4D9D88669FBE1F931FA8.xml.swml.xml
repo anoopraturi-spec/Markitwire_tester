@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-cd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3306780</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-08-24T10:23:04Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST001BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>TST001bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST001BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>TST001bankBdapi1</swUserId>
+        <swUserName>TST001bankBdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swAllocations>
+    <swAllocation>
+      <buyerPartyReference href="partyB"/>
+      <sellerPartyReference href="partyA"/>
+      <allocatedNotional>
+        <currency>CHF</currency>
+        <amount>47995000</amount>
+      </allocatedNotional>
+      <swIAExpected>true</swIAExpected>
+      <independentAmount>
+        <payerPartyReference href="partyB"/>
+        <receiverPartyReference href="partyA"/>
+        <paymentDetail>
+          <paymentAmount>
+            <currency>CHF</currency>
+            <amount>0</amount>
+          </paymentAmount>
+        </paymentDetail>
+      </independentAmount>
+    </swAllocation>
+    <swAllocation>
+      <buyerPartyReference href="partyC"/>
+      <sellerPartyReference href="partyA"/>
+      <allocatedNotional>
+        <currency>CHF</currency>
+        <amount>5000</amount>
+      </allocatedNotional>
+      <swIAExpected>false</swIAExpected>
+      <independentAmount>
+        <payerPartyReference href="partyC"/>
+        <receiverPartyReference href="partyA"/>
+        <paymentDetail>
+          <paymentAmount>
+            <currency>CHF</currency>
+            <amount>0</amount>
+          </paymentAmount>
+        </paymentDetail>
+      </independentAmount>
+    </swAllocation>
+  </swAllocations>
+  <swStructuredTradeDetails>
+    <swProductType>CDS Matrix</swProductType>
+    <swTemplateName>CDS Matrix Standard North American Corporate CHF</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3306780</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3306780</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-12-08</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2010-12-09</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2035-12-20</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyB"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>Amkor Technology, Inc.</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">0D47B7</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US031652AW08</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">0D47B7AC9</instrumentId>
+                  <seniority>SeniorUnSec</seniority>
+                  <couponRate>0.0925</couponRate>
+                  <maturity>2016-06-01</maturity>
+                </bond>
+                <primaryObligorReference href="referenceEntity"/>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <firstPeriodStartDate>2010-09-20</firstPeriodStartDate>
+              <firstPaymentDate>2010-12-20</firstPaymentDate>
+              <rollConvention>20</rollConvention>
+              <fixedAmountCalculation>
+                <fixedRate>0.01</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>CHF</currency>
+              <amount>48000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <calculationAgent>
+          <calculationAgentPartyReference href="partyA"/>
+        </calculationAgent>
+        <calculationAgentBusinessCenter>USNY</calculationAgentBusinessCenter>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>CHF</currency>
+                <amount>0</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2001-03-22</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2003Credit</contractualDefinitions>
+          <contractualSupplement>ISDA2003CreditMay2003</contractualSupplement>
+          <contractualSupplement>ISDA2003Credit2005MatrixSupplement</contractualSupplement>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <matrixTerm>StandardNorthAmericanCorporate</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST001BKLEA1</partyId>
+        <partyName>TST001bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST001BKLEB1</partyId>
+        <partyName>TST001bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>TST001BKLEB2</partyId>
+        <partyName>TST001bklegalentityB2</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>ACC5ADDAA3B446FFB0A36191126DF552</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-24T10:23:04Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-24T10:23:05Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-24T10:23:22Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-24T10:23:36Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swMessageText>QTP Affirming Deal</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-24T10:23:36Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>MSERV-077EFB81DE724154B3DAB291E00D98BE</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+
