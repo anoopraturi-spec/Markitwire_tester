@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-eqd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3310897</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-11-21T15:42:19Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SEED01BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>SEED01bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SEED01BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SEED01bankBdapi1</swUserId>
+        <swUserName>SEED01bankBdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Index Option</swProductType>
+    <swTemplateName>Japanese Master EQ IN OP</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3310897</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3310897</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-11-10</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <index>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.N225</instrumentId>
+                <description>NIKKEI 225 INDEX</description>
+                <currency>JPY</currency>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TYO</exchangeId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">OSA</relatedExchangeId>
+              </index>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityEuropeanExercise>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2011-09-09</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>OSP</equityExpirationTimeType>
+            </equityEuropeanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation id="valuationDate">
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>JPY</settlementCurrency>
+            <settlementType>Cash</settlementType>
+          </equityExercise>
+          <feature>
+            <asian>
+              <averagingInOut>Out</averagingInOut>
+              <averagingPeriodOut>
+                <averagingDateTimes>
+                  <dateTime>2009-11-10T00:00:00</dateTime>
+                  <dateTime>2009-12-10T00:00:00</dateTime>
+                  <dateTime>2010-01-12T00:00:00</dateTime>
+                  <dateTime>2010-02-10T00:00:00</dateTime>
+                  <dateTime>2010-03-10T00:00:00</dateTime>
+                  <dateTime>2010-04-12T00:00:00</dateTime>
+                  <dateTime>2010-05-10T00:00:00</dateTime>
+                  <dateTime>2010-06-10T00:00:00</dateTime>
+                  <dateTime>2010-07-12T00:00:00</dateTime>
+                  <dateTime>2010-08-10T00:00:00</dateTime>
+                  <dateTime>2010-09-10T00:00:00</dateTime>
+                  <dateTime>2010-10-12T00:00:00</dateTime>
+                  <dateTime>2010-11-10T00:00:00</dateTime>
+                  <dateTime>2010-12-10T00:00:00</dateTime>
+                  <dateTime>2011-01-11T00:00:00</dateTime>
+                  <dateTime>2011-02-10T00:00:00</dateTime>
+                  <dateTime>2011-03-10T00:00:00</dateTime>
+                  <dateTime>2011-04-11T00:00:00</dateTime>
+                  <dateTime>2011-05-10T00:00:00</dateTime>
+                  <dateTime>2011-06-10T00:00:00</dateTime>
+                  <dateTime>2011-07-11T00:00:00</dateTime>
+                  <dateTime>2011-08-10T00:00:00</dateTime>
+                </averagingDateTimes>
+                <marketDisruption marketDisruptionScheme="http://www.fpml.org/coding-scheme/market-disruption-1-0">Modified Postponement</marketDisruption>
+              </averagingPeriodOut>
+            </asian>
+          </feature>
+          <strike>
+            <strikePrice>4545</strikePrice>
+          </strike>
+          <numberOfOptions>5325</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>JPY</currency>
+              <amount>239625</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-11-17</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>JPY</currency>
+              <amount>45</amount>
+            </pricePerOption>
+          </equityPremium>
+          <multiplier>1</multiplier>
+        </equityOptionTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2008EquityJapanese</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquityOptionDetails>
+        <swAveragingDates>
+          <swAveragingFrequency>Custom</swAveragingFrequency>
+          <swAveragingStart>2009-11-10</swAveragingStart>
+          <swAveragingEnd>2011-09-09</swAveragingEnd>
+        </swAveragingDates>
+      </swEquityOptionDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>CA8C83F4FB894ADFAC9A01563ED8786E</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T15:42:19Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T15:42:19Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T15:42:25Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

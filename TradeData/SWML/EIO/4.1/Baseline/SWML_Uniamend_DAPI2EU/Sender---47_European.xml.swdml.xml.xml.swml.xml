@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-1" xmlns="http://www.fpml.org/2004/FpML-4-1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2004/FpML-4-1 swml-main-4-1.xsd">
+<swHeader>
+<tradeId>3238835</tradeId>
+<swTradeVersionId>1</swTradeVersionId>
+<swTradeVersionTimestamp>2012-04-26T22:16:24Z</swTradeVersionTimestamp>
+<swTradeStatus>New</swTradeStatus>
+<swTradeSource>SwapsWireOffline</swTradeSource>
+<swOriginatorPartyReference href="partyA"/>
+<swNegotiationParties>
+<swTrader id="traderA">
+<swParticipantId>SWROBOT06BKA</swParticipantId>
+<partyReference href="partyA"/>
+<swUserId>SWROBOT06bankAdapi1</swUserId>
+<swUserName>SWROBOT06bankAdealerapi1</swUserName>
+</swTrader>
+<swTrader id="traderB">
+<swParticipantId>SWROBOT06EUA</swParticipantId>
+<partyReference href="partyB"/>
+</swTrader>
+</swNegotiationParties>
+</swHeader>
+<swBackLoadingFlag>false</swBackLoadingFlag>
+<swStructuredTradeDetails>
+<swProductType>Equity Index Option</swProductType>
+<swTemplateName>European Master EQ IN OP</swTemplateName>
+<FpML version="4-1" xmlns="http://www.fpml.org/2004/FpML-4-1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+<trade>
+<tradeHeader>
+<partyTradeIdentifier>
+<partyReference href="partyA"/>
+<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3238835</tradeId>
+</partyTradeIdentifier>
+<partyTradeIdentifier>
+<partyReference href="partyB"/>
+<tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3238835</tradeId>
+</partyTradeIdentifier>
+<tradeDate>2010-02-12</tradeDate>
+</tradeHeader>
+<equityOptionTransactionSupplement>
+<buyerPartyReference href="partyA"/>
+<sellerPartyReference href="partyB"/>
+<optionType>Call</optionType>
+<underlyer>
+<singleUnderlyer>
+<index>
+<instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTSE</instrumentId>
+<description>FTSE 100 IDX</description>
+<currency>GBP</currency>
+<exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+<relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId>
+</index>
+</singleUnderlyer>
+</underlyer>
+<equityExercise>
+<equityEuropeanExercise>
+<expirationDate>
+<adjustableDate>
+<unadjustedDate>2010-05-20</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>NotApplicable</businessDayConvention>
+</dateAdjustments>
+</adjustableDate>
+</expirationDate>
+<equityExpirationTimeType>Close</equityExpirationTimeType>
+</equityEuropeanExercise>
+<automaticExercise>true</automaticExercise>
+<equityValuation id="valuationDate">
+<futuresPriceValuation>true</futuresPriceValuation>
+</equityValuation>
+<settlementDate>
+<relativeDate>
+<periodMultiplier>2</periodMultiplier>
+<period>D</period>
+<dayType>CurrencyBusiness</dayType>
+<businessDayConvention>NotApplicable</businessDayConvention>
+<dateRelativeTo href="valuationDate"/>
+</relativeDate>
+</settlementDate>
+<settlementCurrency>GBP</settlementCurrency>
+<settlementType>Cash</settlementType>
+</equityExercise>
+<strike>
+<strikePrice>56</strikePrice>
+</strike>
+<numberOfOptions>46000</numberOfOptions>
+<equityPremium>
+<payerPartyReference href="partyA"/>
+<receiverPartyReference href="partyB"/>
+<paymentAmount>
+<currency>GBP</currency>
+<amount>2576000</amount>
+</paymentAmount>
+<paymentDate>
+<unadjustedDate>2010-02-16</unadjustedDate>
+<dateAdjustments>
+<businessDayConvention>NotApplicable</businessDayConvention>
+</dateAdjustments>
+</paymentDate>
+<pricePerOption>
+<currency>GBP</currency>
+<amount>56</amount>
+</pricePerOption>
+</equityPremium>
+<exchangeTradedContractNearest>true</exchangeTradedContractNearest>
+<multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback>
+<multiplier>1</multiplier>
+</equityOptionTransactionSupplement>
+<documentation>
+<masterConfirmation>
+<masterConfirmationType>ISDA2007EquityEuropean</masterConfirmationType>
+<masterConfirmationDate>2001-03-22</masterConfirmationDate>
+</masterConfirmation>
+</documentation>
+</trade>
+<party id="partyA">
+<partyId>ROBOT06BKLEA1</partyId>
+<partyName>SWROBOT06bklegalentityA1</partyName>
+</party>
+<party id="partyB">
+<partyId>ROBOT06EULEA1</partyId>
+<partyName>SWROBOT06eulegalentityA1</partyName>
+</party>
+</FpML>
+<swExtendedTradeDetails>
+<swTradeHeader>
+<swManualConfirmationRequired>false</swManualConfirmationRequired>
+</swTradeHeader>
+</swExtendedTradeDetails>
+</swStructuredTradeDetails>
+<swNegotiation>
+<swDialog>
+<swDialogId>AEEBA7F5F4AB44B888362FF0907F0C63</swDialogId>
+<swTraderMessage>
+<swHubTimestamp>2012-04-26T22:16:24Z</swHubTimestamp>
+<swTradeVersionId>1</swTradeVersionId>
+<swMessageStatus>Submitted</swMessageStatus>
+<swSenderReference href="traderA"/>
+<swMessageText>QTP submitted test trade</swMessageText>
+</swTraderMessage>
+<swTraderMessage>
+<swHubTimestamp>2012-04-26T22:16:26Z</swHubTimestamp>
+<swTradeVersionId>1</swTradeVersionId>
+<swMessageStatus>Live</swMessageStatus>
+<swSenderReference href="traderA"/>
+</swTraderMessage>
+<swTraderMessage>
+<swHubTimestamp>2012-04-26T22:17:19Z</swHubTimestamp>
+<swTradeVersionId>1</swTradeVersionId>
+<swMessageStatus>Pickup</swMessageStatus>
+<swSenderReference href="traderB"/>
+</swTraderMessage>
+<swTraderMessage>
+<swHubTimestamp>2012-04-26T22:17:56Z</swHubTimestamp>
+<swTradeVersionId>1</swTradeVersionId>
+<swMessageStatus>Done</swMessageStatus>
+<swSenderReference href="traderB"/>
+<swReceiverReference href="traderA"/>
+</swTraderMessage>
+<swTraderMessage>
+<swHubTimestamp>2012-04-26T22:17:57Z</swHubTimestamp>
+<swTradeVersionId>1</swTradeVersionId>
+<swMessageStatus>Released</swMessageStatus>
+<swSenderReference href="traderB"/>
+</swTraderMessage>
+<swTraderMessage>
+<swHubTimestamp>2012-04-26T22:18:08Z</swHubTimestamp>
+<swTradeVersionId>1</swTradeVersionId>
+<swMessageStatus>Released</swMessageStatus>
+<swSenderReference href="traderA"/>
+</swTraderMessage>
+</swDialog>
+</swNegotiation>
+<swPrivateData>
+<partyReference href="partyA"/>
+<swSideId>1</swSideId>
+<swPrivateDataVersionId>4</swPrivateDataVersionId>
+<swPrivateProcessState>Released</swPrivateProcessState>
+<swPrivateBookingState>Released</swPrivateBookingState>
+<swPrivateTradeId>TST001</swPrivateTradeId>
+<swTradingBookId>Book1</swTradingBookId>
+<swClearing>
+<swEligibleForClearing>false</swEligibleForClearing>
+</swClearing>
+<swAdditionalField fieldName="Additional Field 1" sequence="1">Uniamended by Senderr</swAdditionalField>
+</swPrivateData>
+</SWML>
+
+

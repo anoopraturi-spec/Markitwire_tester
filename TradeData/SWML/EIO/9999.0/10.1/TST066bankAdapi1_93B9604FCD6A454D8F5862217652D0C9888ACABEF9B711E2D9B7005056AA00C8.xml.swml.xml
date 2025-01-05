@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3339420</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-31T08:02:24Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>BrokerLoad</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST066BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>TST066bankAdapi1</swUserId>
+        <swUserName>TST066bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST066BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>TST066BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swAllocations>
+    <swAllocation>
+      <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swAllocatedNumberOfOptions>500.11813</swAllocatedNumberOfOptions>
+    </swAllocation>
+    <swAllocation>
+      <buyerPartyReference href="partyA"/>
+      <sellerPartyReference href="partyB"/>
+      <swAllocatedNumberOfOptions>500.11813</swAllocatedNumberOfOptions>
+    </swAllocation>
+  </swAllocations>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Index Option</swProductType>
+    <swTemplateName>AEJ Master EQ IN OP</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3339420</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3339420</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-06-07</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <index>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.HSCE</instrumentId>
+                <description>HANG SENG CHINESE ENTRP INDEX</description>
+                <currency>HKD</currency>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">HKG</exchangeId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+              </index>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-06-07</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2015-10-29</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+              <equityMultipleExercise>
+                <integralMultipleExercise>1</integralMultipleExercise>
+                <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                <maximumNumberOfOptions>1000.23626</maximumNumberOfOptions>
+              </equityMultipleExercise>
+            </equityAmericanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation id="valuationDate">
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>5</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>INR</settlementCurrency>
+            <settlementType>Cash</settlementType>
+          </equityExercise>
+          <fxFeature>
+            <referenceCurrency>HKD</referenceCurrency>
+            <crossCurrency/>
+          </fxFeature>
+          <strike>
+            <strikePrice>1256.325</strikePrice>
+          </strike>
+          <numberOfOptions>1000.23626</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>INR</currency>
+              <amount>12365246.36</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2013-06-14</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>INR</currency>
+              <amount>12362.3256329</amount>
+            </pricePerOption>
+          </equityPremium>
+          <multiplier>1</multiplier>
+        </equityOptionTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2008EquityAsiaExcludingJapan</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST066BKLEA1</partyId>
+        <partyName>TST066bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST066BKLEB1</partyId>
+        <partyName>TST066bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquityOptionDetails>
+        <swFxDeterminationMethod>AsSpecifiedInMasterConfirmation</swFxDeterminationMethod>
+      </swEquityOptionDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>88EF1BF4F9B711E2D9B7005056AA00C8</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-31T08:02:24Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-31T08:02:37Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>84995</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>USD</currency>
+      <amount>10000</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+
