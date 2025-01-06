@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3322001</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-06-13T04:59:52Z</swTradeVersionTimestamp>
+    <swTradeStatus>New-Novated</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM93BKC</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>VM93bankCds1</swUserId>
+        <swUserName>VM93bankCdealsink1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM93BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserName>VM93bankBtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>VM93BKC</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>VM93bankCt11</swUserId>
+        <swUserName>VM93bankCtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderD">
+        <swParticipantId>VM93BKA</swParticipantId>
+        <partyReference href="partyC"/>
+        <swUserName>VM93bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderE">
+        <swParticipantId>VM93BKA</swParticipantId>
+        <partyReference href="partyC"/>
+        <swUserName>VM93bankAdealsink1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <novation>
+    <eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3321999</eventId>
+    <newTransactionReference>
+      <partyTradeIdentifier>
+        <partyReference href="partyA"/>
+        <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3322001</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeIdentifier>
+        <partyReference href="partyB"/>
+        <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3322001</tradeId>
+      </partyTradeIdentifier>
+    </newTransactionReference>
+    <transferor href="partyC"/>
+    <transferee href="partyA"/>
+    <remainingParty href="partyB"/>
+    <novationDate>2013-06-13</novationDate>
+    <novationTradeDate>2013-06-13</novationTradeDate>
+    <novatedNumberOfOptions>150000</novatedNumberOfOptions>
+    <nonReliance/>
+  </novation>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Share Option</swProductType>
+    <swTemplateName>European Master EQ SH OP</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3322001</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3322001</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-06-13</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <optionType>Put</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <equity>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">AAL.L</instrumentId>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">GB00B1XZS820</instrumentId>
+                <description>ANGLO AMERICAN ORD</description>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId>
+              </equity>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-06-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2014-01-17</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+              <equityMultipleExercise>
+                <integralMultipleExercise>1</integralMultipleExercise>
+                <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                <maximumNumberOfOptions>150000</maximumNumberOfOptions>
+              </equityMultipleExercise>
+            </equityAmericanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation>
+              <!--Empty equityValuation element-->
+            </equityValuation>
+            <settlementCurrency>GBP</settlementCurrency>
+            <settlementType>Physical</settlementType>
+          </equityExercise>
+          <strike>
+            <strikePrice>40</strikePrice>
+            <currency>GBP</currency>
+          </strike>
+          <numberOfOptions>150000</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>0</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2013-06-17</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>GBP</currency>
+              <amount>0</amount>
+            </pricePerOption>
+          </equityPremium>
+          <exchangeLookAlike>true</exchangeLookAlike>
+          <methodOfAdjustment>OptionsExchange</methodOfAdjustment>
+          <optionEntitlement>1</optionEntitlement>
+        </equityOptionTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2004EquityEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM93BKLEC1</partyId>
+        <partyName>VM93bklegalentityC1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM93BKLEB1</partyId>
+        <partyName>VM93bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>VM93BKLEA1</partyId>
+        <partyName>VM93bklegalentityA1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquityOptionDetails>
+        <numberOfShares>150000</numberOfShares>
+      </swEquityOptionDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>3CEC2B933DDA439AA926237EFB312969</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-13T04:59:52Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderD"/>
+        <swMessageText>VM93BKA\VM93bankAtrader11 initiated novation request to VM93BKC\VM93bankCtrader11 (Incoming) and VM93BKB\VM93bankBtrader11 (Remaining). Waiting for response...</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-13T04:59:53Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderD"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-13T05:00:45Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-13T05:01:50Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>1234</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>31</swSalesCredit>
+  </swPrivateData>
+</SWML>
+

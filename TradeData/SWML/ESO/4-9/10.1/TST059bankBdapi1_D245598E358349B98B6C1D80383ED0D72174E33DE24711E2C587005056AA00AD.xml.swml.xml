@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3392944</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-01T12:09:51Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>BrokerLoad</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST059BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>TST059bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST059BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>TST059bankBdapi1</swUserId>
+        <swUserName>TST059bankBdealerapi1</swUserName>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>TST059BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Share Option</swProductType>
+    <swTemplateName>Americas Master EQ SH OP</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3392944</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3392944</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2011-05-27</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <equity>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BTO.N</instrumentId>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US4097352060</instrumentId>
+                <description>JOHN HANCOCK BANK &amp; THRIFT OPPOR CF</description>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">NYS</exchangeId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+              </equity>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2011-05-27</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2011-06-02</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <latestExerciseTimeType>AsSpecifiedInMasterConfirmation</latestExerciseTimeType>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+            </equityAmericanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation>
+              <!--Empty equityValuation element-->
+            </equityValuation>
+            <settlementCurrency>USD</settlementCurrency>
+            <settlementType>Physical</settlementType>
+          </equityExercise>
+          <strike>
+            <strikePrice>4</strikePrice>
+            <currency>USD</currency>
+          </strike>
+          <numberOfOptions>3434</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>13736</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2011-06-02</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>USD</currency>
+              <amount>4</amount>
+            </pricePerOption>
+          </equityPremium>
+          <methodOfAdjustment>CalculationAgent</methodOfAdjustment>
+          <optionEntitlement>1</optionEntitlement>
+        </equityOptionTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>EquityOptionAmericasPrivate</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST059BKLEA1</partyId>
+        <partyName>TST059bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST059BKLEB1</partyId>
+        <partyName>TST059bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquityOptionDetails>
+        <numberOfShares>3434</numberOfShares>
+      </swEquityOptionDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>21D0A960E24711E2C587005056AA00AD</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-01T12:09:51Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>swbml_4_6_testOptions</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-01T12:10:05Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-01T12:10:14Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-01T12:10:22Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-01T12:10:30Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>407534</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>EUR</currency>
+      <amount>9000</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+

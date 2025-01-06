@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3406221</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-05T05:36:10Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM93BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>VM93bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM93BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>VM93bankBt11</swUserId>
+        <swUserName>VM93bankBtrader11</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Share Option</swProductType>
+    <swTemplateName>European Master EQ SH OP</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3406221</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3406221</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-09-04</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyB"/>
+          <sellerPartyReference href="partyA"/>
+          <optionType>Put</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <equity>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">AAL.L</instrumentId>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">GB00B1XZS820</instrumentId>
+                <description>ANGLO AMERICAN ORD</description>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId>
+              </equity>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2012-09-04</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2014-01-17</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+              <equityMultipleExercise>
+                <integralMultipleExercise>1</integralMultipleExercise>
+                <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                <maximumNumberOfOptions>150000</maximumNumberOfOptions>
+              </equityMultipleExercise>
+            </equityAmericanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation>
+              <!--Empty equityValuation element-->
+            </equityValuation>
+            <settlementCurrency>GBP</settlementCurrency>
+            <settlementType>Physical</settlementType>
+          </equityExercise>
+          <strike>
+            <strikePrice>40</strikePrice>
+            <currency>GBP</currency>
+          </strike>
+          <numberOfOptions>150000</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentAmount>
+              <currency>GBP</currency>
+              <amount>30316.5</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2012-09-06</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>GBP</currency>
+              <amount>0.20211</amount>
+            </pricePerOption>
+          </equityPremium>
+          <exchangeLookAlike>true</exchangeLookAlike>
+          <methodOfAdjustment>OptionsExchange</methodOfAdjustment>
+          <optionEntitlement>1</optionEntitlement>
+        </equityOptionTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007EquityEuropean</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM93BKLEA1</partyId>
+        <partyName>VM93bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM93BKLEB1</partyId>
+        <partyName>VM93bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquityOptionDetails>
+        <numberOfShares>150000</numberOfShares>
+      </swEquityOptionDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>0A2F047165CF4FD0B98FBFD473421052</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-05T05:36:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-05T05:36:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-05T05:36:18Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-eqd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3310954</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-11-21T16:38:43Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SEED01BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>SEED01bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SEED01BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SEED01bankBdapi1</swUserId>
+        <swUserName>SEED01bankBdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Share Option</swProductType>
+    <swTemplateName>AEJ Master EQ SH OP</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3310954</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3310954</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-02-12</tradeDate>
+        </tradeHeader>
+        <equityOptionTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <optionType>Call</optionType>
+          <underlyer>
+            <singleUnderlyer>
+              <equity>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">TLKM.JK</instrumentId>
+                <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">ID1000099104</instrumentId>
+                <description>TELKOM INDONESIA ORD</description>
+                <currency>IDR</currency>
+                <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">JKT</exchangeId>
+                <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+              </equity>
+            </singleUnderlyer>
+          </underlyer>
+          <equityExercise>
+            <equityAmericanExercise>
+              <commencementDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-02-12</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </commencementDate>
+              <expirationDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-03-01</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </expirationDate>
+              <equityExpirationTimeType>AsSpecifiedInMasterConfirmation</equityExpirationTimeType>
+              <equityMultipleExercise>
+                <integralMultipleExercise>1</integralMultipleExercise>
+                <minimumNumberOfOptions>1</minimumNumberOfOptions>
+                <maximumNumberOfOptions>30000</maximumNumberOfOptions>
+              </equityMultipleExercise>
+            </equityAmericanExercise>
+            <automaticExercise>true</automaticExercise>
+            <equityValuation id="valuationDate"/>
+            <settlementDate>
+              <relativeDate>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>CurrencyBusiness</dayType>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="valuationDate"/>
+              </relativeDate>
+            </settlementDate>
+            <settlementCurrency>USD</settlementCurrency>
+            <settlementType>Cash</settlementType>
+          </equityExercise>
+          <fxFeature>
+            <referenceCurrency>IDR</referenceCurrency>
+            <composite>
+              <fxSpotRateSource>
+                <primaryRateSource>
+                  <rateSource>Telerate</rateSource>
+                  <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">IDR01</rateSourcePage>
+                </primaryRateSource>
+                <fixingTime>
+                  <hourMinuteTime>10:00:00</hourMinuteTime>
+                  <businessCenter>IDJA</businessCenter>
+                </fixingTime>
+              </fxSpotRateSource>
+            </composite>
+          </fxFeature>
+          <strike>
+            <strikePrice>1153.846154</strikePrice>
+            <currency>USD</currency>
+          </strike>
+          <numberOfOptions>30000</numberOfOptions>
+          <equityPremium>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <paymentAmount>
+              <currency>USD</currency>
+              <amount>7692307.68</amount>
+            </paymentAmount>
+            <paymentDate>
+              <unadjustedDate>2009-02-17</unadjustedDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+            </paymentDate>
+            <pricePerOption>
+              <currency>USD</currency>
+              <amount>256.410256</amount>
+            </pricePerOption>
+          </equityPremium>
+          <methodOfAdjustment>CalculationAgent</methodOfAdjustment>
+          <localJurisdiction countryScheme="http://www.fpml.org/spec/2006/local-jurisdiction-1-0">Indonesia</localJurisdiction>
+          <optionEntitlement>1</optionEntitlement>
+        </equityOptionTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2005EquityAsiaExcludingJapanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2001-01-01</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquityOptionDetails>
+        <numberOfShares>30000</numberOfShares>
+        <swDeltaCross>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <equity>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">TLKM.JK</instrumentId>
+            <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">ID1000099104</instrumentId>
+            <description>TELKOM INDONESIA ORD</description>
+            <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">JKT</exchangeId>
+          </equity>
+          <swPrice>
+            <currency>IDR</currency>
+            <amount>123</amount>
+          </swPrice>
+          <swQuantity>5000</swQuantity>
+          <swDelta>0.1666667</swDelta>
+          <swOffshoreCross>
+            <swOffshoreCrossLocation>GBLO</swOffshoreCrossLocation>
+          </swOffshoreCross>
+        </swDeltaCross>
+        <swFxDeterminationMethod>SpecifiedSource</swFxDeterminationMethod>
+        <swReferenceFXRate>78</swReferenceFXRate>
+        <swEquityOptionPercentInput>
+          <swHedgeLevel>1000000</swHedgeLevel>
+          <swPremiumPercentage>0.02</swPremiumPercentage>
+          <swStrikePercentage>0.09</swStrikePercentage>
+        </swEquityOptionPercentInput>
+      </swEquityOptionDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>DBEDE2546BE345B0BD7E03FF04FDBF9B</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T16:38:43Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T16:38:43Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T16:38:49Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T16:38:58Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-21T16:39:05Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+  </swPrivateData>
+</SWML>
+
