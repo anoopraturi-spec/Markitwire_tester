@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3353543</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-12-17T09:26:37Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>BrokerLoad</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM95BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>VM95bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM95BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>VM95bankBdapi1</swUserId>
+        <swUserName>VM95bankBdealerapi1</swUserName>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>VM95BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Share Swap</swProductType>
+    <swTemplateName>European Master EQ SH SW</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3353543</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3353543</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-12-17</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <interestLeg legIdentifier="interestLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <interestLegCalculationPeriodDates id="interestCalcPeriodDates">
+              <effectiveDate id="interestEffectiveDate">
+                <adjustableDate>
+                  <unadjustedDate>2012-12-20</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </effectiveDate>
+              <terminationDate id="interestTerminationDate">
+                <adjustableDate>
+                  <unadjustedDate>2017-12-21</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </terminationDate>
+              <interestLegResetDates>
+                <calculationPeriodDatesReference href="interestCalcPeriodDates"/>
+                <resetFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+              </interestLegResetDates>
+              <interestLegPaymentDates id="interestLegPaymentDates">
+                <periodicDates>
+                  <calculationStartDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestEffectiveDate"/>
+                    </relativeDate>
+                  </calculationStartDate>
+                  <calculationEndDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestTerminationDate"/>
+                    </relativeDate>
+                  </calculationEndDate>
+                  <calculationPeriodFrequency>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                    <rollConvention>17</rollConvention>
+                  </calculationPeriodFrequency>
+                  <calculationPeriodDatesAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </calculationPeriodDatesAdjustments>
+                </periodicDates>
+              </interestLegPaymentDates>
+            </interestLegCalculationPeriodDates>
+            <notional>
+              <amountRelativeTo href="equityNotionalAmount"/>
+            </notional>
+            <interestAmount>
+              <paymentCurrency href="equityPaymentCurrency"/>
+              <referenceAmount>StandardISDA</referenceAmount>
+            </interestAmount>
+            <interestCalculation>
+              <floatingRateCalculation id="interestLegFloatingRateCalculation">
+                <floatingRateIndex>EUR-EONIA</floatingRateIndex>
+                <indexTenor>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </indexTenor>
+                <spreadSchedule>
+                  <initialValue>0</initialValue>
+                </spreadSchedule>
+              </floatingRateCalculation>
+              <dayCountFraction>ACT/360</dayCountFraction>
+            </interestCalculation>
+          </interestLeg>
+          <returnLeg legIdentifier="returnLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <effectiveDate id="equityEffectiveDate">
+              <adjustableDate>
+                <unadjustedDate>2012-12-17</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>LSE</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </effectiveDate>
+            <terminationDate>
+              <adjustableDate>
+                <unadjustedDate>2017-12-17</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>LSE</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </terminationDate>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BSY.L</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">GB0001411924</instrumentId>
+                  <description>BRITISH SKY BROADCASTING GROUP ORD</description>
+                  <currency id="equityReferenceCurrency">GBP</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+                </equity>
+                <openUnits>10000</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <rateOfReturn>
+              <initialPrice>
+                <netPrice>
+                  <currency>EUR</currency>
+                  <amount>500</amount>
+                  <priceExpression>AbsoluteTerms</priceExpression>
+                </netPrice>
+              </initialPrice>
+              <notionalReset>true</notionalReset>
+              <valuationPriceInterim>
+                <determinationMethod>PriceAtValuationTime</determinationMethod>
+                <valuationRules>
+                  <valuationDates id="interimValuationDate">
+                    <periodicDates>
+                      <calculationStartDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="equityEffectiveDate"/>
+                        </relativeDate>
+                      </calculationStartDate>
+                      <calculationEndDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="finalValuationDate"/>
+                        </relativeDate>
+                      </calculationEndDate>
+                      <calculationPeriodFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>17</rollConvention>
+                      </calculationPeriodFrequency>
+                      <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>LSE</businessCenter>
+                        </businessCenters>
+                      </calculationPeriodDatesAdjustments>
+                    </periodicDates>
+                  </valuationDates>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceInterim>
+              <valuationPriceFinal>
+                <determinationMethod>HedgeExecution</determinationMethod>
+                <valuationRules>
+                  <valuationDate id="finalValuationDate">
+                    <adjustableDate>
+                      <unadjustedDate>2017-12-17</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>LSE</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDate>
+                  </valuationDate>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceFinal>
+              <paymentDates>
+                <paymentDatesInterim>
+                  <relativeDates>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="interimValuationDate"/>
+                  </relativeDates>
+                </paymentDatesInterim>
+                <paymentDateFinal>
+                  <relativeDate>
+                    <periodMultiplier>3</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="finalValuationDate"/>
+                  </relativeDate>
+                </paymentDateFinal>
+              </paymentDates>
+            </rateOfReturn>
+            <notional id="equityNotionalAmount">
+              <notionalAmount>
+                <currency>EUR</currency>
+                <amount>5000000</amount>
+              </notionalAmount>
+            </notional>
+            <amount>
+              <paymentCurrency id="equityPaymentCurrency">
+                <currency>EUR</currency>
+              </paymentCurrency>
+              <referenceAmount>StandardISDA</referenceAmount>
+              <cashSettlement>true</cashSettlement>
+            </amount>
+            <return>
+              <returnType>Total</returnType>
+              <dividendConditions>
+                <dividendPeriod>SecondPeriod</dividendPeriod>
+              </dividendConditions>
+            </return>
+            <notionalAdjustments>Standard</notionalAdjustments>
+          </returnLeg>
+          <optionalEarlyTermination>true</optionalEarlyTermination>
+        </equitySwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>EquitySwapEuropePrivate</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM95BKLEA1</partyId>
+        <partyName>VM95bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM95BKLEB1</partyId>
+        <partyName>VM95bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDocsSelection>Annex 1</swDocsSelection>
+      <swEquitySwapDetails>
+        <swBulletIndicator>false</swBulletIndicator>
+        <swInterestLegDriven>false</swInterestLegDriven>
+        <swSchedulingMethod>ParameterDriven</swSchedulingMethod>
+        <swScheduleDates>
+          <swValuationDatesInterim>
+            <unadjustedDate>2013-01-17</unadjustedDate>
+            <unadjustedDate>2013-02-18</unadjustedDate>
+            <unadjustedDate>2013-03-18</unadjustedDate>
+            <unadjustedDate>2013-04-17</unadjustedDate>
+            <unadjustedDate>2013-05-17</unadjustedDate>
+            <unadjustedDate>2013-06-17</unadjustedDate>
+            <unadjustedDate>2013-07-17</unadjustedDate>
+            <unadjustedDate>2013-08-19</unadjustedDate>
+            <unadjustedDate>2013-09-17</unadjustedDate>
+            <unadjustedDate>2013-10-17</unadjustedDate>
+            <unadjustedDate>2013-11-18</unadjustedDate>
+            <unadjustedDate>2013-12-17</unadjustedDate>
+            <unadjustedDate>2014-01-17</unadjustedDate>
+            <unadjustedDate>2014-02-17</unadjustedDate>
+            <unadjustedDate>2014-03-17</unadjustedDate>
+            <unadjustedDate>2014-04-17</unadjustedDate>
+            <unadjustedDate>2014-05-19</unadjustedDate>
+            <unadjustedDate>2014-06-17</unadjustedDate>
+            <unadjustedDate>2014-07-17</unadjustedDate>
+            <unadjustedDate>2014-08-18</unadjustedDate>
+            <unadjustedDate>2014-09-17</unadjustedDate>
+            <unadjustedDate>2014-10-17</unadjustedDate>
+            <unadjustedDate>2014-11-17</unadjustedDate>
+            <unadjustedDate>2014-12-17</unadjustedDate>
+            <unadjustedDate>2015-01-19</unadjustedDate>
+            <unadjustedDate>2015-02-17</unadjustedDate>
+            <unadjustedDate>2015-03-17</unadjustedDate>
+            <unadjustedDate>2015-04-17</unadjustedDate>
+            <unadjustedDate>2015-05-18</unadjustedDate>
+            <unadjustedDate>2015-06-17</unadjustedDate>
+            <unadjustedDate>2015-07-17</unadjustedDate>
+            <unadjustedDate>2015-08-17</unadjustedDate>
+            <unadjustedDate>2015-09-17</unadjustedDate>
+            <unadjustedDate>2015-10-19</unadjustedDate>
+            <unadjustedDate>2015-11-17</unadjustedDate>
+            <unadjustedDate>2015-12-17</unadjustedDate>
+            <unadjustedDate>2016-01-18</unadjustedDate>
+            <unadjustedDate>2016-02-17</unadjustedDate>
+            <unadjustedDate>2016-03-17</unadjustedDate>
+            <unadjustedDate>2016-04-18</unadjustedDate>
+            <unadjustedDate>2016-05-17</unadjustedDate>
+            <unadjustedDate>2016-06-17</unadjustedDate>
+            <unadjustedDate>2016-07-18</unadjustedDate>
+            <unadjustedDate>2016-08-17</unadjustedDate>
+            <unadjustedDate>2016-09-19</unadjustedDate>
+            <unadjustedDate>2016-10-17</unadjustedDate>
+            <unadjustedDate>2016-11-17</unadjustedDate>
+            <unadjustedDate>2016-12-19</unadjustedDate>
+            <unadjustedDate>2017-01-17</unadjustedDate>
+            <unadjustedDate>2017-02-17</unadjustedDate>
+            <unadjustedDate>2017-03-17</unadjustedDate>
+            <unadjustedDate>2017-04-18</unadjustedDate>
+            <unadjustedDate>2017-05-17</unadjustedDate>
+            <unadjustedDate>2017-06-19</unadjustedDate>
+            <unadjustedDate>2017-07-17</unadjustedDate>
+            <unadjustedDate>2017-08-17</unadjustedDate>
+            <unadjustedDate>2017-09-18</unadjustedDate>
+            <unadjustedDate>2017-10-17</unadjustedDate>
+            <unadjustedDate>2017-11-17</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </swValuationDatesInterim>
+          <swInterestLegPaymentDates>
+            <unadjustedDate>2013-01-22</unadjustedDate>
+            <unadjustedDate>2013-02-21</unadjustedDate>
+            <unadjustedDate>2013-03-21</unadjustedDate>
+            <unadjustedDate>2013-04-22</unadjustedDate>
+            <unadjustedDate>2013-05-22</unadjustedDate>
+            <unadjustedDate>2013-06-20</unadjustedDate>
+            <unadjustedDate>2013-07-22</unadjustedDate>
+            <unadjustedDate>2013-08-22</unadjustedDate>
+            <unadjustedDate>2013-09-20</unadjustedDate>
+            <unadjustedDate>2013-10-22</unadjustedDate>
+            <unadjustedDate>2013-11-21</unadjustedDate>
+            <unadjustedDate>2013-12-20</unadjustedDate>
+            <unadjustedDate>2014-01-22</unadjustedDate>
+            <unadjustedDate>2014-02-20</unadjustedDate>
+            <unadjustedDate>2014-03-20</unadjustedDate>
+            <unadjustedDate>2014-04-24</unadjustedDate>
+            <unadjustedDate>2014-05-22</unadjustedDate>
+            <unadjustedDate>2014-06-20</unadjustedDate>
+            <unadjustedDate>2014-07-22</unadjustedDate>
+            <unadjustedDate>2014-08-21</unadjustedDate>
+            <unadjustedDate>2014-09-22</unadjustedDate>
+            <unadjustedDate>2014-10-22</unadjustedDate>
+            <unadjustedDate>2014-11-20</unadjustedDate>
+            <unadjustedDate>2014-12-22</unadjustedDate>
+            <unadjustedDate>2015-01-22</unadjustedDate>
+            <unadjustedDate>2015-02-20</unadjustedDate>
+            <unadjustedDate>2015-03-20</unadjustedDate>
+            <unadjustedDate>2015-04-22</unadjustedDate>
+            <unadjustedDate>2015-05-21</unadjustedDate>
+            <unadjustedDate>2015-06-22</unadjustedDate>
+            <unadjustedDate>2015-07-22</unadjustedDate>
+            <unadjustedDate>2015-08-20</unadjustedDate>
+            <unadjustedDate>2015-09-22</unadjustedDate>
+            <unadjustedDate>2015-10-22</unadjustedDate>
+            <unadjustedDate>2015-11-20</unadjustedDate>
+            <unadjustedDate>2015-12-22</unadjustedDate>
+            <unadjustedDate>2016-01-21</unadjustedDate>
+            <unadjustedDate>2016-02-22</unadjustedDate>
+            <unadjustedDate>2016-03-22</unadjustedDate>
+            <unadjustedDate>2016-04-21</unadjustedDate>
+            <unadjustedDate>2016-05-20</unadjustedDate>
+            <unadjustedDate>2016-06-22</unadjustedDate>
+            <unadjustedDate>2016-07-21</unadjustedDate>
+            <unadjustedDate>2016-08-22</unadjustedDate>
+            <unadjustedDate>2016-09-22</unadjustedDate>
+            <unadjustedDate>2016-10-20</unadjustedDate>
+            <unadjustedDate>2016-11-22</unadjustedDate>
+            <unadjustedDate>2016-12-22</unadjustedDate>
+            <unadjustedDate>2017-01-20</unadjustedDate>
+            <unadjustedDate>2017-02-22</unadjustedDate>
+            <unadjustedDate>2017-03-22</unadjustedDate>
+            <unadjustedDate>2017-04-21</unadjustedDate>
+            <unadjustedDate>2017-05-22</unadjustedDate>
+            <unadjustedDate>2017-06-22</unadjustedDate>
+            <unadjustedDate>2017-07-20</unadjustedDate>
+            <unadjustedDate>2017-08-22</unadjustedDate>
+            <unadjustedDate>2017-09-21</unadjustedDate>
+            <unadjustedDate>2017-10-20</unadjustedDate>
+            <unadjustedDate>2017-11-22</unadjustedDate>
+            <unadjustedDate>2017-12-21</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </swInterestLegPaymentDates>
+          <swEquityLegPaymentDates>
+            <unadjustedDate>2013-01-22</unadjustedDate>
+            <unadjustedDate>2013-02-21</unadjustedDate>
+            <unadjustedDate>2013-03-21</unadjustedDate>
+            <unadjustedDate>2013-04-22</unadjustedDate>
+            <unadjustedDate>2013-05-22</unadjustedDate>
+            <unadjustedDate>2013-06-20</unadjustedDate>
+            <unadjustedDate>2013-07-22</unadjustedDate>
+            <unadjustedDate>2013-08-22</unadjustedDate>
+            <unadjustedDate>2013-09-20</unadjustedDate>
+            <unadjustedDate>2013-10-22</unadjustedDate>
+            <unadjustedDate>2013-11-21</unadjustedDate>
+            <unadjustedDate>2013-12-20</unadjustedDate>
+            <unadjustedDate>2014-01-22</unadjustedDate>
+            <unadjustedDate>2014-02-20</unadjustedDate>
+            <unadjustedDate>2014-03-20</unadjustedDate>
+            <unadjustedDate>2014-04-24</unadjustedDate>
+            <unadjustedDate>2014-05-22</unadjustedDate>
+            <unadjustedDate>2014-06-20</unadjustedDate>
+            <unadjustedDate>2014-07-22</unadjustedDate>
+            <unadjustedDate>2014-08-21</unadjustedDate>
+            <unadjustedDate>2014-09-22</unadjustedDate>
+            <unadjustedDate>2014-10-22</unadjustedDate>
+            <unadjustedDate>2014-11-20</unadjustedDate>
+            <unadjustedDate>2014-12-22</unadjustedDate>
+            <unadjustedDate>2015-01-22</unadjustedDate>
+            <unadjustedDate>2015-02-20</unadjustedDate>
+            <unadjustedDate>2015-03-20</unadjustedDate>
+            <unadjustedDate>2015-04-22</unadjustedDate>
+            <unadjustedDate>2015-05-21</unadjustedDate>
+            <unadjustedDate>2015-06-22</unadjustedDate>
+            <unadjustedDate>2015-07-22</unadjustedDate>
+            <unadjustedDate>2015-08-20</unadjustedDate>
+            <unadjustedDate>2015-09-22</unadjustedDate>
+            <unadjustedDate>2015-10-22</unadjustedDate>
+            <unadjustedDate>2015-11-20</unadjustedDate>
+            <unadjustedDate>2015-12-22</unadjustedDate>
+            <unadjustedDate>2016-01-21</unadjustedDate>
+            <unadjustedDate>2016-02-22</unadjustedDate>
+            <unadjustedDate>2016-03-22</unadjustedDate>
+            <unadjustedDate>2016-04-21</unadjustedDate>
+            <unadjustedDate>2016-05-20</unadjustedDate>
+            <unadjustedDate>2016-06-22</unadjustedDate>
+            <unadjustedDate>2016-07-21</unadjustedDate>
+            <unadjustedDate>2016-08-22</unadjustedDate>
+            <unadjustedDate>2016-09-22</unadjustedDate>
+            <unadjustedDate>2016-10-20</unadjustedDate>
+            <unadjustedDate>2016-11-22</unadjustedDate>
+            <unadjustedDate>2016-12-22</unadjustedDate>
+            <unadjustedDate>2017-01-20</unadjustedDate>
+            <unadjustedDate>2017-02-22</unadjustedDate>
+            <unadjustedDate>2017-03-22</unadjustedDate>
+            <unadjustedDate>2017-04-21</unadjustedDate>
+            <unadjustedDate>2017-05-22</unadjustedDate>
+            <unadjustedDate>2017-06-22</unadjustedDate>
+            <unadjustedDate>2017-07-20</unadjustedDate>
+            <unadjustedDate>2017-08-22</unadjustedDate>
+            <unadjustedDate>2017-09-21</unadjustedDate>
+            <unadjustedDate>2017-10-20</unadjustedDate>
+            <unadjustedDate>2017-11-22</unadjustedDate>
+            <unadjustedDate>2017-12-21</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </swEquityLegPaymentDates>
+        </swScheduleDates>
+        <swEarlyFinalValuationDateElection>AsSpecifiedInMasterConfirmation</swEarlyFinalValuationDateElection>
+        <swEarlyTerminationElectingPartyMethod>AsSpecifiedInMasterConfirmation</swEarlyTerminationElectingPartyMethod>
+        <swFixedRateIndicator>false</swFixedRateIndicator>
+      </swEquitySwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>DB477F56482B11E2A0A5005056AA00DC</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:26:37Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:28:12Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:28:22Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:28:46Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:29:08Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:29:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:29:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:29:52Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:29:52Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-12-17T09:30:05Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Done</swPrivateProcessState>
+    <swPrivateBookingState>Done</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>A2A7DCEA-BD37-400C-9778-B68202E31363</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>GBP</currency>
+      <amount>18000000</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+

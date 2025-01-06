@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3327044</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-05-29T10:39:20Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST066BKB</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>TST066bankBdapi1</swUserId>
+        <swUserName>TST066bankBdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST066BKA</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>EQSMTESTBROKER</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Equity Share Swap</swProductType>
+    <swTemplateName>European Master EQ SH SW</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3327044</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3327044</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-12-01</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <interestLeg legIdentifier="interestLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <interestLegCalculationPeriodDates id="interestCalcPeriodDates">
+              <effectiveDate id="interestEffectiveDate">
+                <adjustableDate>
+                  <unadjustedDate>2009-12-03</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </effectiveDate>
+              <terminationDate id="interestTerminationDate">
+                <adjustableDate>
+                  <unadjustedDate>2010-03-03</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </terminationDate>
+              <interestLegResetDates>
+                <calculationPeriodDatesReference href="interestCalcPeriodDates"/>
+                <resetFrequency>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </resetFrequency>
+              </interestLegResetDates>
+              <interestLegPaymentDates id="interestLegPaymentDates">
+                <periodicDates>
+                  <calculationStartDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestEffectiveDate"/>
+                    </relativeDate>
+                  </calculationStartDate>
+                  <calculationEndDate>
+                    <relativeDate>
+                      <periodMultiplier>0</periodMultiplier>
+                      <period>D</period>
+                      <dayType>CurrencyBusiness</dayType>
+                      <businessDayConvention>NotApplicable</businessDayConvention>
+                      <dateRelativeTo href="interestTerminationDate"/>
+                    </relativeDate>
+                  </calculationEndDate>
+                  <calculationPeriodFrequency>
+                    <periodMultiplier>1</periodMultiplier>
+                    <period>M</period>
+                    <rollConvention>1</rollConvention>
+                  </calculationPeriodFrequency>
+                  <calculationPeriodDatesAdjustments>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                  </calculationPeriodDatesAdjustments>
+                </periodicDates>
+              </interestLegPaymentDates>
+            </interestLegCalculationPeriodDates>
+            <notional>
+              <amountRelativeTo href="equityNotionalAmount"/>
+            </notional>
+            <interestAmount>
+              <paymentCurrency href="equityPaymentCurrency"/>
+              <referenceAmount>StandardISDA</referenceAmount>
+            </interestAmount>
+            <interestCalculation>
+              <floatingRateCalculation id="interestLegFloatingRateCalculation">
+                <floatingRateIndex>EUR-EURIBOR-Reuters</floatingRateIndex>
+                <indexTenor>
+                  <periodMultiplier>1</periodMultiplier>
+                  <period>M</period>
+                </indexTenor>
+                <spreadSchedule>
+                  <initialValue>0</initialValue>
+                </spreadSchedule>
+              </floatingRateCalculation>
+              <dayCountFraction>ACT/360</dayCountFraction>
+              <interpolationMethod>LinearZeroYield</interpolationMethod>
+              <interpolationPeriod>Initial</interpolationPeriod>
+            </interestCalculation>
+          </interestLeg>
+          <returnLeg legIdentifier="returnLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <effectiveDate id="equityEffectiveDate">
+              <adjustableDate>
+                <unadjustedDate>2009-12-01</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GER</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </effectiveDate>
+            <terminationDate>
+              <adjustableDate>
+                <unadjustedDate>2010-03-01</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>GER</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </adjustableDate>
+            </terminationDate>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BMWG.DE</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">DE0005190003</instrumentId>
+                  <description>BMW ORD</description>
+                  <currency id="equityReferenceCurrency">EUR</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">GER</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">None</relatedExchangeId>
+                </equity>
+                <openUnits>2005957</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <rateOfReturn>
+              <initialPrice>
+                <netPrice>
+                  <currency>EUR</currency>
+                  <amount>3.72</amount>
+                  <priceExpression>AbsoluteTerms</priceExpression>
+                </netPrice>
+              </initialPrice>
+              <notionalReset>true</notionalReset>
+              <valuationPriceInterim>
+                <determinationMethod>PriceAtValuationTime</determinationMethod>
+                <valuationRules>
+                  <valuationDates id="interimValuationDate">
+                    <periodicDates>
+                      <calculationStartDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="equityEffectiveDate"/>
+                        </relativeDate>
+                      </calculationStartDate>
+                      <calculationEndDate>
+                        <relativeDate>
+                          <periodMultiplier>0</periodMultiplier>
+                          <period>D</period>
+                          <dayType>ExchangeBusiness</dayType>
+                          <businessDayConvention>NotApplicable</businessDayConvention>
+                          <dateRelativeTo href="finalValuationDate"/>
+                        </relativeDate>
+                      </calculationEndDate>
+                      <calculationPeriodFrequency>
+                        <periodMultiplier>1</periodMultiplier>
+                        <period>M</period>
+                        <rollConvention>1</rollConvention>
+                      </calculationPeriodFrequency>
+                      <calculationPeriodDatesAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>GER</businessCenter>
+                        </businessCenters>
+                      </calculationPeriodDatesAdjustments>
+                    </periodicDates>
+                  </valuationDates>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceInterim>
+              <valuationPriceFinal>
+                <determinationMethod>Close</determinationMethod>
+                <valuationRules>
+                  <valuationDate id="finalValuationDate">
+                    <adjustableDate>
+                      <unadjustedDate>2010-03-01</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>FOLLOWING</businessDayConvention>
+                        <businessCenters>
+                          <businessCenter>GER</businessCenter>
+                        </businessCenters>
+                      </dateAdjustments>
+                    </adjustableDate>
+                  </valuationDate>
+                  <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
+                </valuationRules>
+              </valuationPriceFinal>
+              <paymentDates>
+                <paymentDatesInterim>
+                  <relativeDates>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="interimValuationDate"/>
+                  </relativeDates>
+                </paymentDatesInterim>
+                <paymentDateFinal>
+                  <relativeDate>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>EUTA</businessCenter>
+                    </businessCenters>
+                    <dateRelativeTo href="finalValuationDate"/>
+                  </relativeDate>
+                </paymentDateFinal>
+              </paymentDates>
+            </rateOfReturn>
+            <notional id="equityNotionalAmount">
+              <notionalAmount>
+                <currency>EUR</currency>
+                <amount>7462160.04</amount>
+              </notionalAmount>
+            </notional>
+            <amount>
+              <paymentCurrency id="equityPaymentCurrency">
+                <currency>EUR</currency>
+              </paymentCurrency>
+              <referenceAmount>StandardISDA</referenceAmount>
+              <cashSettlement>true</cashSettlement>
+            </amount>
+            <return>
+              <returnType>Total</returnType>
+              <dividendConditions>
+                <dividendPaymentDate>
+                  <dividendDateReference>ExDate</dividendDateReference>
+                  <paymentDateOffset>
+                    <periodMultiplier>2</periodMultiplier>
+                    <period>D</period>
+                    <dayType>CurrencyBusiness</dayType>
+                  </paymentDateOffset>
+                </dividendPaymentDate>
+                <dividendPeriod>SecondPeriod</dividendPeriod>
+                <determinationMethod>SettlementCurrency</determinationMethod>
+                <declaredCashDividendPercentage>1</declaredCashDividendPercentage>
+                <declaredCashEquivalentDividendPercentage>1</declaredCashEquivalentDividendPercentage>
+                <nonCashDividendTreatment>CashEquivalent</nonCashDividendTreatment>
+                <dividendComposition>EquityAmountReceiverElection</dividendComposition>
+              </dividendConditions>
+            </return>
+            <notionalAdjustments>Standard</notionalAdjustments>
+          </returnLeg>
+          <optionalEarlyTermination>true</optionalEarlyTermination>
+          <breakFeeElection>FlatFeeAndFundingFee</breakFeeElection>
+          <breakFeeRate>0.12</breakFeeRate>
+        </equitySwapTransactionSupplement>
+        <hedgingParty href="partyA"/>
+        <hedgingParty href="partyB"/>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2009EquityEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+            <masterConfirmationAnnexType>ISDA2009EquityEuropeanInterdealerAnnexSS</masterConfirmationAnnexType>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST066BKLEB1</partyId>
+        <partyName>TST066bklegalentityB1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST066BKLEA1</partyId>
+        <partyName>TST066bklegalentityA1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swEquitySwapDetails>
+        <swBulletIndicator>false</swBulletIndicator>
+        <swInterestLegDriven>false</swInterestLegDriven>
+        <swSchedulingMethod>ParameterDriven</swSchedulingMethod>
+        <swScheduleDates>
+          <swValuationDatesInterim>
+            <unadjustedDate>2010-01-04</unadjustedDate>
+            <unadjustedDate>2010-02-01</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </swValuationDatesInterim>
+          <swInterestLegPaymentDates>
+            <unadjustedDate>2010-01-06</unadjustedDate>
+            <unadjustedDate>2010-02-03</unadjustedDate>
+            <unadjustedDate>2010-03-03</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </swInterestLegPaymentDates>
+          <swEquityLegPaymentDates>
+            <unadjustedDate>2010-01-06</unadjustedDate>
+            <unadjustedDate>2010-02-03</unadjustedDate>
+            <unadjustedDate>2010-03-03</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>NotApplicable</businessDayConvention>
+            </dateAdjustments>
+          </swEquityLegPaymentDates>
+        </swScheduleDates>
+        <swFixedRateIndicator>false</swFixedRateIndicator>
+      </swEquitySwapDetails>
+    </swExtendedTradeDetails>
+    <swWorkFlowDetails>
+      <swTradeLinks>
+        <swLinkedId id="proxy">3327043</swLinkedId>
+      </swTradeLinks>
+      <swHibernated>true</swHibernated>
+    </swWorkFlowDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>0564E972C84C11E2BFA8005056AA00AD</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-05-29T10:39:20Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>QTP submitted test trade (Request on behalf of TST066bankAmatcherapi1)</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-05-29T10:39:29Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+
