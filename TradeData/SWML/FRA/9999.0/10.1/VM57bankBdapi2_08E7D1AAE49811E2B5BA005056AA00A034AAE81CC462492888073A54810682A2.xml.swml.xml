@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML businessCenterSchemeDefault="http://www.fpml.org/spec/2000/business-center-1-0" businessDayConventionSchemeDefault="http://www.swapswire.com/spec/2001/business-day-convention-1-0" currencySchemeDefault="http://www.fpml.org/ext/iso4217" periodSchemeDefault="http://www.fpml.org/spec/2000/period-1-0" swBondIdSchemeDefault="http://www.swapswire.com/spec/2001/bond-id-1-0" swMasterAgreementTypeSchemeDefault="http://www.swapswire.com/spec/2001/master-agreement-type-1-0" swMessageStatusSchemeDefault="http://www.swapswire.com/spec/2001/message-status-1-0" swParticipantIdSchemeDefault="http://www.swapswire.com/spec/2001/participant-id-1-0" swPriceTypeSchemeDefault="http://www.swapswire.com/spec/2002/price-type-1-0" swPrivateBookingStateSchemeDefault="http://www.swapswire.com/spec/2001/private-booking-state-1-0" swPrivateProcessStateSchemeDefault="http://www.swapswire.com/spec/2001/private-process-state-1-0" swProductTypeSchemeDefault="http://www.swapswire.com/spec/2001/product-type-1-0" swTradeSourceSchemeDefault="http://www.swapswire.com/spec/2002/trade-source-1-0" swTradeStatusSchemeDefault="http://www.swapswire.com/spec/2001/trade-status-1-0" swUserGroupIdSchemeDefault="http://www.swapswire.com/spec/2001/user-group-id-1-0" swUserIdSchemeDefault="http://www.swapswire.com/spec/2001/user-id-1-0" tradeIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" version="3-1">
+  <swHeader>
+    <tradeId>3401581</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-04T10:52:33Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="#partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM57BKA</swParticipantId>
+        <partyReference href="#partyA"/>
+        <swUserName>VM57bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM57BKB</swParticipantId>
+        <partyReference href="#partyB"/>
+        <swUserId>VM57bankBdapi2</swUserId>
+        <swUserName>VM57bankBdealerapi2</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>VM57BKB</swParticipantId>
+        <partyReference href="#partyB"/>
+        <swUserId>VM57bankBdapi1</swUserId>
+        <swUserName>VM57bankBdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderD">
+        <swParticipantId>VM57BKB</swParticipantId>
+        <partyReference href="#partyB"/>
+        <swUserId>VM57bankBds1</swUserId>
+        <swUserName>VM57bankBdealsink1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>FRA</swProductType>
+    <swTemplateName>FRA EUR 6 x 12</swTemplateName>
+    <FpML businessCenterSchemeDefault="http://www.fpml.org/spec/2000/business-center-1-0" businessDayConventionSchemeDefault="http://www.swapswire.com/spec/2001/business-day-convention-1-0" calculationAgentPartySchemeDefault="http://www.swapswire.com/spec/2001/calculation-agent-party-1-0" compoundingMethodSchemeDefault="http://www.fpml.org/spec/2000/compounding-method-1-0" currencySchemeDefault="http://www.fpml.org/ext/iso4217" dateRelativeToSchemeDefault="http://www.fpml.org/spec/2001/date-relative-to-1-0" dayCountFractionSchemeDefault="http://www.fpml.org/spec/2000/day-count-fraction-1-0" dayTypeSchemeDefault="http://www.fpml.org/spec/2000/day-type-1-0" floatingRateIndexSchemeDefault="http://www.swapswire.com/spec/2001/floating-rate-index-1-0" informationProviderSchemeDefault="http://www.swapswire.com/spec/2001/information-provider-1-0" linkIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" partyIdSchemeDefault="http://www.fpml.org/ext/iso9362" payRelativeToSchemeDefault="http://www.swapswire.com/spec/2001/pay-relative-to-1-0" payerReceiverSchemeDefault="http://www.fpml.org/spec/2001/payer-receiver-1-0" paymentTypeSchemeDefault="http://www.swapswire.com/spec/2001/payment-type-1-0" periodSchemeDefault="http://www.fpml.org/spec/2000/period-1-0" quotationRateTypeSchemeDefault="http://www.fpml.org/spec/2001/quotation-rate-type-1-0" rateSourcePageSchemeDefault="http://www.swapswire.com/spec/2001/rate-source-page-1-0" referenceBankIdSchemeDefault="http://www.swapswire.com/spec/2001/reference-bank-id-1-0" resetRelativeToSchemeDefault="http://www.fpml.org/spec/2000/reset-relative-to-1-0" rollConventionSchemeDefault="http://www.swapswire.com/spec/2001/roll-convention-1-0" tradeIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" version="2-0">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="#partyA"/>
+            <tradeId>3401581</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="#partyB"/>
+            <tradeId>3401581</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-07-04</tradeDate>
+        </tradeHeader>
+        <fra>
+          <buyerPartyReference href="#partyA"/>
+          <sellerPartyReference href="#partyB"/>
+          <adjustedEffectiveDate id="resetDate">2014-01-08</adjustedEffectiveDate>
+          <adjustedTerminationDate>2014-07-08</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2014-01-08</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>EUTA</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset>
+            <periodMultiplier>-2</periodMultiplier>
+            <period>D</period>
+            <dayType>Business</dayType>
+            <businessDayConvention>NONE</businessDayConvention>
+            <businessCenters>
+              <businessCenter>EUTA</businessCenter>
+            </businessCenters>
+            <dateRelativeTo href="#resetDate">ResetDate</dateRelativeTo>
+          </fixingDateOffset>
+          <dayCountFraction>ACT/360</dayCountFraction>
+          <calculationPeriodNumberOfDays>181</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>EUR</currency>
+            <amount>9756345.77</amount>
+          </notional>
+          <fixedRate>0.01234568</fixedRate>
+          <floatingRateIndex>EUR-EURIBOR-Reuters</floatingRateIndex>
+          <indexTenor>
+            <periodMultiplier>6</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <fraDiscounting>true</fraDiscounting>
+        </fra>
+        <party id="partyA">
+          <partyId>VM57BKLEA1</partyId>
+          <partyName>VM57bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>VM57BKLEB1</partyId>
+          <partyName>VM57bklegalentityB1</partyName>
+        </party>
+      </trade>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swMasterAgreementType>ISDA</swMasterAgreementType>
+        <swContractualDefinitions>ISDA2006</swContractualDefinitions>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+        <swMandatoryClearing>
+          <swJurisdiction>DoddFrank</swJurisdiction>
+          <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+          <swPartyExemption>
+            <swPartyReference href="#partyA"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+          <swPartyExemption>
+            <swPartyReference href="#partyB"/>
+            <swExemption>false</swExemption>
+          </swPartyExemption>
+        </swMandatoryClearing>
+        <swMandatoryClearing>
+          <swJurisdiction>JFSA</swJurisdiction>
+          <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+        </swMandatoryClearing>
+        <swObligationToClear>false</swObligationToClear>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>384ACCFECC374180973E566B268BA396</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-04T10:52:33Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="#traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-04T10:52:33Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="#traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-04T10:52:51Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="#traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-04T10:53:03Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Transfer</swMessageStatus>
+        <swSenderReference href="#traderC"/>
+        <swMessageText>Pickup this deal please. Transferred by STU (VM57bankBdealerapi1) to VM57bankBdealerapi2.</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-04T10:53:32Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="#traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="#partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>4</swPrivateDataVersionId>
+    <swPrivateProcessState>Done</swPrivateProcessState>
+    <swPrivateBookingState>Done</swPrivateBookingState>
+    <swPrivateTradeId>TEST13</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>300</swSalesCredit>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+  </swPrivateData>
+</SWML>
+

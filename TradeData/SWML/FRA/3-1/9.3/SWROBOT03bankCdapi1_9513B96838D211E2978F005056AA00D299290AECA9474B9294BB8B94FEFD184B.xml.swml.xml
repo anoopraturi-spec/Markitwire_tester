@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML businessCenterSchemeDefault="http://www.fpml.org/spec/2000/business-center-1-0" businessDayConventionSchemeDefault="http://www.swapswire.com/spec/2001/business-day-convention-1-0" currencySchemeDefault="http://www.fpml.org/ext/iso4217" periodSchemeDefault="http://www.fpml.org/spec/2000/period-1-0" swBondIdSchemeDefault="http://www.swapswire.com/spec/2001/bond-id-1-0" swMasterAgreementTypeSchemeDefault="http://www.swapswire.com/spec/2001/master-agreement-type-1-0" swMessageStatusSchemeDefault="http://www.swapswire.com/spec/2001/message-status-1-0" swParticipantIdSchemeDefault="http://www.swapswire.com/spec/2001/participant-id-1-0" swPriceTypeSchemeDefault="http://www.swapswire.com/spec/2002/price-type-1-0" swPrivateBookingStateSchemeDefault="http://www.swapswire.com/spec/2001/private-booking-state-1-0" swPrivateProcessStateSchemeDefault="http://www.swapswire.com/spec/2001/private-process-state-1-0" swProductTypeSchemeDefault="http://www.swapswire.com/spec/2001/product-type-1-0" swTradeSourceSchemeDefault="http://www.swapswire.com/spec/2002/trade-source-1-0" swTradeStatusSchemeDefault="http://www.swapswire.com/spec/2001/trade-status-1-0" swUserGroupIdSchemeDefault="http://www.swapswire.com/spec/2001/user-group-id-1-0" swUserIdSchemeDefault="http://www.swapswire.com/spec/2001/user-id-1-0" tradeIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" version="3-1">
+  <swHeader>
+    <tradeId>3313338</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-11-27T20:39:12Z</swTradeVersionTimestamp>
+    <swTradeStatus>PrimeBrokered</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="#partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWROBOT03BKA</swParticipantId>
+        <partyReference href="#partyA"/>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWROBOT03BKB</swParticipantId>
+        <partyReference href="#partyB"/>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>SWROBOT03BKC</swParticipantId>
+        <partyReference href="#partyC"/>
+        <swUserId>SWROBOT03bankCdapi1</swUserId>
+        <swUserName>SWROBOT03bankCdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swGiveUp>
+    <swCustomerTransaction>
+      <swCustomer href="#partyB"/>
+      <swPrimeBroker href="#partyC"/>
+    </swCustomerTransaction>
+    <swInterDealerTransaction>
+      <swExecutingDealer href="#partyA"/>
+      <swPrimeBroker href="#partyC"/>
+    </swInterDealerTransaction>
+  </swGiveUp>
+  <swStructuredTradeDetails>
+    <swProductType>FRA</swProductType>
+    <swTemplateName>FRA AUD 0 x 1</swTemplateName>
+    <FpML businessCenterSchemeDefault="http://www.fpml.org/spec/2000/business-center-1-0" businessDayConventionSchemeDefault="http://www.swapswire.com/spec/2001/business-day-convention-1-0" calculationAgentPartySchemeDefault="http://www.swapswire.com/spec/2001/calculation-agent-party-1-0" compoundingMethodSchemeDefault="http://www.fpml.org/spec/2000/compounding-method-1-0" currencySchemeDefault="http://www.fpml.org/ext/iso4217" dateRelativeToSchemeDefault="http://www.fpml.org/spec/2001/date-relative-to-1-0" dayCountFractionSchemeDefault="http://www.fpml.org/spec/2000/day-count-fraction-1-0" dayTypeSchemeDefault="http://www.fpml.org/spec/2000/day-type-1-0" floatingRateIndexSchemeDefault="http://www.swapswire.com/spec/2001/floating-rate-index-1-0" informationProviderSchemeDefault="http://www.swapswire.com/spec/2001/information-provider-1-0" linkIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" partyIdSchemeDefault="http://www.fpml.org/ext/iso9362" payRelativeToSchemeDefault="http://www.swapswire.com/spec/2001/pay-relative-to-1-0" payerReceiverSchemeDefault="http://www.fpml.org/spec/2001/payer-receiver-1-0" paymentTypeSchemeDefault="http://www.swapswire.com/spec/2001/payment-type-1-0" periodSchemeDefault="http://www.fpml.org/spec/2000/period-1-0" quotationRateTypeSchemeDefault="http://www.fpml.org/spec/2001/quotation-rate-type-1-0" rateSourcePageSchemeDefault="http://www.swapswire.com/spec/2001/rate-source-page-1-0" referenceBankIdSchemeDefault="http://www.swapswire.com/spec/2001/reference-bank-id-1-0" resetRelativeToSchemeDefault="http://www.fpml.org/spec/2000/reset-relative-to-1-0" rollConventionSchemeDefault="http://www.swapswire.com/spec/2001/roll-convention-1-0" tradeIdSchemeDefault="http://www.swapswire.com/spec/2001/trade-id-1-0" version="2-0">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="#partyA"/>
+            <tradeId>3313338</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="#partyB"/>
+            <tradeId>3313338</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-28</tradeDate>
+        </tradeHeader>
+        <fra>
+          <buyerPartyReference href="#partyA"/>
+          <sellerPartyReference href="#partyB"/>
+          <adjustedEffectiveDate id="resetDate">2009-10-29</adjustedEffectiveDate>
+          <adjustedTerminationDate>2009-11-30</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2009-10-29</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>NLAM</businessCenter>
+                <businessCenter>AUSY</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset>
+            <periodMultiplier>-99</periodMultiplier>
+            <period>D</period>
+            <dayType>Business</dayType>
+            <businessDayConvention>NONE</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+            <dateRelativeTo href="#resetDate">ResetDate</dateRelativeTo>
+          </fixingDateOffset>
+          <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+          <calculationPeriodNumberOfDays>32</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>AUD</currency>
+            <amount>3999999999999.99</amount>
+          </notional>
+          <fixedRate>-9.99999999</fixedRate>
+          <floatingRateIndex>AUD-BBR-BBSW</floatingRateIndex>
+          <indexTenor>
+            <periodMultiplier>1</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <indexTenor>
+            <periodMultiplier>2</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <fraDiscounting>true</fraDiscounting>
+        </fra>
+        <party id="partyA">
+          <partyId>ROBOT03BKLEA1</partyId>
+          <partyName>SWROBOT03bklegalentityA1</partyName>
+        </party>
+        <party id="partyB">
+          <partyId>ROBOT03BKLEB1</partyId>
+          <partyName>SWROBOT03bklegalentityB1</partyName>
+        </party>
+        <party id="partyC">
+          <partyId>ROBOT03BKLEC1</partyId>
+          <partyName>SWROBOT03bklegalentityC1</partyName>
+        </party>
+      </trade>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swMasterAgreementType>ISDA</swMasterAgreementType>
+        <swContractualDefinitions>ISDA2006</swContractualDefinitions>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+      <additionalPayment>
+        <payerPartyReference href="#partyA"/>
+        <receiverPartyReference href="#partyB"/>
+        <paymentAmount>
+          <currency>AUD</currency>
+          <amount>999999999999.99</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-29</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment>
+      <additionalPayment>
+        <payerPartyReference href="#partyA"/>
+        <receiverPartyReference href="#partyB"/>
+        <paymentAmount>
+          <currency>AUD</currency>
+          <amount>999999999999.99</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-29</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment>
+      <additionalPayment>
+        <payerPartyReference href="#partyA"/>
+        <receiverPartyReference href="#partyB"/>
+        <paymentAmount>
+          <currency>AUD</currency>
+          <amount>999999999999.99</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-29</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment>
+      <additionalPayment>
+        <payerPartyReference href="#partyA"/>
+        <receiverPartyReference href="#partyB"/>
+        <paymentAmount>
+          <currency>AUD</currency>
+          <amount>999999999999.99</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-29</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment>
+      <additionalPayment>
+        <payerPartyReference href="#partyA"/>
+        <receiverPartyReference href="#partyB"/>
+        <paymentAmount>
+          <currency>AUD</currency>
+          <amount>999999999999.99</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-29</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment>
+      <additionalPayment>
+        <payerPartyReference href="#partyA"/>
+        <receiverPartyReference href="#partyB"/>
+        <paymentAmount>
+          <currency>AUD</currency>
+          <amount>999999999999.99</amount>
+        </paymentAmount>
+        <paymentDate>
+          <unadjustedDate>2009-10-29</unadjustedDate>
+          <dateAdjustments>
+            <businessDayConvention>MODFOLLOWING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>NLAM</businessCenter>
+              <businessCenter>AUSY</businessCenter>
+            </businessCenters>
+          </dateAdjustments>
+        </paymentDate>
+        <paymentType>UnclassifiedFee</paymentType>
+      </additionalPayment>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>51CA367FCB264F5F8112A3B9FE1373DA</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:12Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="#traderA"/>
+        <swMessageText>Create New PB Deal</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:13Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="#traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:23Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="#traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:33Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>PrimaryAgree</swMessageStatus>
+        <swSenderReference href="#traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:39Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="#traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:45Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="#traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:46Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="#traderC"/>
+        <swReceiverReference href="#traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-27T20:39:46Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="#traderC"/>
+        <swReceiverReference href="#traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="#partyC"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Done</swPrivateProcessState>
+    <swPrivateBookingState>Done</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+
