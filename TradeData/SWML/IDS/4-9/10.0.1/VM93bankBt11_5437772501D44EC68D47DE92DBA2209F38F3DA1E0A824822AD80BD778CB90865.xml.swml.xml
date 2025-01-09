@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3370952</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-05-01T11:32:47Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM93BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>VM93bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM93BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>VM93bankBt11</swUserId>
+        <swUserName>VM93bankBtrader11</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Index Dividend Swap</swProductType>
+    <swTemplateName>Japanese Master DIV IN SW</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3370952</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3370952</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-09-20</tradeDate>
+        </tradeHeader>
+        <dividendSwapTransactionSupplement>
+          <dividendLeg id="dividendLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.N225</instrumentId>
+                  <description>NIKKEI 225 INDEX</description>
+                  <currency>JPY</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TYO</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">Not Applicable</relatedExchangeId>
+                </index>
+                <openUnits>400</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementCurrency>JPY</settlementCurrency>
+            <dividendPeriod id="d1">
+              <unadjustedStartDate>2013-01-01</unadjustedStartDate>
+              <unadjustedEndDate>2013-12-31</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>4.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="v1"/>
+                </relativeDate>
+              </paymentDate>
+              <valuationDate id="v1">
+                <adjustableDate>
+                  <unadjustedDate>2014-03-31</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                    <businessCenters>
+                      <businessCenter>TYO</businessCenter>
+                    </businessCenters>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+            </dividendPeriod>
+            <specialDividends>true</specialDividends>
+          </dividendLeg>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>JPY</currency>
+                <amount>1600</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>4</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+                <dateRelativeTo href="v1"/>
+              </paymentDate>
+            </fixedPayment>
+          </fixedLeg>
+        </dividendSwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2008DividendSwapJapaneseRev1</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM93BKLEA1</partyId>
+        <partyName>VM93bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM93BKLEB1</partyId>
+        <partyName>VM93bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDividendSwapDetails>
+        <numberOfShares>400</numberOfShares>
+        <swStartDate>2013-01-01</swStartDate>
+        <swLastDate>2013-12-31</swLastDate>
+        <swDividendSwapPeriodDetails href="d1">
+          <swDividendAmountPaymentDate>2014-04-03</swDividendAmountPaymentDate>
+          <swFixedAmountPaymentDate>2014-04-04</swFixedAmountPaymentDate>
+        </swDividendSwapPeriodDetails>
+      </swDividendSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>6DC311EB581E4DFFADE49DA5F8A17739</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-05-01T11:32:47Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-05-01T11:32:48Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-05-01T11:32:55Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+
