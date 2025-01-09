@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-eqd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3218857</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-02-13T22:37:26Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWROBOT49BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>SWROBOT49bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWROBOT49BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SWROBOT49bankBdapi1</swUserId>
+        <swUserName>SWROBOT49bankBdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>SWROBOT49BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>SWROBOT49bankAdealsink1</swUserName>
+      </swTrader>
+      <swTrader id="traderD">
+        <swParticipantId>SWROBOT49BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SWROBOT49bankBds1</swUserId>
+        <swUserName>SWROBOT49bankBdealsink1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Index Variance Swap</swProductType>
+    <swTemplateName>European Master VAR IN</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3218857</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3218857</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-02-13</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <varianceLeg>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.FTSE</instrumentId>
+                  <description>FTSE 100 IDX</description>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-05-14</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>false</futuresPriceValuation>
+            </equityValuation>
+            <equityAmount>
+              <paymentCurrency>
+                <currency>GBP</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>GBP</currency>
+                  <amount>33333.33</amount>
+                </varianceAmount>
+                <varianceStrikePrice>2025</varianceStrikePrice>
+                <expectedN>62</expectedN>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>3000000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2010-02-13</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount>
+          </varianceLeg>
+          <multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback>
+        </equitySwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>ROBOT49BKLEA1</partyId>
+        <partyName>SWROBOT49bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>ROBOT49BKLEB1</partyId>
+        <partyName>SWROBOT49bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swVarianceSwapDetails>
+        <volatilityStrikePrice>45</volatilityStrikePrice>
+        <swExpectedNOverride>false</swExpectedNOverride>
+        <swVarianceSwapHolidayDate>2010-04-02</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-04-05</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-05-03</swVarianceSwapHolidayDate>
+      </swVarianceSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>025EE03DA1A44DA281D99A26DA6CB8A3</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-02-13T22:37:26Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-02-13T22:37:26Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-02-13T22:39:46Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-02-13T22:49:22Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>5</swPrivateDataVersionId>
+    <swPrivateProcessState>Done</swPrivateProcessState>
+    <swPrivateBookingState>Done</swPrivateBookingState>
+    <swPrivateTradeId>TEST16</swPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>0</swSalesCredit>
+  </swPrivateData>
+</SWML>
+

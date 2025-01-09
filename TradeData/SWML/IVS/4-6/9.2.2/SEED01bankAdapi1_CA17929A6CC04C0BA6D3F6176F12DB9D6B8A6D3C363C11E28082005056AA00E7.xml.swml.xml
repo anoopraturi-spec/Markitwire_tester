@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6 swml-eqd-main-4-6.xsd">
+  <swHeader>
+    <tradeId>3312320</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-11-24T13:39:50Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>BrokerLoad</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SEED01BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SEED01bankAdapi1</swUserId>
+        <swUserName>SEED01bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SEED01BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserName>SEED01bankBdealerapi1</swUserName>
+      </swTrader>
+      <swBroker id="broker">
+        <swParticipantId>SEED01BRA</swParticipantId>
+      </swBroker>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Index Variance Swap</swProductType>
+    <swTemplateName>AEJ Master VAR IN</swTemplateName>
+    <FpML version="4-6" xmlns="http://www.fpml.org/2009/FpML-4-6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2009/FpML-4-6  fpml-main-4-6.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3312320</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3312320</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-10-05</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <varianceLeg>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.AXJO</instrumentId>
+                  <description>S&amp;P AUST INDEX ASX 200 INDEX</description>
+                  <currency>AUD</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">ASX</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2011-10-21</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>false</futuresPriceValuation>
+            </equityValuation>
+            <equityAmount>
+              <paymentCurrency>
+                <currency>USD</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>AUD</currency>
+                  <amount>0.73</amount>
+                </varianceAmount>
+                <varianceStrikePrice>225</varianceStrikePrice>
+                <expectedN>518</expectedN>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>22</vegaNotionalAmount>
+                <fxFeature>
+                  <referenceCurrency>AUD</referenceCurrency>
+                  <crossCurrency>
+                    <fxSpotRateSource>
+                      <primaryRateSource>
+                        <rateSource>Reuters</rateSource>
+                        <rateSourcePage rateSourcePageScheme="http://www.swapswire.com/spec/2006/rate-source-page-1-0">HSRA</rateSourcePage>
+                      </primaryRateSource>
+                      <fixingTime>
+                        <hourMinuteTime>14:10:00</hourMinuteTime>
+                        <businessCenter>AUSY</businessCenter>
+                      </fixingTime>
+                    </fxSpotRateSource>
+                  </crossCurrency>
+                </fxFeature>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>5</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2009-10-05</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount>
+          </varianceLeg>
+          <multipleExchangeIndexAnnexFallback>false</multipleExchangeIndexAnnexFallback>
+        </equitySwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007VarianceSwapAsiaExcludingJapan</masterConfirmationType>
+            <masterConfirmationDate>2002-05-01</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swVarianceSwapDetails>
+        <volatilityStrikePrice>15</volatilityStrikePrice>
+        <swExpectedNOverride>false</swExpectedNOverride>
+        <swSettlementCurrencyVegaNotionalAmount>11</swSettlementCurrencyVegaNotionalAmount>
+        <swVegaFxSpotRate>2</swVegaFxSpotRate>
+        <swVarianceSwapHolidayDate>2009-12-25</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2009-12-28</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-01-01</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-01-26</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-04-02</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-04-05</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-04-26</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-06-14</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-12-27</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2010-12-28</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2011-01-03</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2011-01-26</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2011-04-22</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2011-04-25</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2011-04-26</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2011-06-13</swVarianceSwapHolidayDate>
+        <swFxDeterminationMethod>SpecifiedSource</swFxDeterminationMethod>
+      </swVarianceSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>6B9C14F6363C11E28082005056AA00E7</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:39:50Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="broker"/>
+        <swMessageText>36134 VIS SANDP AUS NON DELIVER</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:39:57Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:40:03Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:40:09Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:40:15Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Accepted</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:40:16Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-11-24T13:40:26Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swBrokerPartyId>BrokerCode1</swBrokerPartyId>
+    <swBrokerTradeId>G552815901</swBrokerTradeId>
+    <swBrokerageAmount>
+      <currency>HKD</currency>
+      <amount>11</amount>
+    </swBrokerageAmount>
+  </swPrivateData>
+</SWML>
+
