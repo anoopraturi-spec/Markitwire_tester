@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swml-ird-main-4-2.xsd">
+  <swHeader>
+    <tradeId>3329089</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-08-05T13:41:09Z</swTradeVersionTimestamp>
+    <swTradeStatus>New-Allocation</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swBlockTradeId>3329088</swBlockTradeId>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM93BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>VM93bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM93BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>VM93bankBdapi1</swUserId>
+        <swUserName>VM93bankBdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>FRA</swProductType>
+    <swTemplateName>FRA GBP 6 x 18</swTemplateName>
+    <FpML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3329089</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3329089</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-09-30</tradeDate>
+        </tradeHeader>
+        <fra>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <adjustedEffectiveDate id="resetDate">2011-03-30</adjustedEffectiveDate>
+          <adjustedTerminationDate>2012-03-30</adjustedTerminationDate>
+          <paymentDate>
+            <unadjustedDate>2011-03-30</unadjustedDate>
+            <dateAdjustments>
+              <businessDayConvention>MODFOLLOWING</businessDayConvention>
+              <businessCenters>
+                <businessCenter>GBLO</businessCenter>
+              </businessCenters>
+            </dateAdjustments>
+          </paymentDate>
+          <fixingDateOffset>
+            <periodMultiplier>0</periodMultiplier>
+            <period>D</period>
+            <businessDayConvention>PRECEDING</businessDayConvention>
+            <businessCenters>
+              <businessCenter>GBLO</businessCenter>
+            </businessCenters>
+            <dateRelativeTo href="resetDate"/>
+          </fixingDateOffset>
+          <dayCountFraction>ACT/365.FIXED</dayCountFraction>
+          <calculationPeriodNumberOfDays>366</calculationPeriodNumberOfDays>
+          <notional>
+            <currency>GBP</currency>
+            <amount>72000000</amount>
+          </notional>
+          <fixedRate>0.08</fixedRate>
+          <floatingRateIndex>GBP-LIBOR-BBA</floatingRateIndex>
+          <indexTenor>
+            <periodMultiplier>12</periodMultiplier>
+            <period>M</period>
+          </indexTenor>
+          <fraDiscounting>ISDA</fraDiscounting>
+        </fra>
+        <collateral>
+          <independentAmount>
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <paymentDetail>
+              <paymentAmount>
+                <currency>GBP</currency>
+                <amount>3000</amount>
+              </paymentAmount>
+            </paymentDetail>
+          </independentAmount>
+        </collateral>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM93BKLEA1</partyId>
+        <partyName>VM93bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM93BKLEB1</partyId>
+        <partyName>VM93bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>362149EEDF0311E1C4B1005056AA00A0</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-05T13:41:09Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-05T13:41:09Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-05T13:41:09Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-05T13:41:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-05T13:41:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-08-05T13:41:10Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+  </swPrivateData>
+</SWML>
+
