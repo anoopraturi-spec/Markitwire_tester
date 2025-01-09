@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3363005</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-06-22T06:09:35Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST056BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>TST056bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST056BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>TST056bankBdapi1</swUserId>
+        <swUserName>TST056bankBdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Index Variance Swap</swProductType>
+    <swTemplateName>European Master VAR IN</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3363005</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3363005</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2013-06-22</tradeDate>
+        </tradeHeader>
+        <equitySwapTransactionSupplement>
+          <buyerPartyReference href="partyA"/>
+          <sellerPartyReference href="partyB"/>
+          <varianceLeg>
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <index>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.SX3E</instrumentId>
+                  <description>DJES Food &amp; Beverage EUR Pr</description>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">SWX</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">EUX</relatedExchangeId>
+                </index>
+              </singleUnderlyer>
+            </underlyer>
+            <equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2016-02-19</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation>
+            <equityAmount>
+              <paymentCurrency>
+                <currency>EUR</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>EUR</currency>
+                  <amount>129870.13</amount>
+                </varianceAmount>
+                <varianceStrikePrice>14.8225</varianceStrikePrice>
+                <expectedN>673</expectedN>
+                <varianceCap>true</varianceCap>
+                <unadjustedVarianceCap>2.6</unadjustedVarianceCap>
+                <vegaNotionalAmount>1000000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2013-06-24</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount>
+          </varianceLeg>
+          <multipleExchangeIndexAnnexFallback>true</multipleExchangeIndexAnnexFallback>
+        </equitySwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2005VarianceSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST056BKLEA1</partyId>
+        <partyName>TST056bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST056BKLEB1</partyId>
+        <partyName>TST056bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swVarianceSwapDetails>
+        <volatilityStrikePrice>3.85</volatilityStrikePrice>
+        <swTotalVarianceCap>100.2001</swTotalVarianceCap>
+        <swTotalVolatilityCap>10.01</swTotalVolatilityCap>
+        <swExpectedNOverride>false</swExpectedNOverride>
+        <swVarianceSwapHolidayDate>2013-12-24</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2013-12-25</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2013-12-26</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2013-12-31</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-01-01</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-04-18</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-04-21</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-05-01</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-12-24</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-12-25</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-12-26</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2014-12-31</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-01-01</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-04-03</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-04-06</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-05-01</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-05-25</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-12-24</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-12-25</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2015-12-31</swVarianceSwapHolidayDate>
+        <swVarianceSwapHolidayDate>2016-01-01</swVarianceSwapHolidayDate>
+      </swVarianceSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>970A02FC96FA4A5381C9FAF4EFFFD803</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-22T06:09:35Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-22T06:09:36Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-06-22T06:09:50Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

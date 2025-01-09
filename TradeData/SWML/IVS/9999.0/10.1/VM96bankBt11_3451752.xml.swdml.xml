@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Index Variance Swap</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3451752</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3451752</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-09-10</tradeDate>
+        </tradeHeader><equitySwapTransactionSupplement><buyerPartyReference href="partyB"/><sellerPartyReference href="partyA"/><varianceLeg><payerPartyReference href="partyB"/><receiverPartyReference href="partyA"/><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.RUT</instrumentId></index></singleUnderlyer></underlyer><equityValuation id="valuationDate">
+              <valuationDate>
+                <adjustableDate>
+                  <unadjustedDate>2020-03-20</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </valuationDate>
+              <futuresPriceValuation>true</futuresPriceValuation>
+            </equityValuation><equityAmount>
+              <paymentCurrency>
+                <currency>USD</currency>
+              </paymentCurrency>
+              <variance>
+                <closingLevel>true</closingLevel>
+                <varianceAmount>
+                  <currency>USD</currency>
+                  <amount>290697.67</amount>
+                </varianceAmount>
+                <varianceStrikePrice>18.49</varianceStrikePrice>
+                <expectedN>1896</expectedN>
+                <varianceCap>false</varianceCap>
+                <vegaNotionalAmount>2500000</vegaNotionalAmount>
+              </variance>
+              <cashSettlement>true</cashSettlement>
+              <cashSettlementPaymentDate>
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <dayType>CurrencyBusiness</dayType>
+                  <businessDayConvention>NotApplicable</businessDayConvention>
+                  <dateRelativeTo href="valuationDate"/>
+                </relativeDate>
+              </cashSettlementPaymentDate>
+              <observationStartDate>
+                <adjustableDate>
+                  <unadjustedDate>2012-09-10</unadjustedDate>
+                  <dateAdjustments>
+                    <businessDayConvention>NotApplicable</businessDayConvention>
+                  </dateAdjustments>
+                </adjustableDate>
+              </observationStartDate>
+            </equityAmount></varianceLeg></equitySwapTransactionSupplement><documentation>
+          <masterConfirmation>
+            <masterConfirmationType>ISDA2007VarianceSwapAmericas</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation></trade><party id="partyA">
+        <partyId>VM96BKLEA1</partyId>
+        <partyName>VM96bklegalentityA1</partyName>
+      </party><party id="partyB">
+        <partyId>VM96BKLEB1</partyId>
+        <partyName>VM96bklegalentityB1</partyName>
+      </party></FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader><swVarianceSwapDetails><volatilityStrikePrice>4.3</volatilityStrikePrice><swExpectedNOverride>false</swExpectedNOverride><swVarianceSwapHolidayDate>2012-11-22</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2012-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-01-21</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-02-18</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-03-29</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-05-27</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-07-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-09-02</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-11-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2013-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-01-20</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-02-17</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-04-18</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-05-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-07-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-09-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-11-27</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2014-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-01-19</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-02-16</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-04-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-05-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-07-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-09-07</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-11-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2015-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-01-18</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-02-15</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-03-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-05-30</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-07-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-09-05</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-11-24</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2016-12-26</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-01-02</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-01-16</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-02-20</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-04-14</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-05-29</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-07-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-09-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-11-23</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2017-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-01-15</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-02-19</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-03-30</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-05-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-07-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-09-03</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-11-22</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2018-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-01-21</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-02-18</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-04-19</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-05-27</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-07-04</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-09-02</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-11-28</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2019-12-25</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2020-01-01</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2020-01-20</swVarianceSwapHolidayDate><swVarianceSwapHolidayDate>2020-02-17</swVarianceSwapHolidayDate></swVarianceSwapDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
