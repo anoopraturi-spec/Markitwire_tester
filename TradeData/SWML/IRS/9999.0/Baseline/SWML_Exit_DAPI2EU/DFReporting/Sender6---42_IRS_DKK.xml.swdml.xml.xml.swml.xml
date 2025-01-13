@@ -21,7 +21,7 @@
   </swHeader>
   <swStructuredTradeDetails>
     <swProductType>SingleCurrencyInterestRateSwap</swProductType>
-    <swTemplateName>IRS AUD 5Y</swTemplateName>
+    <swTemplateName>IRS AUD 1Y</swTemplateName>
     <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:type="DataDocument">
       <trade>
         <tradeHeader>
@@ -239,11 +239,11 @@
           <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
           <swPartyExemption>
             <swPartyReference href="partyA"/>
-            <swExemption>false</swExemption>
+            <swExemption>true</swExemption>
           </swPartyExemption>
           <swPartyExemption>
             <swPartyReference href="partyB"/>
-            <swExemption>false</swExemption>
+            <swExemption>true</swExemption>
           </swPartyExemption>
         </swMandatoryClearing>
         <swMandatoryClearing>
@@ -279,7 +279,7 @@
           <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
         </swMandatoryClearing>
         <swObligationToClear>false</swObligationToClear>
-        <swESMAClearingExemption>false</swESMAClearingExemption>
+        <swESMAClearingExemption>true</swESMAClearingExemption>
       </swTradeHeader>
     </swExtendedTradeDetails>
     <swTradeEventReportingDetails>
@@ -289,14 +289,34 @@
       <swReportingRegimeInformation>
         <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction>
         <swSupervisoryBodyCategory swSupervisoryBodyCategoryScheme="http://www.markitwire.com/spec/2012/coding-scheme/supervisory-body-category">BroadBased</swSupervisoryBodyCategory>
-        <swObligatoryReporting>false</swObligatoryReporting>
+        <swUniqueTransactionId>
+          <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/issuer-identifier">549300FSLUWD8ETI2P24</swIssuer>
+          <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE38074962</swTradeId>
+        </swUniqueTransactionId>
+        <swObligatoryReporting>true</swObligatoryReporting>
+        <swReportingCounterpartyReference href="partyA"/>
+        <swReportTo>
+          <swPartyReference href="partyA"/>
+          <swRoute>
+            <swDestination>DTCCSDR</swDestination>
+            <swIntermediary>DTCCGTR</swIntermediary>
+          </swRoute>
+        </swReportTo>
+        <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
+      </swReportingRegimeInformation>
+      <swReportingRegimeInformation>
+        <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swJurisdiction>
+        <swUniqueTransactionId>
+          <swIssuer issuerIdScheme="http://www.fpml.org/coding-scheme/external/dtcc/issuer-identifier">549300FSLUWD8ETI2P24</swIssuer>
+          <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">MARKITWIRE38074962</swTradeId>
+        </swUniqueTransactionId>
         <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
       </swReportingRegimeInformation>
       <swReportableProduct>
         <swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">InterestRate</swPrimaryAssetClass>
         <swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:IRSwap:FixedFloat</swProductId>
         <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/product-classification/iso10962">SRCCSP</swProductId>
-        <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZ921SM6H5P8</swProductId>
+        <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZZ06N0Z21B3</swProductId>
       </swReportableProduct>
       <swBuyerPartyReference href="partyA"/>
       <swSellerPartyReference href="partyB"/>
@@ -361,8 +381,8 @@
     </swClearing>
     <swPrivateTradeEventReportingDetails>
       <swLifecycleEvent>Trade</swLifecycleEvent>
-      <swPriceFormingEvent>false</swPriceFormingEvent>
-      <swRegulatoryReportable>false</swRegulatoryReportable>
+      <swPriceFormingEvent>true</swPriceFormingEvent>
+      <swRegulatoryReportable>true</swRegulatoryReportable>
       <swPartyTradeInformation>
         <swRelatedPerson>
           <swPersonReference href="salesTraderLocationA"/>
@@ -374,6 +394,7 @@
         <swExecutionDateTime>2023-01-27T07:18:54.000000Z</swExecutionDateTime>
         <swNonStandardTerms>false</swNonStandardTerms>
         <swExecutionType>Electronic</swExecutionType>
+        <swCollateralizationType>Fully</swCollateralizationType>
         <swExecutionVenueType executionVenueTypeScheme="http://www.fpml.org/coding-scheme/execution-venue-type">OffFacility</swExecutionVenueType>
         <swCommercialActivity>false</swCommercialActivity>
         <swTradingCapacity>Principal</swTradingCapacity>
@@ -384,25 +405,46 @@
         <swEndUserException>false</swEndUserException>
         <swReportingSpecification>
           <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">RT</swReportingPurpose>
-          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
         </swReportingSpecification>
         <swReportingSpecification>
           <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">PET</swReportingPurpose>
-          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
         </swReportingSpecification>
         <swReportingSpecification>
           <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CONF</swReportingPurpose>
-          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
         </swReportingSpecification>
         <swReportingSpecification>
           <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">POSTTRADEEVENT</swReportingPurpose>
-          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
         </swReportingSpecification>
       </swPartyReportingRegimeInformation>
-            <swClearedTradePrivateReportingDetails>
+      <swPartyReportingRegimeInformation>
+        <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swJurisdiction>
+        <swObligatoryReporting>true</swObligatoryReporting>
+        <swReportingSpecification>
+          <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">PTC</swReportingPurpose>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if ESMA</swReportingInstruction>
+        </swReportingSpecification>
+        <swReportingSpecification>
+          <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CONF</swReportingPurpose>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if ESMA</swReportingInstruction>
+        </swReportingSpecification>
+        <swReportTo>
+          <swPartyReference href="partyB"/>
+          <swRoute>
+            <swDestination>DTCCETR</swDestination>
+            <swIntermediary>DTCCGTR</swIntermediary>
+          </swRoute>
+        </swReportTo>
+        <swReportClearingObligationX>true</swReportClearingObligationX>
+        <swReportForCounterparty>false</swReportForCounterparty>
+      </swPartyReportingRegimeInformation>
+      <swClearedTradePrivateReportingDetails>
         <swPartyReportingRegimeInformation>
           <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swJurisdiction>
-          <swObligatoryReporting>false</swObligatoryReporting>
+          <swObligatoryReporting>true</swObligatoryReporting>
           <swReportingSpecification>
             <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CCPLEG</swReportingPurpose>
             <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>

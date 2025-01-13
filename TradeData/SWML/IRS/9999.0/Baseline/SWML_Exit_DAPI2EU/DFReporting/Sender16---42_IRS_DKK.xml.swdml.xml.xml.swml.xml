@@ -355,6 +355,7 @@
         <swExecutionDateTime>2023-03-14T14:05:01.000000Z</swExecutionDateTime>
         <swNonStandardTerms>true</swNonStandardTerms>
         <swExecutionType>Electronic</swExecutionType>
+        <swCollateralizationType>Fully</swCollateralizationType>
         <swExecutionVenueType executionVenueTypeScheme="http://www.fpml.org/coding-scheme/execution-venue-type">OffFacility</swExecutionVenueType>
         <swCommercialActivity>false</swCommercialActivity>
         <swTradingCapacity>Principal</swTradingCapacity>

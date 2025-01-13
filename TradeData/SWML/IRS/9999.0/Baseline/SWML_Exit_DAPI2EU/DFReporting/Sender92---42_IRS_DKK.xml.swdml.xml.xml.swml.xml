@@ -251,11 +251,11 @@
           <swMandatoryClearingIndicator>false</swMandatoryClearingIndicator>
           <swPartyExemption>
             <swPartyReference href="partyA"/>
-            <swExemption>false</swExemption>
+            <swExemption>true</swExemption>
           </swPartyExemption>
           <swPartyExemption>
             <swPartyReference href="partyB"/>
-            <swExemption>false</swExemption>
+            <swExemption>true</swExemption>
           </swPartyExemption>
         </swMandatoryClearing>
         <swMandatoryClearing>
@@ -304,7 +304,7 @@
         <swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">InterestRate</swPrimaryAssetClass>
         <swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:IRSwap:FixedFloat</swProductId>
         <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/product-classification/iso10962">SRCCSP</swProductId>
-        <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZ921SM6H5P8</swProductId>
+        <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZNXC32WWW1N</swProductId>
       </swReportableProduct>
       <swBuyerPartyReference href="partyA"/>
       <swSellerPartyReference href="partyB"/>

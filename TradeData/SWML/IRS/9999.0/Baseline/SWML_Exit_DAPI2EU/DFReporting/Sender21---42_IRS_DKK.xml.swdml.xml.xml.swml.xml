@@ -22,7 +22,7 @@
   </swHeader>
   <swStructuredTradeDetails>
     <swProductType>SingleCurrencyInterestRateSwap</swProductType>
-    <swTemplateName>IRS AUD 5Y</swTemplateName>
+    <swTemplateName>IRS AUD 15Y</swTemplateName>
     <FpML xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-2" xsi:type="DataDocument">
       <trade>
         <tradeHeader>
@@ -63,7 +63,7 @@
                 </businessCenters>
               </calculationPeriodDatesAdjustments>
               <calculationPeriodFrequency>
-                <periodMultiplier>3</periodMultiplier>
+                <periodMultiplier>6</periodMultiplier>
                 <period>M</period>
                 <rollConvention>IMM</rollConvention>
               </calculationPeriodFrequency>
@@ -71,7 +71,7 @@
             <paymentDates id="floatingLegPaymentDates">
               <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
               <paymentFrequency>
-                <periodMultiplier>3</periodMultiplier>
+                <periodMultiplier>6</periodMultiplier>
                 <period>M</period>
               </paymentFrequency>
               <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
@@ -150,7 +150,7 @@
                 </businessCenters>
               </calculationPeriodDatesAdjustments>
               <calculationPeriodFrequency>
-                <periodMultiplier>3</periodMultiplier>
+                <periodMultiplier>6</periodMultiplier>
                 <period>M</period>
                 <rollConvention>IMM</rollConvention>
               </calculationPeriodFrequency>
@@ -158,7 +158,7 @@
             <paymentDates id="fixedLegPaymentDates">
               <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
               <paymentFrequency>
-                <periodMultiplier>3</periodMultiplier>
+                <periodMultiplier>6</periodMultiplier>
                 <period>M</period>
               </paymentFrequency>
               <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
@@ -313,7 +313,7 @@
         <swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">InterestRate</swPrimaryAssetClass>
         <swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">InterestRate:IRSwap:FixedFloat</swProductId>
         <swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/product-classification/iso10962">SRCCSP</swProductId>
-		<swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZ921SM6H5P8</swProductId>
+		<swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZNXC32WWW1N</swProductId>
       </swReportableProduct>
       <swBuyerPartyReference href="partyA"/>
       <swSellerPartyReference href="partyB"/>
