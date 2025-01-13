@@ -1,0 +1,3 @@
+TradeID,MajorVersion,MinorVersion,Regime,Regulator,Venue,Type,AssetClass,MsgType,TransactionType,TransactionMode,IDContext,ID,EventID,Facet,ReporterLE,InitiatorLE,OurLEID,CptyLEID,Status,Verification,Error,InitiatedAt,ResponseReceivedAt,DVH
+empty string
+empty string
