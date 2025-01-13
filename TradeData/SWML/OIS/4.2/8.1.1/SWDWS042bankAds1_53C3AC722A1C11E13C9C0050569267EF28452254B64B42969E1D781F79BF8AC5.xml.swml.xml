@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2005/FpML-4-2 swml-ird-main-4-2.xsd">
+  <swHeader>
+    <tradeId>3150266</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2011-12-19T08:31:46Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWDWS042BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SWDWS042bankAdapi1</swUserId>
+        <swUserName>SWDWS042bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWDWS042BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>OIS</swProductType>
+    <swTemplateName>OIS USD 1w</swTemplateName>
+    <FpML version="4-2" xmlns="http://www.fpml.org/2005/FpML-4-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3150266</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3150266</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-08-14</tradeDate>
+        </tradeHeader>
+        <swap>
+          <swapStream id="floatingLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <calculationPeriodDates id="floatingLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-08-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2009-08-25</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="floatingLegPaymentDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDaysOffset>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <resetDates id="floatingLegResetDates">
+              <calculationPeriodDatesReference href="floatingLegCalcPeriodDates"/>
+              <resetRelativeTo>CalculationPeriodEndDate</resetRelativeTo>
+              <fixingDates>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>PRECEDING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+                <dateRelativeTo href="floatingLegResetDates"/>
+              </fixingDates>
+              <resetFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+              </resetFrequency>
+              <resetDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </resetDatesAdjustments>
+            </resetDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>1000000000</initialValue>
+                    <currency>USD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <floatingRateCalculation>
+                  <floatingRateIndex>USD-Federal Funds-H.15-OIS-COMPOUND</floatingRateIndex>
+                </floatingRateCalculation>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+          <swapStream id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <calculationPeriodDates id="fixedLegCalcPeriodDates">
+              <effectiveDate>
+                <unadjustedDate>2009-08-18</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </effectiveDate>
+              <terminationDate>
+                <unadjustedDate>2009-08-25</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                  <businessCenters>
+                    <businessCenter>USNY</businessCenter>
+                  </businessCenters>
+                </dateAdjustments>
+              </terminationDate>
+              <calculationPeriodDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </calculationPeriodDatesAdjustments>
+              <calculationPeriodFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+                <rollConvention>NONE</rollConvention>
+              </calculationPeriodFrequency>
+            </calculationPeriodDates>
+            <paymentDates id="fixedLegPaymentDates">
+              <calculationPeriodDatesReference href="fixedLegCalcPeriodDates"/>
+              <paymentFrequency>
+                <periodMultiplier>1</periodMultiplier>
+                <period>T</period>
+              </paymentFrequency>
+              <payRelativeTo>CalculationPeriodEndDate</payRelativeTo>
+              <paymentDaysOffset>
+                <periodMultiplier>2</periodMultiplier>
+                <period>D</period>
+                <dayType>Business</dayType>
+              </paymentDaysOffset>
+              <paymentDatesAdjustments>
+                <businessDayConvention>MODFOLLOWING</businessDayConvention>
+                <businessCenters>
+                  <businessCenter>USNY</businessCenter>
+                </businessCenters>
+              </paymentDatesAdjustments>
+            </paymentDates>
+            <calculationPeriodAmount>
+              <calculation>
+                <notionalSchedule>
+                  <notionalStepSchedule>
+                    <initialValue>1000000000</initialValue>
+                    <currency>USD</currency>
+                  </notionalStepSchedule>
+                </notionalSchedule>
+                <fixedRateSchedule>
+                  <initialValue>0.023</initialValue>
+                </fixedRateSchedule>
+                <dayCountFraction>ACT/360</dayCountFraction>
+              </calculation>
+            </calculationPeriodAmount>
+          </swapStream>
+        </swap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">ISDA</masterAgreementType>
+          </masterAgreement>
+          <contractualDefinitions>ISDA2006</contractualDefinitions>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>DWS042BKLEA1</partyId>
+        <partyName>SWDWS042bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>DWS042BKLEB1</partyId>
+        <partyName>SWDWS042bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+        <swClearingNotRequired>false</swClearingNotRequired>
+        <swStandardSettlementInstructions>true</swStandardSettlementInstructions>
+      </swTradeHeader>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>F5CB496638AB473A969C51D441BC2787</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2011-12-19T08:31:46Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-12-19T08:31:47Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-12-19T08:33:03Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2011-12-19T08:34:55Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Done</swPrivateProcessState>
+    <swPrivateBookingState>Done</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+    <swClearingHouse>
+      <partyId>DWS042CHLEA1</partyId>
+      <partyName>SWDWS042chlegalentityA1</partyName>
+    </swClearingHouse>
+  </swPrivateData>
+</SWML>
+
