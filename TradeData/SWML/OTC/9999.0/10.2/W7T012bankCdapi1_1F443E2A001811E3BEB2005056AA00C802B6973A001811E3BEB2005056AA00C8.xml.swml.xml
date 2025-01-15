@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 any-swml-4-9.xsd">
+  <swHeader>
+    <tradeId>3367580</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-08-08T10:48:08Z</swTradeVersionTimestamp>
+    <swTradeStatus>New-Novated</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>W7T012BKB</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>W7T012bankBdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>W7T012BKC</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>W7T012bankCdapi1</swUserId>
+        <swUserName>W7T012bankCdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>W7T012BKA</swParticipantId>
+        <partyReference href="partyC"/>
+        <swUserName>W7T012bankAdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <novation>
+    <eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367578</eventId>
+    <oldTransactionReference>
+      <partyTradeIdentifier>
+        <partyReference href="partyC"/>
+        <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367577</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeIdentifier>
+        <partyReference href="partyB"/>
+        <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367577</tradeId>
+      </partyTradeIdentifier>
+    </oldTransactionReference>
+    <newTransactionReference>
+      <partyTradeIdentifier>
+        <partyReference href="partyA"/>
+        <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367580</tradeId>
+      </partyTradeIdentifier>
+      <partyTradeIdentifier>
+        <partyReference href="partyB"/>
+        <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367580</tradeId>
+      </partyTradeIdentifier>
+    </newTransactionReference>
+    <transferor href="partyC"/>
+    <transferee href="partyA"/>
+    <remainingParty href="partyB"/>
+    <novationDate>2010-10-02</novationDate>
+    <novationTradeDate>2010-10-01</novationTradeDate>
+    <novatedAmount>
+      <currency>USD</currency>
+      <amount>56000000</amount>
+    </novatedAmount>
+    <fullFirstCalculationPeriod>true</fullFirstCalculationPeriod>
+    <firstPeriodStartDate href="partyA">2010-10-02</firstPeriodStartDate>
+  </novation>
+  <swStructuredTradeDetails>
+    <swProductType>Offline Trade Credit</swProductType>
+    <swTemplateName>Offline Trade Credit CDS Single Name</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367580</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3367580</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-09-01</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2010-09-02</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2056-09-02</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyB"/>
+            <buyerPartyReference href="partyA"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>FORD MOTOR CREDIT COMPANY LLC</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">3H994Q</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-CUSIP-1-0">US345397TY90</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">3H994QAC4</instrumentId>
+                </bond>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <fixedAmountCalculation>
+                <fixedRate>0.05</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>56000000</amount>
+            </calculationAmount>
+            <creditEvents>
+              <restructuring/>
+            </creditEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2006-01-01</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions/>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <matrixTerm>USMunicipalRevenue</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>W7T012BKLEB1</partyId>
+        <partyName>W7T012bklegalentityB1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>W7T012BKLEC1</partyId>
+        <partyName>W7T012bklegalentityC1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>W7T012BKLEA1</partyId>
+        <partyName>W7T012bklegalentityA1</partyName>
+        <account id="00006441">
+          <accountId>00006441</accountId>
+          <accountName>TEST6441</accountName>
+        </account>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swCreditProductType>CDS Single Name</swCreditProductType>
+      <swConsentConfirmationEligible>true</swConsentConfirmationEligible>
+      <tradeId tradeIdScheme="NovationConsentId">NCM.1234</tradeId>
+      <swDSMatchCounterPartyWorkflowFields href="partyC">
+        <swDSMatchSuperId>OR2 SUbmits WF fields</swDSMatchSuperId>
+        <swDSMatchDeskId>OR2 SUbmits WF fieldst</swDSMatchDeskId>
+        <swDSMatchDesignatedPartyId>OR2SUbmitsWFfield</swDSMatchDesignatedPartyId>
+        <swDSMatchBrokerName>OR2 SUbmits WF fields</swDSMatchBrokerName>
+      </swDSMatchCounterPartyWorkflowFields>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>02C47A62001811E3BEB2005056AA00C8</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:08Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:08Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:13Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:32Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Novation Fee Agreed</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:41Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:55Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Chat</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swMessageText>Awaiting Novation Request - QTP Affirming Deal</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-08-08T10:48:55Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>3</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swPrivateTradeId>RP12345</swPrivateTradeId>
+    <swOldPrivateTradeId>123456</swOldPrivateTradeId>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swDSMatchSupplementID>DSM3367580</swDSMatchSupplementID>
+  </swPrivateData>
+</SWML>
+
