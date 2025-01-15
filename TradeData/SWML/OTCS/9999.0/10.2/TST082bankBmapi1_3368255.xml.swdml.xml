@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-nc-cd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><novation><eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3368255</eventId><transferor href="partyA"/><transferee href="partyB"/><remainingParty href="partyC"/><novationDate>2012-07-31</novationDate><novationTradeDate>2012-07-31</novationTradeDate><novatedAmount>
+      <currency>EUR</currency>
+      <amount>25000007740</amount>
+    </novatedAmount><payment>
+      <payerPartyReference href="partyA"/>
+      <receiverPartyReference href="partyB"/>
+      <paymentAmount>
+        <currency>EUR</currency>
+        <amount>3136.25</amount>
+      </paymentAmount>
+      <paymentDate>
+        <unadjustedDate>2012-07-31</unadjustedDate>
+        <dateAdjustments>
+          <businessDayConvention>NotApplicable</businessDayConvention>
+        </dateAdjustments>
+      </paymentDate>
+    </payment></novation><swStructuredTradeDetails><swProductType>Offline Trade Credit Summary</swProductType><FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3368255</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3368255</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-07-27</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2012-07-31</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2014-03-11</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyB"/>
+            <buyerPartyReference href="partyC"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>BANK FUER ARBEIT UND WIRTSCHAFT AKTIENGESELLSCHAFT</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">AA8BCU</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">XS0168852407</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">AA8BCUAA3</instrumentId>
+                </bond>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <fixedAmountCalculation>
+                <fixedRate>0.01</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>EUR</currency>
+              <amount>25000007740</amount>
+            </calculationAmount>
+            <creditEvents>
+              <restructuring/>
+            </creditEvents>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">Other</masterAgreementType>
+            <masterAgreementDate>2001-11-01</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions/>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <matrixTerm>NorthAmericanCorporate</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST082BKLEA1</partyId>
+        <partyName>TST082bklegalentityA1</partyName>
+        <account id="">
+          <accountId/>
+          <accountName/>
+        </account>
+        <account id="">
+          <accountId/>
+          <accountName/>
+        </account>
+      </party>
+      <party id="partyB">
+        <partyId>TST082BKLEB1</partyId>
+        <partyName>TST082bklegalentityB1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>TST082BKLEC1</partyId>
+        <partyName>TST082bklegalentityC1</partyName>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader><swCreditProductType>CDS Single Name</swCreditProductType><swInternalTradeDetails><swNovationBlockId>NCM20120730.0000131960</swNovationBlockId><swSummaryLinkId>NCM20120730.0000131960</swSummaryLinkId><swIndividualTradeSummary><partyTradeIdentifier><partyReference href=""/><tradeId tradeIdScheme="NovationConsentId">NCM20120730.0000131960</tradeId></partyTradeIdentifier><partyTradeIdentifier><partyReference href=""/><tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3494070</tradeId></partyTradeIdentifier><calculationAmount>
+          <currency>EUR</currency>
+          <amount>106.22</amount>
+        </calculationAmount><paymentAmount>
+          <currency>EUR</currency>
+          <amount>3136.25</amount>
+        </paymentAmount><status/></swIndividualTradeSummary><swIndividualTradeSummary><partyTradeIdentifier><partyReference href=""/><tradeId tradeIdScheme="NovationConsentId">NCM20120730.0000131960</tradeId></partyTradeIdentifier><partyTradeIdentifier><partyReference href=""/><tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3494070</tradeId></partyTradeIdentifier><calculationAmount>
+          <currency>EUR</currency>
+          <amount>106.22</amount>
+        </calculationAmount><paymentAmount>
+          <currency>EUR</currency>
+          <amount>3136.25</amount>
+        </paymentAmount><status/></swIndividualTradeSummary></swInternalTradeDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
