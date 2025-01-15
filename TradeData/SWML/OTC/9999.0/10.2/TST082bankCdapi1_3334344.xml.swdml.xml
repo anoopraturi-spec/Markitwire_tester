@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-nc-cd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><novation><eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3334344</eventId><transferor href="partyC"/><transferee href="partyA"/><remainingParty href="partyB"/><novationDate>2010-10-02</novationDate><novationTradeDate>2010-10-01</novationTradeDate><novatedAmount>
+      <currency>GBP</currency>
+      <amount>46000000</amount>
+    </novatedAmount><fullFirstCalculationPeriod>false</fullFirstCalculationPeriod></novation><swStructuredTradeDetails><swProductType>Offline Trade Credit</swProductType><FpML version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3334346</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3334346</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2010-09-01</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2010-12-02</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2051-09-02</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyB"/>
+            <buyerPartyReference href="partyA"/>
+            <referenceInformation>
+              <referenceEntity id="referenceEntity">
+                <entityName>FORD MOTOR CREDIT COMPANY LLC</entityName>
+                <entityId entityIdScheme="http://www.fpml.org/spec/2003/entity-id-RED-1-0">3H994Q</entityId>
+              </referenceEntity>
+              <referenceObligation>
+                <bond>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">US345397TY90</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">3H994QAC4</instrumentId>
+                </bond>
+              </referenceObligation>
+            </referenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <paymentFrequency>
+                <periodMultiplier>3</periodMultiplier>
+                <period>M</period>
+              </paymentFrequency>
+              <fixedAmountCalculation>
+                <fixedRate>0.0005</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>GBP</currency>
+              <amount>46000000</amount>
+            </calculationAmount>
+          </protectionTerms>
+          <cashSettlementTerms>
+            <recoveryFactor>0.005</recoveryFactor>
+          </cashSettlementTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">ISDA</masterAgreementType>
+            <masterAgreementDate>2006-01-01</masterAgreementDate>
+          </masterAgreement>
+          <contractualDefinitions/>
+          <contractualMatrix>
+            <matrixType>CreditDerivativesPhysicalSettlementMatrix</matrixType>
+            <publicationDate>2020-01-01</publicationDate>
+            <matrixTerm>USMunicipalFullFaithAndCredit</matrixTerm>
+          </contractualMatrix>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST082BKLEB1</partyId>
+        <partyName>TST082bklegalentityB1</partyName>
+        <account id="10006464">
+          <accountId>10006464</accountId>
+          <accountName>TEST6464</accountName>
+        </account>
+      </party>
+      <party id="partyB">
+        <partyId>TST082BKLEC1</partyId>
+        <partyName>TST082bklegalentityC1</partyName>
+        <account id="00006443">
+          <accountId>00006443</accountId>
+          <accountName>TEST6443</accountName>
+        </account>
+      </party>
+      <party id="partyC">
+        <partyId>TST082BKLEA1</partyId>
+        <partyName>TST082bklegalentityA1</partyName>
+        <account id="10006454">
+          <accountId>10006454</accountId>
+          <accountName>TEST6454</accountName>
+        </account>
+      </party>
+    </FpML><swExtendedTradeDetails><swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader><swCreditProductType>CDS Single Name</swCreditProductType><swInternalTradeDetails><swSummaryLinkId/><swConsentConfirmationEligible>true</swConsentConfirmationEligible><tradeId tradeIdScheme="NovationConsentId">005_CHANGE_NCM.123451</tradeId></swInternalTradeDetails></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>
