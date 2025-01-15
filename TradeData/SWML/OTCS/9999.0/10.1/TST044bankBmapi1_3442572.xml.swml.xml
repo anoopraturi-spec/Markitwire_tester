@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-nc-cd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3442572</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-15T07:32:56Z</swTradeVersionTimestamp>
+    <swTradeStatus>New-Match</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST044BKB</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>TST044bankBmapi1</swUserId>
+        <swUserName>TST044bankBmatcherapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST044BKA</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <novation>
+    <eventId eventIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3442572</eventId>
+    <transferor href="partyB"/>
+    <transferee href="partyA"/>
+    <remainingParty href="partyC"/>
+    <novationDate>2012-07-31</novationDate>
+    <novationTradeDate>2012-07-31</novationTradeDate>
+    <novatedAmount>
+      <currency>USD</currency>
+      <amount>5555</amount>
+    </novatedAmount>
+    <payment>
+      <payerPartyReference href="partyB"/>
+      <receiverPartyReference href="partyA"/>
+      <paymentAmount>
+        <currency>EUR</currency>
+        <amount>8205.32</amount>
+      </paymentAmount>
+      <paymentDate>
+        <unadjustedDate>2012-07-31</unadjustedDate>
+        <dateAdjustments>
+          <businessDayConvention>NotApplicable</businessDayConvention>
+        </dateAdjustments>
+      </paymentDate>
+    </payment>
+  </novation>
+  <swStructuredTradeDetails>
+    <swProductType>Offline Trade Credit Summary</swProductType>
+    <swTemplateName>Offline Trade Credit Summary CDS Index</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3442572</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3442572</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-07-27</tradeDate>
+        </tradeHeader>
+        <creditDefaultSwap>
+          <generalTerms>
+            <effectiveDate>
+              <unadjustedDate>2012-07-31</unadjustedDate>
+            </effectiveDate>
+            <scheduledTerminationDate>
+              <adjustableDate>
+                <unadjustedDate>2013-06-24</unadjustedDate>
+              </adjustableDate>
+            </scheduledTerminationDate>
+            <sellerPartyReference href="partyA"/>
+            <buyerPartyReference href="partyC"/>
+            <indexReferenceInformation>
+              <indexName>LCDX.NA.8</indexName>
+              <indexId indexIdScheme="http://www.fpml.org/spec/2003/instrument-id-RED-pair-1-0">5F199GAQ0</indexId>
+            </indexReferenceInformation>
+          </generalTerms>
+          <feeLeg>
+            <periodicPayment>
+              <fixedAmountCalculation>
+                <fixedRate>0.012</fixedRate>
+              </fixedAmountCalculation>
+            </periodicPayment>
+          </feeLeg>
+          <protectionTerms>
+            <calculationAmount>
+              <currency>USD</currency>
+              <amount>5555</amount>
+            </calculationAmount>
+          </protectionTerms>
+        </creditDefaultSwap>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.fpml.org/coding-scheme/master-agreement-type">Other</masterAgreementType>
+            <masterAgreementDate>2002-01-01</masterAgreementDate>
+          </masterAgreement>
+          <contractualTermsSupplement>
+            <type contractualSupplementScheme="http://www.fpml.org/coding-scheme/contractual-supplement">LCDX</type>
+            <publicationDate>2007-05-22</publicationDate>
+          </contractualTermsSupplement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST044BKLEB1</partyId>
+        <partyName>TST044bklegalentityB1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST044BKLEA1</partyId>
+        <partyName>TST044bklegalentityA1</partyName>
+      </party>
+      <party id="partyC">
+        <partyId>TST044BKLEC1</partyId>
+        <partyName>TST044bklegalentityC1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>true</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swCreditProductType>CDS Index</swCreditProductType>
+      <swNovationBlockId>NCM20120730.0000131945</swNovationBlockId>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>C0817385BA634C1E827F9BF311292CB5</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-15T07:32:56Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+
