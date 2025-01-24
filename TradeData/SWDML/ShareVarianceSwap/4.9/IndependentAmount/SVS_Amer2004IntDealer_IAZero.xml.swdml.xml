@@ -51,7 +51,7 @@
                     <amount>96000</amount>
                   </varianceAmount>
                   <varianceStrikePrice>39.0625</varianceStrikePrice>
-                  <expectedN>2739</expectedN>
+                  <expectedN>2738</expectedN>
                   <varianceCap>true</varianceCap>
                   <unadjustedVarianceCap>1.1</unadjustedVarianceCap>
                   <vegaNotionalAmount>1200000</vegaNotionalAmount>
@@ -199,6 +199,7 @@
           <swVarianceSwapHolidayDate>2024-11-28</swVarianceSwapHolidayDate>
           <swVarianceSwapHolidayDate>2024-12-25</swVarianceSwapHolidayDate>
           <swVarianceSwapHolidayDate>2025-01-01</swVarianceSwapHolidayDate>
+		  <swVarianceSwapHolidayDate>2025-01-09</swVarianceSwapHolidayDate>
           <swVarianceSwapHolidayDate>2025-01-20</swVarianceSwapHolidayDate>
           <swVarianceSwapHolidayDate>2025-02-17</swVarianceSwapHolidayDate>
           <swVarianceSwapHolidayDate>2025-04-18</swVarianceSwapHolidayDate>
