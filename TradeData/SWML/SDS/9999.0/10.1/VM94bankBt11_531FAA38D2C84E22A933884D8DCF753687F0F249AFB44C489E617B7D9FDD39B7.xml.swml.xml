@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3481042</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-30T03:46:29Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>VM94BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>VM94bankAtrader11</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>VM94BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>VM94bankBt11</swUserId>
+        <swUserName>VM94bankBtrader11</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Share Dividend Swap</swProductType>
+    <swTemplateName>European Master DIV SH SW</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3481042</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3481042</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-09-06</tradeDate>
+        </tradeHeader>
+        <dividendSwapTransactionSupplement>
+          <dividendLeg id="dividendLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">ABF.L</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">GB0006731235</instrumentId>
+                  <description>ASSOCIATED BRITISH FOODS ORD</description>
+                  <currency>GBP</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LSE</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">LIF</relatedExchangeId>
+                </equity>
+                <openUnits>100</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementCurrency>GBP</settlementCurrency>
+            <declaredCashDividendPercentage>1</declaredCashDividendPercentage>
+            <declaredCashEquivalentDividendPercentage>1</declaredCashEquivalentDividendPercentage>
+            <dividendPeriod id="d1">
+              <unadjustedStartDate>2012-12-21</unadjustedStartDate>
+              <unadjustedEndDate id="e1">2013-12-20</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>2.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e1"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+          </dividendLeg>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>GBP</currency>
+                <amount>200</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p1"/>
+              </paymentDate>
+            </fixedPayment>
+          </fixedLeg>
+        </dividendSwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2006DividendSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2001-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>VM94BKLEA1</partyId>
+        <partyName>VM94bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>VM94BKLEB1</partyId>
+        <partyName>VM94bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDividendSwapDetails>
+        <numberOfShares>100</numberOfShares>
+        <swStartDate>2012-12-21</swStartDate>
+        <swLastDate>2013-12-20</swLastDate>
+      </swDividendSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>3712269A550849B3886533751310B3AD</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-30T03:46:29Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-30T03:46:30Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-30T03:46:38Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3324536</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2013-07-03T02:34:37Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SEED01BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>SEED01bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SEED01BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>SEED01bankBdapi1</swUserId>
+        <swUserName>SEED01bankBdealerapi1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Share Dividend Swap</swProductType>
+    <swTemplateName>European Master DIV SH SW</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3324536</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3324536</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2009-12-21</tradeDate>
+        </tradeHeader>
+        <dividendSwapTransactionSupplement>
+          <dividendLeg id="dividendLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">BMWG_p.DE</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">DE0005190037</instrumentId>
+                  <description>BMW PRF</description>
+                  <currency>EUR</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">GER</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">EUX</relatedExchangeId>
+                </equity>
+                <openUnits>343443</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementCurrency>EUR</settlementCurrency>
+            <declaredCashDividendPercentage>1</declaredCashDividendPercentage>
+            <declaredCashEquivalentDividendPercentage>1</declaredCashEquivalentDividendPercentage>
+            <dividendPeriod id="d1">
+              <unadjustedStartDate>2010-12-17</unadjustedStartDate>
+              <unadjustedEndDate id="e1">2011-12-16</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>34.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e1"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d2">
+              <unadjustedStartDate>2011-12-16</unadjustedStartDate>
+              <unadjustedEndDate id="e2">2012-12-21</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>22.00</fixedStrike>
+              <paymentDate id="p2">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e2"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+            <dividendPeriod id="d3">
+              <unadjustedStartDate>2012-12-21</unadjustedStartDate>
+              <unadjustedEndDate id="e3">2013-12-28</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>23.00</fixedStrike>
+              <paymentDate id="p3">
+                <relativeDate>
+                  <periodMultiplier>2</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e3"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+          </dividendLeg>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>11677062</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p1"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>7555746</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p2"/>
+              </paymentDate>
+            </fixedPayment>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>EUR</currency>
+                <amount>7899189</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p3"/>
+              </paymentDate>
+            </fixedPayment>
+          </fixedLeg>
+        </dividendSwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2006DividendSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>SEED01BKLEA1</partyId>
+        <partyName>SEED01bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>SEED01BKLEB1</partyId>
+        <partyName>SEED01bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDividendSwapDetails>
+        <numberOfShares>343443</numberOfShares>
+        <swStartDate>2010-12-17</swStartDate>
+        <swLastDate>2013-12-28</swLastDate>
+        <swBreakOutTrade>true</swBreakOutTrade>
+      </swDividendSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>906C3FD4D72F4F5CA46EBCA2037F6187</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T02:34:37Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T02:34:38Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2013-07-03T02:34:45Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>1</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+  </swPrivateData>
+</SWML>
+

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no"?>
+<SWML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swml-eqd-main-4-9.xsd">
+  <swHeader>
+    <tradeId>3317286</tradeId>
+    <swTradeVersionId>1</swTradeVersionId>
+    <swTradeVersionTimestamp>2012-05-18T15:58:57Z</swTradeVersionTimestamp>
+    <swTradeStatus>New</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>TST053BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>TST053bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>TST053BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>TST053bankBdapi1</swUserId>
+        <swUserName>TST053bankBdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>TST053BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserName>TST053bankAdealsink1</swUserName>
+      </swTrader>
+      <swTrader id="traderD">
+        <swParticipantId>TST053BKB</swParticipantId>
+        <partyReference href="partyB"/>
+        <swUserId>TST053bankBds1</swUserId>
+        <swUserName>TST053bankBdealsink1</swUserName>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swBackLoadingFlag>false</swBackLoadingFlag>
+  <swStructuredTradeDetails>
+    <swProductType>Share Dividend Swap</swProductType>
+    <swTemplateName>European Master DIV SH SW</swTemplateName>
+    <FpML version="4-9" xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9  fpml-main-4-9.xsd" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3317286</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3317286</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2012-02-10</tradeDate>
+        </tradeHeader>
+        <dividendSwapTransactionSupplement>
+          <dividendLeg id="dividendLeg">
+            <payerPartyReference href="partyA"/>
+            <receiverPartyReference href="partyB"/>
+            <underlyer>
+              <singleUnderlyer>
+                <equity>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">AAK.ST</instrumentId>
+                  <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">SE0001493776</instrumentId>
+                  <description>AARHUSKARLSHAMN ORD</description>
+                  <currency>SEK</currency>
+                  <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">STO</exchangeId>
+                  <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">STO</relatedExchangeId>
+                </equity>
+                <openUnits>1000</openUnits>
+              </singleUnderlyer>
+            </underlyer>
+            <settlementType>Cash</settlementType>
+            <settlementCurrency>SEK</settlementCurrency>
+            <declaredCashDividendPercentage>1</declaredCashDividendPercentage>
+            <declaredCashEquivalentDividendPercentage>1</declaredCashEquivalentDividendPercentage>
+            <dividendPeriod id="d1">
+              <unadjustedStartDate>2012-12-21</unadjustedStartDate>
+              <unadjustedEndDate id="e1">2013-12-20</unadjustedEndDate>
+              <dateAdjustments>
+                <businessDayConvention>NotApplicable</businessDayConvention>
+              </dateAdjustments>
+              <fixedStrike>100.00</fixedStrike>
+              <paymentDate id="p1">
+                <relativeDate>
+                  <periodMultiplier>3</periodMultiplier>
+                  <period>D</period>
+                  <businessDayConvention>FOLLOWING</businessDayConvention>
+                  <dateRelativeTo href="e1"/>
+                </relativeDate>
+              </paymentDate>
+            </dividendPeriod>
+          </dividendLeg>
+          <fixedLeg id="fixedLeg">
+            <payerPartyReference href="partyB"/>
+            <receiverPartyReference href="partyA"/>
+            <fixedPayment>
+              <paymentAmount>
+                <currency>SEK</currency>
+                <amount>100000</amount>
+              </paymentAmount>
+              <paymentDate>
+                <periodMultiplier>0</periodMultiplier>
+                <period>D</period>
+                <businessDayConvention>NONE</businessDayConvention>
+                <dateRelativeTo href="p1"/>
+              </paymentDate>
+            </fixedPayment>
+          </fixedLeg>
+        </dividendSwapTransactionSupplement>
+        <documentation>
+          <masterConfirmation>
+            <masterConfirmationType>2006DividendSwapEuropeanInterdealer</masterConfirmationType>
+            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
+          </masterConfirmation>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId>TST053BKLEA1</partyId>
+        <partyName>TST053bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId>TST053BKLEB1</partyId>
+        <partyName>TST053bklegalentityB1</partyName>
+      </party>
+    </FpML>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swDividendSwapDetails>
+        <numberOfShares>1000</numberOfShares>
+        <swStartDate>2012-12-21</swStartDate>
+        <swLastDate>2013-12-20</swLastDate>
+      </swDividendSwapDetails>
+    </swExtendedTradeDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>7A5CC1B6A076488386C54062670C473E</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-18T15:58:57Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>QTP submitted test trade</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-18T15:58:58Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2012-05-18T15:59:02Z</swHubTimestamp>
+        <swTradeVersionId>1</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyB"/>
+    <swSideId>2</swSideId>
+    <swPrivateDataVersionId>2</swPrivateDataVersionId>
+    <swPrivateProcessState>Pending</swPrivateProcessState>
+    <swPrivateBookingState>Pending</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swSalesCredit>50000</swSalesCredit>
+  </swPrivateData>
+</SWML>
+
