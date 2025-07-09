@@ -467,16 +467,9 @@
         </swReportingSpecification>
         <swReportingSpecification>
           <swReportingPurpose swReportingPurposeScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-purpose">CONF</swReportingPurpose>
-          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Yes if RCP</swReportingInstruction>
+          <swReportingInstruction swReportingInstructionScheme="http://www.markitwire.com/spec/2012/coding-scheme/reporting-specification">Do Not Report</swReportingInstruction>
         </swReportingSpecification>
-        <swReportTo>
-          <swPartyReference href="partyB"/>
-          <swRoute>
-            <swDestination>DTCCCTR</swDestination>
-            <swIntermediary>DTCCGTR</swIntermediary>
-          </swRoute>
-        </swReportTo>
-      </swPartyReportingRegimeInformation>
+             </swPartyReportingRegimeInformation>
       <swClearedTradePrivateReportingDetails>
         <swPartyReportingRegimeInformation>
           <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">ESMA</swJurisdiction>
