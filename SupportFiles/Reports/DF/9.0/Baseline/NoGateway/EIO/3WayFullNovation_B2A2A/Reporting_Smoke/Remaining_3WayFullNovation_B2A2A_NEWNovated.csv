@@ -1,3 +1,0 @@
-TradeID,MajorVersion,MinorVersion,Regime,Regulator,Venue,Type,AssetClass,MsgType,TransactionType,TransactionMode,IDContext,ID,EventID,Facet,ReporterLE,InitiatorLE,OurLEID,CptyLEID,Status,Verification,Error,InitiatedAt,ResponseReceivedAt,DVH
-
-3350097,1,8,ODRF,Equity,DTCC GTR,CONF,Equity,Confirm,NovationTrade,New,,3350097,MWMV2,,,,0000Z397,0000Z398,Requested,,,24/01/2013 17:15:35.286306,,A9B49A46664911E27A93005056AA0052F0B2FC0B14C246BAA8FC216E2D2BAC8E

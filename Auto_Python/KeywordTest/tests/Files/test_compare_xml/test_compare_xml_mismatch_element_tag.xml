@@ -1,8 +1,0 @@
-<node>
-  <node1 id="attribute 1">value1</node1>
-  <node2 id="attribute 2">value2</node2>
-  <node3 id="attribute 3">*</node3>
-  <node5 id="attribute 4">aaa</node5>
-  <node5 id="attribute 5">*</node5>
-  <node6 id="attribute 6"></node6>
-</node>

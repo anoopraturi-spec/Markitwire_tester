@@ -1,2 +1,0 @@
-key,messageCheck,messageCheckCriteria,requestTradeServiceLeg,requestTradeService
-1,data/list/destinationId,,9,//fxwebfpml:requestTradeService/ns1:header/fxwebfpml:sequenceNumber

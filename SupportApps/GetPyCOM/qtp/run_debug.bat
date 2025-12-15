@@ -1,1 +1,0 @@
-start C:\Python27\Lib\site-packages\pythonwin\Pythonwin.exe /run c:\pycom\qtp\pyapi_com.py --debug

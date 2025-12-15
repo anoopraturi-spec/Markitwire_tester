@@ -1,2 +1,0 @@
-<!ELEMENT deals (dvh+)>
-<!ELEMENT dvh (#PCDATA)>

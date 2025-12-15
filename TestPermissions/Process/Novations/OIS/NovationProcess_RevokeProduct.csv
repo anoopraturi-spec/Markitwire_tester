@@ -1,9 +1,0 @@
-'Novation Permissions,,
-,,
-' Product Permissions,,
-,,
-RevokeProductFromUser,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,OIS
-,,
-GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.Novate
-GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,Trade.PartialNovate
-GrantPermissions,%ReceiverTransfer%.GetShortUserNameFromUserCommunityCode,BreakOverride.Enter

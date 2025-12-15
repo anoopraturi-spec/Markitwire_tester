@@ -1,3 +1,0 @@
-SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,OutputReportingTags,T
-SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,OutputReportingTags,T
-SetPartAttribute,%Incoming%.GetLongPartNameFromUserCommunityCode,OutputReportingTags,T

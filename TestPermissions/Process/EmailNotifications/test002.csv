@@ -1,4 +1,0 @@
-'# Script: Email
-'User Permissions,
-SetUserAttr,%Receiver%.GetShortUserNameFromUserCommunityCode,EmailAddress,test002eua1@mserv.local
-SetUserAttr,%Receiver2%.GetShortUserNameFromUserCommunityCode,EmailAddress,test002eua2@mserv.local

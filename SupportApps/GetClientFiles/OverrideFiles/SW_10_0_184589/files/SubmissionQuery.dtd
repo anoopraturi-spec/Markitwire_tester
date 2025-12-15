@@ -1,9 +1,0 @@
-<!ELEMENT SubmissionQuery ( submissionID?
-                           ,submissionStartTimestamp?
-                           ,submissionEndTimestamp?)>
-
-<!ELEMENT submissionID (#PCDATA)>
-
-<!ELEMENT submissionStartTimestamp (#PCDATA)>
-
-<!ELEMENT submissionEndTimestamp (#PCDATA)>

@@ -1,7 +1,0 @@
-key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
-1,data/list/dealId==$Param#DealId#,,CANNOT_CHECK,
-2,data/list/instrument==FXNDVANILLAOPTION,,CANNOT_CHECK,
-3,data/list/status==New,,CANNOT_CHECK,
-4,data/list/tradeId==$Param#DealId#,,CANNOT_CHECK,
-5,meta/params/externalStrategyId==$Param#ExternalStrategyIdB#,,CANNOT_CHECK,
-6,success==true,,CANNOT_CHECK,

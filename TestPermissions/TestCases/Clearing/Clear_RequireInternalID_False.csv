@@ -1,2 +1,0 @@
-'# Script: Clearing,,,
-SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Clear.RequireInternalID,F

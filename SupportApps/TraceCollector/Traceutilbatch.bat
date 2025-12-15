@@ -1,1 +1,0 @@
-c:\python27\python.exe C:\Perforce\testing\MarkitWire_QTP\SupportApps\TraceCollector\win32traceutil.py >> %1

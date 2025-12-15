@@ -1,1 +1,0 @@
-sqlplus swrobot/swrobot@%DATABASE% @df_admin %1 %2 %3

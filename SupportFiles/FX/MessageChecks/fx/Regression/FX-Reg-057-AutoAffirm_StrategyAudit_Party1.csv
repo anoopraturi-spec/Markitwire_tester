@@ -1,9 +1,0 @@
-key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
-1,data/list/dealId==$Param#DealId#,,CANNOT_CHECK,
-2,data/list/instrument==FXDIGITALOPTION,,CANNOT_CHECK,
-3,data/list[1]/affirmationState==Auto-Accepted,,CANNOT_CHECK,
-4,data/list[1]/affirmationType==System,,CANNOT_CHECK,
-5,data/list/status==New,,CANNOT_CHECK,
-6,data/list/tradeId==$Param#DealId#,,CANNOT_CHECK,
-7,meta/params/externalStrategyId==$Param#ExternalStrategyIdA#,,CANNOT_CHECK,
-8,success==true,,CANNOT_CHECK,

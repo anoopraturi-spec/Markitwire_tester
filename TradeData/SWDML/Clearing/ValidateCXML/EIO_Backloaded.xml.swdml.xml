@@ -1,63 +1,0 @@
-<?xml version="1.0" encoding="iso-8859-1"?><SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd"><swLongFormTrade><swOriginatorPartyReference href="partyA"/><swBackLoadingFlag>false</swBackLoadingFlag><swStructuredTradeDetails><swProductType>Equity Index Option</swProductType><FpML version="4-9" xsi:type="DataDocument"><trade><tradeHeader>
-          <partyTradeIdentifier>
-            <partyReference href="partyA"/>
-            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3415866</tradeId>
-          </partyTradeIdentifier>
-          <partyTradeIdentifier>
-            <partyReference href="partyB"/>
-            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3415866</tradeId>
-          </partyTradeIdentifier>
-          <tradeDate>2014-03-27</tradeDate>
-        </tradeHeader><equityOptionTransactionSupplement><buyerPartyReference href="partyA"/><sellerPartyReference href="partyB"/><optionType>Put</optionType><underlyer><singleUnderlyer><index><instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">.SPX</instrumentId><currency>USD</currency></index></singleUnderlyer></underlyer><equityExercise><equityEuropeanExercise>
-              <expirationDate>
-                <adjustableDate>
-                  <unadjustedDate>2016-03-17</unadjustedDate>
-                  <dateAdjustments>
-                    <businessDayConvention>NotApplicable</businessDayConvention>
-                  </dateAdjustments>
-                </adjustableDate>
-              </expirationDate>
-              <equityExpirationTimeType>Close</equityExpirationTimeType>
-            </equityEuropeanExercise><automaticExercise>true</automaticExercise><equityValuation id="valuationDate"><futuresPriceValuation>false</futuresPriceValuation></equityValuation><settlementDate>
-              <relativeDate>
-                <periodMultiplier>1</periodMultiplier>
-                <period>D</period>
-                <dayType>CurrencyBusiness</dayType>
-                <businessDayConvention>NotApplicable</businessDayConvention>
-                <dateRelativeTo href="valuationDate"/>
-              </relativeDate>
-            </settlementDate><settlementCurrency>USD</settlementCurrency><settlementType>Cash</settlementType></equityExercise><strike>
-            <strikePrice>5</strikePrice>
-          </strike><numberOfOptions>7000</numberOfOptions><equityPremium>
-            <payerPartyReference href="partyA"/>
-            <receiverPartyReference href="partyB"/>
-            <paymentAmount>
-              <currency>USD</currency>
-              <amount>35000</amount>
-            </paymentAmount>
-            <paymentDate>
-              <unadjustedDate>2014-03-31</unadjustedDate>
-              <dateAdjustments>
-                <businessDayConvention>NotApplicable</businessDayConvention>
-              </dateAdjustments>
-            </paymentDate>
-            <pricePerOption>
-              <currency>USD</currency>
-              <amount>5</amount>
-            </pricePerOption>
-          </equityPremium><multiplier>1</multiplier></equityOptionTransactionSupplement><documentation>
-          <masterConfirmation>
-            <masterConfirmationType>ISDA2004EquityAmericasInterdealer</masterConfirmationType>
-            <masterConfirmationDate>2005-03-22</masterConfirmationDate>
-          </masterConfirmation>
-        </documentation></trade><party id="partyA">
-        <partyId>CLR002BKLEA3</partyId>
-        <partyName>CLR002bklegalentityA3</partyName>
-      </party><party id="partyB">
-        <partyId>CLR002BKLEB3</partyId>
-        <partyName>CLR002bklegalentityB3</partyName>
-      </party></FpML><swExtendedTradeDetails><swTradeHeader>
-        <swManualConfirmationRequired>false</swManualConfirmationRequired>
-        <swClientClearing>true</swClientClearing>		<!--swAutoSendForClearing>true</swAutoSendForClearing-->        <swClearingHouse>          <partyId>OCCLECH</partyId>          <!--partyName>CMEClearingHouseLegalEntity1</partyName-->        </swClearingHouse>
-        <swBackLoadingFlag>true</swBackLoadingFlag>
-      </swTradeHeader></swExtendedTradeDetails></swStructuredTradeDetails></swLongFormTrade></SWDML>

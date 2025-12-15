@@ -1,6 +1,0 @@
-'Outside Novation Permission,,
-GrantPermissions,%Receiver%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
-GrantPermissions,%Sender%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
-GrantPermissions,%SenderTransfer%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
-GrantPermissions,%DAPI_Receiver%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate
-GrantPermissions,%DAPI_Sender%.GetShortUserNameFromUserCommunityCode,Trade.OutsideNovate

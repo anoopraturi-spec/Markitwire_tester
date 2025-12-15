@@ -1,3 +1,0 @@
-<!ELEMENT LegalEntityListQuery (ParticipantId+)>
-
-<!ELEMENT ParticipantId (#PCDATA)>

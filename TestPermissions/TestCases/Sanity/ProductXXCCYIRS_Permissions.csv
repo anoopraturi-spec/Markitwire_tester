@@ -1,7 +1,0 @@
-SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Receive.Strategy,T
-SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Receive.Strategy,T
-SetPartAttribute,%Sender%.GetLongPartNameFromUserCommunityCode,Trade.Strategy,T
-SetPartAttribute,%Receiver%.GetLongPartNameFromUserCommunityCode,Trade.Strategy,T
-,,,
-GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Cross Currency IRS
-GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Cross Currency IRS

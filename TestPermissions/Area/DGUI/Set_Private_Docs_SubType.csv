@@ -1,2 +1,0 @@
-ClearMasterConfirmationDates,%Sender%.GetLongPartNameFromUserCommunityCode
-SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,AEJ Master.Private,Equity Share Swap,22-Mar-05

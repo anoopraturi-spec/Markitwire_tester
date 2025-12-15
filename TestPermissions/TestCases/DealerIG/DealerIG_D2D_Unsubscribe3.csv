@@ -1,6 +1,0 @@
-'# Script: DealerIG_DGUI2DGUI_Unsubscribe3
-
-' IG Setup
-SetIGTradeInputType,%ReceiverIG2%.GetIGLongNameFromIGCommunityCode,PI
-
-UnsubscribeIG,%ReceiverIG2%.GetIGNameFromIGCommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode

@@ -1,3 +1,0 @@
-SetPartAttribute,%Incoming%.GetLongPartNameFromUserCommunityCode,GTRReportable,T
-SetLEAttribute,%IncomingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesAcctID,0000Z396
-SetLEAttribute,%IncomingLE%.GetLEBICFromLECommunityCode,ODRFEquitiesReportable,T

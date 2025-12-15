@@ -1,5 +1,0 @@
-GrantProductToPart,%Sender%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap
-GrantProductToPart,%Receiver%.GetLongPartNameFromUserCommunityCode,Equity Index Variance Swap
-GrantProductsToUser,%Sender%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
-GrantProductsToUser,%Receiver%.GetShortUserNameFromUserCommunityCode,Equity Index Variance Swap
-SetMasterConfirmationDate,%We%.GetLEBICFromLECommunityCode,%Cpty%.GetLEBICFromLECommunityCode,European Master.2005 Interdealer,Equity Index Variance Swap,22-Mar-05

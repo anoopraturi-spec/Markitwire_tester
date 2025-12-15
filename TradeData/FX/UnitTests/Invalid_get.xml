@@ -1,7 +1,0 @@
-<fxwebfpml:requestTradeService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.markitserv.com/fxweb/documents/fpml-extensions ../../FpMLLatest/cutDownConfFXHub/markitserv-fxwebfpml-extensions-1-0.xsd" xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:fxwebfpml="http://www.markitserv.com/fxweb/documents/fpml-extensions" fpmlVersion="5-4">
-	<header>
-		<fxwebfpml:uniqueTradeId>UNIT_TEST_001</fxwebfpml:uniqueTradeId>
-		<fxwebfpml:sequenceNumber>1</fxwebfpml:sequenceNumber>
-	</header>
-</fxwebfpml:requestTradeService>
-			

@@ -1,2 +1,0 @@
-key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
-1,tradeDetails/list/tradeStatus==Confirmed,,CANNOT_CHECK,

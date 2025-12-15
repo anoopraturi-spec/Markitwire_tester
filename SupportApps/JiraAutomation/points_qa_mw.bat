@@ -1,2 +1,0 @@
-python M:\MarkitWire_QTP\SupportApps\JiraAutomation\jira_iteration_points.py "Quality Assurance MarkitWire"
-@rem python C:\perforce\testing\MarkitWire_QTP\SupportApps\JiraAutomation\jira_iteration_points.py "Quality Assurance MarkitWire"

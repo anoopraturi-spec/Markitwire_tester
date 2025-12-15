@@ -1,7 +1,0 @@
-'Participant data sources,,
-GrantDataSource,%Incoming%.GetLongPartNameFromUserCommunityCode,DataScope
-GrantDataSource,%Incoming%.GetLongPartNameFromUserCommunityCode,RED Index
-GrantDataSource,%Incoming%.GetLongPartNameFromUserCommunityCode,RED
-GrantDataSource,%Remaining%.GetLongPartNameFromUserCommunityCode,DataScope
-GrantDataSource,%Remaining%.GetLongPartNameFromUserCommunityCode,RED Index
-GrantDataSource,%Remaining%.GetLongPartNameFromUserCommunityCode,RED

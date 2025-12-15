@@ -1,3 +1,0 @@
-'Grant uniamend Permission ,,
-GrantPermissions,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,Trades.AmendUnilateralData
-GrantPermissionsLists,%DS_Receiver%.GetShortUserNameFromUserCommunityCode,ROBOTDealSinkSysRole

@@ -1,7 +1,0 @@
-key,messageCheck,messageCheckCriteria,comparisonMessage
-1,//fpml:requestConfirmationRetracted/fpml:sequenceNumber==1,,CANNOT_CHECK
-2,//fpml:requestConfirmationRetracted/fpml:optionExercise/fpml:tradeIdentifier/fpml:partyReference/@href==$Party(Buyer)#Data(le_mservid)#,,CANNOT_CHECK
-3,"//fpml:requestConfirmationRetracted/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""TradeRefNbr""]==$Party(Buyer)#Data(Trade_Ref_Nbr)#",,CANNOT_CHECK
-4,"//fpml:requestConfirmationRetracted/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""MatchID""]==$Party(Buyer)#Data(Match_Id)#",,CANNOT_CHECK
-5,"//fpml:requestConfirmationRetracted/fpml:optionExercise/fpml:tradeIdentifier/fpml:tradeId[@tradeIdScheme=""TradeRefNbrSupplement""]",,CANNOT_CHECK
-6,//mtc:WorkflowData/mtc:PartyWorkflowFields/mtc:comment==Options Service: Expiry Initiated by ddl6_auto1,,CANNOT_CHECK

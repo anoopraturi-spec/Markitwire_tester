@@ -1,4 +1,0 @@
-key,messageCheck,messageCheckCriteria,comparisonMessage,Notes
-1,success==true,,CANNOT_CHECK,
-2,meta/params/externalStrategyId==$Param#ExternalStrategyIdA#,,CANNOT_CHECK,
-3,data/list/counterpartyAction==Accept,,CANNOT_CHECK,

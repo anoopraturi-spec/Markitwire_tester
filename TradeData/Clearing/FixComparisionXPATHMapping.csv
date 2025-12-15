@@ -1,9 +1,0 @@
-ClearingXML_Xpath,Fix_Xpath
-//indexId,//redId
-//paymentAmount/amount,//upfrontFee
-//tradeDate,//tradeDate
-//scheduledTerminationDate/adjustableDate/unadjustedDate,//scheduledTerminationDate
-//initialPayment/adjustablePaymentDate,//upfrontFeeDate
-//swTradeEventReportingDetails/swReportingRegimeInformation[0]/swUniqueTransactionId/swIssuer,//usiNamespace
-//swTradeEventReportingDetails/swReportingRegimeInformation[0]/swUniqueTransactionId/swTradeId,//usi
-//creditDefaultSwap/protectionTerms/calculationAmount/amount,//amount

@@ -1,7 +1,0 @@
-'# Script: DealerIG_DGUI2DGUI_Subscribe4
-
-' IG Setup
-SetIGTradeInputType,%ReceiverIG2%.GetIGLongNameFromIGCommunityCode,PI
-
-GrantIG,%ReceiverIG2%.GetIGLongNameFromIGCommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
-SubscribeIG,%ReceiverIG2%.GetIGNameFromIGCommunityCode,%Receiver%.GetShortUserNameFromUserCommunityCode
