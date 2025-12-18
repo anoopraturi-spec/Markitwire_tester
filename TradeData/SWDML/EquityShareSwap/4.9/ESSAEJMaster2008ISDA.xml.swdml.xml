@@ -1,34 +1,30 @@
-<SWDML xmlns="http://www.fpml.org/2010/FpML-4-9"
-       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-       version="4-9"
-       xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd">
+<SWDML xmlns="http://www.fpml.org/2010/FpML-4-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4-9" xsi:schemaLocation="http://www.fpml.org/2010/FpML-4-9 swdml-eqd-main-4-9.xsd">
   <swLongFormTrade>
-    <swOriginatorPartyReference href="partyA" />
+    <swOriginatorPartyReference href="partyA"/>
     <swBackLoadingFlag>false</swBackLoadingFlag>
     <swStructuredTradeDetails>
       <swProductType>Equity Share Swap</swProductType>
-      <FpML version="4-9"
-            xsi:type="DataDocument">
+      <FpML version="4-9" xsi:type="DataDocument">
         <trade>
           <tradeHeader>
             <partyTradeIdentifier>
-              <partyReference href="partyA" />
-              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3342813</tradeId>
+              <partyReference href="partyA"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">38148019</tradeId>
             </partyTradeIdentifier>
             <partyTradeIdentifier>
-              <partyReference href="partyB" />
-              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">3342813</tradeId>
+              <partyReference href="partyB"/>
+              <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">38148019</tradeId>
             </partyTradeIdentifier>
-            <tradeDate>2014-09-19</tradeDate>
+            <tradeDate>2025-11-28</tradeDate>
           </tradeHeader>
           <equitySwapTransactionSupplement>
             <interestLeg legIdentifier="interestLeg">
-              <payerPartyReference href="partyA" />
-              <receiverPartyReference href="partyB" />
+              <payerPartyReference href="partyA"/>
+              <receiverPartyReference href="partyB"/>
               <interestLegCalculationPeriodDates id="interestCalcPeriodDates">
                 <effectiveDate id="interestEffectiveDate">
                   <adjustableDate>
-                    <unadjustedDate>2014-09-21</unadjustedDate>
+                    <unadjustedDate>2025-12-02</unadjustedDate>
                     <dateAdjustments>
                       <businessDayConvention>NONE</businessDayConvention>
                     </dateAdjustments>
@@ -36,24 +32,84 @@
                 </effectiveDate>
                 <terminationDate id="interestTerminationDate">
                   <adjustableDate>
-                    <unadjustedDate>2021-09-24</unadjustedDate>
+                    <unadjustedDate>2031-05-14</unadjustedDate>
                     <dateAdjustments>
-                     <businessDayConvention>NONE</businessDayConvention>
-                      
+                      <businessDayConvention>NONE</businessDayConvention>
                     </dateAdjustments>
                   </adjustableDate>
                 </terminationDate>
                 <interestLegResetDates>
-                  <calculationPeriodDatesReference href="interestCalcPeriodDates" />
-                  <resetFrequency>
-                    <periodMultiplier>1</periodMultiplier>
-                    <period>M</period>
-                  </resetFrequency>
+                  <calculationPeriodDatesReference href="interestCalcPeriodDates"/>
+                  <resetRelativeTo>CalculationPeriodStartDate</resetRelativeTo>
                 </interestLegResetDates>
                 <interestLegPaymentDates id="interestLegPaymentDates">
-                  
                   <adjustableDates>
-                    <unadjustedDate>2021-09-24</unadjustedDate>
+                    <unadjustedDate>2025-12-31</unadjustedDate>
+                    <unadjustedDate>2026-01-30</unadjustedDate>
+                    <unadjustedDate>2026-03-04</unadjustedDate>
+                    <unadjustedDate>2026-04-01</unadjustedDate>
+                    <unadjustedDate>2026-04-30</unadjustedDate>
+                    <unadjustedDate>2026-06-01</unadjustedDate>
+                    <unadjustedDate>2026-07-01</unadjustedDate>
+                    <unadjustedDate>2026-07-30</unadjustedDate>
+                    <unadjustedDate>2026-09-01</unadjustedDate>
+                    <unadjustedDate>2026-10-01</unadjustedDate>
+                    <unadjustedDate>2026-10-30</unadjustedDate>
+                    <unadjustedDate>2026-12-02</unadjustedDate>
+                    <unadjustedDate>2026-12-30</unadjustedDate>
+                    <unadjustedDate>2027-02-01</unadjustedDate>
+                    <unadjustedDate>2027-03-04</unadjustedDate>
+                    <unadjustedDate>2027-03-31</unadjustedDate>
+                    <unadjustedDate>2027-04-30</unadjustedDate>
+                    <unadjustedDate>2027-06-02</unadjustedDate>
+                    <unadjustedDate>2027-06-30</unadjustedDate>
+                    <unadjustedDate>2027-07-30</unadjustedDate>
+                    <unadjustedDate>2027-09-01</unadjustedDate>
+                    <unadjustedDate>2027-10-01</unadjustedDate>
+                    <unadjustedDate>2027-11-01</unadjustedDate>
+                    <unadjustedDate>2027-12-01</unadjustedDate>
+                    <unadjustedDate>2027-12-30</unadjustedDate>
+                    <unadjustedDate>2028-02-02</unadjustedDate>
+                    <unadjustedDate>2028-03-02</unadjustedDate>
+                    <unadjustedDate>2028-03-30</unadjustedDate>
+                    <unadjustedDate>2028-05-02</unadjustedDate>
+                    <unadjustedDate>2028-06-01</unadjustedDate>
+                    <unadjustedDate>2028-06-30</unadjustedDate>
+                    <unadjustedDate>2028-08-01</unadjustedDate>
+                    <unadjustedDate>2028-08-30</unadjustedDate>
+                    <unadjustedDate>2028-10-03</unadjustedDate>
+                    <unadjustedDate>2028-11-01</unadjustedDate>
+                    <unadjustedDate>2028-11-30</unadjustedDate>
+                    <unadjustedDate>2029-01-02</unadjustedDate>
+                    <unadjustedDate>2029-01-31</unadjustedDate>
+                    <unadjustedDate>2029-03-05</unadjustedDate>
+                    <unadjustedDate>2029-03-30</unadjustedDate>
+                    <unadjustedDate>2029-05-02</unadjustedDate>
+                    <unadjustedDate>2029-05-31</unadjustedDate>
+                    <unadjustedDate>2029-07-02</unadjustedDate>
+                    <unadjustedDate>2029-08-01</unadjustedDate>
+                    <unadjustedDate>2029-08-30</unadjustedDate>
+                    <unadjustedDate>2029-10-03</unadjustedDate>
+                    <unadjustedDate>2029-10-31</unadjustedDate>
+                    <unadjustedDate>2029-11-30</unadjustedDate>
+                    <unadjustedDate>2030-01-02</unadjustedDate>
+                    <unadjustedDate>2030-01-30</unadjustedDate>
+                    <unadjustedDate>2030-03-05</unadjustedDate>
+                    <unadjustedDate>2030-04-01</unadjustedDate>
+                    <unadjustedDate>2030-05-01</unadjustedDate>
+                    <unadjustedDate>2030-05-30</unadjustedDate>
+                    <unadjustedDate>2030-07-02</unadjustedDate>
+                    <unadjustedDate>2030-07-31</unadjustedDate>
+                    <unadjustedDate>2030-08-30</unadjustedDate>
+                    <unadjustedDate>2030-10-02</unadjustedDate>
+                    <unadjustedDate>2030-10-30</unadjustedDate>
+                    <unadjustedDate>2030-12-03</unadjustedDate>
+                    <unadjustedDate>2031-01-02</unadjustedDate>
+                    <unadjustedDate>2031-01-30</unadjustedDate>
+                    <unadjustedDate>2031-03-05</unadjustedDate>
+                    <unadjustedDate>2031-04-01</unadjustedDate>
+                    <unadjustedDate>2031-04-30</unadjustedDate>
+                    <unadjustedDate>2031-05-14</unadjustedDate>
                     <dateAdjustments>
                       <businessDayConvention>FOLLOWING</businessDayConvention>
                       <businessCenters>
@@ -64,10 +120,10 @@
                 </interestLegPaymentDates>
               </interestLegCalculationPeriodDates>
               <notional>
-                <amountRelativeTo href="equityNotionalAmount" />
+                <amountRelativeTo href="equityNotionalAmount"/>
               </notional>
               <interestAmount>
-                <paymentCurrency href="equityPaymentCurrency" />
+                <paymentCurrency href="equityPaymentCurrency"/>
                 <referenceAmount>StandardISDA</referenceAmount>
               </interestAmount>
               <interestCalculation>
@@ -86,23 +142,21 @@
               </interestCalculation>
             </interestLeg>
             <returnLeg legIdentifier="returnLeg">
-              <payerPartyReference href="partyB" />
-              <receiverPartyReference href="partyA" />
+              <payerPartyReference href="partyB"/>
+              <receiverPartyReference href="partyA"/>
               <effectiveDate id="equityEffectiveDate">
                 <adjustableDate>
-                  <unadjustedDate>2014-09-19</unadjustedDate>
+                  <unadjustedDate>2025-11-28</unadjustedDate>
                   <dateAdjustments>
-                   <businessDayConvention>NONE</businessDayConvention>
-                    
+                    <businessDayConvention>NONE</businessDayConvention>
                   </dateAdjustments>
                 </adjustableDate>
               </effectiveDate>
               <terminationDate>
                 <adjustableDate>
-                  <unadjustedDate>2021-09-19</unadjustedDate>
+                  <unadjustedDate>2031-05-12</unadjustedDate>
                   <dateAdjustments>
-                      <businessDayConvention>NONE</businessDayConvention>
-                   
+                    <businessDayConvention>FOLLOWING</businessDayConvention>
                   </dateAdjustments>
                 </adjustableDate>
               </terminationDate>
@@ -114,6 +168,7 @@
                     <description>ASIA POLYMER ORD</description>
                     <currency id="equityReferenceCurrency">TWD</currency>
                     <exchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">TAI</exchangeId>
+                    <relatedExchangeId exchangeIdScheme="http://www.fpml.org/spec/2002/exchange-id-REC-1-0">All Exchanges</relatedExchangeId>
                   </equity>
                   <openUnits>27543</openUnits>
                   <dividendPayout>
@@ -129,11 +184,85 @@
                     <priceExpression>AbsoluteTerms</priceExpression>
                   </netPrice>
                 </initialPrice>
-                <notionalReset>false</notionalReset>
+                <notionalReset>true</notionalReset>
                 <valuationPriceInterim>
                   <determinationMethod>AsSpecifiedInMasterConfirmation</determinationMethod>
                   <valuationRules>
-                    
+                    <valuationDates id="interimValuationDate">
+                      <adjustableDates>
+                        <unadjustedDate>2025-12-29</unadjustedDate>
+                        <unadjustedDate>2026-01-28</unadjustedDate>
+                        <unadjustedDate>2026-03-02</unadjustedDate>
+                        <unadjustedDate>2026-03-30</unadjustedDate>
+                        <unadjustedDate>2026-04-28</unadjustedDate>
+                        <unadjustedDate>2026-05-28</unadjustedDate>
+                        <unadjustedDate>2026-06-29</unadjustedDate>
+                        <unadjustedDate>2026-07-28</unadjustedDate>
+                        <unadjustedDate>2026-08-28</unadjustedDate>
+                        <unadjustedDate>2026-09-29</unadjustedDate>
+                        <unadjustedDate>2026-10-28</unadjustedDate>
+                        <unadjustedDate>2026-11-30</unadjustedDate>
+                        <unadjustedDate>2026-12-28</unadjustedDate>
+                        <unadjustedDate>2027-01-28</unadjustedDate>
+                        <unadjustedDate>2027-03-02</unadjustedDate>
+                        <unadjustedDate>2027-03-29</unadjustedDate>
+                        <unadjustedDate>2027-04-28</unadjustedDate>
+                        <unadjustedDate>2027-05-28</unadjustedDate>
+                        <unadjustedDate>2027-06-28</unadjustedDate>
+                        <unadjustedDate>2027-07-28</unadjustedDate>
+                        <unadjustedDate>2027-08-30</unadjustedDate>
+                        <unadjustedDate>2027-09-29</unadjustedDate>
+                        <unadjustedDate>2027-10-28</unadjustedDate>
+                        <unadjustedDate>2027-11-29</unadjustedDate>
+                        <unadjustedDate>2027-12-28</unadjustedDate>
+                        <unadjustedDate>2028-01-31</unadjustedDate>
+                        <unadjustedDate>2028-02-29</unadjustedDate>
+                        <unadjustedDate>2028-03-28</unadjustedDate>
+                        <unadjustedDate>2028-04-28</unadjustedDate>
+                        <unadjustedDate>2028-05-30</unadjustedDate>
+                        <unadjustedDate>2028-06-28</unadjustedDate>
+                        <unadjustedDate>2028-07-28</unadjustedDate>
+                        <unadjustedDate>2028-08-28</unadjustedDate>
+                        <unadjustedDate>2028-09-29</unadjustedDate>
+                        <unadjustedDate>2028-10-30</unadjustedDate>
+                        <unadjustedDate>2028-11-28</unadjustedDate>
+                        <unadjustedDate>2028-12-28</unadjustedDate>
+                        <unadjustedDate>2029-01-29</unadjustedDate>
+                        <unadjustedDate>2029-03-01</unadjustedDate>
+                        <unadjustedDate>2029-03-28</unadjustedDate>
+                        <unadjustedDate>2029-04-30</unadjustedDate>
+                        <unadjustedDate>2029-05-28</unadjustedDate>
+                        <unadjustedDate>2029-06-28</unadjustedDate>
+                        <unadjustedDate>2029-07-30</unadjustedDate>
+                        <unadjustedDate>2029-08-28</unadjustedDate>
+                        <unadjustedDate>2029-10-01</unadjustedDate>
+                        <unadjustedDate>2029-10-29</unadjustedDate>
+                        <unadjustedDate>2029-11-28</unadjustedDate>
+                        <unadjustedDate>2029-12-28</unadjustedDate>
+                        <unadjustedDate>2030-01-28</unadjustedDate>
+                        <unadjustedDate>2030-03-01</unadjustedDate>
+                        <unadjustedDate>2030-03-28</unadjustedDate>
+                        <unadjustedDate>2030-04-29</unadjustedDate>
+                        <unadjustedDate>2030-05-28</unadjustedDate>
+                        <unadjustedDate>2030-06-28</unadjustedDate>
+                        <unadjustedDate>2030-07-29</unadjustedDate>
+                        <unadjustedDate>2030-08-28</unadjustedDate>
+                        <unadjustedDate>2030-09-30</unadjustedDate>
+                        <unadjustedDate>2030-10-28</unadjustedDate>
+                        <unadjustedDate>2030-11-28</unadjustedDate>
+                        <unadjustedDate>2030-12-30</unadjustedDate>
+                        <unadjustedDate>2031-01-28</unadjustedDate>
+                        <unadjustedDate>2031-03-03</unadjustedDate>
+                        <unadjustedDate>2031-03-28</unadjustedDate>
+                        <unadjustedDate>2031-04-28</unadjustedDate>
+                        <dateAdjustments>
+                          <businessDayConvention>FOLLOWING</businessDayConvention>
+                          <businessCenters>
+                            <businessCenter>TAI</businessCenter>
+                          </businessCenters>
+                        </dateAdjustments>
+                      </adjustableDates>
+                    </valuationDates>
                     <valuationTimeType>AsSpecifiedInMasterConfirmation</valuationTimeType>
                   </valuationRules>
                 </valuationPriceInterim>
@@ -142,10 +271,12 @@
                   <valuationRules>
                     <valuationDate id="finalValuationDate">
                       <adjustableDate>
-                        <unadjustedDate>2021-09-19</unadjustedDate>
+                        <unadjustedDate>2031-05-12</unadjustedDate>
                         <dateAdjustments>
-                         <businessDayConvention>NONE</businessDayConvention>
-                          
+                          <businessDayConvention>FOLLOWING</businessDayConvention>
+                          <businessCenters>
+                            <businessCenter>TAI</businessCenter>
+                          </businessCenters>
                         </dateAdjustments>
                       </adjustableDate>
                     </valuationDate>
@@ -153,15 +284,85 @@
                   </valuationRules>
                 </valuationPriceFinal>
                 <paymentDates>
-                  
-                  <paymentDateFinal>
-                    <adjustableDate>
-                      <unadjustedDate>2021-09-24</unadjustedDate>
+                  <paymentDatesInterim>
+                    <adjustableDates>
+                      <unadjustedDate>2025-12-31</unadjustedDate>
+                      <unadjustedDate>2026-01-30</unadjustedDate>
+                      <unadjustedDate>2026-03-04</unadjustedDate>
+                      <unadjustedDate>2026-04-01</unadjustedDate>
+                      <unadjustedDate>2026-04-30</unadjustedDate>
+                      <unadjustedDate>2026-06-01</unadjustedDate>
+                      <unadjustedDate>2026-07-01</unadjustedDate>
+                      <unadjustedDate>2026-07-30</unadjustedDate>
+                      <unadjustedDate>2026-09-01</unadjustedDate>
+                      <unadjustedDate>2026-10-01</unadjustedDate>
+                      <unadjustedDate>2026-10-30</unadjustedDate>
+                      <unadjustedDate>2026-12-02</unadjustedDate>
+                      <unadjustedDate>2026-12-30</unadjustedDate>
+                      <unadjustedDate>2027-02-01</unadjustedDate>
+                      <unadjustedDate>2027-03-04</unadjustedDate>
+                      <unadjustedDate>2027-03-31</unadjustedDate>
+                      <unadjustedDate>2027-04-30</unadjustedDate>
+                      <unadjustedDate>2027-06-02</unadjustedDate>
+                      <unadjustedDate>2027-06-30</unadjustedDate>
+                      <unadjustedDate>2027-07-30</unadjustedDate>
+                      <unadjustedDate>2027-09-01</unadjustedDate>
+                      <unadjustedDate>2027-10-01</unadjustedDate>
+                      <unadjustedDate>2027-11-01</unadjustedDate>
+                      <unadjustedDate>2027-12-01</unadjustedDate>
+                      <unadjustedDate>2027-12-30</unadjustedDate>
+                      <unadjustedDate>2028-02-02</unadjustedDate>
+                      <unadjustedDate>2028-03-02</unadjustedDate>
+                      <unadjustedDate>2028-03-30</unadjustedDate>
+                      <unadjustedDate>2028-05-02</unadjustedDate>
+                      <unadjustedDate>2028-06-01</unadjustedDate>
+                      <unadjustedDate>2028-06-30</unadjustedDate>
+                      <unadjustedDate>2028-08-01</unadjustedDate>
+                      <unadjustedDate>2028-08-30</unadjustedDate>
+                      <unadjustedDate>2028-10-03</unadjustedDate>
+                      <unadjustedDate>2028-11-01</unadjustedDate>
+                      <unadjustedDate>2028-11-30</unadjustedDate>
+                      <unadjustedDate>2029-01-02</unadjustedDate>
+                      <unadjustedDate>2029-01-31</unadjustedDate>
+                      <unadjustedDate>2029-03-05</unadjustedDate>
+                      <unadjustedDate>2029-03-30</unadjustedDate>
+                      <unadjustedDate>2029-05-02</unadjustedDate>
+                      <unadjustedDate>2029-05-31</unadjustedDate>
+                      <unadjustedDate>2029-07-02</unadjustedDate>
+                      <unadjustedDate>2029-08-01</unadjustedDate>
+                      <unadjustedDate>2029-08-30</unadjustedDate>
+                      <unadjustedDate>2029-10-03</unadjustedDate>
+                      <unadjustedDate>2029-10-31</unadjustedDate>
+                      <unadjustedDate>2029-11-30</unadjustedDate>
+                      <unadjustedDate>2030-01-02</unadjustedDate>
+                      <unadjustedDate>2030-01-30</unadjustedDate>
+                      <unadjustedDate>2030-03-05</unadjustedDate>
+                      <unadjustedDate>2030-04-01</unadjustedDate>
+                      <unadjustedDate>2030-05-01</unadjustedDate>
+                      <unadjustedDate>2030-05-30</unadjustedDate>
+                      <unadjustedDate>2030-07-02</unadjustedDate>
+                      <unadjustedDate>2030-07-31</unadjustedDate>
+                      <unadjustedDate>2030-08-30</unadjustedDate>
+                      <unadjustedDate>2030-10-02</unadjustedDate>
+                      <unadjustedDate>2030-10-30</unadjustedDate>
+                      <unadjustedDate>2030-12-03</unadjustedDate>
+                      <unadjustedDate>2031-01-02</unadjustedDate>
+                      <unadjustedDate>2031-01-30</unadjustedDate>
+                      <unadjustedDate>2031-03-05</unadjustedDate>
+                      <unadjustedDate>2031-04-01</unadjustedDate>
+                      <unadjustedDate>2031-04-30</unadjustedDate>
                       <dateAdjustments>
                         <businessDayConvention>NONE</businessDayConvention>
                       </dateAdjustments>
-                      
-</adjustableDate>
+                    </adjustableDates>
+                  </paymentDatesInterim>
+                  <paymentDateFinal>
+                    <adjustableDate>
+                      <unadjustedDate>2031-05-14</unadjustedDate>
+                      <dateAdjustments>
+                        <businessDayConvention>NONE</businessDayConvention>
+                      </dateAdjustments>
+                    </adjustableDate>
                   </paymentDateFinal>
                 </paymentDates>
               </rateOfReturn>
@@ -199,26 +400,27 @@
           </documentation>
         </trade>
         <party id="partyA">
-          <partyId>TST074BKLEA1</partyId>
-          <partyName>TST074bklegalentityA1</partyName>
+          <partyId>ES1BKLEA4_1</partyId>
+          <partyName>ES1bklegalentityA4_1</partyName>
         </party>
         <party id="partyB">
-          <partyId>TST074BKLEB1</partyId>
-          <partyName>TST074bklegalentityB1</partyName>
+          <partyId>ES1BKLEB4_1</partyId>
+          <partyName>ES1bklegalentityB4_1</partyName>
         </party>
       </FpML>
       <swExtendedTradeDetails>
         <swTradeHeader>
           <swManualConfirmationRequired>false</swManualConfirmationRequired>
+          <swESMAClearingExemption>false</swESMAClearingExemption>
         </swTradeHeader>
         <swEquitySwapDetails>
+          <initialUnits>27543</initialUnits>
           <swBulletIndicator>false</swBulletIndicator>
           <swInterestLegDriven>false</swInterestLegDriven>
           <swSchedulingMethod>ListDateEntry</swSchedulingMethod>
-          
           <swDeltaCross>
-            <buyerPartyReference href="partyB" />
-            <sellerPartyReference href="partyA" />
+            <buyerPartyReference href="partyB"/>
+            <sellerPartyReference href="partyA"/>
             <equity>
               <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2003/instrument-id-Reuters-RIC-1-0">1308.TW</instrumentId>
               <instrumentId instrumentIdScheme="http://www.fpml.org/spec/2002/instrument-id-ISIN-1-0">TW0001308005</instrumentId>
@@ -231,11 +433,12 @@
             </swPrice>
             <swQuantity>23</swQuantity>
             <swOffshoreCross>
-              <swOffshoreCrossLocation />
+              <swOffshoreCrossLocation/>
             </swOffshoreCross>
           </swDeltaCross>
+          <swOverrideNotionalCalculation>false</swOverrideNotionalCalculation>
         </swEquitySwapDetails>
       </swExtendedTradeDetails>
     </swStructuredTradeDetails>
   </swLongFormTrade>
-</SWDML>
+</SWDML> 
