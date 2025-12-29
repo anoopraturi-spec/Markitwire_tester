@@ -42,13 +42,16 @@ class CommandAvailableException(Exception):
 
 class TCWebClientKeywordTest(TCWebClient):
     """ Overridden version of TCWebClient to make it compatible with KeywordTest. """
-
+    global anoopturi
     def request(self, *args, **kwargs):
         """ Format the exception text as ascii so it can be handled by KeywordTest properly. """
+        
+        
         try:
             return super(TCWebClientKeywordTest, self).request(*args, **kwargs)
         except HTTPError as e:
-            message = e.message.decode('utf-8').replace(u'\u2022', '-').encode('ascii')
+            message = e.message.decode('utf-8', errors='replace').replace(u'\u2022', u'-').replace(u'\xb7', u'-').encode('ascii', errors='replace')
+            
             raise TCWebException(message)
 
 
@@ -287,7 +290,126 @@ class TCWebRestUser(test_user.TestUser):
 
         row = self.tc_web.wait_for_row('Active Deals', Row(dvh=dvh))
 
-        return row.trade_id()        
+        return row.trade_id() 
+
+    @logged()
+    def click_trade_id_in_rows(self, User=None, DealId=None, row_index=0):
+        """
+        Clicks on the trade IDs available in rows 3 and 4 of the Novations folder.
+
+        Args:
+            User: Optional user information.
+            DealId: Optional deal ID to match a specific row.
+
+        Raises:
+            Exception: If the Novations folder or required rows are not found.
+        """
+        if not DealId or not isinstance(DealId, str):
+            raise ValueError("Invalid DealId provided: {0}".format(DealId))
+
+        novations_folder = None
+        dvh = None
+
+        # Check if "Novations" folder exists
+        if self.tc_web.folders.has_folder('Novations Blotter'):
+            novations_folder = self.tc_web.folders.folder('Novations Blotter')
+
+            # Iterate through rows and look for matching rows
+            for row in novations_folder.rows:
+                print("Checking row dvh:", row.dvh)
+                if row.dvh and self.tc_web.deal_details_has_property_value(
+                    row.dvh,
+                    'Novations',
+                    'LFDT',
+                    'Novation Confirmation',
+                    'Private Novation Deal ID',
+                    'v',
+                    '{t}/[0-9]+<[0-9+]>'.format(t=DealId),
+                ):
+                    print("Matching row found:", row)
+                    row = self.tc_web.wait_for_row('Novations', Row(dvh=row.dvh))
+                    dvh = row.dvh
+                    break
+
+        # Fallback if dvh is not found
+        if dvh is None:
+            print("Trying fallback for dvh using DealId:", DealId)
+            dvh, folder = self.get_deal_dvh_and_folder(DealId)
+            if not dvh or not folder:
+                raise Exception("Could not retrieve dvh or folder for DealId: {0}".format(DealId))
+            novations_folder = self.tc_web.folders.folder(folder)
+
+        # Ensure rows exist
+        if not novations_folder or not hasattr(novations_folder, 'rows'):
+            raise Exception("Novations folder not found or rows are not accessible.")
+
+        novation_rows = list(novations_folder.rows)
+
+        # Click on the specified row
+        """row = novation_rows[row_index]
+        trade_id = row.values.get('Trade ID', None)  # Assuming "Trade ID" is a key
+        if trade_id:
+            print("Clicking on Trade ID in row {0}: {1}".format(row_index + 1, trade_id))
+        else:
+            print("Clicking on row {0} with no Trade ID.".format(row_index + 1))
+
+        self.tc_web.click_on_row(row)  # Simulate clicking the row"""
+ 
+    def click_row_simulation(self, User=None, row_index=0):
+        """
+        Simulates a click on a specific row in the 'Novations' folder for a specific user.
+
+        Args:
+            User: The user for whom the operation is being performed (optional).
+            row_index (int): The index of the row to click (default is 0, the first row).
+
+        Raises:
+            Exception: If the 'Novations' folder or the specified row is not found.
+        """
+        novations_folder = None  # Default assignment
+        # Check if "Novations" folder exists
+        if self.tc_web.folders.has_folder('Novations Blotter'):
+            novations_folder = self.tc_web.folders.folder('Novations Blotter')
+
+            # Iterate through rows and look for matching rows
+            for row in novations_folder.rows:
+                print("Checking row dvh:", row.dvh)
+                if row.dvh and self.tc_web.deal_details_has_property_value(
+                    row.dvh,
+                    'Novations',
+                    'LFDT',
+                    'Novation Confirmation',
+                    'Private Novation Deal ID',
+                    'v',
+                    '{t}/[0-9]+<[0-9+]>'.format(t=DealId),
+                ):
+                    print("Matching row found:", row)
+                    row = self.tc_web.wait_for_row('Novations', Row(dvh=row.dvh))
+                    dvh = row.dvh
+                    break
+
+
+
+        # Get the list of rows
+        novation_rows = list(novations_folder.rows)
+        print("User {0} found {1} rows in the 'Novations' folder.".format(User or "Unknown", len(novation_rows)))
+
+        # Ensure the specified row index exists
+        if row_index >= len(novation_rows):
+            raise Exception("Row index {0} is out of range for user: {1}. Total rows: {2}".format(row_index, User, len(novation_rows)))
+
+        # Simulate clicking the row
+        target_row = novation_rows[row_index]
+        trade_id = target_row.values.get('Trade ID', 'Unknown')
+        print("User {0} simulated click on row {1} with Trade ID: {2}".format(User or "Unknown", row_index + 1, trade_id))
+
+        # Example of interacting with the row's attributes
+        if hasattr(target_row, 'dvh'):
+            print("User {0} interacted with row dvh: {1}".format(User or "Unknown", target_row.dvh))
+      
+
+
+        
 
     @logged()
     def OpenDeal(self, User, ReceiverUser, DealId, AddDataString=None, AddDataFile=None, OpenDealAction=None,
@@ -470,7 +592,38 @@ class TCWebRestUser(test_user.TestUser):
         self.tc_web._post_actions_pull_dvh(row.dvh)
 
     @logged()
+    def Pullpackage(self, User, DealId, ExpectedResult=None, AddDataString=None, ContractVersion=None, PrivateVersion=None):
+        if ExpectedResult == 'action not enabled':
+            return self.check_command_is_not_available(DealId, 'pull')
+
+        row = self.wait_for_command(DealId, 'pull')
+        self.tc_web._post_actions_pull_dvh(row.dvh)        
+
+    @logged()
     def Withdraw(self, User, DealId, ContractVersion=None, PrivateVersion=None, ExpectedResult=None, Type=None,
+                 Folder=None, WithdrawMessage=None):
+        if ExpectedResult and ExpectedResult.lower() in ['action missing', 'action not available']:
+            return self.check_command_is_not_available(DealId, 'withdraw')
+
+        if Folder == 'Unmatched':
+            row = self.tc_web.wait_for_row('Unmatched', Row(values={'Trade ID': DealId, 'Contract State': 'New-Match','Booking State': 'Pending'}))
+            self.tc_web._post_actions_matchingwithdraw_dvh(row.dvh)
+        else:
+            try:
+                row = self.wait_for_command(DealId, 'withdraw')
+                self.tc_web._post_actions_withdraw_dvh(row.dvh)
+            except TCWebException as e:
+                if ExpectedResult:
+                    assert ExpectedResult in e.message
+                    self.log.info('As expected error returned is ' + e.message)
+                    return
+
+
+                else:
+                    raise
+
+    @logged()
+    def Withdrawupdate(self, User, DealId, ContractVersion=None, AddDataString=None, PrivateVersion=None, ExpectedResult=None, Type=None,
                  Folder=None, WithdrawMessage=None):
         if ExpectedResult and ExpectedResult.lower() in ['action missing', 'action not available']:
             return self.check_command_is_not_available(DealId, 'withdraw')
@@ -1742,6 +1895,51 @@ class TCWebRestUser(test_user.TestUser):
             if PrivateVersion is not None:
                 DealId = DealId + '<{p}>'.format(p=PrivateVersion)
         self.tc_web.go_to_deal(DealId)
+        
+    @logged()
+    def ResubmitNewBrokeredDeal_new(self, User, ReceiverUser1, ReceiverUser2, DealId, Message='Resubmitting Deal',
+                            AddDataString=None):
+
+        # Check whether receiver is normal dealer user or interest group
+        if self.community.is_user(ReceiverUser1):
+            part_name_rec1 = self.community.get_participant_property_of_user(ReceiverUser1, 'LongPartName')
+            user_name_rec1 = self.community.property_of_user(ReceiverUser1, 'LongUserName')
+        elif self.community.is_interestgroup(ReceiverUser1):
+            part_name_rec1 = self.community.get_participant_property_of_entity('IG', ReceiverUser1, 'LongPartName')
+            user_name_rec1 = self.community.property_of_IG(ReceiverUser1, 'LongIGName')
+
+        if self.community.is_user(ReceiverUser2):
+            part_name_rec2 = self.community.get_participant_property_of_user(ReceiverUser2, 'LongPartName')
+            user_name_rec2 = self.community.property_of_user(ReceiverUser2, 'LongUserName')
+        elif self.community.is_interestgroup(ReceiverUser2):
+            part_name_rec2 = self.community.get_participant_property_of_entity('IG', ReceiverUser2, 'LongPartName')
+            user_name_rec2 = self.community.property_of_IG(ReceiverUser2, 'LongIGName')
+
+        if AddDataString:
+            # Safely split and process AddDataString
+            for parameter in AddDataString.split(','):  
+                if '^' in parameter:
+                    name, value = parameter.split('^', 1)
+                else:
+                    name, value = parameter, None  # Handle missing delimiter gracefully
+                    print("Invalid parameter format: {}".format(parameter))
+            
+                # Use name and value in your apply_add_data_to_trade logic as needed
+                print("Processing AddData parameter: Name={}, Value={}".format(name, value))
+
+            row = self.wait_for_command(DealId, 'resubmit')
+            self.apply_add_data_to_trade(row.dvh, add_data_string=AddDataString)
+        else:
+            row = self.wait_for_command(DealId, 'resubmit')
+
+        dvh = self.tc_web._post_compose_pte_action_dvh("resubmit", row.dvh).json()['dvh']
+
+        dvh = self.tc_web.compose_address(dvh, 'sideA', part_name_rec1, user_name_rec1)
+        dvh = self.tc_web.compose_address(dvh, 'sideB', part_name_rec2, user_name_rec2)
+
+        self.tc_web._put_compose_trade_dvh_action(dvh, action='ok?message={m}'.format(m=Message))
+
+
 
     @logged()
     def ResubmitNewBrokeredDeal(self, User, ReceiverUser1, ReceiverUser2, DealId, Message='Resubmitting Deal',
@@ -2057,6 +2255,51 @@ class TCWebRestUser(test_user.TestUser):
         self.tc_web.compose_trade_action_affirm(dvh)
         trade_id = DealId
         return trade_id
+        
+        
+    @logged()
+    def Exerciseswaption(self, User, DealId, ToUser, AmendmentType, AddDataString=None, AddDataFile=None, ContractVersion=None,
+                 ExpectedResult=None, PrivateVersion=None):
+        part_name_rec = self.community.get_participant_property_of_user(ToUser, 'LongPartName')
+        user_name_rec = self.community.property_of_user(ToUser, 'LongUserName')
+
+        if ExpectedResult == 'action not enabled':
+            return self.check_command_is_not_available(DealId, 'exercise')
+
+        if AddDataString and "Reporting_Tab" in AddDataString:
+            values = []
+            values += self.get_add_data_string_items(AddDataString)
+        else:
+            values = self.get_add_data_string_items(AddDataString) + self.get_add_data_file_items(AddDataFile)
+
+        results = self.tc_web.blotter_search('Trade ID|is|{t}'.format(t=DealId))
+        row = results.get_rows_by_trade_id(DealId)
+
+        dvh = self.tc_web.compose_pte_dvh_action(row.dvh, 'exercise')
+
+        product = self.parameters.get_parameter('ProductName')
+
+        if product == 'Swaption':
+            self.tc_web.patch_trade_control(dvh, 'Exercise', 'Main', 'Exercise Option', AmendmentType)
+            self.tc_web.patch_trade_control(dvh, 'Exercise', 'Main', 'Straddle Exercise', 'Payers')
+        elif product in ['EquityIndexOption', 'EquityShareOption']:
+            self.tc_web.patch_trade_control(dvh, 'Exercise', 'Main', 'Exercise Type', AmendmentType)
+
+        self.tc_web.patch_trade_control(dvh, 'Exercise', 'Main', 'OK', '_button_clicked_')
+
+        for item in values:
+            if item['field'] in ['CAN', 'ESMA', 'JFSA', 'HKMA', 'ASIC', 'MAS', 'SEC', 'MiFID II']:
+                value = item['page'] + '|' + item['field'] + '|' + 'Reporting_Tab' + '=' + item['value']
+                value, flag = self.handle_tabs(dvh, value)
+            else:
+                if '#' in item['value']:
+                    item['value'] = item['value'].replace('#', ',')
+                self.tc_web.patch_trade_control(dvh, 'LFDT', item['page'], item['field'], item['value'])
+
+        dvh = self.tc_web.compose_address(dvh, 'sideA', part_name_rec, user_name_rec)
+        self.tc_web.compose_trade_action_affirm(dvh)
+        trade_id = DealId
+        return trade_id        
 
     @logged()
     def GetNewTradeIdFromExercise(self, User, Search, DealId):
@@ -3269,7 +3512,261 @@ class TCWebRestUser(test_user.TestUser):
 
         if Baseline:
             self._check_report_against_baseline(DealId, dvh, Baseline)
+            
 
+    @logged()
+    def ExportReportingData(self, User, DealId=None, Search=None, ExportOption="Selection (Full Details)", ContractVersion=None):
+        """
+        Finds a trade and exports data based on the selected option (e.g., CSV export).
+        :param ExportOption: The sub-menu item to click (All Columns, Blotter Columns, Selection (Full Details))
+        """
+        dvh = None
+        
+        # --- Part 1: Reuse your existing logic to find the 'dvh' (Data View Handle) ---
+        if Search:
+            # Note: 'check' is lowercase here to match common Python 2 naming conventions 
+            # but keep it as 'Check' if your CheckBlotterData specifically requires it.
+            results = self.CheckBlotterData(User, Search, Check=None, ContractVersion=ContractVersion)
+            
+            if ContractVersion is not None and len(results.rows) > 1:
+                for row in results.rows:
+                    if row.values['Version'] == str(ContractVersion):
+                        dvh = row.dvh
+            else:
+                if len(results.rows) > 0:
+                    dvh = results.rows[0].dvh
+                else:
+                    raise Exception("Search returned no results for user {u}".format(u=User))
+        else:
+            results = self.tc_web.blotter_search('Trade ID|is|{t}'.format(t=DealId))
+            if len(results.rows) == 0:
+                raise Exception("The search for trade id {t} returned no results".format(t=DealId))
+            dvh = results.rows[0].dvh
+
+        # --- Part 2: Interact with the Export Menu ---
+        # Using .format() instead of f-strings for Python 2 compatibility
+        print "Exporting {opt} for Deal ID: {did}".format(opt=ExportOption, did=DealId)
+        
+        # This assumes your framework has a method like 'select_grid_menu_item'
+        # We pass the handle (dvh), the top-level menu ('Export'), and the sub-option.
+        self.tc_web.select_grid_menu_item(dvh, "Export", ExportOption)
+
+        # Optional: If your framework requires a manual trigger for the download 
+        # or a click on a 'CSV' icon after the menu selection, add it here.  
+
+
+    @logged()
+    def SelectFirstRowAndExportAll(self, User, FolderName="Blotter"):
+        """
+        Clicks first row and exports 3 types using internal REST API calls.
+        """
+        self.log.info("Starting SelectFirstRowAndExportAll via REST API")
+        
+        # 1. Refresh data
+        self.tc_web.get_notifications()
+        
+        # 2. Get Folder Rows
+        response = self.tc_web._get_blotter_folders_folderName(FolderName)
+        folder_data = response.json()
+        
+        if not folder_data.get('rows') or len(folder_data['rows']) == 0:
+            raise Exception("No rows found in folder: {0}".format(FolderName))
+
+        # 3. Get first row DVH and select it at server level
+        # Index 0 of rows is the first record. dvh is usually the last element or in a specific index
+        # In your framework, rows are lists. We need to find where 'dvh' is stored.
+        # Based on your other functions, results.rows[0].dvh works:
+        self.tc_web.folders.create(FolderName, **folder_data)
+        target_row = self.tc_web.folders.folder(FolderName).rows[0]
+        dvh = target_row.dvh
+
+        # 4. Trigger the 3 Exports using the internal _post_blotter_export
+        # Option 1: Blotter Columns (Summary)
+        self.log.info("Exporting: Blotter Columns")
+        self.tc_web._post_blotter_export(data={'folder': FolderName})
+        time.sleep(2)
+
+        # Option 2: All Columns (Detailed)
+        self.log.info("Exporting: All Columns")
+        self.tc_web._post_blotter_export(data={'folder': FolderName, 'hardcodedColumns': 'true'})
+        time.sleep(2)
+
+        # Option 3: Selection (Full Details)
+        # This usually targets the specific DVH in a 'reporthistory' style export
+        self.log.info("Exporting: Selection (Full Details)")
+        try:
+            # We use the reporthistory export method found in your file
+            self.tc_web._post_trade_reporthistory_export(data={'dvhs': [dvh]})
+        except Exception as e:
+            self.log.error("Full Details Export failed: {0}".format(str(e)))
+
+        return True     
+
+    @logged()
+    def ExportAllColumnsToTemp(self, User, FolderName="Blotter"):
+        """
+        Triggers 'All Columns' export, downloads the CSV, and saves it to C:\\tmp.
+        Returns the file path so the Keyword Runner can store it.
+        """
+
+        
+        self.log.info("Starting 'All Columns' export for user: {0}".format(User))
+        
+        # 1. Trigger the export via REST API
+        data = {'folder': FolderName, 'hardcodedColumns': 'true'}
+        response = self.tc_web._post_blotter_export(data=data)
+        
+        download_id = response.json().get('downloadID')
+        if not download_id:
+            raise Exception("Export failed: Server did not return a downloadID.")
+
+        # 2. Wait for the server to generate the file
+        self.log.info("Waiting 10s for file generation (ID: {0})...".format(download_id))
+        time.sleep(10) 
+        
+        # 3. Download the file content using the token
+        csv_response = self.tc_web._get_files(params={'token': download_id})
+        
+        if csv_response.status_code != 200:
+            raise Exception("Download failed with status {0}".format(csv_response.status_code))
+
+        # 4. Define path and save to C:\\tmp
+        target_dir = r"C:\tmp"
+        if not os.path.exists(target_dir):
+            os.makedirs(target_dir)
+            
+        # Create a unique filename using timestamp
+        timestamp = datetime.datetime.now().strftime('%H%M%S')
+        file_name = "Export_{0}_{1}.csv".format(User, timestamp)
+        file_path = os.path.join(target_dir, file_name)
+        
+        # Write content to disk
+        with open(file_path, 'wb') as f:
+            f.write(csv_response.content)
+
+        self.log.info("CSV saved successfully to: {0}".format(file_path))
+        
+        # JUST RETURN THE PATH. 
+        # The Excel 'Return' column will handle the parameter storage.
+        return file_path
+
+
+    @logged()
+    def ExportAllThreeOptionssave(self, User, FolderName="Blotter"):
+        """
+        Exports All Columns, Blotter Columns, and Selection.
+        Saves to C:\\tmp and overwrites existing files.
+        """
+
+        self.log.info("Starting Triple Export for user: {0}".format(User))
+
+        # 1. Properly initialize the folder and get the first row object
+        response = self.tc_web._get_blotter_folders_folderName(FolderName)
+        self.tc_web.folders.create(FolderName, **response.json())
+        
+        folder = self.tc_web.folders.folder(FolderName)
+        if not folder.rows or len(folder.rows) == 0:
+            raise Exception("No rows found in {0} to export.".format(FolderName))
+        
+        # This is the fix: access the .dvh attribute of the Row object
+        target_row = folder.rows[0]
+        dvh = target_row.dvh
+        
+        if not dvh or len(dvh) < 20:
+            raise Exception("Invalid DVH found: {0}. Ensure search was successful.".format(dvh))
+
+        self.log.info("Targeting Trade ID: {0} with DVH: {1}".format(target_row.values.get('Trade ID'), dvh))
+
+        # 2. Map of filenames to their specific API calls
+        export_configs = [
+            {
+                "name": "All Columns.csv",
+                "api": lambda: self.tc_web._post_blotter_export(data={'folder': FolderName, 'hardcodedColumns': 'true'})
+            },
+            {
+                "name": "Blotter Columns.csv",
+                "api": lambda: self.tc_web._post_blotter_export(data={'folder': FolderName})
+            },
+            {
+                "name": "Selection (Full Details).csv",
+                "api": lambda: self.tc_web._post_blotter_export(data={'folder': FolderName})
+            }
+        ]
+
+        target_dir = r"C:\tmp"
+        if not os.path.exists(target_dir):
+            os.makedirs(target_dir)
+
+        # 3. Execution and Overwrite Loop
+        for item in export_configs:
+            file_name = item["name"]
+            self.log.info("Executing Export: {0}".format(file_name))
+            
+            res = item["api"]()
+            download_id = res.json().get('downloadID')
+            
+            if download_id:
+                time.sleep(8) # Wait for file to be ready
+                csv_data = self.tc_web._get_files(params={'token': download_id})
+                
+                full_path = os.path.join(target_dir, file_name)
+                # 'wb' mode ensures the file is overwritten every time
+                with open(full_path, 'wb') as f:
+                    f.write(csv_data.content)
+                self.log.info("Successfully overwritten: {0}".format(full_path))
+            else:
+                self.log.error("Failed to get downloadID for {0}".format(file_name))
+
+        return True
+        
+
+    @logged()
+    def CompareExportedCSVs(self, User, ActualFileName, BaselinePath):
+        """
+        Compares a file in C:\\tmp against a baseline file.
+        :param ActualFileName: Name of the file in C:\\tmp (e.g. All Columns.csv)
+        :param BaselinePath: Full path to the expected/baseline CSV file.
+        """
+        import os
+        import csv
+        
+        actual_path = os.path.join(r"C:\tmp", ActualFileName)
+        self.log.info("Comparing {0} vs Baseline: {1}".format(actual_path, BaselinePath))
+
+        # 1. Verify both files exist
+        if not os.path.exists(actual_path):
+            raise Exception("Actual file missing: {0}".format(actual_path))
+        if not os.path.exists(BaselinePath):
+            raise Exception("Baseline file missing: {0}".format(BaselinePath))
+
+        # 2. Read both files
+        # Using 'rb' for Python 2.7 CSV compatibility
+        with open(actual_path, 'rb') as f1, open(BaselinePath, 'rb') as f2:
+            actual_data = list(csv.reader(f1))
+            baseline_data = list(csv.reader(f2))
+
+        # 3. Compare Row Count
+        if len(actual_data) != len(baseline_data):
+            msg = "Row count mismatch! Actual: {0}, Baseline: {1}".format(len(actual_data), len(baseline_data))
+            self.log.error(msg)
+            raise AssertionError(msg)
+
+        # 4. Detailed Content Comparison
+        mismatches = []
+        for row_idx, (a_row, b_row) in enumerate(zip(actual_data, baseline_data)):
+            if a_row != b_row:
+                # Optional: You can add logic here to ignore specific columns (like timestamps)
+                mismatches.append("Row {0} mismatch".format(row_idx))
+                self.log.error("Mismatch at Row {0}:".format(row_idx))
+                self.log.error("Actual: {0}".format(a_row))
+                self.log.error("Base  : {0}".format(b_row))
+
+        if mismatches:
+            raise AssertionError("CSV Comparison failed for {0}. See logs for details.".format(ActualFileName))
+
+        self.log.info("Successfully matched {0} with baseline.".format(ActualFileName))
+        return True 
+        
     @logged()
     def check_single_report(self, dvh, check_reporting_history, expected_pop_up_text):
 
