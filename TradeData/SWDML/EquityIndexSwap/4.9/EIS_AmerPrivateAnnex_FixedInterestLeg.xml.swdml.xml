@@ -284,7 +284,7 @@
 		<swReportableProduct>
 		<swPrimaryAssetClass assetClassScheme="http://www.fpml.org/coding-scheme/asset-class-simple">Equity</swPrimaryAssetClass>
 		<swProductId productIdScheme="http://www.fpml.org/coding-scheme/product-taxonomy">Equity:Swap:PriceReturnBasicPerformance:SingleIndex</swProductId>
-		<swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZ5853GZMP2R</swProductId>
+		<!--swProductId productIdScheme="http://www.fpml.org/coding-scheme/external/iso4914">QZ5853GZMP2R</swProductId-->
 	</swReportableProduct>
 </swTradeEventReportingDetails>
 </SWDML> 

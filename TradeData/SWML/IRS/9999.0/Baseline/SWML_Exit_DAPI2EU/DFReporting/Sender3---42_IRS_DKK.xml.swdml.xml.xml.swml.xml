@@ -397,6 +397,12 @@
                 <swExecutionVenueType executionVenueTypeScheme="http://www.fpml.org/coding-scheme/execution-venue-type">OffFacility</swExecutionVenueType>
         <swCommercialActivity>false</swCommercialActivity>
         <swTradingCapacity>Principal</swTradingCapacity>
+        <swIdentifiers>
+          <swPartyReference href="partyA"/>
+          <swPartyIdentifiers>
+            <swCounterpartyLEI swPartyIdSchemeLEI="http://www.fpml.org/coding-scheme/external/iso17442">549300V2LQD6SX1WIG70</swCounterpartyLEI>
+          </swPartyIdentifiers>
+        </swIdentifiers>
       </swPartyTradeInformation>
       <swPartyReportingRegimeInformation>
         <swJurisdiction swJurisdictionNameScheme="http://www.markitwire.com/spec/2012/coding-scheme/jurisdicton-name">DoddFrank</swJurisdiction>
