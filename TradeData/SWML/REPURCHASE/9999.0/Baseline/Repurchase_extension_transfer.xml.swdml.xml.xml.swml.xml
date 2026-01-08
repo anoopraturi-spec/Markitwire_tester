@@ -1,0 +1,212 @@
+<SWML xmlns="http://www.markitserv.com/swml-5-11" xmlns:fpml="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="5-11" xsi:schemaLocation="http://www.markitserv.com/swml-5-11 swml-repo-main-5-11.xsd">
+  <swHeader>
+    <tradeId>*</tradeId>
+    <swTradeVersionId>2</swTradeVersionId>
+    <swTradeVersionTimestamp>2026-01-08T04:57:01Z</swTradeVersionTimestamp>
+    <swTradeStatus>Amended</swTradeStatus>
+    <swTradeSource>SwapsWireOffline</swTradeSource>
+    <swOriginatorPartyReference href="partyA"/>
+    <swNegotiationParties>
+      <swTrader id="traderA">
+        <swParticipantId>SWROBOT02BKA</swParticipantId>
+        <partyReference href="partyA"/>
+        <swUserId>SWROBOT02bankAdapi1</swUserId>
+        <swUserName>SWROBOT02bankAdealerapi1</swUserName>
+      </swTrader>
+      <swTrader id="traderB">
+        <swParticipantId>SWROBOT02BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+      <swTrader id="traderC">
+        <swParticipantId>SWROBOT02BKB</swParticipantId>
+        <partyReference href="partyB"/>
+      </swTrader>
+    </swNegotiationParties>
+  </swHeader>
+  <swStructuredTradeDetails>
+    <swProductType>Repurchase</swProductType>
+    <swTemplateName>Repurchase</swTemplateName>
+    <dataDocument xmlns="http://www.fpml.org/FpML-5/confirmation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" fpmlVersion="5-11" xsi:type="DataDocument">
+      <trade>
+        <tradeHeader>
+          <partyTradeIdentifier>
+            <partyReference href="partyA"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">*</tradeId>
+          </partyTradeIdentifier>
+          <partyTradeIdentifier>
+            <partyReference href="partyB"/>
+            <tradeId tradeIdScheme="http://www.swapswire.com/spec/2001/trade-id-1-0">*</tradeId>
+          </partyTradeIdentifier>
+          <tradeDate>2022-04-08</tradeDate>
+        </tradeHeader>
+        <repo>
+          <productType>Repurchase</productType>
+          <fixedRateSchedule>
+            <initialValue>678.5478</initialValue>
+          </fixedRateSchedule>
+          <dayCountFraction>ACT/360</dayCountFraction>
+          <duration>Term</duration>
+          <initialMargin>
+            <marginType>Instrument</marginType>
+            <margin>
+              <haircut>0.03</haircut>
+            </margin>
+          </initialMargin>
+          <nearLeg id="Purchase">
+            <buyerPartyReference href="partyB"/>
+            <sellerPartyReference href="partyA"/>
+            <settlementDate>
+              <adjustableDate>
+                <unadjustedDate>2022-04-16</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </settlementDate>
+            <settlementAmount>
+              <currency>EUR</currency>
+              <amount>1234567898.55</amount>
+            </settlementAmount>
+            <deliveryMethod>DeliveryVersusPayment</deliveryMethod>
+            <collateral>
+              <nominalAmount>
+                <currency>EUR</currency>
+                <amount>67867.00</amount>
+              </nominalAmount>
+              <assetReference href="Collateral"/>
+            </collateral>
+          </nearLeg>
+          <farLeg id="Repurchase">
+            <buyerPartyReference href="partyA"/>
+            <sellerPartyReference href="partyB"/>
+            <settlementDate>
+              <adjustableDate>
+                <unadjustedDate>2032-06-10</unadjustedDate>
+                <dateAdjustments>
+                  <businessDayConvention>NONE</businessDayConvention>
+                </dateAdjustments>
+              </adjustableDate>
+            </settlementDate>
+            <settlementAmount>
+              <currency>EUR</currency>
+              <amount>13464.00</amount>
+            </settlementAmount>
+            <deliveryMethod>DeliveryVersusPayment</deliveryMethod>
+            <collateral>
+              <nominalAmount>
+                <currency>EUR</currency>
+                <amount>67867.00</amount>
+              </nominalAmount>
+              <assetReference href="Collateral"/>
+            </collateral>
+          </farLeg>
+          <bond id="Collateral">
+            <instrumentId instrumentIdScheme="http://www.fpml.org/coding-scheme/external/instrument-id-ISIN-1-0">US912828P469</instrumentId>
+            <description>1234abA</description>
+            <currency>EUR</currency>
+          </bond>
+        </repo>
+        <documentation>
+          <masterAgreement>
+            <masterAgreementType masterAgreementTypeScheme="http://www.swapswire.com/spec/2001/master-agreement-type-1-0">GMRA</masterAgreementType>
+          </masterAgreement>
+        </documentation>
+      </trade>
+      <party id="partyA">
+        <partyId partyIdScheme="http://www.markitwire.com/spec/2021/coding-scheme/party-id">ROBOT02BKLEA1</partyId>
+        <partyName>SWROBOT02bklegalentityA1</partyName>
+      </party>
+      <party id="partyB">
+        <partyId partyIdScheme="http://www.markitwire.com/spec/2021/coding-scheme/party-id">ROBOT02BKLEB1</partyId>
+        <partyName>SWROBOT02bklegalentityB1</partyName>
+      </party>
+    </dataDocument>
+    <swExtendedTradeDetails>
+      <swTradeHeader>
+        <swManualConfirmationRequired>false</swManualConfirmationRequired>
+      </swTradeHeader>
+      <swAmendmentType>Extension</swAmendmentType>
+      <swModificationEffectiveDate>2026-01-08</swModificationEffectiveDate>
+      <swOpenAdjustedPrice>1819098.97085476</swOpenAdjustedPrice>
+      <swCloseAdjustedPrice>19.83880236</swCloseAdjustedPrice>
+    </swExtendedTradeDetails>
+    <swTradeEventReportingDetails>
+      <swUniqueTransactionId>
+        <swTradeId tradeIdScheme="http://www.fpml.org/coding-scheme/external/unique-transaction-identifier">*</swTradeId>
+      </swUniqueTransactionId>
+    </swTradeEventReportingDetails>
+  </swStructuredTradeDetails>
+  <swNegotiation>
+    <swDialog>
+      <swDialogId>77E6DB34EC4E11F0AF8500505683AD16</swDialogId>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:01Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Submitted</swMessageStatus>
+        <swSenderReference href="traderA"/>
+        <swMessageText>Amendment</swMessageText>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:01Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Live</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:02Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:03Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Transfer</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:05Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Pickup</swMessageStatus>
+        <swSenderReference href="traderB"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:08Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Done</swMessageStatus>
+        <swSenderReference href="traderB"/>
+        <swReceiverReference href="traderA"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:12Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderC"/>
+      </swTraderMessage>
+      <swTraderMessage>
+        <swHubTimestamp>2026-01-08T04:57:13Z</swHubTimestamp>
+        <swTradeVersionId>2</swTradeVersionId>
+        <swMessageStatus>Released</swMessageStatus>
+        <swSenderReference href="traderA"/>
+      </swTraderMessage>
+    </swDialog>
+  </swNegotiation>
+  <swPrivateData>
+    <partyReference href="partyA"/>
+    <swSideId>1</swSideId>
+    <swPrivateDataVersionId>3</swPrivateDataVersionId>
+    <swPrivateProcessState>Released</swPrivateProcessState>
+    <swPrivateBookingState>Released</swPrivateBookingState>
+    <swTradingBookId>Book1</swTradingBookId>
+    <swClearing>
+      <swEligibleForClearing>false</swEligibleForClearing>
+    </swClearing>
+    <swPrivateTradeEventReportingDetails>
+      <swPartyTradeInformation>
+        <swTimestamps>
+          <swConfirmed>2026-01-08T04:57:08Z</swConfirmed>
+        </swTimestamps>
+      </swPartyTradeInformation>
+    </swPrivateTradeEventReportingDetails>
+  </swPrivateData>
+</SWML>
